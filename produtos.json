@@ -104,21 +104,21 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 529,
+     "saldo": 528,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 529
+       "saldo": 528
       },
       {
        "cod": 553,
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1918
+       "saldo": 1917
       },
       {
        "cod": 554,
@@ -459,7 +459,7 @@
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO-PRETA",
        "img": "produtos/565.jpg",
-       "saldo": 55
+       "saldo": 54
       },
       {
        "cod": 566,
@@ -1610,7 +1610,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/625.jpg",
-     "saldo": 48
+     "saldo": 47
     },
     {
      "cod": 632,
@@ -2024,7 +2024,7 @@
      "marca": "TILIBRA",
      "preco": 8.9,
      "img": "produtos/13608.jpg",
-     "saldo": 503
+     "saldo": 502
     },
     {
      "cod": 5697,
@@ -2120,7 +2120,7 @@
      "marca": "MAPED",
      "preco": 28.9,
      "img": "produtos/1659.jpg",
-     "saldo": 34
+     "saldo": 33
     },
     {
      "cod": 12627,
@@ -2258,7 +2258,7 @@
      "marca": "ACRILEX",
      "preco": 0.8,
      "img": "produtos/7698.jpg",
-     "saldo": 769
+     "saldo": 767
     },
     {
      "cod": 1670,
@@ -2483,7 +2483,7 @@
        "cor": "Preto",
        "nome": "LAPIS ESCREVER FABER GRIP-PRETO",
        "img": "produtos/8415.jpg",
-       "saldo": 29
+       "saldo": 27
       }
      ]
     },
@@ -2713,7 +2713,7 @@
      "marca": "MAPED",
      "preco": 2.9,
      "img": "produtos/7862.jpg",
-     "saldo": 112
+     "saldo": 111
     },
     {
      "cod": 13305,
@@ -4233,7 +4233,7 @@
      "marca": "MERCUR",
      "preco": 1.8,
      "img": "produtos/276.jpg",
-     "saldo": 1938
+     "saldo": 1937
     },
     {
      "cod": 4341,
@@ -10192,7 +10192,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4417
+     "saldo": 4416
     },
     {
      "cod": 4389,
@@ -10420,7 +10420,7 @@
      "marca": "JOCAR",
      "preco": 111.9,
      "img": "produtos/2304.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 6615,
@@ -12904,7 +12904,7 @@
      "marca": "ACRILEX",
      "preco": 14.9,
      "img": "produtos/3017.jpg",
-     "saldo": 227
+     "saldo": 226
     },
     {
      "cod": 11627,
@@ -13209,7 +13209,7 @@
      "marca": "TIGRE",
      "preco": 2.5,
      "img": "produtos/6378.jpg",
-     "saldo": 165
+     "saldo": 164
     },
     {
      "cod": 10997,
@@ -15356,7 +15356,7 @@
        "cor": "Azul",
        "nome": "MALETA ESCOLAR 4CM-AZUL",
        "img": "produtos/1805.jpg",
-       "saldo": 49
+       "saldo": 48
       },
       {
        "cod": 1806,
@@ -15644,7 +15644,7 @@
      "marca": "TIMPEL",
      "preco": 55.9,
      "img": "produtos/2213.jpg",
-     "saldo": 23
+     "saldo": 18
     },
     {
      "cod": 10024,
@@ -15772,14 +15772,14 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2223.jpg",
-     "saldo": 189,
+     "saldo": 188,
      "cores": [
       {
        "cod": 2223,
        "cor": "Cristal",
        "nome": "PASTA GRAMPO TRILHO PLAST. CRISTAL",
        "img": "produtos/2223.jpg",
-       "saldo": 189
+       "saldo": 188
       },
       {
        "cod": 2222,
@@ -16633,7 +16633,7 @@
      "marca": "GALA",
      "preco": 18.9,
      "img": "produtos/4432.jpg",
-     "saldo": 5
+     "saldo": 4
     },
     {
      "cod": 2740,
@@ -16657,7 +16657,7 @@
      "marca": "CROMUS",
      "preco": 18.9,
      "img": "produtos/2741.jpg",
-     "saldo": 20
+     "saldo": 19
     },
     {
      "cod": 2744,
@@ -16932,7 +16932,7 @@
      "marca": "NX13C/MAST",
      "preco": 3.9,
      "img": "produtos/6634.jpg",
-     "saldo": 386
+     "saldo": 385
     },
     {
      "cod": 6721,
@@ -17085,7 +17085,7 @@
        "cor": "Lilas",
        "nome": "EVA GLITER-LILAS",
        "img": "produtos/4830.jpg",
-       "saldo": 83
+       "saldo": 81
       },
       {
        "cod": 1219,
@@ -17099,7 +17099,7 @@
        "cor": "Ouro",
        "nome": "EVA GLITER-OURO",
        "img": "produtos/1220.jpg",
-       "saldo": 155
+       "saldo": 154
       },
       {
        "cod": 1221,
@@ -19564,14 +19564,6 @@
      "saldo": 1
     },
     {
-     "cod": 13386,
-     "nome": "ESTOJO LUXCEL BOX-BARBIE ROSA (EI42654BB-RA)",
-     "marca": "LUXCEL",
-     "preco": 96.9,
-     "img": "produtos/13386.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 13387,
      "nome": "ESTOJO LUXCEL BOX-BARBIE ROXO (EI42654BB-RX)",
      "marca": "LUXCEL",
@@ -20516,7 +20508,7 @@
      "marca": "SCRITY",
      "preco": 0.3,
      "img": "produtos/1042.jpg",
-     "saldo": 4779
+     "saldo": 4529
     },
     {
      "cod": 1045,
@@ -20926,7 +20918,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/9227.jpg",
-     "saldo": 117
+     "saldo": 57
     },
     {
      "cod": 73,
@@ -20972,7 +20964,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/9226.jpg",
-     "saldo": 555
+     "saldo": 495
     }
    ]
   },
@@ -21934,7 +21926,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/1877.jpg",
-     "saldo": 2753
+     "saldo": 2752
     },
     {
      "cod": 3538,
@@ -22080,7 +22072,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/14651.jpg",
-     "saldo": 39
+     "saldo": 37
     },
     {
      "cod": 14653,
@@ -22336,7 +22328,7 @@
      "marca": "GGB PLAST",
      "preco": 11.9,
      "img": "produtos/6043.jpg",
-     "saldo": 63
+     "saldo": 62
     },
     {
      "cod": 14641,
@@ -22440,7 +22432,7 @@
      "marca": "BORAKIBORA",
      "preco": 17.9,
      "img": "produtos/10143.jpg",
-     "saldo": 25
+     "saldo": 24
     },
     {
      "cod": 14362,
@@ -23539,7 +23531,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14573.jpg",
-     "saldo": 27,
+     "saldo": 26,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -23547,7 +23539,7 @@
       "VERMELHO"
      ],
      "saldo_cor": {
-      "AMARELO": 7,
+      "AMARELO": 6,
       "AZUL": 6,
       "ROSA": 7,
       "VERMELHO": 7
@@ -23559,7 +23551,7 @@
      "marca": "TRIS",
      "preco": 2.9,
      "img": "produtos/14571.jpg",
-     "saldo": 56,
+     "saldo": 55,
      "controle": [
       "AMARELO",
       "LARANJA",
@@ -23573,7 +23565,7 @@
       "LARANJA": 11,
       "ROXO": 11,
       "VERDE": 8,
-      "VERDE-ÁGUA": 10,
+      "VERDE-ÁGUA": 9,
       "VERMELHO": 8
      }
     },
@@ -23583,7 +23575,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14612.jpg",
-     "saldo": 27,
+     "saldo": 26,
      "controle": [
       "AZUL",
       "PINK",
@@ -23592,7 +23584,7 @@
      ],
      "saldo_cor": {
       "AZUL": 6,
-      "PINK": 7,
+      "PINK": 6,
       "ROSA": 8,
       "ROXO": 6
      }
@@ -23801,7 +23793,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 622
+     "saldo": 621
     },
     {
      "cod": 14407,
@@ -25847,7 +25839,7 @@
      "marca": "COPOPLAST",
      "preco": 3.9,
      "img": "produtos/3898.jpg",
-     "saldo": 621
+     "saldo": 620
     },
     {
      "cod": 2553,
@@ -26267,7 +26259,7 @@
      "marca": "LIMPMAX",
      "preco": 2.9,
      "img": "produtos/14268.jpg",
-     "saldo": 2157
+     "saldo": 2156
     },
     {
      "cod": 1553,
@@ -26473,7 +26465,7 @@
      "marca": "MELLO",
      "preco": 139.9,
      "img": "produtos/1344.jpg",
-     "saldo": 6
+     "saldo": 4
     },
     {
      "cod": 1345,
@@ -30555,7 +30547,7 @@
      "marca": "GERSELE",
      "preco": 3.8,
      "img": "produtos/6912.jpg",
-     "saldo": 308
+     "saldo": 307
     },
     {
      "cod": 10423,
@@ -30761,7 +30753,7 @@
      "marca": "READY",
      "preco": 1.5,
      "img": "produtos/6324.jpg",
-     "saldo": 335
+     "saldo": 334
     },
     {
      "cod": 6323,
@@ -32679,7 +32671,7 @@
        "cor": "Rosa",
        "nome": "APONTADOR LEO C/D BLOCO 60-ROSA",
        "img": "produtos/7589.jpg",
-       "saldo": 38
+       "saldo": 37
       },
       {
        "cod": 7592,
