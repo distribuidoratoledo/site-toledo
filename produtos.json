@@ -498,21 +498,21 @@
      "marca": "COMPACTOR",
      "preco": 1.5,
      "img": "produtos/569.jpg",
-     "saldo": 830,
+     "saldo": 827,
      "cores": [
       {
        "cod": 569,
        "cor": "Azul",
        "nome": "CANETA COMPACTOR-AZUL",
        "img": "produtos/569.jpg",
-       "saldo": 830
+       "saldo": 827
       },
       {
        "cod": 570,
        "cor": "Preta",
        "nome": "CANETA COMPACTOR-PRETA",
        "img": "produtos/570.jpg",
-       "saldo": 713
+       "saldo": 710
       },
       {
        "cod": 571,
@@ -2673,7 +2673,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/11566.jpg",
-     "saldo": 282
+     "saldo": 275
     },
     {
      "cod": 11564,
@@ -3265,7 +3265,7 @@
        "cor": "Vermelho",
        "nome": "PINCEL ATOM.RECAR.MASTERPRINT-VERMELHO",
        "img": "produtos/6640.jpg",
-       "saldo": 110
+       "saldo": 109
       }
      ]
     },
@@ -4787,14 +4787,14 @@
      "marca": "LORIGRAF",
      "preco": 31.9,
      "img": "produtos/14315.jpg",
-     "saldo": 12,
+     "saldo": 11,
      "cores": [
       {
        "cod": 14315,
        "cor": "Azul Escuro",
        "nome": "AGENDA EXECUTIVA COURINO 352FLS AZUL ESCURO",
        "img": "produtos/14315.jpg",
-       "saldo": 12
+       "saldo": 11
       },
       {
        "cod": 14316,
@@ -10200,7 +10200,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 436
+     "saldo": 435
     },
     {
      "cod": 4389,
@@ -12262,7 +12262,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 912
+     "saldo": 910
     },
     {
      "cod": 9052,
@@ -13037,21 +13037,21 @@
        "cor": "Marrom",
        "nome": "GUACHE 250ML ACRILEX-MARROM",
        "img": "produtos/3024.jpg",
-       "saldo": 50
+       "saldo": 49
       },
       {
        "cod": 3025,
        "cor": "Preto",
        "nome": "GUACHE 250ML ACRILEX-PRETO",
        "img": "produtos/3025.jpg",
-       "saldo": 50
+       "saldo": 49
       },
       {
        "cod": 3026,
        "cor": "Rosa",
        "nome": "GUACHE 250ML ACRILEX-ROSA",
        "img": "produtos/3026.jpg",
-       "saldo": 72
+       "saldo": 71
       },
       {
        "cod": 3028,
@@ -13090,7 +13090,7 @@
      "marca": "ACRILEX",
      "preco": 10.9,
      "img": "produtos/3029.jpg",
-     "saldo": 47
+     "saldo": 46
     },
     {
      "cod": 3033,
@@ -13177,7 +13177,7 @@
      "marca": "",
      "preco": 2.0,
      "img": "produtos/10992.jpg",
-     "saldo": 144
+     "saldo": 143
     },
     {
      "cod": 10371,
@@ -13249,7 +13249,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/10996.jpg",
-     "saldo": 157
+     "saldo": 156
     },
     {
      "cod": 10993,
@@ -13756,7 +13756,7 @@
        "cor": "Vermelho",
        "nome": "TINTA PINCEL 20ML JOCAR-VERMELHO",
        "img": "produtos/9410.jpg",
-       "saldo": 55
+       "saldo": 54
       }
      ]
     },
@@ -16356,7 +16356,7 @@
      "marca": "POLIBRAS",
      "preco": 3.9,
      "img": "produtos/2260.jpg",
-     "saldo": 52
+     "saldo": 51
     },
     {
      "cod": 7166,
@@ -16372,7 +16372,7 @@
      "marca": "PLASCONY",
      "preco": 21.9,
      "img": "produtos/14203.jpg",
-     "saldo": 12
+     "saldo": 11
     },
     {
      "cod": 5181,
@@ -20674,21 +20674,21 @@
      "marca": "PROLAM",
      "preco": 7.9,
      "img": "produtos/660.jpg",
-     "saldo": 194,
+     "saldo": 174,
      "cores": [
       {
        "cod": 660,
        "cor": "Cristal",
        "nome": "CAPA ENCADERNAÇAO A4 C/10 CRISTAL",
        "img": "produtos/660.jpg",
-       "saldo": 194
+       "saldo": 174
       },
       {
        "cod": 661,
        "cor": "Preta",
        "nome": "CAPA ENCADERNAÇAO A4 C/10 PRETA",
        "img": "produtos/661.jpg",
-       "saldo": 228
+       "saldo": 208
       }
      ]
     },
@@ -23825,7 +23825,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 623
+     "saldo": 622
     },
     {
      "cod": 14407,
@@ -24815,7 +24815,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 108
+     "saldo": 168
     },
     {
      "cod": 4146,
@@ -24831,7 +24831,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 115
+     "saldo": 165
     },
     {
      "cod": 3887,
@@ -24840,6 +24840,14 @@
      "preco": 21.0,
      "img": "produtos/3887.jpg",
      "saldo": 98
+    },
+    {
+     "cod": 2489,
+     "nome": "PT104 COPOBRAS C/100 (FUNDO)",
+     "marca": "COPOBRAS",
+     "preco": 39.9,
+     "img": "produtos/2489.jpg",
+     "saldo": 10
     },
     {
      "cod": 7352,
@@ -25315,7 +25323,7 @@
      "marca": "TOTALPLAST",
      "preco": 23.9,
      "img": "produtos/11691.jpg",
-     "saldo": 52
+     "saldo": 50
     },
     {
      "cod": 14823,
@@ -25331,7 +25339,7 @@
      "marca": "TOTALPLAST",
      "preco": 34.9,
      "img": "produtos/11690.jpg",
-     "saldo": 145
+     "saldo": 143
     },
     {
      "cod": 2524,
@@ -28774,7 +28782,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 135
+     "saldo": 133
     },
     {
      "cod": 4314,
@@ -29384,7 +29392,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/6860.jpg",
-     "saldo": 77
+     "saldo": 76
     },
     {
      "cod": 2829,
@@ -31660,7 +31668,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 1136
+     "saldo": 1135
     },
     {
      "cod": 2157,
@@ -31762,7 +31770,7 @@
      "marca": "GAL",
      "preco": 5.9,
      "img": "produtos/3668.jpg",
-     "saldo": 36
+     "saldo": 35
     }
    ]
   },
@@ -31800,7 +31808,7 @@
      "marca": "AURIMAR",
      "preco": 49.9,
      "img": "produtos/7120.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 2444,
@@ -33637,7 +33645,7 @@
        "cor": "Laranja",
        "nome": "MARCA TEXTO PILOT-LARANJA",
        "img": "produtos/1831.jpg",
-       "saldo": 23
+       "saldo": 21
       },
       {
        "cod": 1832,
@@ -34144,7 +34152,7 @@
      "marca": "LEOARTE",
      "preco": 5.9,
      "img": "produtos/922.jpg",
-     "saldo": 16
+     "saldo": 11
     },
     {
      "cod": 6558,
