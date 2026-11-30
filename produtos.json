@@ -118,7 +118,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1919
+       "saldo": 1918
       },
       {
        "cod": 554,
@@ -498,28 +498,28 @@
      "marca": "COMPACTOR",
      "preco": 1.5,
      "img": "produtos/569.jpg",
-     "saldo": 827,
+     "saldo": 825,
      "cores": [
       {
        "cod": 569,
        "cor": "Azul",
        "nome": "CANETA COMPACTOR-AZUL",
        "img": "produtos/569.jpg",
-       "saldo": 827
+       "saldo": 825
       },
       {
        "cod": 570,
        "cor": "Preta",
        "nome": "CANETA COMPACTOR-PRETA",
        "img": "produtos/570.jpg",
-       "saldo": 710
+       "saldo": 709
       },
       {
        "cod": 571,
        "cor": "Vermelha",
        "nome": "CANETA COMPACTOR-VERMELHA",
        "img": "produtos/571.jpg",
-       "saldo": 496
+       "saldo": 495
       }
      ]
     },
@@ -537,7 +537,7 @@
      "marca": "COMPACTOR",
      "preco": 1.9,
      "img": "produtos/5084.jpg",
-     "saldo": 68
+     "saldo": 67
     },
     {
      "cod": 10288,
@@ -3150,7 +3150,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.1100 PILOT-PRETO",
        "img": "produtos/2344.jpg",
-       "saldo": 38
+       "saldo": 37
       },
       {
        "cod": 3604,
@@ -3206,28 +3206,28 @@
      "marca": "JOCAR",
      "preco": 2.9,
      "img": "produtos/2338.jpg",
-     "saldo": 62,
+     "saldo": 61,
      "cores": [
       {
        "cod": 2338,
        "cor": "Azul",
        "nome": "PINCEL ATOM.GROSSO JOCAR TOP-AZUL",
        "img": "produtos/2338.jpg",
-       "saldo": 62
+       "saldo": 61
       },
       {
        "cod": 2339,
        "cor": "Preto",
        "nome": "PINCEL ATOM.GROSSO JOCAR TOP-PRETO",
        "img": "produtos/2339.jpg",
-       "saldo": 205
+       "saldo": 204
       },
       {
        "cod": 9972,
        "cor": "Vermelho",
        "nome": "PINCEL ATOM.GROSSO JOCAR TOP-VERMELHO",
        "img": "produtos/9972.jpg",
-       "saldo": 186
+       "saldo": 185
       }
      ]
     },
@@ -3237,14 +3237,14 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6638.jpg",
-     "saldo": 190,
+     "saldo": 189,
      "cores": [
       {
        "cod": 6638,
        "cor": "Azul",
        "nome": "PINCEL ATOM.RECAR.MASTERPRINT-AZUL",
        "img": "produtos/6638.jpg",
-       "saldo": 190
+       "saldo": 189
       },
       {
        "cod": 6639,
@@ -6567,7 +6567,7 @@
      "marca": "TILIBRA",
      "preco": 14.9,
      "img": "produtos/14699.jpg",
-     "saldo": 240
+     "saldo": 239
     },
     {
      "cod": 7825,
@@ -9934,7 +9934,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/1028.jpg",
-     "saldo": 2882
+     "saldo": 2881
     },
     {
      "cod": 1029,
@@ -9958,7 +9958,7 @@
      "marca": "KORETECH",
      "preco": 2.5,
      "img": "produtos/1031.jpg",
-     "saldo": 3478
+     "saldo": 3477
     },
     {
      "cod": 14619,
@@ -10168,7 +10168,7 @@
      "marca": "ADELBRAS",
      "preco": 14.9,
      "img": "produtos/11806.jpg",
-     "saldo": 31
+     "saldo": 30
     },
     {
      "cod": 11807,
@@ -10184,7 +10184,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/6836.jpg",
-     "saldo": 94
+     "saldo": 89
     },
     {
      "cod": 1313,
@@ -11375,7 +11375,7 @@
      "marca": "GRIFFE",
      "preco": 3.0,
      "img": "produtos/2603.jpg",
-     "saldo": 70
+     "saldo": 69
     },
     {
      "cod": 2604,
@@ -12388,7 +12388,7 @@
      "marca": "SCRITY",
      "preco": 1.5,
      "img": "produtos/2113.jpg",
-     "saldo": 1414
+     "saldo": 1413
     },
     {
      "cod": 14085,
@@ -13154,6 +13154,22 @@
      "preco": 79.9,
      "img": "produtos/12713.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15154,
+     "nome": "PINCEL AQUARELA AQUABRUSH-",
+     "marca": "",
+     "preco": 7.9,
+     "img": "produtos/15154.jpg",
+     "saldo": 30,
+     "controle": [
+      "CHANFRADA",
+      "FINA"
+     ],
+     "saldo_cor": {
+      "CHANFRADA": 10,
+      "FINA": 20
+     }
     },
     {
      "cod": 10991,
@@ -21098,7 +21114,7 @@
      "marca": "",
      "preco": 2.9,
      "img": "produtos/6963.jpg",
-     "saldo": 45
+     "saldo": 35
     },
     {
      "cod": 11824,
@@ -23777,7 +23793,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 5431
+     "saldo": 5406
     },
     {
      "cod": 944,
@@ -24191,7 +24207,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/4618.jpg",
-     "saldo": 554
+     "saldo": 553
     },
     {
      "cod": 4617,
@@ -24207,7 +24223,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 283
+     "saldo": 282
     },
     {
      "cod": 177,
@@ -24503,7 +24519,7 @@
      "marca": "",
      "preco": 16.9,
      "img": "produtos/6939.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 7362,
@@ -24941,7 +24957,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 1260
+     "saldo": 1254
     },
     {
      "cod": 880,
@@ -25823,7 +25839,7 @@
      "marca": "",
      "preco": 2.0,
      "img": "produtos/2550.jpg",
-     "saldo": 3193
+     "saldo": 3183
     },
     {
      "cod": 3857,
@@ -25831,7 +25847,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 1049
+     "saldo": 1043
     },
     {
      "cod": 2552,
@@ -25847,7 +25863,7 @@
      "marca": "COPOPLAST",
      "preco": 3.9,
      "img": "produtos/3898.jpg",
-     "saldo": 627
+     "saldo": 621
     },
     {
      "cod": 2553,
@@ -26687,7 +26703,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/3301.jpg",
-     "saldo": 208
+     "saldo": 207
     },
     {
      "cod": 3932,
@@ -27535,7 +27551,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2728.jpg",
-     "saldo": 85,
+     "saldo": 84,
      "un": "KG"
     },
     {
@@ -27580,7 +27596,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2733.jpg",
-     "saldo": 138,
+     "saldo": 137,
      "un": "KG"
     },
     {
@@ -27625,7 +27641,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2737.jpg",
-     "saldo": 277,
+     "saldo": 276,
      "un": "KG"
     },
     {
@@ -28343,7 +28359,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 148
+     "saldo": 147
     }
    ]
   },
@@ -28655,7 +28671,7 @@
      "marca": "GERAPLAST",
      "preco": 98.9,
      "img": "produtos/2886.jpg",
-     "saldo": 41
+     "saldo": 39
     },
     {
      "cod": 2887,
@@ -28767,7 +28783,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 123
+     "saldo": 122
     },
     {
      "cod": 4314,
@@ -28901,7 +28917,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 6827
+     "saldo": 6797
     },
     {
      "cod": 236,
@@ -31289,7 +31305,7 @@
      "marca": "MERCUR",
      "preco": 34.9,
      "img": "produtos/1499.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 14182,
@@ -31439,7 +31455,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/8293.jpg",
-     "saldo": 24
+     "saldo": 23
     },
     {
      "cod": 10304,
@@ -31511,7 +31527,7 @@
      "marca": "",
      "preco": 19.9,
      "img": "produtos/1874.jpg",
-     "saldo": 198
+     "saldo": 197
     },
     {
      "cod": 3085,
@@ -31519,7 +31535,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/3085.jpg",
-     "saldo": 221
+     "saldo": 219
     },
     {
      "cod": 7275,
@@ -33485,14 +33501,14 @@
        "cor": "Rosa",
        "nome": "MARCA TEXTO JOCAR-ROSA",
        "img": "produtos/11016.jpg",
-       "saldo": 33
+       "saldo": 32
       },
       {
        "cod": 14355,
        "cor": "Verde",
        "nome": "MARCA TEXTO JOCAR-VERDE",
        "img": "produtos/14355.jpg",
-       "saldo": 24
+       "saldo": 23
       }
      ]
     },
@@ -33542,28 +33558,28 @@
      "marca": "MASTERPRIN",
      "preco": 2.0,
      "img": "produtos/6050.jpg",
-     "saldo": 251,
+     "saldo": 250,
      "cores": [
       {
        "cod": 6050,
        "cor": "Amarelo",
        "nome": "MARCA TEXTO MASTERPRINT-AMARELO",
        "img": "produtos/6050.jpg",
-       "saldo": 251
+       "saldo": 250
       },
       {
        "cod": 6051,
        "cor": "Azul",
        "nome": "MARCA TEXTO MASTERPRINT-AZUL",
        "img": "produtos/6051.jpg",
-       "saldo": 49
+       "saldo": 48
       },
       {
        "cod": 6052,
        "cor": "Laranja",
        "nome": "MARCA TEXTO MASTERPRINT-LARANJA",
        "img": "produtos/6052.jpg",
-       "saldo": 101
+       "saldo": 100
       },
       {
        "cod": 6053,
