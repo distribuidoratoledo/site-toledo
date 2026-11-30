@@ -2673,7 +2673,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/11566.jpg",
-     "saldo": 274
+     "saldo": 273
     },
     {
      "cod": 11564,
@@ -5056,7 +5056,7 @@
      "marca": "CREDEAL",
      "preco": 49.9,
      "img": "produtos/12554.jpg",
-     "saldo": 15
+     "saldo": 13
     },
     {
      "cod": 12437,
@@ -7185,7 +7185,7 @@
      "marca": "CREDEAL",
      "preco": 14.9,
      "img": "produtos/12441.jpg",
-     "saldo": 35
+     "saldo": 29
     },
     {
      "cod": 10901,
@@ -7830,7 +7830,7 @@
      "marca": "SD",
      "preco": 18.9,
      "img": "produtos/5882.jpg",
-     "saldo": 32
+     "saldo": 31
     },
     {
      "cod": 8889,
@@ -10168,7 +10168,7 @@
      "marca": "ADELBRAS",
      "preco": 14.9,
      "img": "produtos/11806.jpg",
-     "saldo": 30
+     "saldo": 29
     },
     {
      "cod": 11807,
@@ -12135,7 +12135,7 @@
        "cor": "Prata",
        "nome": "LAMINADO-PRATA",
        "img": "produtos/2116.jpg",
-       "saldo": 5
+       "saldo": 0
       },
       {
        "cod": 2117,
@@ -12230,7 +12230,7 @@
      "marca": "CHAMEX",
      "preco": 35.9,
      "img": "produtos/2015.jpg",
-     "saldo": 40
+     "saldo": 39
     },
     {
      "cod": 2016,
@@ -16411,7 +16411,7 @@
      "marca": "POLIBRAS",
      "preco": 29.9,
      "img": "produtos/2264.jpg",
-     "saldo": 25
+     "saldo": 24
     },
     {
      "cod": 2265,
@@ -20423,6 +20423,14 @@
      "saldo": 1078
     },
     {
+     "cod": 1044,
+     "nome": "ENVELOPE BRC 185X248 (SOF 024)",
+     "marca": "SCRITY",
+     "preco": 0.6,
+     "img": "produtos/1044.jpg",
+     "saldo": 9
+    },
+    {
      "cod": 1048,
      "nome": "ENVELOPE BRC 229X324 (SOF 032)",
      "marca": "SCRITY",
@@ -20452,7 +20460,7 @@
      "marca": "SCRITY",
      "preco": 0.7,
      "img": "produtos/1055.jpg",
-     "saldo": 908
+     "saldo": 899
     },
     {
      "cod": 3866,
@@ -24671,7 +24679,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 90
+     "saldo": 89
     },
     {
      "cod": 3731,
@@ -28274,7 +28282,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 2197,
+     "saldo": 2195,
      "un": "KG"
     },
     {
@@ -28283,7 +28291,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 387,
+     "saldo": 383,
      "un": "KG"
     },
     {
@@ -28292,7 +28300,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 224,
+     "saldo": 220,
      "un": "KG"
     },
     {
@@ -28301,7 +28309,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 461,
+     "saldo": 456,
      "un": "KG"
     },
     {
@@ -28384,7 +28392,7 @@
      "marca": "CEPELMA",
      "preco": 49.9,
      "img": "produtos/244.jpg",
-     "saldo": 102
+     "saldo": 99
     },
     {
      "cod": 13858,
@@ -31566,14 +31574,6 @@
      "preco": 69.9,
      "img": "produtos/7016.jpg",
      "saldo": 67
-    },
-    {
-     "cod": 9017,
-     "nome": "PAPEL HIG.4X30MT-BOB (NEUTRO)",
-     "marca": "BOB",
-     "preco": 5.9,
-     "img": "produtos/9017.jpg",
-     "saldo": 2
     },
     {
      "cod": 2105,
