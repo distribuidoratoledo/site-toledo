@@ -125,7 +125,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 216
+       "saldo": 215
       }
      ]
     },
@@ -9824,7 +9824,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1897
+     "saldo": 1896
     },
     {
      "cod": 7904,
@@ -9950,7 +9950,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1832
+     "saldo": 1831
     },
     {
      "cod": 1031,
@@ -9958,7 +9958,7 @@
      "marca": "KORETECH",
      "preco": 2.5,
      "img": "produtos/1031.jpg",
-     "saldo": 3446
+     "saldo": 3445
     },
     {
      "cod": 14619,
@@ -10184,7 +10184,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/6836.jpg",
-     "saldo": 2485
+     "saldo": 2484
     },
     {
      "cod": 1313,
@@ -10192,7 +10192,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4327
+     "saldo": 4326
     },
     {
      "cod": 4389,
@@ -10200,7 +10200,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/4389.jpg",
-     "saldo": 656
+     "saldo": 655
     },
     {
      "cod": 1317,
@@ -11057,7 +11057,7 @@
      "marca": "ACC",
      "preco": 13.9,
      "img": "produtos/1537.jpg",
-     "saldo": 455
+     "saldo": 454
     },
     {
      "cod": 1538,
@@ -11498,6 +11498,37 @@
       "VERDE BAND": 121,
       "VERMELHO": 2
      }
+    },
+    {
+     "cod": 2023,
+     "nome": "CAMURCA",
+     "marca": "ART FLOC",
+     "preco": 1.8,
+     "img": "produtos/2023.jpg",
+     "saldo": 0,
+     "cores": [
+      {
+       "cod": 2023,
+       "cor": "Laranja",
+       "nome": "CAMURÇA-LARANJA",
+       "img": "produtos/2023.jpg",
+       "saldo": 0
+      },
+      {
+       "cod": 2024,
+       "cor": "Lilas",
+       "nome": "CAMURÇA-LILAS",
+       "img": "produtos/2024.jpg",
+       "saldo": 1
+      },
+      {
+       "cod": 2028,
+       "cor": "Rosa Escuro",
+       "nome": "CAMURÇA-ROSA ESCURO",
+       "img": "produtos/2028.jpg",
+       "saldo": 14
+      }
+     ]
     },
     {
      "cod": 673,
@@ -12203,7 +12234,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 774
+     "saldo": 773
     },
     {
      "cod": 9052,
@@ -12321,7 +12352,7 @@
      "marca": "MASTERPRIN",
      "preco": 12.9,
      "img": "produtos/2099.jpg",
-     "saldo": 183
+     "saldo": 182
     },
     {
      "cod": 2100,
@@ -14917,7 +14948,7 @@
      "marca": "MAXCRIL",
      "preco": 10.9,
      "img": "produtos/2465.jpg",
-     "saldo": 12
+     "saldo": 14
     },
     {
      "cod": 13579,
@@ -16753,7 +16784,7 @@
      "marca": "MASTERPRIN",
      "preco": 11.9,
      "img": "produtos/6633.jpg",
-     "saldo": 93
+     "saldo": 92
     },
     {
      "cod": 2959,
@@ -17350,7 +17381,7 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3069.jpg",
-     "saldo": 643
+     "saldo": 639
     },
     {
      "cod": 3070,
@@ -18454,6 +18485,14 @@
      "marca": "MT KIDS",
      "preco": 199.9,
      "img": "produtos/7943.jpg",
+     "saldo": 1
+    },
+    {
+     "cod": 6030,
+     "nome": "MOCHILA CARRINHO SEANITE MR40048-SUPER SPIDER",
+     "marca": "SEANITE",
+     "preco": 139.0,
+     "img": "produtos/6030.jpg",
      "saldo": 1
     },
     {
@@ -21207,14 +21246,14 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/6620.jpg",
-     "saldo": 13,
+     "saldo": 15,
      "cores": [
       {
        "cod": 6620,
        "cor": "Amarelo",
        "nome": "POST-IT 76X76 C/100 AMARELO",
        "img": "produtos/6620.jpg",
-       "saldo": 13
+       "saldo": 15
       },
       {
        "cod": 6623,
@@ -21228,7 +21267,7 @@
        "cor": "Rosa",
        "nome": "POST-IT 76X76 C/100 ROSA",
        "img": "produtos/6621.jpg",
-       "saldo": 46
+       "saldo": 45
       },
       {
        "cod": 6622,
@@ -23728,7 +23767,7 @@
      "marca": "",
      "preco": 34.9,
      "img": "produtos/6936.jpg",
-     "saldo": 23
+     "saldo": 22
     }
    ]
   },
@@ -23982,7 +24021,7 @@
      "marca": "VABENE",
      "preco": 13.9,
      "img": "produtos/9745.jpg",
-     "saldo": 5
+     "saldo": 4
     },
     {
      "cod": 973,
@@ -24150,7 +24189,7 @@
      "marca": "VABENE",
      "preco": 3.9,
      "img": "produtos/9751.jpg",
-     "saldo": 24
+     "saldo": 23
     },
     {
      "cod": 2936,
@@ -24548,7 +24587,7 @@
      "marca": "ISOMAX",
      "preco": 3.9,
      "img": "produtos/768.jpg",
-     "saldo": 317
+     "saldo": 316
     },
     {
      "cod": 769,
@@ -24676,7 +24715,7 @@
      "marca": "COPOPLAST",
      "preco": 49.9,
      "img": "produtos/3924.jpg",
-     "saldo": 28
+     "saldo": 27
     },
     {
      "cod": 3947,
@@ -24796,7 +24835,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 125
+     "saldo": 124
     },
     {
      "cod": 4146,
@@ -24812,7 +24851,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 129
+     "saldo": 128
     },
     {
      "cod": 3887,
@@ -26748,7 +26787,7 @@
      "marca": "M. E MOTA",
      "preco": 6.9,
      "img": "produtos/1113.jpg",
-     "saldo": 52
+     "saldo": 54
     },
     {
      "cod": 7108,
@@ -27672,7 +27711,7 @@
      "marca": "KROMASA",
      "preco": 16.9,
      "img": "produtos/2768.jpg",
-     "saldo": 260
+     "saldo": 259
     },
     {
      "cod": 7308,
@@ -27768,7 +27807,7 @@
      "marca": "KROMASA",
      "preco": 1.5,
      "img": "produtos/2806.jpg",
-     "saldo": 1917
+     "saldo": 1907
     },
     {
      "cod": 2807,
@@ -27974,7 +28013,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 172
+     "saldo": 170
     },
     {
      "cod": 2824,
@@ -27982,7 +28021,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 342
+     "saldo": 340
     },
     {
      "cod": 10972,
@@ -27990,7 +28029,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 1090
+     "saldo": 1089
     },
     {
      "cod": 2826,
@@ -28542,7 +28581,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 9178
+     "saldo": 9176
     },
     {
      "cod": 1337,
@@ -28741,7 +28780,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 2153
+     "saldo": 2143
     },
     {
      "cod": 2896,
@@ -28773,7 +28812,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 779
+     "saldo": 777
     },
     {
      "cod": 2900,
@@ -29103,7 +29142,7 @@
      "marca": "RIO BRANCO",
      "preco": 5.9,
      "img": "produtos/4935.jpg",
-     "saldo": 480
+     "saldo": 479
     },
     {
      "cod": 4285,
@@ -29111,7 +29150,7 @@
      "marca": "CHIARA",
      "preco": 8.9,
      "img": "produtos/4285.jpg",
-     "saldo": 698
+     "saldo": 697
     },
     {
      "cod": 4936,
@@ -29119,7 +29158,7 @@
      "marca": "CHIARA",
      "preco": 9.9,
      "img": "produtos/4936.jpg",
-     "saldo": 363
+     "saldo": 362
     },
     {
      "cod": 2762,
@@ -29175,7 +29214,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2784.jpg",
-     "saldo": 136
+     "saldo": 137
     },
     {
      "cod": 2785,
@@ -29247,7 +29286,7 @@
      "marca": "CIPAPEL",
      "preco": 39.9,
      "img": "produtos/3675.jpg",
-     "saldo": 104
+     "saldo": 103
     },
     {
      "cod": 2802,
@@ -29295,7 +29334,7 @@
      "marca": "CIPAPEL",
      "preco": 26.9,
      "img": "produtos/10104.jpg",
-     "saldo": 127
+     "saldo": 125
     },
     {
      "cod": 2804,
