@@ -1343,7 +1343,7 @@
      "marca": "JOCAR",
      "preco": 7.9,
      "img": "produtos/596.jpg",
-     "saldo": 3
+     "saldo": 19
     },
     {
      "cod": 4392,
@@ -5035,14 +5035,6 @@
      "saldo": 8
     },
     {
-     "cod": 8892,
-     "nome": "CADERNO 10X1 160F-ARCO IRIS",
-     "marca": "CREDEAL",
-     "preco": 28.9,
-     "img": "produtos/8892.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 8250,
      "nome": "CADERNO 10X1 160F-ASSASSINS CREED",
      "marca": "CREDEAL",
@@ -5448,7 +5440,7 @@
      "marca": "S.DOMINGOS",
      "preco": 37.9,
      "img": "produtos/5960.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 10898,
@@ -9966,7 +9958,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/14619.jpg",
-     "saldo": 692
+     "saldo": 691
     },
     {
      "cod": 1021,
@@ -11279,7 +11271,7 @@
      "marca": "TILIBRA",
      "preco": 5.9,
      "img": "produtos/2284.jpg",
-     "saldo": 51
+     "saldo": 50
     },
     {
      "cod": 2285,
@@ -11695,7 +11687,7 @@
        "cor": "Branca",
        "nome": "CARTOLINA-BRANCA",
        "img": "produtos/2034.jpg",
-       "saldo": 175
+       "saldo": 174
       },
       {
        "cod": 2035,
@@ -11709,7 +11701,7 @@
        "cor": "Verde",
        "nome": "CARTOLINA-VERDE",
        "img": "produtos/2036.jpg",
-       "saldo": 186
+       "saldo": 185
       }
      ]
     },
@@ -12325,6 +12317,14 @@
      "preco": 8.9,
      "img": "produtos/3340.jpg",
      "saldo": 199
+    },
+    {
+     "cod": 14876,
+     "nome": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
+     "marca": "OFF PAPER",
+     "preco": 21.9,
+     "img": "produtos/14876.jpg",
+     "saldo": 40
     },
     {
      "cod": 6495,
@@ -15248,7 +15248,7 @@
      "marca": "CAVIA",
      "preco": 29.9,
      "img": "produtos/2911.jpg",
-     "saldo": 0
+     "saldo": 24
     },
     {
      "cod": 2912,
@@ -15789,6 +15789,14 @@
        "saldo": 87
       }
      ]
+    },
+    {
+     "cod": 14898,
+     "nome": "PASTA L A3 CRISTAL",
+     "marca": "",
+     "preco": 8.9,
+     "img": "produtos/14898.jpg",
+     "saldo": 50
     },
     {
      "cod": 6799,
@@ -21718,7 +21726,7 @@
      "marca": "REZENDE",
      "preco": 13.9,
      "img": "produtos/13713.jpg",
-     "saldo": 86
+     "saldo": 114
     },
     {
      "cod": 14435,
@@ -21934,7 +21942,7 @@
      "marca": "ACRILEX",
      "preco": 10.9,
      "img": "produtos/14432.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "controle": [
       "AZUL",
       "DOURADO",
@@ -21944,7 +21952,7 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 3,
+      "AZUL": 2,
       "DOURADO": 3,
       "PRATA": 4,
       "ROSA": 4,
@@ -23357,14 +23365,14 @@
      "marca": "APLICOR",
      "preco": 1.5,
      "img": "produtos/6350.jpg",
-     "saldo": 76,
+     "saldo": 75,
      "cores": [
       {
        "cod": 6350,
        "cor": "Azul Royal",
        "nome": "LANTEJOULA Nº6 C/2G AZUL ROYAL",
        "img": "produtos/6350.jpg",
-       "saldo": 76
+       "saldo": 75
       },
       {
        "cod": 3491,
@@ -23378,7 +23386,7 @@
        "cor": "Ouro",
        "nome": "LANTEJOULA Nº6 C/2G OURO",
        "img": "produtos/3492.jpg",
-       "saldo": 116
+       "saldo": 115
       },
       {
        "cod": 6351,
@@ -23809,7 +23817,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 5237
+     "saldo": 5234
     },
     {
      "cod": 944,
@@ -24223,7 +24231,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/4618.jpg",
-     "saldo": 549
+     "saldo": 547
     },
     {
      "cod": 4617,
@@ -24239,7 +24247,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 268
+     "saldo": 267
     },
     {
      "cod": 177,
@@ -26949,7 +26957,7 @@
      "marca": "MAREIA",
      "preco": 10.9,
      "img": "produtos/2698.jpg",
-     "saldo": 46
+     "saldo": 44
     },
     {
      "cod": 14415,
@@ -27413,7 +27421,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/2715.jpg",
-     "saldo": 112,
+     "saldo": 111,
      "un": "KG"
     },
     {
@@ -27485,7 +27493,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2721.jpg",
-     "saldo": 75,
+     "saldo": 74,
      "un": "KG"
     },
     {
@@ -28947,7 +28955,7 @@
      "marca": "PACKSEVEN",
      "preco": 69.9,
      "img": "produtos/269.jpg",
-     "saldo": 149
+     "saldo": 148
     },
     {
      "cod": 10990,
@@ -29019,7 +29027,7 @@
      "marca": "",
      "preco": 79.9,
      "img": "produtos/1279.jpg",
-     "saldo": 340
+     "saldo": 338
     },
     {
      "cod": 3427,
@@ -30689,7 +30697,7 @@
      "marca": "PRIMUS",
      "preco": 24.9,
      "img": "produtos/1153.jpg",
-     "saldo": 172
+     "saldo": 160
     },
     {
      "cod": 1155,
@@ -30737,7 +30745,7 @@
      "marca": "",
      "preco": 24.9,
      "img": "produtos/1195.jpg",
-     "saldo": 14
+     "saldo": 11
     },
     {
      "cod": 1197,
@@ -31038,14 +31046,6 @@
      "preco": 60.9,
      "img": "produtos/14127.jpg",
      "saldo": 4
-    },
-    {
-     "cod": 485,
-     "nome": "CAIXA SUPERMERCADO PRETA (COMUM)",
-     "marca": "MERCOPLAS",
-     "preco": 69.9,
-     "img": "produtos/485.jpg",
-     "saldo": 3
     },
     {
      "cod": 8992,
@@ -31661,7 +31661,7 @@
      "marca": "INTERFORTY",
      "preco": 29.9,
      "img": "produtos/2152.jpg",
-     "saldo": 399
+     "saldo": 395
     },
     {
      "cod": 2153,
