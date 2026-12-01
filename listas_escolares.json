@@ -1742,6 +1742,1557 @@
    ]
   },
   {
+   "id": "alpha",
+   "nome": "Colégio Alpha de Sete Lagoas",
+   "listas": [
+    {
+     "original": "listas/originais/alpha-ano1.pdf",
+     "id": "alpha-ano1",
+     "ano": "1º Ano",
+     "orcamento": 668177,
+     "itens": [
+      {
+       "descricao": "Caderno de 96 folhas, brochura, com pautas numeradas para alfabetização (Língua Portuguesa)",
+       "qtd": 1,
+       "cod": 366,
+       "produto": "CADERNO ALIBOM. CD 80F-VERMELHO",
+       "marca": "MAXIMA",
+       "preco": 15.9,
+       "obs": "Caderno Alibombom Tilibra capa dura 80 folhas, pauta numerada (não há de 96 folhas).",
+       "foto": "listas/fotos/366.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 96 folhas, brochura, com pautas numeradas para alfabetização (Matemática)",
+       "qtd": 1,
+       "cod": 366,
+       "produto": "CADERNO ALIBOM. CD 80F-VERMELHO",
+       "marca": "MAXIMA",
+       "preco": 15.9,
+       "obs": "Caderno Alibombom Tilibra capa dura 80 folhas, pauta numerada (não há de 96 folhas).",
+       "foto": "listas/fotos/366.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, com pautas numeradas para alfabetização (Geografia/História/Ciências)",
+       "qtd": 1,
+       "cod": 369,
+       "produto": "CADERNO ALIBOM. CART. 60F-VERMELHO",
+       "marca": "MAXIMA",
+       "preco": 10.9,
+       "obs": "Caderno Alibombom Tilibra cartonado 60 folhas, pauta numerada.",
+       "foto": "listas/fotos/369.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, com pautas numeradas para alfabetização (Inglês)",
+       "qtd": 1,
+       "cod": 369,
+       "produto": "CADERNO ALIBOM. CART. 60F-VERMELHO",
+       "marca": "MAXIMA",
+       "preco": 10.9,
+       "obs": "Caderno Alibombom Tilibra cartonado 60 folhas, pauta numerada.",
+       "foto": "listas/fotos/369.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "1 estojo",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "02 borrachas macias (brancas)",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "03 lápis pretos nº 2B",
+       "qtd": 3,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caixa de lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caneta preta (marcador para retroprojetor)",
+       "qtd": 1,
+       "cod": 9405,
+       "produto": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "marca": "JOCAR",
+       "preco": 3.5,
+       "obs": "Marcador para retroprojetor Jocar ponta dupla preto.",
+       "foto": "listas/fotos/9405.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "02 tubos de cola branca 90 g",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 apontador com depósito",
+       "qtd": 1,
+       "cod": 7591,
+       "produto": "APONTADOR LEO C/D BLOCO 60-VERDE",
+       "marca": "LEO E LEO",
+       "preco": 1.0,
+       "obs": "Apontador Leo com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7591.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "Régua transparente (dura) 30 cm",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Envelope branco tamanho A4 (para entrega de resultados)",
+       "qtd": 8,
+       "cod": 1048,
+       "produto": "ENVELOPE BRC 229X324 (SOF 032)",
+       "marca": "SCRITY",
+       "preco": 0.7,
+       "obs": "Envelope branco 229 x 324 mm (A4).",
+       "foto": "listas/fotos/1048.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício branco 500 folhas",
+       "qtd": 2,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício colorido (cor a escolher: verde, azul, rosa ou amarelo)",
+       "qtd": 3,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel colorset colorido, tamanho A4 (cores claras)",
+       "qtd": 3,
+       "cod": 2059,
+       "produto": "COLORSETE A4 C/50 ROSA CLARO",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas, cores claras. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2059.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacote pequeno de papel 60 kg, tamanho A4",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Rolos de fita crepe",
+       "qtd": 3,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pincel nº 18",
+       "qtd": 1,
+       "cod": 10995,
+       "produto": "PINCEL CHATO 18",
+       "preco": 5.0,
+       "obs": "Pincel chato nº 18.",
+       "foto": "listas/fotos/10995.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Tinta guache 250 ml",
+       "qtd": 1,
+       "cod": 3034,
+       "produto": "GUACHE 250ML MARIPEL-LARANJA",
+       "marca": "MARIPEL",
+       "preco": 6.9,
+       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3034.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caixa de material dourado individual 111 peças (será devolvido ao final do ano)",
+       "qtd": 1,
+       "cod": 1880,
+       "produto": "MATERIAL DOURADO C/111 PÇ",
+       "marca": "SMMART",
+       "preco": 16.9,
+       "foto": "listas/fotos/1880.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caixa de giz de cera, 12 cores",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caixa de massa de modelar, 12 bastões",
+       "qtd": 1,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pasta fina com elástico",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Gibis (revistinhas) em bom estado, para a biblioteca da turma",
+       "qtd": 4,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais"
+      }
+     ],
+     "observacoes": [
+      "A escola fornecerá a Agenda Escolar.",
+      "O material escolar deverá ser etiquetado com nome e ano de escolaridade do aluno.",
+      "Não incluir na lista lapiseira, estilete e corretivo."
+     ],
+     "idade": "6 anos"
+    },
+    {
+     "original": "listas/originais/alpha-ano2.pdf",
+     "id": "alpha-ano2",
+     "ano": "2º Ano",
+     "orcamento": 668178,
+     "itens": [
+      {
+       "descricao": "Caderno de 96 folhas, brochura, com pautas numeradas para alfabetização (Língua Portuguesa / Produção de Textos)",
+       "qtd": 1,
+       "cod": 365,
+       "produto": "CADERNO ALIBOM. CD 80F-VERDE",
+       "marca": "MAXIMA",
+       "preco": 15.9,
+       "obs": "Caderno Alibombom Tilibra capa dura 80 folhas, pauta numerada (não há de 96 folhas).",
+       "foto": "listas/fotos/365.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 96 folhas, brochura, com pautas numeradas para alfabetização (Matemática)",
+       "qtd": 1,
+       "cod": 365,
+       "produto": "CADERNO ALIBOM. CD 80F-VERDE",
+       "marca": "MAXIMA",
+       "preco": 15.9,
+       "obs": "Caderno Alibombom Tilibra capa dura 80 folhas, pauta numerada (não há de 96 folhas).",
+       "foto": "listas/fotos/365.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, com pautas numeradas para alfabetização (Geografia e História)",
+       "qtd": 1,
+       "cod": 368,
+       "produto": "CADERNO ALIBOM. CART. 60F-VERDE",
+       "marca": "MAXIMA",
+       "preco": 10.9,
+       "obs": "Caderno Alibombom Tilibra cartonado 60 folhas, pauta numerada.",
+       "foto": "listas/fotos/368.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, com pautas numeradas para alfabetização (Ciências)",
+       "qtd": 1,
+       "cod": 368,
+       "produto": "CADERNO ALIBOM. CART. 60F-VERDE",
+       "marca": "MAXIMA",
+       "preco": 10.9,
+       "obs": "Caderno Alibombom Tilibra cartonado 60 folhas, pauta numerada.",
+       "foto": "listas/fotos/368.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, com pautas numeradas para alfabetização (Língua Inglesa)",
+       "qtd": 1,
+       "cod": 368,
+       "produto": "CADERNO ALIBOM. CART. 60F-VERDE",
+       "marca": "MAXIMA",
+       "preco": 10.9,
+       "obs": "Caderno Alibombom Tilibra cartonado 60 folhas, pauta numerada.",
+       "foto": "listas/fotos/368.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pasta preta com plásticos para Arte",
+       "qtd": 1,
+       "cod": 6195,
+       "produto": "PASTA CATALOGO PRETA C/50",
+       "marca": "ACP",
+       "preco": 25.9,
+       "obs": "Pasta catálogo preta com 50 plásticos.",
+       "foto": "listas/fotos/6195.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Dicionário da Língua Portuguesa atualizado com o Novo Acordo Ortográfico",
+       "qtd": 1,
+       "cod": 1001,
+       "produto": "DICIONARIO PORTUGUES-SILVEIRA BUENO",
+       "marca": "SILVEIRA B",
+       "preco": 16.9,
+       "obs": "Dicionário Silveira Bueno.",
+       "foto": "listas/fotos/1001.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "1 estojo",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "02 borrachas macias (brancas)",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "03 lápis pretos nº 2B",
+       "qtd": 3,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caixa de lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caneta preta (marcador para retroprojetor)",
+       "qtd": 1,
+       "cod": 9405,
+       "produto": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "marca": "JOCAR",
+       "preco": 3.5,
+       "obs": "Marcador para retroprojetor Jocar ponta dupla preto.",
+       "foto": "listas/fotos/9405.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "02 tubos de cola branca 90 g",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 apontador com depósito",
+       "qtd": 1,
+       "cod": 7591,
+       "produto": "APONTADOR LEO C/D BLOCO 60-VERDE",
+       "marca": "LEO E LEO",
+       "preco": 1.0,
+       "obs": "Apontador Leo com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7591.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "Régua transparente (dura) 30 cm",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Envelope branco tamanho A4 (para entrega de resultados)",
+       "qtd": 8,
+       "cod": 1048,
+       "produto": "ENVELOPE BRC 229X324 (SOF 032)",
+       "marca": "SCRITY",
+       "preco": 0.7,
+       "obs": "Envelope branco 229 x 324 mm (A4).",
+       "foto": "listas/fotos/1048.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício branco 500 folhas",
+       "qtd": 2,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício colorido (cor a escolher: verde, azul, rosa ou amarelo)",
+       "qtd": 3,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel colorset colorido, tamanho A4 (cores claras)",
+       "qtd": 3,
+       "cod": 2059,
+       "produto": "COLORSETE A4 C/50 ROSA CLARO",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas, cores claras. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2059.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacote pequeno de papel 60 kg, tamanho A4",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pincel nº 18",
+       "qtd": 1,
+       "cod": 10995,
+       "produto": "PINCEL CHATO 18",
+       "preco": 5.0,
+       "obs": "Pincel chato nº 18.",
+       "foto": "listas/fotos/10995.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Rolos de fita crepe",
+       "qtd": 2,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caixa de material dourado individual 111 peças (será devolvido ao final do ano)",
+       "qtd": 1,
+       "cod": 1880,
+       "produto": "MATERIAL DOURADO C/111 PÇ",
+       "marca": "SMMART",
+       "preco": 16.9,
+       "foto": "listas/fotos/1880.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Jogo de canetinhas 12 cores",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caixa de giz de cera, 12 cores",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caixa de massa de modelar, 12 bastões",
+       "qtd": 1,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pasta fina com elástico",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Gibis (revistinhas) em bom estado, para a biblioteca da turma",
+       "qtd": 5,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Revistas para recorte e colagem",
+       "qtd": 4,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais"
+      }
+     ],
+     "observacoes": [
+      "A escola fornecerá a Agenda Escolar.",
+      "O material escolar deverá ser etiquetado com nome e ano de escolaridade do aluno.",
+      "Não incluir na lista lapiseira, estilete e corretivo."
+     ],
+     "idade": "7 anos"
+    },
+    {
+     "original": "listas/originais/alpha-ano3.pdf",
+     "id": "alpha-ano3",
+     "ano": "3º Ano",
+     "orcamento": 668179,
+     "itens": [
+      {
+       "descricao": "Caderno de 96 folhas, brochura, para Língua Portuguesa",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 96 folhas, brochura, para Matemática",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para Geografia",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para História",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para Ciências",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para Língua Estrangeira – Inglês",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pasta preta com plásticos para Arte",
+       "qtd": 1,
+       "cod": 6195,
+       "produto": "PASTA CATALOGO PRETA C/50",
+       "marca": "ACP",
+       "preco": 25.9,
+       "obs": "Pasta catálogo preta com 50 plásticos.",
+       "foto": "listas/fotos/6195.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Dicionário da Língua Portuguesa atualizado com o Novo Acordo Ortográfico",
+       "qtd": 1,
+       "cod": 1001,
+       "produto": "DICIONARIO PORTUGUES-SILVEIRA BUENO",
+       "marca": "SILVEIRA B",
+       "preco": 16.9,
+       "obs": "Dicionário Silveira Bueno.",
+       "foto": "listas/fotos/1001.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "1 estojo",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "03 borrachas macias (brancas)",
+       "qtd": 3,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "03 lápis pretos nº 2B",
+       "qtd": 3,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caixa de lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caneta preta (marcador para retroprojetor)",
+       "qtd": 1,
+       "cod": 9405,
+       "produto": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "marca": "JOCAR",
+       "preco": 3.5,
+       "obs": "Marcador para retroprojetor Jocar ponta dupla preto.",
+       "foto": "listas/fotos/9405.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "03 tubos de cola branca 90 g",
+       "qtd": 3,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 apontador com depósito",
+       "qtd": 1,
+       "cod": 7591,
+       "produto": "APONTADOR LEO C/D BLOCO 60-VERDE",
+       "marca": "LEO E LEO",
+       "preco": 1.0,
+       "obs": "Apontador Leo com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7591.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caneta marca-texto",
+       "qtd": 1,
+       "cod": 6050,
+       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
+       "marca": "MASTERPRIN",
+       "preco": 2.0,
+       "obs": "Marca-texto Masterprint amarelo.",
+       "foto": "listas/fotos/6050.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "Régua transparente (dura) 30 cm",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Envelope branco tamanho A4 (para entrega de resultados)",
+       "qtd": 8,
+       "cod": 1048,
+       "produto": "ENVELOPE BRC 229X324 (SOF 032)",
+       "marca": "SCRITY",
+       "preco": 0.7,
+       "obs": "Envelope branco 229 x 324 mm (A4).",
+       "foto": "listas/fotos/1048.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício branco 500 folhas",
+       "qtd": 2,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício colorido (cor a escolher: verde, azul, rosa ou amarelo)",
+       "qtd": 3,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel colorset colorido, tamanho A4 (cores claras)",
+       "qtd": 3,
+       "cod": 2059,
+       "produto": "COLORSETE A4 C/50 ROSA CLARO",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas, cores claras. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2059.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Folhas de papel kraft",
+       "qtd": 2,
+       "cod": 2113,
+       "produto": "PAPEL KRAFT 80GR 66X96 (FOLHA)",
+       "marca": "SCRITY",
+       "preco": 1.5,
+       "obs": "Papel kraft 66 x 96 cm (folha).",
+       "foto": "listas/fotos/2113.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Folhas de cartolina branca",
+       "qtd": 3,
+       "cod": 2034,
+       "produto": "CARTOLINA-BRANCA",
+       "marca": "GRIFFE",
+       "preco": 1.5,
+       "foto": "listas/fotos/2034.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pincel nº 12",
+       "qtd": 2,
+       "cod": 10997,
+       "produto": "PINCEL CHATO 12",
+       "preco": 2.8,
+       "obs": "Pincel chato nº 12.",
+       "foto": "listas/fotos/10997.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Rolos de fita crepe",
+       "qtd": 2,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Tinta guache 250 ml",
+       "qtd": 1,
+       "cod": 3034,
+       "produto": "GUACHE 250ML MARIPEL-LARANJA",
+       "marca": "MARIPEL",
+       "preco": 6.9,
+       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3034.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caixa de giz de cera, 12 cores (para aulas de Arte)",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "1 cento de palitos de picolé (para trabalhar a Matemática no concreto)",
+       "qtd": 1,
+       "cod": 3864,
+       "produto": "PALITO PICOLE QUADRADO C/100",
+       "marca": "THEOTO",
+       "preco": 3.0,
+       "obs": "Palito de picolé com 100 unidades.",
+       "foto": "listas/fotos/3864.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pasta fina com elástico",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Gibis (revistinhas) em bom estado, para a biblioteca da turma",
+       "qtd": 5,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais"
+      }
+     ],
+     "observacoes": [
+      "A escola fornecerá a Agenda Escolar.",
+      "O material escolar deverá ser etiquetado com nome e ano de escolaridade do aluno.",
+      "Não incluir na lista lapiseira, estilete e corretivo."
+     ],
+     "idade": "8 anos"
+    },
+    {
+     "original": "listas/originais/alpha-ano4.pdf",
+     "id": "alpha-ano4",
+     "ano": "4º Ano",
+     "orcamento": 668181,
+     "itens": [
+      {
+       "descricao": "Caderno de 96 folhas, brochura, para Língua Portuguesa",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 96 folhas, brochura, para Matemática",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para Geografia",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para História",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para Ciências",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para Língua Estrangeira – Inglês",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pasta preta com plásticos para Arte",
+       "qtd": 1,
+       "cod": 6195,
+       "produto": "PASTA CATALOGO PRETA C/50",
+       "marca": "ACP",
+       "preco": 25.9,
+       "obs": "Pasta catálogo preta com 50 plásticos.",
+       "foto": "listas/fotos/6195.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Dicionário da Língua Portuguesa atualizado com o Novo Acordo Ortográfico",
+       "qtd": 1,
+       "cod": 1001,
+       "produto": "DICIONARIO PORTUGUES-SILVEIRA BUENO",
+       "marca": "SILVEIRA B",
+       "preco": 16.9,
+       "obs": "Dicionário Silveira Bueno.",
+       "foto": "listas/fotos/1001.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "1 estojo",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "02 borrachas macias (brancas)",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "03 lápis pretos nº 2B",
+       "qtd": 3,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caixa de lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "02 tubos de cola branca 90 g",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 apontador com depósito",
+       "qtd": 1,
+       "cod": 7591,
+       "produto": "APONTADOR LEO C/D BLOCO 60-VERDE",
+       "marca": "LEO E LEO",
+       "preco": 1.0,
+       "obs": "Apontador Leo com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7591.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caneta marca-texto",
+       "qtd": 1,
+       "cod": 6050,
+       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
+       "marca": "MASTERPRIN",
+       "preco": 2.0,
+       "obs": "Marca-texto Masterprint amarelo.",
+       "foto": "listas/fotos/6050.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "Régua transparente (dura) 30 cm",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Envelope branco tamanho A4 (para entrega de resultados)",
+       "qtd": 8,
+       "cod": 1048,
+       "produto": "ENVELOPE BRC 229X324 (SOF 032)",
+       "marca": "SCRITY",
+       "preco": 0.7,
+       "obs": "Envelope branco 229 x 324 mm (A4).",
+       "foto": "listas/fotos/1048.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício branco 500 folhas",
+       "qtd": 2,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício colorido (cor a escolher: verde, azul, rosa ou amarelo)",
+       "qtd": 3,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Rolos de fita crepe",
+       "qtd": 2,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Jogo de canetinhas, 12 cores, para as aulas de Arte",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pasta fina com elástico",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Gibis (revistinhas) em bom estado, para a biblioteca da turma",
+       "qtd": 5,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Revistas para recorte e colagem",
+       "qtd": 3,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais"
+      }
+     ],
+     "observacoes": [
+      "A escola fornecerá a Agenda Escolar.",
+      "O material escolar deverá ser etiquetado com nome e ano de escolaridade do aluno.",
+      "Não incluir na lista lapiseira, estilete e corretivo."
+     ],
+     "idade": "9 anos"
+    },
+    {
+     "original": "listas/originais/alpha-ano5.pdf",
+     "id": "alpha-ano5",
+     "ano": "5º Ano",
+     "orcamento": 668182,
+     "itens": [
+      {
+       "descricao": "Caderno de 96 folhas, brochura, para Língua Portuguesa",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 96 folhas, brochura, para Matemática",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para Geografia",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para História",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para Ciências",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Caderno de 60 folhas, brochura, para Língua Estrangeira – Inglês",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas).",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pasta preta com plásticos para Arte",
+       "qtd": 1,
+       "cod": 6195,
+       "produto": "PASTA CATALOGO PRETA C/50",
+       "marca": "ACP",
+       "preco": 25.9,
+       "obs": "Pasta catálogo preta com 50 plásticos.",
+       "foto": "listas/fotos/6195.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Dicionário da Língua Portuguesa atualizado com o Novo Acordo Ortográfico",
+       "qtd": 1,
+       "cod": 1001,
+       "produto": "DICIONARIO PORTUGUES-SILVEIRA BUENO",
+       "marca": "SILVEIRA B",
+       "preco": 16.9,
+       "obs": "Dicionário Silveira Bueno.",
+       "foto": "listas/fotos/1001.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "1 estojo",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "02 borrachas macias (brancas)",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "03 lápis pretos nº 2B",
+       "qtd": 3,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caixa de lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "02 tubos de cola branca 90 g",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 apontador com depósito",
+       "qtd": 1,
+       "cod": 7591,
+       "produto": "APONTADOR LEO C/D BLOCO 60-VERDE",
+       "marca": "LEO E LEO",
+       "preco": 1.0,
+       "obs": "Apontador Leo com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7591.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 caneta marca-texto",
+       "qtd": 1,
+       "cod": 6050,
+       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
+       "marca": "MASTERPRIN",
+       "preco": 2.0,
+       "obs": "Marca-texto Masterprint amarelo.",
+       "foto": "listas/fotos/6050.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "01 transferidor (não utilizamos compasso)",
+       "qtd": 1,
+       "cod": 3087,
+       "produto": "TRANSFERIDOR 180º-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 2.9,
+       "obs": "Transferidor 180º Maxcril.",
+       "foto": "listas/fotos/3087.jpg",
+       "grupo": "Estojo"
+      },
+      {
+       "descricao": "Régua transparente (dura) 30 cm",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Envelope branco tamanho A4 (para entrega de resultados)",
+       "qtd": 8,
+       "cod": 1048,
+       "produto": "ENVELOPE BRC 229X324 (SOF 032)",
+       "marca": "SCRITY",
+       "preco": 0.7,
+       "obs": "Envelope branco 229 x 324 mm (A4).",
+       "foto": "listas/fotos/1048.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício branco 500 folhas",
+       "qtd": 2,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pacotes de papel A4 ofício colorido (cor a escolher: verde, azul, rosa ou amarelo)",
+       "qtd": 3,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Jogo de canetinhas, 12 cores, para as aulas de Arte",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Rolos de fita crepe",
+       "qtd": 2,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Pasta fina com elástico",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Gibis (revistinhas) em bom estado, para a biblioteca da turma",
+       "qtd": 3,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais"
+      },
+      {
+       "descricao": "Revistas para recorte e colagem",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais"
+      }
+     ],
+     "observacoes": [
+      "A escola fornecerá a Agenda Escolar.",
+      "O material escolar deverá ser etiquetado com nome e ano de escolaridade do aluno.",
+      "Não incluir na lista lapiseira, estilete e corretivo."
+     ],
+     "idade": "10 anos"
+    }
+   ]
+  },
+  {
    "id": "angelis",
    "nome": "Colégio Angelis",
    "listas": [
@@ -32318,5 +33869,5 @@
    ]
   }
  ],
- "atualizado": "01/12/2026 15:39"
+ "atualizado": "01/12/2026 15:40"
 }
