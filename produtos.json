@@ -104,21 +104,21 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 408,
+     "saldo": 407,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 408
+       "saldo": 407
       },
       {
        "cod": 553,
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1914
+       "saldo": 1908
       },
       {
        "cod": 554,
@@ -143,14 +143,14 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 633,
+     "saldo": 631,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 633
+       "saldo": 631
       },
       {
        "cod": 556,
@@ -220,7 +220,7 @@
      "cod": 559,
      "nome": "CANETA CIS FINE FUTURA PRETA",
      "marca": "CIS",
-     "preco": 6.9,
+     "preco": 5.9,
      "img": "produtos/559.jpg",
      "saldo": 223
     },
@@ -498,28 +498,28 @@
      "marca": "COMPACTOR",
      "preco": 1.5,
      "img": "produtos/569.jpg",
-     "saldo": 825,
+     "saldo": 823,
      "cores": [
       {
        "cod": 569,
        "cor": "Azul",
        "nome": "CANETA COMPACTOR-AZUL",
        "img": "produtos/569.jpg",
-       "saldo": 825
+       "saldo": 823
       },
       {
        "cod": 570,
        "cor": "Preta",
        "nome": "CANETA COMPACTOR-PRETA",
        "img": "produtos/570.jpg",
-       "saldo": 709
+       "saldo": 708
       },
       {
        "cod": 571,
        "cor": "Vermelha",
        "nome": "CANETA COMPACTOR-VERMELHA",
        "img": "produtos/571.jpg",
-       "saldo": 495
+       "saldo": 494
       }
      ]
     },
@@ -537,7 +537,7 @@
      "marca": "COMPACTOR",
      "preco": 1.9,
      "img": "produtos/5084.jpg",
-     "saldo": 67
+     "saldo": 66
     },
     {
      "cod": 10288,
@@ -1175,7 +1175,7 @@
      "marca": "MOLIN",
      "preco": 6.9,
      "img": "produtos/14464.jpg",
-     "saldo": 24
+     "saldo": 23
     },
     {
      "cod": 591,
@@ -4495,7 +4495,7 @@
      ],
      "saldo_cor": {
       "AMARELO": 24,
-      "AZUL": 21,
+      "AZUL": 20,
       "VERMELHO": 23
      }
     },
@@ -5859,7 +5859,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/8247.jpg",
-     "saldo": 13
+     "saldo": 12
     },
     {
      "cod": 12403,
@@ -8554,7 +8554,7 @@
      "marca": "TILIBRA",
      "preco": 11.9,
      "img": "produtos/14908.jpg",
-     "saldo": 39
+     "saldo": 38
     },
     {
      "cod": 14907,
@@ -9362,7 +9362,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/2664.jpg",
-     "saldo": 6
+     "saldo": 1
     },
     {
      "cod": 2666,
@@ -9584,7 +9584,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/832.jpg",
-     "saldo": 120
+     "saldo": 119
     },
     {
      "cod": 7905,
@@ -9958,7 +9958,7 @@
      "marca": "KORETECH",
      "preco": 2.5,
      "img": "produtos/1031.jpg",
-     "saldo": 3445
+     "saldo": 3443
     },
     {
      "cod": 14619,
@@ -10192,7 +10192,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4325
+     "saldo": 4302
     },
     {
      "cod": 4389,
@@ -11073,7 +11073,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 19
+     "saldo": 9
     },
     {
      "cod": 6612,
@@ -12187,7 +12187,7 @@
      "marca": "CHAMEX",
      "preco": 35.9,
      "img": "produtos/2015.jpg",
-     "saldo": 39
+     "saldo": 35
     },
     {
      "cod": 2016,
@@ -12203,7 +12203,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 759
+     "saldo": 757
     },
     {
      "cod": 9052,
@@ -12211,7 +12211,7 @@
      "marca": "PRIMUS",
      "preco": 25.9,
      "img": "produtos/9052.jpg",
-     "saldo": 28
+     "saldo": 25
     },
     {
      "cod": 2007,
@@ -15149,7 +15149,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/4265.jpg",
-     "saldo": 113
+     "saldo": 111
     },
     {
      "cod": 7644,
@@ -16985,7 +16985,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14588.jpg",
-     "saldo": 232
+     "saldo": 231
     }
    ]
   },
@@ -17210,7 +17210,7 @@
        "cor": "Preto",
        "nome": "EVA LISO-PRETO",
        "img": "produtos/1238.jpg",
-       "saldo": 186
+       "saldo": 185
       },
       {
        "cod": 1239,
@@ -17374,7 +17374,7 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/14258.jpg",
-     "saldo": 40
+     "saldo": 19
     },
     {
      "cod": 3071,
@@ -20513,7 +20513,7 @@
      "marca": "SCRITY",
      "preco": 0.2,
      "img": "produtos/1070.jpg",
-     "saldo": 4462
+     "saldo": 4460
     },
     {
      "cod": 1038,
@@ -20537,7 +20537,7 @@
      "marca": "SCRITY",
      "preco": 0.3,
      "img": "produtos/1042.jpg",
-     "saldo": 4529
+     "saldo": 4509
     },
     {
      "cod": 1045,
@@ -20553,7 +20553,7 @@
      "marca": "SCRITY",
      "preco": 0.5,
      "img": "produtos/1049.jpg",
-     "saldo": 11353
+     "saldo": 11333
     },
     {
      "cod": 1051,
@@ -20855,7 +20855,7 @@
      "marca": "MASTERPRIN",
      "preco": 10.9,
      "img": "produtos/13982.jpg",
-     "saldo": 216
+     "saldo": 215
     },
     {
      "cod": 13980,
@@ -23782,7 +23782,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 5157
+     "saldo": 5152
     },
     {
      "cod": 944,
@@ -23942,7 +23942,7 @@
      "marca": "ULTRA",
      "preco": 13.9,
      "img": "produtos/953.jpg",
-     "saldo": 359
+     "saldo": 357
     },
     {
      "cod": 958,
@@ -23950,7 +23950,7 @@
      "marca": "ULTRA",
      "preco": 10.9,
      "img": "produtos/958.jpg",
-     "saldo": 305
+     "saldo": 303
     },
     {
      "cod": 6814,
@@ -24556,7 +24556,7 @@
      "marca": "ISOMAX",
      "preco": 3.9,
      "img": "produtos/768.jpg",
-     "saldo": 316
+     "saldo": 306
     },
     {
      "cod": 769,
@@ -24580,7 +24580,7 @@
      "marca": "ISOMAX",
      "preco": 10.9,
      "img": "produtos/772.jpg",
-     "saldo": 140
+     "saldo": 110
     },
     {
      "cod": 773,
@@ -24804,7 +24804,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 124
+     "saldo": 123
     },
     {
      "cod": 4146,
@@ -24812,7 +24812,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 106
+     "saldo": 76
     },
     {
      "cod": 2491,
@@ -24820,7 +24820,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 128
+     "saldo": 127
     },
     {
      "cod": 3887,
@@ -24828,7 +24828,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 87
+     "saldo": 57
     },
     {
      "cod": 2489,
@@ -25742,7 +25742,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 47
+     "saldo": 46
     },
     {
      "cod": 1376,
@@ -25750,7 +25750,7 @@
      "marca": "",
      "preco": 52.9,
      "img": "produtos/1376.jpg",
-     "saldo": 19
+     "saldo": 13
     },
     {
      "cod": 9164,
@@ -26264,7 +26264,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 291
+     "saldo": 290
     },
     {
      "cod": 3951,
@@ -26716,7 +26716,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/4668.jpg",
-     "saldo": 54
+     "saldo": 53
     },
     {
      "cod": 654,
@@ -28290,7 +28290,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 382,
+     "saldo": 381,
      "un": "KG"
     },
     {
@@ -28299,7 +28299,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 215,
+     "saldo": 214,
      "un": "KG"
     },
     {
@@ -28543,7 +28543,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 9174
+     "saldo": 8874
     },
     {
      "cod": 1337,
@@ -28820,7 +28820,7 @@
      "marca": "PRIMUS",
      "preco": 1.9,
      "img": "produtos/222.jpg",
-     "saldo": 461
+     "saldo": 401
     },
     {
      "cod": 5871,
@@ -28884,7 +28884,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 5321
+     "saldo": 5231
     },
     {
      "cod": 236,
@@ -29032,7 +29032,7 @@
      "marca": "",
      "preco": 54.9,
      "img": "produtos/7142.jpg",
-     "saldo": 35
+     "saldo": 34
     },
     {
      "cod": 8407,
@@ -31240,7 +31240,7 @@
      "marca": "MAMUTH",
      "preco": 18.9,
      "img": "produtos/1495.jpg",
-     "saldo": 100
+     "saldo": 99
     },
     {
      "cod": 1498,
@@ -33566,7 +33566,7 @@
      "marca": "MOLIN",
      "preco": 11.9,
      "img": "produtos/14691.jpg",
-     "saldo": 35,
+     "saldo": 34,
      "controle": [
       "AMARELO",
       "LARANJA",
@@ -33575,7 +33575,7 @@
      "saldo_cor": {
       "AMARELO": 18,
       "LARANJA": 9,
-      "ROSA": 8
+      "ROSA": 7
      }
     },
     {
