@@ -14985,7 +14985,7 @@
     {
      "original": "listas/originais/marista-em1.pdf",
      "id": "marista-em1",
-     "ano": "1ª Série EM",
+     "ano": "1ª Série do Ensino Médio",
      "orcamento": 667711,
      "itens": [
       {
@@ -15113,12 +15113,13 @@
       "Os livros (Marista Sistema de Ensino, inglês, minidicionário, atlas e paradidáticos) seguem a orientação da escola e não fazem parte desta lista.",
       "É obrigatório o uso do uniforme oficial Marista, inclusive o agasalho de frio.",
       "Início das aulas: 02/02/2027."
-     ]
+     ],
+     "idade": "15 anos"
     },
     {
      "original": "listas/originais/marista-em2.pdf",
      "id": "marista-em2",
-     "ano": "2ª Série EM",
+     "ano": "2ª Série do Ensino Médio",
      "orcamento": 667712,
      "itens": [
       {
@@ -15257,12 +15258,13 @@
       "Os livros (Marista Sistema de Ensino, inglês, minidicionário, atlas e paradidáticos) seguem a orientação da escola e não fazem parte desta lista.",
       "É obrigatório o uso do uniforme oficial Marista, inclusive o agasalho de frio.",
       "Início das aulas: 02/02/2027."
-     ]
+     ],
+     "idade": "16 anos"
     },
     {
      "original": "listas/originais/marista-em3.pdf",
      "id": "marista-em3",
-     "ano": "3ª Série EM",
+     "ano": "3ª Série do Ensino Médio",
      "orcamento": null,
      "itens": [
       {
@@ -15299,7 +15301,8 @@
       "Lista de meio período (não há lista separada do Integral neste ano).",
       "Todos os materiais devem ser identificados com o nome e a série do aluno.",
       "Início das aulas: 02/02/2027."
-     ]
+     ],
+     "idade": "17 anos"
     }
    ]
   },
@@ -32306,5 +32309,5 @@
    ]
   }
  ],
- "atualizado": "01/12/2026 15:16"
+ "atualizado": "01/12/2026 15:22"
 }
