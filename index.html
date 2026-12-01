@@ -994,7 +994,7 @@
         </button>
       </form>
       <h3>Categorias</h3>
-      <input type="text" id="busca-cat" placeholder="Pesquisar categoria...">
+      <input type="text" id="busca-cat" placeholder="Categoria ou código do produto...">
       <ul id="lista-cat">
         <li class="sub bf-li" data-cat="black-friday">Black Friday · 50% OFF</li>
         <li class="grupo">Papelaria</li>
@@ -1498,7 +1498,22 @@
       grupos.forEach(function (g) { g.style.display = termo ? 'none' : ''; });
     }
     const busca = document.getElementById('busca-cat');
-    busca.addEventListener('input', function () { filtrar(busca.value); });
+    /* CODIGO NA CAIXA DE CATEGORIAS BUSCA NO SITE TODO (Adriana, 01/12/2026: "digito o codigo nessa barra e nao
+       busca fora do painel da Black, deixe o acesso liberado para buscar em qualquer local"). Numero de 3+ digitos
+       = codigo de produto: sai da Black (ou da categoria aberta) e procura no catalogo inteiro. Enter faz o mesmo
+       com qualquer palavra. Texto comum continua filtrando a lista de categorias. */
+    function buscarEmTudo(termo) {
+      itens.forEach(function (i) { i.classList.remove('ativo'); });
+      CAT_ATUAL = null;
+      return buscarProdutos(termo);
+    }
+    busca.addEventListener('input', function () {
+      filtrar(busca.value);
+      if (/^\s*[0-9]{3,}\s*$/.test(busca.value)) { clearTimeout(busca._t); busca._t = setTimeout(function () { buscarEmTudo(busca.value.trim()); }, 350); }
+    });
+    busca.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter') { e.preventDefault(); buscarEmTudo(busca.value); }
+    });
 
     // ===== Busca do topo: procura PRODUTO, não categoria =====
     // Ela filtrava só a lista de categorias. No computador ainda funcionava
