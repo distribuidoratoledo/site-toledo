@@ -8283,6 +8283,2298 @@
    ]
   },
   {
+   "id": "batista",
+   "nome": "Colégio Batista Mineiro",
+   "listas": [
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Lista",
+       "inclui": "Material de uso individual e de uso diário",
+       "partes": []
+      },
+      {
+       "ano": "Lista + Arte e Papelaria",
+       "inclui": "Lista + os materiais da taxa de material (comprados aqui)",
+       "partes": [
+        "Arte e Papelaria (taxa da escola)"
+       ]
+      }
+     ],
+     "original": "listas/originais/batista-maternal1.pdf",
+     "id": "batista-maternal1",
+     "ano": "Maternal I",
+     "orcamento": 668215,
+     "itens": [
+      {
+       "descricao": "Foto 3 x 4 (entregar na 1ª Reunião de Pais)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Pasta Brasil com elástico, de boa qualidade (resistente)",
+       "qtd": 1,
+       "cod": 2184,
+       "produto": "PASTA ABA ELAST.PAPEL-AZUL",
+       "marca": "POLYCART",
+       "preco": 3.9,
+       "obs": "Pasta com aba e elástico de papel. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2184.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Estojos com fecho (01 para canetinhas e 01 para lápis)",
+       "qtd": 2,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "12 hidrográficas JUMBO laváveis (cada uma com o nome da criança) – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 12.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixa com 12 lápis de cor triangular/JUMBO, com apontador (cada lápis com o nome da criança)",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Lápis grafite preto (triangular/JUMBO) – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 7862,
+       "produto": "LAPIS ESCREVER MAPED JUMBO",
+       "marca": "MAPED",
+       "preco": 2.9,
+       "obs": "Lápis de escrever Maped jumbo.",
+       "foto": "listas/fotos/7862.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Borracha média – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caderno de desenho, 48 folhas, capa dura, sem folha de seda",
+       "qtd": 1,
+       "cod": 10911,
+       "produto": "CADERNO DESENHO CARTONADO 48F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 6.9,
+       "obs": "Caderno de desenho cartonado Credeal 48 folhas.",
+       "foto": "listas/fotos/10911.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caderno de desenho, 96 folhas, capa dura, sem folha de seda",
+       "qtd": 1,
+       "cod": 10891,
+       "produto": "CADERNO DESENHO CARTONADO 96F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno de desenho cartonado Credeal 96 folhas.",
+       "foto": "listas/fotos/10891.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Livros de literatura para rodízio (títulos divulgados pela professora)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixas de massa para modelar (à base de amido), 12 cores",
+       "qtd": 4,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Brinquedos (aguardar orientação na Reunião de Pais)",
+       "qtd": 2,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças (sugestão; aguarde a orientação da escola).",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Toalhinha para o momento do lanche, com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Mudas de roupa, incluindo roupa íntima (calcinha/cueca)",
+       "qtd": 4,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Garrafinha antivazamento com tampa, para beber água, com o nome da criança",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "02 colas brancas 90 g",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel A3 60 kg c/ 50 folhas",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de cola colorida c/ 6 unidades",
+       "qtd": 1,
+       "cod": 3322,
+       "produto": "COLA COLORIDA C/6 ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 15.9,
+       "obs": "Cola colorida Acrilex com 6.",
+       "foto": "listas/fotos/3322.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 colorset c/ 50 folhas (100 folhas)",
+       "qtd": 2,
+       "cod": 2051,
+       "produto": "COLORSETE A4 C/50 AMARELO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2051.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 envelope de TNT – RBE",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 sulfite c/ 50 folhas (100 folhas)",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de gizão de cera c/ 12 unidades",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 papéis crepom",
+       "qtd": 2,
+       "cod": 2081,
+       "produto": "CREPOM VERMELHO",
+       "preco": 1.9,
+       "obs": "Papel crepom. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2081.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 lixa d'água nº 100",
+       "qtd": 1,
+       "cod": 1769,
+       "produto": "LIXA AGUA 80",
+       "marca": "TATU",
+       "preco": 2.0,
+       "obs": "Lixa d'água nº 80 (não temos a nº 100).",
+       "foto": "listas/fotos/1769.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 sacola americana cru 30 x 40 cm",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de gizão de cera c/ 6 unidades",
+       "qtd": 1,
+       "cod": 10262,
+       "produto": "GIZAO CERA ACRILEX C/6",
+       "marca": "ACRILEX",
+       "preco": 4.9,
+       "obs": "Gizão de cera Acrilex com 6.",
+       "foto": "listas/fotos/10262.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de tinta guache c/ 6 cores (15 ml)",
+       "qtd": 1,
+       "cod": 3018,
+       "produto": "GUACHE 15ML C/6-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Guache Acrilex 15 ml com 6 cores.",
+       "foto": "listas/fotos/3018.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de massa de modelar c/ 12 cores",
+       "qtd": 1,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 Tangram de papelão ou quebra-cabeça – gráfica com layout personalizado*",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 suportes de madeira – corte especial – itens personalizados*",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      }
+     ],
+     "observacoes": [
+      "Início das aulas: 02/02/2027 (terça-feira). 1ª Reunião de Pais: 01/02/2027 (segunda-feira), às 17h.",
+      "Até 15/02/2027 todos os estudantes deverão estar com o material escolar completo.",
+      "Arte e Papelaria: a escola vende como taxa de material no e-commerce do Portal do Estudante; quem comprar na papelaria entrega todos os itens, identificados, na biblioteca da escola até 15/02/2027 (a escola fornece recibo).",
+      "Itens personalizados (tangram/quebra-cabeça e suportes de madeira) são fornecidos pela escola, mediante cobrança de R$ 48,00.",
+      "Todos os materiais deverão ser identificados com o nome do estudante; cadernos e livros também com o curso e a turma."
+     ],
+     "idade": "1 ano"
+    },
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Lista",
+       "inclui": "Material de uso individual e de uso diário",
+       "partes": []
+      },
+      {
+       "ano": "Lista + Arte e Papelaria",
+       "inclui": "Lista + os materiais da taxa de material (comprados aqui)",
+       "partes": [
+        "Arte e Papelaria (taxa da escola)"
+       ]
+      }
+     ],
+     "original": "listas/originais/batista-maternal2.pdf",
+     "id": "batista-maternal2",
+     "ano": "Maternal II",
+     "orcamento": 668216,
+     "itens": [
+      {
+       "descricao": "Foto 3 x 4 (entregar na 1ª Reunião de Pais)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Pasta Brasil com elástico, de boa qualidade (resistente)",
+       "qtd": 1,
+       "cod": 2184,
+       "produto": "PASTA ABA ELAST.PAPEL-AZUL",
+       "marca": "POLYCART",
+       "preco": 3.9,
+       "obs": "Pasta com aba e elástico de papel. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2184.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Estojos com fecho (01 para canetinhas e 01 para lápis)",
+       "qtd": 2,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "12 hidrográficas JUMBO laváveis (cada uma com o nome da criança) – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 12.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixa com 12 lápis de cor triangular/JUMBO, com apontador (cada lápis com o nome da criança)",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Lápis grafite preto (triangular/JUMBO) – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 7862,
+       "produto": "LAPIS ESCREVER MAPED JUMBO",
+       "marca": "MAPED",
+       "preco": 2.9,
+       "obs": "Lápis de escrever Maped jumbo.",
+       "foto": "listas/fotos/7862.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Borracha média – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Avental para pintura",
+       "qtd": 1,
+       "cod": 3176,
+       "produto": "AVENTAL ESCOLAR BRANCO",
+       "preco": 15.9,
+       "obs": "Avental escolar branco.",
+       "foto": "listas/fotos/3176.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caderno de desenho, 48 folhas, capa dura, sem folha de seda",
+       "qtd": 1,
+       "cod": 10911,
+       "produto": "CADERNO DESENHO CARTONADO 48F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 6.9,
+       "obs": "Caderno de desenho cartonado Credeal 48 folhas.",
+       "foto": "listas/fotos/10911.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caderno de desenho, 96 folhas, capa dura, sem folha de seda",
+       "qtd": 1,
+       "cod": 10891,
+       "produto": "CADERNO DESENHO CARTONADO 96F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno de desenho cartonado Credeal 96 folhas.",
+       "foto": "listas/fotos/10891.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Livros de literatura para rodízio (títulos divulgados pela professora)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixas de massa para modelar (à base de amido), 12 cores",
+       "qtd": 4,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Brinquedos (aguardar orientação na Reunião de Pais)",
+       "qtd": 2,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças (sugestão; aguarde a orientação da escola).",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Toalhinha para o momento do lanche, com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Mudas de roupa, incluindo roupa íntima (calcinha/cueca)",
+       "qtd": 4,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Garrafinha antivazamento com tampa, para beber água, com o nome da criança",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "02 colas brancas 90 g",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel A3 60 kg c/ 50 folhas",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de cola colorida c/ 6 unidades",
+       "qtd": 1,
+       "cod": 3322,
+       "produto": "COLA COLORIDA C/6 ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 15.9,
+       "obs": "Cola colorida Acrilex com 6.",
+       "foto": "listas/fotos/3322.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 colorset c/ 50 folhas (100 folhas)",
+       "qtd": 2,
+       "cod": 2051,
+       "produto": "COLORSETE A4 C/50 AMARELO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2051.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 envelope de TNT – RBE",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 sulfite c/ 50 folhas (100 folhas)",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de gizão de cera c/ 12 unidades",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 papéis crepom",
+       "qtd": 2,
+       "cod": 2081,
+       "produto": "CREPOM VERMELHO",
+       "preco": 1.9,
+       "obs": "Papel crepom. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2081.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 lixa d'água nº 100",
+       "qtd": 1,
+       "cod": 1769,
+       "produto": "LIXA AGUA 80",
+       "marca": "TATU",
+       "preco": 2.0,
+       "obs": "Lixa d'água nº 80 (não temos a nº 100).",
+       "foto": "listas/fotos/1769.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 sacola americana cru 30 x 40 cm",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de gizão de cera c/ 6 unidades",
+       "qtd": 1,
+       "cod": 10262,
+       "produto": "GIZAO CERA ACRILEX C/6",
+       "marca": "ACRILEX",
+       "preco": 4.9,
+       "obs": "Gizão de cera Acrilex com 6.",
+       "foto": "listas/fotos/10262.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de tinta guache c/ 6 cores (15 ml)",
+       "qtd": 1,
+       "cod": 3018,
+       "produto": "GUACHE 15ML C/6-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Guache Acrilex 15 ml com 6 cores.",
+       "foto": "listas/fotos/3018.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de massa de modelar c/ 12 cores",
+       "qtd": 1,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 Tangram de papelão ou quebra-cabeça – gráfica com layout personalizado*",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 suportes de madeira – corte especial – itens personalizados*",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      }
+     ],
+     "observacoes": [
+      "Início das aulas: 02/02/2027 (terça-feira). 1ª Reunião de Pais: 01/02/2027 (segunda-feira), às 17h.",
+      "Até 15/02/2027 todos os estudantes deverão estar com o material escolar completo.",
+      "Arte e Papelaria: a escola vende como taxa de material no e-commerce do Portal do Estudante; quem comprar na papelaria entrega todos os itens, identificados, na biblioteca da escola até 15/02/2027 (a escola fornece recibo).",
+      "Itens personalizados (tangram/quebra-cabeça e suportes de madeira) são fornecidos pela escola, mediante cobrança de R$ 48,00.",
+      "Todos os materiais deverão ser identificados com o nome do estudante; cadernos e livros também com o curso e a turma."
+     ],
+     "idade": "2 anos"
+    },
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Lista",
+       "inclui": "Material de uso individual e de uso diário",
+       "partes": []
+      },
+      {
+       "ano": "Lista + Arte e Papelaria",
+       "inclui": "Lista + os materiais da taxa de material (comprados aqui)",
+       "partes": [
+        "Arte e Papelaria (taxa da escola)"
+       ]
+      }
+     ],
+     "original": "listas/originais/batista-maternal3.pdf",
+     "id": "batista-maternal3",
+     "ano": "Maternal III",
+     "orcamento": 668217,
+     "itens": [
+      {
+       "descricao": "Foto 3 x 4 (entregar na 1ª Reunião de Pais)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Estojos com fecho (01 para canetinhas e 01 para lápis)",
+       "qtd": 2,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "12 hidrográficas JUMBO laváveis (cada uma com o nome da criança) – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 12.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixa com 12 lápis de cor triangular/JUMBO, com apontador (cada lápis com o nome da criança)",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Lápis grafite preto (triangular/JUMBO) – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 7862,
+       "produto": "LAPIS ESCREVER MAPED JUMBO",
+       "marca": "MAPED",
+       "preco": 2.9,
+       "obs": "Lápis de escrever Maped jumbo.",
+       "foto": "listas/fotos/7862.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Borracha média – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Tesoura (sem ponta), com o nome da criança gravado",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caderno de desenho, 48 folhas, capa dura, sem folha de seda",
+       "qtd": 1,
+       "cod": 10911,
+       "produto": "CADERNO DESENHO CARTONADO 48F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 6.9,
+       "obs": "Caderno de desenho cartonado Credeal 48 folhas.",
+       "foto": "listas/fotos/10911.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caderno de desenho, 96 folhas, capa dura, sem folha de seda",
+       "qtd": 2,
+       "cod": 10891,
+       "produto": "CADERNO DESENHO CARTONADO 96F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno de desenho cartonado Credeal 96 folhas.",
+       "foto": "listas/fotos/10891.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Livros de literatura para rodízio (títulos divulgados pela professora)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixas de massa para modelar (à base de amido), 12 cores",
+       "qtd": 4,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Brinquedos (aguardar orientação na Reunião de Pais)",
+       "qtd": 2,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças (sugestão; aguarde a orientação da escola).",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Toalhinha para o momento do lanche, com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Mudas de roupa, incluindo roupa íntima (calcinha/cueca)",
+       "qtd": 4,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Garrafinha antivazamento com tampa, para beber água, com o nome da criança",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Argila 1 kg ou 01 tubo de massa de modelar",
+       "qtd": 1,
+       "cod": 13713,
+       "produto": "ARGILA ESCOLAR-1KG",
+       "marca": "REZENDE",
+       "preco": 13.9,
+       "obs": "Argila escolar 1 kg.",
+       "foto": "listas/fotos/13713.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 colorset c/ 50 folhas (100 folhas)",
+       "qtd": 2,
+       "cod": 2051,
+       "produto": "COLORSETE A4 C/50 AMARELO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2051.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de lápis de cor – 12 cores",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 sulfite colorido c/ 50 folhas (100 folhas)",
+       "qtd": 1,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de caneta hidrocor c/ 12 cores ponta fina",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel A4 sulfite c/ 500 folhas",
+       "qtd": 1,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de caneta hidrocor c/ 12 cores ponta grossa",
+       "qtd": 1,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 12.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 papéis crepom",
+       "qtd": 2,
+       "cod": 2081,
+       "produto": "CREPOM VERMELHO",
+       "preco": 1.9,
+       "obs": "Papel crepom. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2081.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 colas brancas 90 g",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel fluorescente Lumicolor c/ 50 folhas",
+       "qtd": 1,
+       "cod": 6667,
+       "produto": "PAPEL LUMIPAPER A4 75G C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 13.9,
+       "obs": "Papel Lumipaper A4 com 48 folhas.",
+       "foto": "listas/fotos/6667.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de cola colorida c/ 6 unidades",
+       "qtd": 1,
+       "cod": 3322,
+       "produto": "COLA COLORIDA C/6 ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 15.9,
+       "obs": "Cola colorida Acrilex com 6.",
+       "foto": "listas/fotos/3322.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pincel chato nº 22",
+       "qtd": 1,
+       "cod": 10993,
+       "produto": "PINCEL CHATO 22",
+       "preco": 9.9,
+       "obs": "Pincel chato nº 22.",
+       "foto": "listas/fotos/10993.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de cola glitter c/ 6 unidades",
+       "qtd": 1,
+       "cod": 11623,
+       "produto": "COLA GLITER 25G C/6 MARIPEL",
+       "marca": "MARIPEL",
+       "preco": 12.9,
+       "obs": "Cola glitter Maripel com 6.",
+       "foto": "listas/fotos/11623.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pincel chato nº 6, 12, 16 ou 18 (escolher somente um número)",
+       "qtd": 1,
+       "cod": 11000,
+       "produto": "PINCEL CHATO 06",
+       "preco": 2.3,
+       "obs": "Pincel chato nº 6 (escolha o número).",
+       "foto": "listas/fotos/11000.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 envelope de TNT – RBE",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pincel chato nº 12 para pintura",
+       "qtd": 1,
+       "cod": 10997,
+       "produto": "PINCEL CHATO 12",
+       "preco": 2.8,
+       "obs": "Pincel chato nº 12.",
+       "foto": "listas/fotos/10997.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de gizão de cera c/ 12 unidades",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pincel chato nº 8 para pintura",
+       "qtd": 1,
+       "cod": 10999,
+       "produto": "PINCEL CHATO 08",
+       "marca": "TIGRE",
+       "preco": 2.4,
+       "obs": "Pincel chato nº 8.",
+       "foto": "listas/fotos/10999.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 lixa d'água nº 100",
+       "qtd": 1,
+       "cod": 1769,
+       "produto": "LIXA AGUA 80",
+       "marca": "TATU",
+       "preco": 2.0,
+       "obs": "Lixa d'água nº 80 (não temos a nº 100).",
+       "foto": "listas/fotos/1769.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 tela de pintura 20 x 30 cm",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "obs": "Tela de pintura 20 x 30 cm.",
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de massa de modelar c/ 12 cores",
+       "qtd": 1,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de tinta guache c/ 6 cores (15 ml)",
+       "qtd": 1,
+       "cod": 3018,
+       "produto": "GUACHE 15ML C/6-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Guache Acrilex 15 ml com 6 cores.",
+       "foto": "listas/fotos/3018.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pacote de palito de picolé colorido c/ 100",
+       "qtd": 2,
+       "cod": 1999,
+       "produto": "PALITO PICOLE COLORIDO C/50",
+       "marca": "ASSETE",
+       "preco": 8.9,
+       "obs": "Palito de picolé colorido com 50: 2 pacotes.",
+       "foto": "listas/fotos/1999.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de tinta guache para pintura a dedo c/ 12 cores",
+       "qtd": 1,
+       "cod": 2364,
+       "produto": "PINTURA A DEDO ACRILEX C/6",
+       "marca": "ACRILEX",
+       "preco": 8.9,
+       "obs": "Pintura a dedo Acrilex com 6 cores (não temos a de 12).",
+       "foto": "listas/fotos/2364.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel A3 60 kg c/ 50 folhas",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 Tangram de papelão ou quebra-cabeça – gráfica com layout personalizado*",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 suportes de madeira – corte especial – itens personalizados*",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      }
+     ],
+     "observacoes": [
+      "Início das aulas: 02/02/2027 (terça-feira). 1ª Reunião de Pais: 01/02/2027 (segunda-feira), às 17h.",
+      "Até 15/02/2027 todos os estudantes deverão estar com o material escolar completo.",
+      "Arte e Papelaria: a escola vende como taxa de material no e-commerce do Portal do Estudante; quem comprar na papelaria entrega todos os itens, identificados, na biblioteca da escola até 15/02/2027 (a escola fornece recibo).",
+      "Itens personalizados (tangram/quebra-cabeça e suportes de madeira) são fornecidos pela escola, mediante cobrança de R$ 48,00.",
+      "Todos os materiais deverão ser identificados com o nome do estudante; cadernos e livros também com o curso e a turma."
+     ],
+     "idade": "3 anos"
+    },
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Lista",
+       "inclui": "Material de uso individual e de uso diário",
+       "partes": []
+      },
+      {
+       "ano": "Lista + Arte e Papelaria",
+       "inclui": "Lista + os materiais da taxa de material (comprados aqui)",
+       "partes": [
+        "Arte e Papelaria (taxa da escola)"
+       ]
+      }
+     ],
+     "original": "listas/originais/batista-periodo1.pdf",
+     "id": "batista-periodo1",
+     "ano": "1º Período",
+     "orcamento": 668218,
+     "itens": [
+      {
+       "descricao": "Foto 3 x 4 (entregar na 1ª Reunião de Pais)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Pasta Brasil com elástico, de boa qualidade (resistente)",
+       "qtd": 1,
+       "cod": 2184,
+       "produto": "PASTA ABA ELAST.PAPEL-AZUL",
+       "marca": "POLYCART",
+       "preco": 3.9,
+       "obs": "Pasta com aba e elástico de papel. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2184.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Estojos com fecho (01 para canetinhas e 01 para lápis)",
+       "qtd": 2,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "12 hidrográficas JUMBO laváveis (cada uma com o nome da criança) – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 12.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixa com 12 lápis de cor triangular/JUMBO, com apontador (cada lápis com o nome da criança)",
+       "qtd": 2,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Lápis grafite preto (triangular/JUMBO) – 1º e 2º semestre",
+       "qtd": 4,
+       "cod": 7862,
+       "produto": "LAPIS ESCREVER MAPED JUMBO",
+       "marca": "MAPED",
+       "preco": 2.9,
+       "obs": "Lápis de escrever Maped jumbo.",
+       "foto": "listas/fotos/7862.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Borracha média – 1º e 2º semestre",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Tesoura (sem ponta), com o nome da criança gravado",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caderno Alibombom azul, sem pauta (80 folhas)",
+       "qtd": 2,
+       "cod": 364,
+       "produto": "CADERNO ALIBOM. CD 80F-AZUL",
+       "marca": "MAXIMA",
+       "preco": 15.9,
+       "obs": "Caderno Alibombom Tilibra capa dura 80 folhas azul.",
+       "foto": "listas/fotos/364.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caderno Alibombom azul, sem pauta (60 folhas)",
+       "qtd": 1,
+       "cod": 367,
+       "produto": "CADERNO ALIBOM. CART. 60F-AZUL",
+       "marca": "MAXIMA",
+       "preco": 10.9,
+       "obs": "Caderno Alibombom Tilibra cartonado 60 folhas azul.",
+       "foto": "listas/fotos/367.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Livros de literatura para rodízio (títulos divulgados pela professora)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixas de massa para modelar (à base de amido), 12 cores",
+       "qtd": 4,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Brinquedos (aguardar orientação na Reunião de Pais)",
+       "qtd": 2,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças (sugestão; aguarde a orientação da escola).",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Toalhinha para o momento do lanche, com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Mudas de roupa, incluindo roupa íntima (calcinha/cueca)",
+       "qtd": 4,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Garrafinha antivazamento com tampa, para beber água, com o nome da criança",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Argila 1 kg ou 01 tubo de massa de modelar",
+       "qtd": 1,
+       "cod": 13713,
+       "produto": "ARGILA ESCOLAR-1KG",
+       "marca": "REZENDE",
+       "preco": 13.9,
+       "obs": "Argila escolar 1 kg.",
+       "foto": "listas/fotos/13713.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pacote de palito de picolé colorido c/ 100",
+       "qtd": 2,
+       "cod": 1999,
+       "produto": "PALITO PICOLE COLORIDO C/50",
+       "marca": "ASSETE",
+       "preco": 8.9,
+       "obs": "Palito de picolé colorido com 50: 2 pacotes.",
+       "foto": "listas/fotos/1999.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de lápis de cor – 12 cores",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 colorset c/ 50 folhas (100 folhas)",
+       "qtd": 2,
+       "cod": 2051,
+       "produto": "COLORSETE A4 C/50 AMARELO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2051.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de caneta hidrocor c/ 12 cores ponta fina",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel A4 60 kg c/ 50 folhas",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caneta para retroprojetor preta",
+       "qtd": 1,
+       "cod": 9405,
+       "produto": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "marca": "JOCAR",
+       "preco": 3.5,
+       "obs": "Marcador para retroprojetor Jocar ponta dupla preto.",
+       "foto": "listas/fotos/9405.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 sulfite colorido c/ 50 folhas (100 folhas)",
+       "qtd": 1,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caneta preta ponta porosa",
+       "qtd": 1,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine Futura preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel A4 sulfite c/ 500 folhas",
+       "qtd": 1,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de caneta hidrocor c/ 12 cores ponta grossa",
+       "qtd": 1,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 12.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 papéis crepom",
+       "qtd": 2,
+       "cod": 2081,
+       "produto": "CREPOM VERMELHO",
+       "preco": 1.9,
+       "obs": "Papel crepom. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2081.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 colas brancas 90 g",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel fluorescente Lumicolor c/ 50 folhas",
+       "qtd": 1,
+       "cod": 6667,
+       "produto": "PAPEL LUMIPAPER A4 75G C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 13.9,
+       "obs": "Papel Lumipaper A4 com 48 folhas.",
+       "foto": "listas/fotos/6667.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de cola colorida c/ 6 unidades",
+       "qtd": 1,
+       "cod": 3322,
+       "produto": "COLA COLORIDA C/6 ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 15.9,
+       "obs": "Cola colorida Acrilex com 6.",
+       "foto": "listas/fotos/3322.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 revistinhas de atividades de desafio",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de cola glitter c/ 6 unidades",
+       "qtd": 1,
+       "cod": 11623,
+       "produto": "COLA GLITER 25G C/6 MARIPEL",
+       "marca": "MARIPEL",
+       "preco": 12.9,
+       "obs": "Cola glitter Maripel com 6.",
+       "foto": "listas/fotos/11623.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 sacola americana cru 30 x 40 cm",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 envelope de TNT – RBE",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 tela de pintura 20 x 30 cm",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "obs": "Tela de pintura 20 x 30 cm.",
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de gizão de cera c/ 12 unidades",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de tinta guache c/ 6 cores (15 ml)",
+       "qtd": 1,
+       "cod": 3018,
+       "produto": "GUACHE 15ML C/6-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Guache Acrilex 15 ml com 6 cores.",
+       "foto": "listas/fotos/3018.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 lixa d'água nº 100",
+       "qtd": 1,
+       "cod": 1769,
+       "produto": "LIXA AGUA 80",
+       "marca": "TATU",
+       "preco": 2.0,
+       "obs": "Lixa d'água nº 80 (não temos a nº 100).",
+       "foto": "listas/fotos/1769.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de tinta guache para pintura a dedo c/ 12 cores",
+       "qtd": 1,
+       "cod": 2364,
+       "produto": "PINTURA A DEDO ACRILEX C/6",
+       "marca": "ACRILEX",
+       "preco": 8.9,
+       "obs": "Pintura a dedo Acrilex com 6 cores (não temos a de 12).",
+       "foto": "listas/fotos/2364.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de massa de modelar c/ 12 cores",
+       "qtd": 1,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 Tangram de papelão ou quebra-cabeça – gráfica com layout personalizado*",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 suportes de madeira – corte especial – itens personalizados*",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      }
+     ],
+     "observacoes": [
+      "Início das aulas: 02/02/2027 (terça-feira). 1ª Reunião de Pais: 01/02/2027 (segunda-feira), às 17h.",
+      "Até 15/02/2027 todos os estudantes deverão estar com o material escolar completo.",
+      "Arte e Papelaria: a escola vende como taxa de material no e-commerce do Portal do Estudante; quem comprar na papelaria entrega todos os itens, identificados, na biblioteca da escola até 15/02/2027 (a escola fornece recibo).",
+      "Itens personalizados (tangram/quebra-cabeça e suportes de madeira) são fornecidos pela escola, mediante cobrança de R$ 48,00.",
+      "Todos os materiais deverão ser identificados com o nome do estudante; cadernos e livros também com o curso e a turma."
+     ],
+     "idade": "4 anos"
+    },
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Lista",
+       "inclui": "Material de uso individual e de uso diário",
+       "partes": []
+      },
+      {
+       "ano": "Lista + Arte e Papelaria",
+       "inclui": "Lista + os materiais da taxa de material (comprados aqui)",
+       "partes": [
+        "Arte e Papelaria (taxa da escola)"
+       ]
+      }
+     ],
+     "original": "listas/originais/batista-periodo2.pdf",
+     "id": "batista-periodo2",
+     "ano": "2º Período",
+     "orcamento": 668219,
+     "itens": [
+      {
+       "descricao": "Foto 3 x 4",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caneta preta permanente (para retroprojetor)",
+       "qtd": 1,
+       "cod": 9405,
+       "produto": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "marca": "JOCAR",
+       "preco": 3.5,
+       "obs": "Marcador para retroprojetor Jocar ponta dupla preto.",
+       "foto": "listas/fotos/9405.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Estojo com 12 hidrográficas JUMBO laváveis*",
+       "qtd": 1,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 12.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Pasta plástica tipo Brasil",
+       "qtd": 1,
+       "cod": 2184,
+       "produto": "PASTA ABA ELAST.PAPEL-AZUL",
+       "marca": "POLYCART",
+       "preco": 3.9,
+       "obs": "Pasta com aba e elástico de papel. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2184.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Estojo*",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Frasco de cola branca (90 g)*",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Cola bastão pequena*",
+       "qtd": 1,
+       "cod": 808,
+       "produto": "COLA BASTAO 10GR-LEO E LEO",
+       "marca": "LEO E LEO",
+       "preco": 1.3,
+       "obs": "Cola bastão Leo e Leo 10 g.",
+       "foto": "listas/fotos/808.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixa de lápis de cor – 12 cores*",
+       "qtd": 2,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Régua (20 cm)*",
+       "qtd": 1,
+       "cod": 2637,
+       "produto": "REGUA 20CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 2.9,
+       "obs": "Régua 20 cm reforçada Maxcril.",
+       "foto": "listas/fotos/2637.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Borracha*",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Apontador com depósito* (com duas entradas: fina e grossa)",
+       "qtd": 1,
+       "cod": 14628,
+       "produto": "APONTADOR ACRILEX 2F C/D-(22418) CORES",
+       "marca": "ACRILEX",
+       "preco": 5.9,
+       "obs": "Apontador Acrilex 2 furos com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14628.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Tesoura de boa qualidade (sem ponta), com o nome gravado",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caderno Alibombom azul (60 folhas). Evitar capa dura. Encapar e etiquetar.",
+       "qtd": 3,
+       "cod": 367,
+       "produto": "CADERNO ALIBOM. CART. 60F-AZUL",
+       "marca": "MAXIMA",
+       "preco": 10.9,
+       "obs": "Caderno Alibombom Tilibra cartonado 60 folhas azul.",
+       "foto": "listas/fotos/367.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Livros de literatura para rodízio (títulos divulgados pela professora)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixas de massa para modelar (à base de amido), 12 cores",
+       "qtd": 3,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caneta para tecido, cor preta",
+       "qtd": 1,
+       "cod": 625,
+       "produto": "CANETA TECIDO-PRETA",
+       "marca": "ACRILEX",
+       "preco": 12.9,
+       "obs": "Caneta para tecido preta.",
+       "foto": "listas/fotos/625.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Revista em quadrinhos (sugestão: Smilinguido, Mig e Meg, Luz e Vida, Nosso Amiguinho)",
+       "qtd": 1,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Tela de pintura 20 x 30 cm",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Caixa de tinta guache – 6 cores, potes de 15 ml",
+       "qtd": 1,
+       "cod": 3018,
+       "produto": "GUACHE 15ML C/6-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Guache Acrilex 15 ml com 6 cores.",
+       "foto": "listas/fotos/3018.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Pacote com 50 palitos de picolé coloridos",
+       "qtd": 1,
+       "cod": 1999,
+       "produto": "PALITO PICOLE COLORIDO C/50",
+       "marca": "ASSETE",
+       "preco": 8.9,
+       "obs": "Palito de picolé colorido com 50.",
+       "foto": "listas/fotos/1999.jpg",
+       "grupo": "1ª parte – material de uso individual"
+      },
+      {
+       "descricao": "Toalhinha para o momento do lanche, com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Mudas de roupa, incluindo roupa íntima (calcinha/cueca)",
+       "qtd": 4,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Garrafinha antivazamento com tampa, para beber água, com o nome da criança",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Argila 1 kg ou 01 tubo de massa de modelar",
+       "qtd": 1,
+       "cod": 13713,
+       "produto": "ARGILA ESCOLAR-1KG",
+       "marca": "REZENDE",
+       "preco": 13.9,
+       "obs": "Argila escolar 1 kg.",
+       "foto": "listas/fotos/13713.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel A4 60 kg c/ 50 folhas",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de lápis de cor – 12 cores",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 sulfite colorido c/ 50 folhas (100 folhas)",
+       "qtd": 1,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de caneta hidrocor c/ 12 cores ponta fina",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel A4 sulfite c/ 500 folhas",
+       "qtd": 1,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caneta para tecido",
+       "qtd": 1,
+       "cod": 625,
+       "produto": "CANETA TECIDO-PRETA",
+       "marca": "ACRILEX",
+       "preco": 12.9,
+       "obs": "Caneta para tecido preta.",
+       "foto": "listas/fotos/625.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 sulfite c/ 50 folhas (100 folhas)",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de caneta hidrocor c/ 12 cores ponta grossa",
+       "qtd": 1,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 12.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 papéis crepom",
+       "qtd": 2,
+       "cod": 2081,
+       "produto": "CREPOM VERMELHO",
+       "preco": 1.9,
+       "obs": "Papel crepom. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2081.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 colas brancas 90 g",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 papel fluorescente Lumicolor c/ 50 folhas",
+       "qtd": 1,
+       "cod": 6667,
+       "produto": "PAPEL LUMIPAPER A4 75G C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 13.9,
+       "obs": "Papel Lumipaper A4 com 48 folhas.",
+       "foto": "listas/fotos/6667.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de cola colorida c/ 6 unidades",
+       "qtd": 1,
+       "cod": 3322,
+       "produto": "COLA COLORIDA C/6 ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 15.9,
+       "obs": "Cola colorida Acrilex com 6.",
+       "foto": "listas/fotos/3322.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pincel chato nº 22",
+       "qtd": 1,
+       "cod": 10993,
+       "produto": "PINCEL CHATO 22",
+       "preco": 9.9,
+       "obs": "Pincel chato nº 22.",
+       "foto": "listas/fotos/10993.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de cola glitter c/ 6 unidades",
+       "qtd": 1,
+       "cod": 11623,
+       "produto": "COLA GLITER 25G C/6 MARIPEL",
+       "marca": "MARIPEL",
+       "preco": 12.9,
+       "obs": "Cola glitter Maripel com 6.",
+       "foto": "listas/fotos/11623.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pincel chato nº 6, 12, 16 ou 18 (escolher somente um número)",
+       "qtd": 1,
+       "cod": 11000,
+       "produto": "PINCEL CHATO 06",
+       "preco": 2.3,
+       "obs": "Pincel chato nº 6 (escolha o número).",
+       "foto": "listas/fotos/11000.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 envelope de TNT – RBE",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pincel chato nº 12 para pintura",
+       "qtd": 1,
+       "cod": 10997,
+       "produto": "PINCEL CHATO 12",
+       "preco": 2.8,
+       "obs": "Pincel chato nº 12.",
+       "foto": "listas/fotos/10997.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de gizão de cera c/ 12 unidades",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pincel chato nº 8 para pintura",
+       "qtd": 1,
+       "cod": 10999,
+       "produto": "PINCEL CHATO 08",
+       "marca": "TIGRE",
+       "preco": 2.4,
+       "obs": "Pincel chato nº 8.",
+       "foto": "listas/fotos/10999.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 lixa d'água nº 100",
+       "qtd": 1,
+       "cod": 1769,
+       "produto": "LIXA AGUA 80",
+       "marca": "TATU",
+       "preco": 2.0,
+       "obs": "Lixa d'água nº 80 (não temos a nº 100).",
+       "foto": "listas/fotos/1769.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 sacola americana cru 30 x 40 cm",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de massa de modelar c/ 12 cores",
+       "qtd": 1,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 revistinhas",
+       "qtd": 2,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 pacote de palito de picolé colorido c/ 100",
+       "qtd": 2,
+       "cod": 1999,
+       "produto": "PALITO PICOLE COLORIDO C/50",
+       "marca": "ASSETE",
+       "preco": 8.9,
+       "obs": "Palito de picolé colorido com 50: 2 pacotes.",
+       "foto": "listas/fotos/1999.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 tela de pintura 20 x 30 cm",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "obs": "Tela de pintura 20 x 30 cm.",
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "Papel A4 colorset c/ 50 folhas (100 folhas)",
+       "qtd": 2,
+       "cod": 2051,
+       "produto": "COLORSETE A4 C/50 AMARELO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2051.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 caixa de tinta guache c/ 6 cores (15 ml)",
+       "qtd": 1,
+       "cod": 3018,
+       "produto": "GUACHE 15ML C/6-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Guache Acrilex 15 ml com 6 cores.",
+       "foto": "listas/fotos/3018.jpg",
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "01 Tangram de papelão ou quebra-cabeça – gráfica com layout personalizado*",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      },
+      {
+       "descricao": "02 suportes de madeira – corte especial – itens personalizados*",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (personalizado): fornecido pelo Colégio Batista, mediante cobrança da escola.",
+       "da_escola": true,
+       "grupo": "Arte e Papelaria (taxa da escola)",
+       "parte": "Arte e Papelaria (taxa da escola)"
+      }
+     ],
+     "observacoes": [
+      "Início das aulas: 02/02/2027 (terça-feira). 1ª Reunião de Pais: 01/02/2027 (segunda-feira), às 17h.",
+      "Até 15/02/2027 todos os estudantes deverão estar com o material escolar completo.",
+      "Arte e Papelaria: a escola vende como taxa de material no e-commerce do Portal do Estudante; quem comprar na papelaria entrega todos os itens, identificados, na biblioteca da escola até 15/02/2027 (a escola fornece recibo).",
+      "Itens personalizados (tangram/quebra-cabeça e suportes de madeira) são fornecidos pela escola, mediante cobrança de R$ 48,00.",
+      "Todos os materiais deverão ser identificados com o nome do estudante; cadernos e livros também com o curso e a turma."
+     ],
+     "idade": "5 anos"
+    }
+   ]
+  },
+  {
    "id": "elitemaster",
    "nome": "Colégio Elite Master",
    "listas": [
@@ -36037,5 +38329,5 @@
    ]
   }
  ],
- "atualizado": "01/12/2026 15:52"
+ "atualizado": "01/12/2026 16:08"
 }
