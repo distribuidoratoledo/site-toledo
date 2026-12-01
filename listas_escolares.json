@@ -8481,565 +8481,6 @@
    "nome": "Colégio Marista Sete Lagoas",
    "listas": [
     {
-     "totais_por_ano": [
-      {
-       "ano": "Meio período",
-       "inclui": "Lista",
-       "partes": []
-      },
-      {
-       "ano": "Integral",
-       "inclui": "Lista + materiais extras do Integral",
-       "partes": [
-        "Só Integral"
-       ]
-      }
-     ],
-     "original": "listas/originais/marista-ano1.pdf",
-     "id": "marista-ano1",
-     "ano": "1º Ano",
-     "orcamento": 667702,
-     "itens": [
-      {
-       "descricao": "3 cadernos de caligrafia, pauta 1, 2, 3 e X, brochurão, 60 folhas (reposição ao longo do ano, se necessário)",
-       "qtd": 3,
-       "cod": 10906,
-       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
-       "marca": "CREDEAL",
-       "preco": 9.9,
-       "obs": "Caderno brochurão capa dura Credeal 80 folhas (a escola pede brochurão 60 folhas com pauta 1, 2 e 3). Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/10906.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta catálogo A4 com 50 plásticos grossos, capa transparente",
-       "qtd": 1,
-       "cod": 6195,
-       "produto": "PASTA CATALOGO PRETA C/50",
-       "marca": "ACP",
-       "preco": 25.9,
-       "obs": "Pasta catálogo preta com 50 plásticos (a de capa transparente com 50 custa R$ 35,90: consulte a vendedora).",
-       "foto": "listas/fotos/6195.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta de plástico com elástico",
-       "qtd": 1,
-       "cod": 2231,
-       "produto": "PASTA PP 1CM-CRISTAL",
-       "preco": 3.5,
-       "obs": "Pasta PP 1 cm cristal.",
-       "foto": "listas/fotos/2231.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 estojo simples (com identificação)",
-       "qtd": 1,
-       "cod": 8223,
-       "produto": "ESTOJO DAC 1F",
-       "marca": "DAC",
-       "preco": 8.9,
-       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/8223.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 tesoura sem ponta, com o nome gravado",
-       "qtd": 1,
-       "cod": 6634,
-       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
-       "marca": "NX13C/MAST",
-       "preco": 3.9,
-       "foto": "listas/fotos/6634.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 régua de 30 cm (dura), transparente",
-       "qtd": 1,
-       "cod": 2641,
-       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
-       "marca": "MAXCRIL",
-       "preco": 3.9,
-       "foto": "listas/fotos/2641.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 apontador com depósito",
-       "qtd": 1,
-       "cod": 7547,
-       "produto": "APONTADOR LEO C/D MINI-ROSA",
-       "marca": "LEO E LEO",
-       "preco": 0.5,
-       "obs": "Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/7547.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 borracha branca e macia",
-       "qtd": 1,
-       "cod": 276,
-       "produto": "BORRACHA MERCUR 20",
-       "marca": "MERCUR",
-       "preco": 1.8,
-       "foto": "listas/fotos/276.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 cola líquida de 40 g",
-       "qtd": 1,
-       "cod": 14419,
-       "produto": "COLA LIQUIDA 90GR-APLICOLA",
-       "marca": "APLICOLA",
-       "preco": 2.9,
-       "obs": "Cola branca líquida 90 g.",
-       "foto": "listas/fotos/14419.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "3 lápis pretos nº 2, apontados",
-       "qtd": 3,
-       "cod": 7698,
-       "produto": "LAPIS ESCREVER ACRILEX",
-       "marca": "ACRILEX",
-       "preco": 0.8,
-       "foto": "listas/fotos/7698.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caneta marca-texto amarela",
-       "qtd": 1,
-       "cod": 6050,
-       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
-       "marca": "MASTERPRIN",
-       "preco": 2.0,
-       "obs": "Marca-texto Masterprint amarelo.",
-       "foto": "listas/fotos/6050.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "5 canetas de ponta porosa preta",
-       "qtd": 5,
-       "cod": 559,
-       "produto": "CANETA CIS FINE FUTURA PRETA",
-       "marca": "CIS",
-       "preco": 5.9,
-       "obs": "Caneta Cis Fine Futura preta.",
-       "foto": "listas/fotos/559.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor 12 cores",
-       "qtd": 1,
-       "cod": 13608,
-       "produto": "LAPIS 12CORES-TILIBRA",
-       "marca": "TILIBRA",
-       "preco": 8.9,
-       "obs": "Lápis de cor Tilibra com 12 cores.",
-       "foto": "listas/fotos/13608.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 estojo de aquarela 12 cores",
-       "qtd": 1,
-       "cod": 6237,
-       "produto": "AQUARELA LEO C/12 CORES",
-       "marca": "LEO E LEO",
-       "preco": 9.9,
-       "obs": "Aquarela Leo e Leo com 12 cores.",
-       "foto": "listas/fotos/6237.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 bloco A3 colorido",
-       "qtd": 1,
-       "cod": 14876,
-       "produto": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
-       "marca": "OFF PAPER",
-       "preco": 21.9,
-       "obs": "Papel criativo A3 colorido com 20 folhas.",
-       "foto": "listas/fotos/14876.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "25 folhas A3 brancas, encadernadas",
-       "qtd": 1,
-       "cod": 15232,
-       "produto": "PAPEL 60KG A3 + ENCAD. C/25F",
-       "marca": "MINASPEL",
-       "preco": 29.9,
-       "obs": "Papel 60 kg A3 encadernado com 25 folhas.",
-       "foto": "listas/fotos/15232.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "20 folhas A4 brancas, 180 g",
-       "qtd": 1,
-       "cod": 11378,
-       "produto": "BLOCO DESENHO A4 (180G) C/20-PAUTA BRC",
-       "marca": "PAUTA BRC",
-       "preco": 12.9,
-       "obs": "Bloco de desenho A4 180 g com 20 folhas.",
-       "foto": "listas/fotos/11378.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de folhas A4 kraft",
-       "qtd": 1,
-       "cod": 6081,
-       "produto": "PAPEL KRAFT A4 C/25 (80GR)",
-       "preco": 5.9,
-       "obs": "Papel kraft A4 com 25 folhas.",
-       "foto": "listas/fotos/6081.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 pacotes de papel A4 colorset colorido (24 folhas)",
-       "qtd": 1,
-       "cod": 4765,
-       "produto": "COLORSETE A4 C/48 CORES SORTIDAS",
-       "marca": "GRIFFE",
-       "preco": 18.9,
-       "obs": "Colorsete A4 cores sortidas com 48 folhas (equivale aos 2 pacotes de 24).",
-       "foto": "listas/fotos/4765.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel A4 branco (50 folhas)",
-       "qtd": 1,
-       "cod": 4502,
-       "produto": "PAPEL A4 C/100-BRANCO",
-       "marca": "CHAMEQUINH",
-       "preco": 7.9,
-       "obs": "Papel A4 branco, pacote com 100 folhas.",
-       "foto": "listas/fotos/4502.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel textura visual, 180 g (36 folhas)",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Este item não faz parte do nosso mix.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 potes de massa de modelar macia (150 g cada)",
-       "qtd": 2,
-       "cod": 3539,
-       "produto": "MASSA POTE ACRILEX 150GR-AMARELO LIMAO",
-       "marca": "ACRILEX",
-       "preco": 9.9,
-       "obs": "Massa de modelar Acrilex pote 150 g. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/3539.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 revistas Picolé",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Revistas de passatempo: não fazem parte do nosso mix.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 revistinhas em quadrinhos para a Biblioteca de Sala",
-       "qtd": 2,
-       "cod": 14657,
-       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
-       "marca": "BICHO ESPE",
-       "preco": 1.5,
-       "obs": "Gibi Fábulas – Lições para a Vida.",
-       "foto": "listas/fotos/14657.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 almanacão (lançamento nas férias)",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Almanaque: não faz parte do nosso mix.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
-       "qtd": 1,
-       "cod": 6044,
-       "produto": "FLAUTA",
-       "marca": "PLAST'SAND",
-       "preco": 21.9,
-       "foto": "listas/fotos/6044.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 avental modelo Marista",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Material específico da escola (modelo Marista): adquirir no Colégio Marista.",
-       "da_escola": true,
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 jogo pedagógico (será solicitado pela professora)",
-       "qtd": 1,
-       "status": "consultar",
-       "obs": "Será solicitado pela professora. Consulte a vendedora.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 merendeira",
-       "qtd": 1,
-       "status": "consultar",
-       "obs": "Consulte a vendedora.",
-       "grupo": "Materiais de uso diário"
-      },
-      {
-       "descricao": "Guardanapo de pano com o nome da criança",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Guardanapo de pano: não faz parte do nosso mix.",
-       "grupo": "Materiais de uso diário"
-      },
-      {
-       "descricao": "1 garrafinha para água, identificada com o nome",
-       "qtd": 1,
-       "cod": 14675,
-       "produto": "GARRAFINHA ESCOLAR 250ML-ESPORTES",
-       "marca": "TIBA",
-       "preco": 6.9,
-       "obs": "Garrafinha escolar 250 ml. Modelo de amostra: temos outros modelos.",
-       "foto": "listas/fotos/14675.jpg",
-       "grupo": "Materiais de uso diário"
-      },
-      {
-       "descricao": "1 mochila com o nome da criança (agenda, estojo e demais materiais)",
-       "qtd": 1,
-       "status": "consultar",
-       "obs": "Consulte a vendedora.",
-       "grupo": "Materiais de uso diário"
-      },
-      {
-       "descricao": "Etiqueta para identificar o material",
-       "qtd": 1,
-       "cod": 6324,
-       "produto": "ETIQUETA PREÇO (M)-ROLO",
-       "marca": "READY",
-       "preco": 1.5,
-       "obs": "Rolo de etiquetas médias.",
-       "foto": "listas/fotos/6324.jpg",
-       "grupo": "Para marcar o material com o nome do aluno"
-      },
-      {
-       "descricao": "1 brinquedo (pode ser usado): panelinhas, bonecas, animais, carrinhos, blocos de montar…",
-       "qtd": 1,
-       "cod": 6043,
-       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
-       "marca": "GGB PLAST",
-       "preco": 11.9,
-       "obs": "Monte bloquinhos com 32 peças (temos outros brinquedos: consulte a vendedora).",
-       "foto": "listas/fotos/6043.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 livro de literatura infantil (adequado à idade, pode ser usado)",
-       "qtd": 1,
-       "cod": 14801,
-       "produto": "LIVRO INFAN.MEU PRIMEIRO CONTO DE FADA",
-       "marca": "TODO LIVRO",
-       "preco": 4.9,
-       "obs": "Livro infantil Meu Primeiro Conto de Fada (letra caixa alta).",
-       "foto": "listas/fotos/14801.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "2 revistas Almanaque",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 caixa de canetinhas 12 cores",
-       "qtd": 1,
-       "cod": 7530,
-       "produto": "CANETINHA C/12-LEO",
-       "marca": "LEO E LEO",
-       "preco": 6.9,
-       "obs": "Canetinha Leo e Leo com 12 cores.",
-       "foto": "listas/fotos/7530.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor 12 cores",
-       "qtd": 1,
-       "cod": 13608,
-       "produto": "LAPIS 12CORES-TILIBRA",
-       "marca": "TILIBRA",
-       "preco": 8.9,
-       "obs": "Lápis de cor Tilibra com 12 cores.",
-       "foto": "listas/fotos/13608.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "30 folhas de papel vergê A4, 180 g",
-       "qtd": 1,
-       "cod": 2163,
-       "produto": "VERGE 180G C/50 BRANCO (CASCA OVO) MASTERPRINT",
-       "marca": "MASTERPRIN",
-       "preco": 19.9,
-       "obs": "Papel vergê branco Masterprint 180 g com 50 folhas.",
-       "foto": "listas/fotos/2163.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "30 folhas coloridas tamanho A3",
-       "qtd": 2,
-       "cod": 14876,
-       "produto": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
-       "marca": "OFF PAPER",
-       "preco": 21.9,
-       "obs": "Papel criativo A3 com 20 folhas: 2 pacotes.",
-       "foto": "listas/fotos/14876.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "50 folhas brancas tamanho A3, 180 g",
-       "qtd": 1,
-       "cod": 6844,
-       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
-       "marca": "MINASPEL",
-       "preco": 29.9,
-       "obs": "Papel 60 kg (180 g) A3 com 50 folhas.",
-       "foto": "listas/fotos/6844.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 tinta guache 250 ml (cores variadas)",
-       "qtd": 1,
-       "cod": 3034,
-       "produto": "GUACHE 250ML MARIPEL-LARANJA",
-       "marca": "MARIPEL",
-       "preco": 6.9,
-       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/3034.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 metro de tecido malha (cores variadas)",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Tecido: não faz parte do nosso mix.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "30 palitos de picolé",
-       "qtd": 1,
-       "cod": 3864,
-       "produto": "PALITO PICOLE QUADRADO C/100",
-       "marca": "THEOTO",
-       "preco": 3.0,
-       "obs": "Palito de picolé, pacote com 100.",
-       "foto": "listas/fotos/3864.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 pote de massa de modelar 500 g",
-       "qtd": 1,
-       "cod": 11392,
-       "produto": "MASSA POTE ACRILEX 500GR-AZUL",
-       "marca": "ACRILEX",
-       "preco": 18.9,
-       "obs": "Massa de modelar Acrilex pote 500 g. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/11392.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
-       "qtd": 1,
-       "cod": 14659,
-       "produto": "LENÇO UMEDECIDO JOE BABY",
-       "preco": 4.9,
-       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
-       "foto": "listas/fotos/14659.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 20 folhas tamanho A3 branco, 180 g",
-       "qtd": 1,
-       "cod": 3580,
-       "produto": "PAPEL 60KG A3 C/20FL-GRIFFE",
-       "preco": 15.0,
-       "obs": "Papel 60 kg (180 g) A3 com 20 folhas.",
-       "foto": "listas/fotos/3580.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 tinta guache 250 ml",
-       "qtd": 1,
-       "cod": 3034,
-       "produto": "GUACHE 250ML MARIPEL-LARANJA",
-       "marca": "MARIPEL",
-       "preco": 6.9,
-       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/3034.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 pincel nº 433, tamanho 4",
-       "qtd": 1,
-       "cod": 10371,
-       "produto": "PINCEL CHATO 04",
-       "preco": 2.2,
-       "obs": "Pincel chato nº 4.",
-       "foto": "listas/fotos/10371.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 pincel nº 433, tamanho 12",
-       "qtd": 1,
-       "cod": 10997,
-       "produto": "PINCEL CHATO 12",
-       "preco": 2.8,
-       "obs": "Pincel chato nº 12.",
-       "foto": "listas/fotos/10997.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 marcador para retroprojetor preto",
-       "qtd": 1,
-       "cod": 7533,
-       "produto": "PINCEL ATOM.SLIM.JOCAR-PRETO",
-       "marca": "JOCAR",
-       "preco": 2.5,
-       "obs": "Pincel atômico slim Jocar preto.",
-       "foto": "listas/fotos/7533.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      }
-     ],
-     "observacoes": [
-      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
-      "Identificar todo o material com o nome completo do estudante e a turma.",
-      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
-      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
-      "Início das aulas: 03/02/2027."
-     ],
-     "idade": "6 anos"
-    },
-    {
      "original": "listas/originais/marista-infantil1.pdf",
      "id": "marista-infantil1",
      "ano": "Infantil 1",
@@ -9409,593 +8850,7 @@
       "Ao longo do ano serão solicitados alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais extras.",
       "No início do ano letivo a professora indicará 2 livros de literatura e 1 jogo pedagógico."
      ],
-     "idade": "6 anos"
-    },
-    {
-     "totais_por_ano": [
-      {
-       "ano": "Meio período",
-       "inclui": "Lista",
-       "partes": []
-      },
-      {
-       "ano": "Integral",
-       "inclui": "Lista + materiais extras do Integral",
-       "partes": [
-        "Só Integral"
-       ]
-      }
-     ],
-     "original": "listas/originais/marista-ano2.pdf",
-     "id": "marista-ano2",
-     "ano": "2º Ano",
-     "orcamento": 667703,
-     "itens": [
-      {
-       "descricao": "7 cadernos com pauta 1, 2 e 3 (brochurão), 60 folhas: Língua Portuguesa, Produção de Textos, Matemática, Ciências, História/Geografia, Inglês e Ensino Religioso",
-       "qtd": 7,
-       "cod": 10906,
-       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
-       "marca": "CREDEAL",
-       "preco": 9.9,
-       "obs": "Caderno brochurão capa dura Credeal 80 folhas (a escola pede brochurão 60 folhas com pauta 1, 2 e 3). Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/10906.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta com elástico, tamanho A4 (para Dever de Casa)",
-       "qtd": 1,
-       "cod": 2231,
-       "produto": "PASTA PP 1CM-CRISTAL",
-       "preco": 3.5,
-       "obs": "Pasta PP 1 cm cristal.",
-       "foto": "listas/fotos/2231.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta catálogo com 20 plásticos grossos (trabalhos e atividades de Arte)",
-       "qtd": 1,
-       "cod": 12929,
-       "produto": "PASTA CATALOGO TRANSP. C/20 (AZUL)",
-       "marca": "PLASCONY",
-       "preco": 19.9,
-       "obs": "Pasta catálogo transparente Plascony com 20 plásticos. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/12929.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 bloco pautado A4 (produção de textos)",
-       "qtd": 1,
-       "cod": 212,
-       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
-       "marca": "TAMOIOS",
-       "preco": 15.9,
-       "obs": "Bloco pautado grande com 50 folhas.",
-       "foto": "listas/fotos/212.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel branco A4, 60 kg, com 50 folhas, para Artes",
-       "qtd": 1,
-       "cod": 5973,
-       "produto": "PAPEL 60KG A4 C/50",
-       "preco": 15.9,
-       "obs": "Papel 60 kg (180 g) A4 com 50 folhas.",
-       "foto": "listas/fotos/5973.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel branco A4, 180 g, com 50 folhas, para Artes",
-       "qtd": 1,
-       "cod": 5973,
-       "produto": "PAPEL 60KG A4 C/50",
-       "preco": 15.9,
-       "obs": "Papel 60 kg (180 g) A4 com 50 folhas.",
-       "foto": "listas/fotos/5973.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel criativo, formato A4, com 50 folhas",
-       "qtd": 1,
-       "cod": 3340,
-       "produto": "PAPEL CRIATIVE PAPER A4 C/48-GRIFFE",
-       "marca": "GRIFFE",
-       "preco": 8.9,
-       "obs": "Papel Criative Paper A4 Griffe com 48 folhas.",
-       "foto": "listas/fotos/3340.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 apontador com depósito",
-       "qtd": 1,
-       "cod": 7547,
-       "produto": "APONTADOR LEO C/D MINI-ROSA",
-       "marca": "LEO E LEO",
-       "preco": 0.5,
-       "obs": "Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/7547.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 régua de 30 cm (dura), transparente",
-       "qtd": 1,
-       "cod": 2641,
-       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
-       "marca": "MAXCRIL",
-       "preco": 3.9,
-       "foto": "listas/fotos/2641.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 tesoura sem ponta, com o nome gravado",
-       "qtd": 1,
-       "cod": 6634,
-       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
-       "marca": "NX13C/MAST",
-       "preco": 3.9,
-       "foto": "listas/fotos/6634.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 borracha branca e macia",
-       "qtd": 1,
-       "cod": 276,
-       "produto": "BORRACHA MERCUR 20",
-       "marca": "MERCUR",
-       "preco": 1.8,
-       "foto": "listas/fotos/276.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 cola líquida ou gel",
-       "qtd": 1,
-       "cod": 14419,
-       "produto": "COLA LIQUIDA 90GR-APLICOLA",
-       "marca": "APLICOLA",
-       "preco": 2.9,
-       "obs": "Cola branca líquida 90 g.",
-       "foto": "listas/fotos/14419.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 estojo simples (com identificação)",
-       "qtd": 1,
-       "cod": 8223,
-       "produto": "ESTOJO DAC 1F",
-       "marca": "DAC",
-       "preco": 8.9,
-       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/8223.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor com 24 cores",
-       "qtd": 1,
-       "cod": 1658,
-       "produto": "LAPIS 24CORES-LEO E LEO",
-       "marca": "LEO E LEO",
-       "preco": 12.9,
-       "obs": "Lápis de cor Leo e Leo com 24 cores.",
-       "foto": "listas/fotos/1658.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor aquarelável (Arte)",
-       "qtd": 1,
-       "cod": 1642,
-       "produto": "LAPIS 12CORES-ACRILEX (AQUARELAVEL)",
-       "marca": "ACRILEX",
-       "preco": 14.9,
-       "obs": "Lápis de cor aquarelável Acrilex com 12 cores.",
-       "foto": "listas/fotos/1642.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de caneta hidrocor com 12 cores (Arte)",
-       "qtd": 1,
-       "cod": 7530,
-       "produto": "CANETINHA C/12-LEO",
-       "marca": "LEO E LEO",
-       "preco": 6.9,
-       "obs": "Canetinha Leo e Leo com 12 cores.",
-       "foto": "listas/fotos/7530.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 canetas de ponta porosa preta",
-       "qtd": 2,
-       "cod": 559,
-       "produto": "CANETA CIS FINE FUTURA PRETA",
-       "marca": "CIS",
-       "preco": 5.9,
-       "obs": "Caneta Cis Fine Futura preta.",
-       "foto": "listas/fotos/559.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caneta marca-texto",
-       "qtd": 1,
-       "cod": 6050,
-       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
-       "marca": "MASTERPRIN",
-       "preco": 2.0,
-       "obs": "Marca-texto Masterprint amarelo.",
-       "foto": "listas/fotos/6050.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "4 lápis pretos nº 2, apontados",
-       "qtd": 4,
-       "cod": 7698,
-       "produto": "LAPIS ESCREVER ACRILEX",
-       "marca": "ACRILEX",
-       "preco": 0.8,
-       "foto": "listas/fotos/7698.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 conjunto de tinta guache 12 cores, 15 ml",
-       "qtd": 1,
-       "cod": 3017,
-       "produto": "GUACHE 15ML C/12-ACRILEX",
-       "marca": "ACRILEX",
-       "preco": 14.9,
-       "obs": "Guache Acrilex com 12 cores.",
-       "foto": "listas/fotos/3017.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 potes de tinta PVA 250 ml (cores a escolher)",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Tinta PVA 250 ml: não temos no momento.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 telas A3 para pintura (Arte)",
-       "qtd": 2,
-       "cod": 2955,
-       "produto": "TELA PINTURA 30X40",
-       "preco": 15.9,
-       "obs": "Não temos tela A3; vai a tela 30 x 40 cm.",
-       "foto": "listas/fotos/2955.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pincel chato reto 815 nº 4 (Artes)",
-       "qtd": 1,
-       "cod": 10371,
-       "produto": "PINCEL CHATO 04",
-       "preco": 2.2,
-       "obs": "Pincel chato nº 4.",
-       "foto": "listas/fotos/10371.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pincel chato reto 815 nº 16 (Artes)",
-       "qtd": 1,
-       "cod": 10994,
-       "produto": "PINCEL CHATO 16",
-       "preco": 3.2,
-       "obs": "Pincel chato nº 16.",
-       "foto": "listas/fotos/10994.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 pacotes de massinha à base de cera com 12 unidades (Artes)",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Massinha à base de cera: não temos no momento.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 jaleco branco de mangas compridas, para Laboratório",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Jaleco: não faz parte do nosso mix.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 camiseta grande para aulas práticas de Arte",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Camiseta: não faz parte do nosso mix. Temos avental escolar branco (consulte a vendedora).",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
-       "qtd": 1,
-       "cod": 6044,
-       "produto": "FLAUTA",
-       "marca": "PLAST'SAND",
-       "preco": 21.9,
-       "foto": "listas/fotos/6044.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 ábaco aberto de pinos",
-       "qtd": 1,
-       "cod": 14781,
-       "produto": "BRINQUEDO PEDAG. ABACO 5 HASTERS C/50 BOLINHAS",
-       "marca": "YINS",
-       "preco": 9.9,
-       "obs": "Ábaco com 5 hastes e 50 bolinhas.",
-       "foto": "listas/fotos/14781.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 livros literários para a Biblioteca de Sala (indicados no início do ano letivo)",
-       "qtd": 2,
-       "status": "consultar",
-       "obs": "Títulos indicados pela professora. Consulte a vendedora.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 gibis para compor a biblioteca de sala de aula",
-       "qtd": 2,
-       "cod": 14657,
-       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
-       "marca": "BICHO ESPE",
-       "preco": 1.5,
-       "obs": "Gibi Fábulas – Lições para a Vida.",
-       "foto": "listas/fotos/14657.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "Etiqueta para identificar o material",
-       "qtd": 1,
-       "cod": 6324,
-       "produto": "ETIQUETA PREÇO (M)-ROLO",
-       "marca": "READY",
-       "preco": 1.5,
-       "obs": "Rolo de etiquetas médias.",
-       "foto": "listas/fotos/6324.jpg",
-       "grupo": "Para marcar o material com o nome do aluno"
-      },
-      {
-       "descricao": "1 brinquedo (pode ser usado): panelinhas, bonecas, animais, carrinhos, blocos de montar…",
-       "qtd": 1,
-       "cod": 6043,
-       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
-       "marca": "GGB PLAST",
-       "preco": 11.9,
-       "obs": "Monte bloquinhos com 32 peças (temos outros brinquedos: consulte a vendedora).",
-       "foto": "listas/fotos/6043.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 jogo adequado à idade (memória, sequência lógica, UNO, cartas…; pode ser usado)",
-       "qtd": 1,
-       "cod": 10192,
-       "produto": "QUEBRA CABEÇA DINOSSAUROS C/30PÇ",
-       "marca": "PAIS&FILHO",
-       "preco": 21.9,
-       "obs": "Quebra-cabeça com 30 peças (temos outros jogos: consulte a vendedora).",
-       "foto": "listas/fotos/10192.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "2 revistas caça-palavras ou Almanaque",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "50 folhas de papel branco A3, 180 g",
-       "qtd": 1,
-       "cod": 6844,
-       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
-       "marca": "MINASPEL",
-       "preco": 29.9,
-       "obs": "Papel 60 kg (180 g) A3 com 50 folhas.",
-       "foto": "listas/fotos/6844.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "50 folhas de papel colorido A3, 180 g",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Papel colorido A3 180 g: não temos no momento.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "50 folhas de papel vergê A4, 180 g",
-       "qtd": 1,
-       "cod": 2163,
-       "produto": "VERGE 180G C/50 BRANCO (CASCA OVO) MASTERPRINT",
-       "marca": "MASTERPRIN",
-       "preco": 19.9,
-       "obs": "Papel vergê branco Masterprint 180 g com 50 folhas.",
-       "foto": "listas/fotos/2163.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 caixa de canetinha com 12 cores",
-       "qtd": 1,
-       "cod": 7530,
-       "produto": "CANETINHA C/12-LEO",
-       "marca": "LEO E LEO",
-       "preco": 6.9,
-       "obs": "Canetinha Leo e Leo com 12 cores.",
-       "foto": "listas/fotos/7530.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 caixa de cola colorida com 6 cores",
-       "qtd": 1,
-       "cod": 3322,
-       "produto": "COLA COLORIDA C/6 ACRILEX",
-       "marca": "ACRILEX",
-       "preco": 15.9,
-       "obs": "Cola colorida Acrilex com 6 cores.",
-       "foto": "listas/fotos/3322.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "2 lápis",
-       "qtd": 2,
-       "cod": 7698,
-       "produto": "LAPIS ESCREVER ACRILEX",
-       "marca": "ACRILEX",
-       "preco": 0.8,
-       "foto": "listas/fotos/7698.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "2 borrachas",
-       "qtd": 2,
-       "cod": 276,
-       "produto": "BORRACHA MERCUR 20",
-       "marca": "MERCUR",
-       "preco": 1.8,
-       "foto": "listas/fotos/276.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 cola branca",
-       "qtd": 1,
-       "cod": 14419,
-       "produto": "COLA LIQUIDA 90GR-APLICOLA",
-       "marca": "APLICOLA",
-       "preco": 2.9,
-       "obs": "Cola branca líquida 90 g.",
-       "foto": "listas/fotos/14419.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "2 potes de massa de modelar de 250 g (1 pote de 500 g)",
-       "qtd": 1,
-       "cod": 11392,
-       "produto": "MASSA POTE ACRILEX 500GR-AZUL",
-       "marca": "ACRILEX",
-       "preco": 18.9,
-       "obs": "Massa de modelar Acrilex pote 500 g. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/11392.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "4 durex coloridos (cores variadas)",
-       "qtd": 4,
-       "cod": 1022,
-       "produto": "DUREX COLOR.12X10M-AZUL",
-       "marca": "EUROCEL",
-       "preco": 1.5,
-       "obs": "Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/1022.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 bloco pautado",
-       "qtd": 1,
-       "cod": 212,
-       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
-       "marca": "TAMOIOS",
-       "preco": 15.9,
-       "obs": "Bloco pautado grande com 50 folhas.",
-       "foto": "listas/fotos/212.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: avental (padrão Marista) ou camisa velha grande",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Material específico da escola (modelo Marista): adquirir no Colégio Marista.",
-       "da_escola": true,
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 20 folhas tamanho A3 branco, 180 g",
-       "qtd": 1,
-       "cod": 3580,
-       "produto": "PAPEL 60KG A3 C/20FL-GRIFFE",
-       "preco": 15.0,
-       "obs": "Papel 60 kg (180 g) A3 com 20 folhas.",
-       "foto": "listas/fotos/3580.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 tinta guache 250 ml",
-       "qtd": 1,
-       "cod": 3034,
-       "produto": "GUACHE 250ML MARIPEL-LARANJA",
-       "marca": "MARIPEL",
-       "preco": 6.9,
-       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/3034.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 pincel nº 433, tamanho 4",
-       "qtd": 1,
-       "cod": 10371,
-       "produto": "PINCEL CHATO 04",
-       "preco": 2.2,
-       "obs": "Pincel chato nº 4.",
-       "foto": "listas/fotos/10371.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 pincel nº 433, tamanho 12",
-       "qtd": 1,
-       "cod": 10997,
-       "produto": "PINCEL CHATO 12",
-       "preco": 2.8,
-       "obs": "Pincel chato nº 12.",
-       "foto": "listas/fotos/10997.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 marcador para retroprojetor preto",
-       "qtd": 1,
-       "cod": 7533,
-       "produto": "PINCEL ATOM.SLIM.JOCAR-PRETO",
-       "marca": "JOCAR",
-       "preco": 2.5,
-       "obs": "Pincel atômico slim Jocar preto.",
-       "foto": "listas/fotos/7533.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
-       "qtd": 1,
-       "cod": 14659,
-       "produto": "LENÇO UMEDECIDO JOE BABY",
-       "preco": 4.9,
-       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
-       "foto": "listas/fotos/14659.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      }
-     ],
-     "observacoes": [
-      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
-      "Identificar todo o material com o nome completo do estudante e a turma.",
-      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
-      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
-      "Início das aulas: 03/02/2027."
-     ],
-     "idade": "7 anos"
+     "idade": "1 ano"
     },
     {
      "totais_por_ano": [
@@ -10726,591 +9581,7 @@
       "Ao longo do ano serão solicitados alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais extras.",
       "No início do ano letivo a professora indicará 2 livros de literatura e 1 jogo pedagógico."
      ],
-     "idade": "7 anos"
-    },
-    {
-     "totais_por_ano": [
-      {
-       "ano": "Meio período",
-       "inclui": "Lista",
-       "partes": []
-      },
-      {
-       "ano": "Integral",
-       "inclui": "Lista + materiais extras do Integral",
-       "partes": [
-        "Só Integral"
-       ]
-      }
-     ],
-     "original": "listas/originais/marista-ano3.pdf",
-     "id": "marista-ano3",
-     "ano": "3º Ano",
-     "orcamento": 667704,
-     "itens": [
-      {
-       "descricao": "6 cadernos brochurão, pauta 1, 2 e 3, 60 folhas: Língua Portuguesa, Matemática, Ciências, História/Geografia, Ensino Religioso e Inglês",
-       "qtd": 6,
-       "cod": 10906,
-       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
-       "marca": "CREDEAL",
-       "preco": 9.9,
-       "obs": "Caderno brochurão capa dura Credeal 80 folhas (a escola pede brochurão 60 folhas com pauta 1, 2 e 3). Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/10906.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 bloco pautado A4 (pauta branca)",
-       "qtd": 1,
-       "cod": 212,
-       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
-       "marca": "TAMOIOS",
-       "preco": 15.9,
-       "obs": "Bloco pautado grande com 50 folhas.",
-       "foto": "listas/fotos/212.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel textura visual, 50 folhas (Artes)",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Este item não faz parte do nosso mix.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel criativo A3, 120 g/m², 50 folhas (Artes)",
-       "qtd": 3,
-       "cod": 14876,
-       "produto": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
-       "marca": "OFF PAPER",
-       "preco": 21.9,
-       "obs": "Papel criativo A3 com 20 folhas: 3 pacotes (60 folhas).",
-       "foto": "listas/fotos/14876.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de 24 folhas de papel colorset A3, 180 g (Artes)",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Colorset A3 colorido: não temos no momento (temos color-set 48 x 66 por folha: consulte a vendedora).",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel branco A4, 180 g, com 50 folhas",
-       "qtd": 1,
-       "cod": 5973,
-       "produto": "PAPEL 60KG A4 C/50",
-       "preco": 15.9,
-       "obs": "Papel 60 kg (180 g) A4 com 50 folhas.",
-       "foto": "listas/fotos/5973.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta com elástico, tamanho A4 (para Dever de Casa)",
-       "qtd": 1,
-       "cod": 2231,
-       "produto": "PASTA PP 1CM-CRISTAL",
-       "preco": 3.5,
-       "obs": "Pasta PP 1 cm cristal.",
-       "foto": "listas/fotos/2231.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta catálogo com 20 plásticos grossos (trabalhos e atividades de Arte)",
-       "qtd": 1,
-       "cod": 12929,
-       "produto": "PASTA CATALOGO TRANSP. C/20 (AZUL)",
-       "marca": "PLASCONY",
-       "preco": 19.9,
-       "obs": "Pasta catálogo transparente Plascony com 20 plásticos. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/12929.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 estojo simples (com identificação)",
-       "qtd": 1,
-       "cod": 8223,
-       "produto": "ESTOJO DAC 1F",
-       "marca": "DAC",
-       "preco": 8.9,
-       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/8223.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 régua de 30 cm (dura), transparente",
-       "qtd": 1,
-       "cod": 2641,
-       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
-       "marca": "MAXCRIL",
-       "preco": 3.9,
-       "foto": "listas/fotos/2641.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 apontador com depósito",
-       "qtd": 1,
-       "cod": 7547,
-       "produto": "APONTADOR LEO C/D MINI-ROSA",
-       "marca": "LEO E LEO",
-       "preco": 0.5,
-       "obs": "Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/7547.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 tesoura sem ponta, com o nome gravado",
-       "qtd": 1,
-       "cod": 6634,
-       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
-       "marca": "NX13C/MAST",
-       "preco": 3.9,
-       "foto": "listas/fotos/6634.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 cola líquida ou gel",
-       "qtd": 1,
-       "cod": 14419,
-       "produto": "COLA LIQUIDA 90GR-APLICOLA",
-       "marca": "APLICOLA",
-       "preco": 2.9,
-       "obs": "Cola branca líquida 90 g.",
-       "foto": "listas/fotos/14419.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 cola bastão pequena",
-       "qtd": 1,
-       "cod": 808,
-       "produto": "COLA BASTAO 10GR-LEO E LEO",
-       "marca": "LEO E LEO",
-       "preco": 1.3,
-       "obs": "Cola bastão Leo e Leo 10 g.",
-       "foto": "listas/fotos/808.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 borracha branca e macia",
-       "qtd": 1,
-       "cod": 276,
-       "produto": "BORRACHA MERCUR 20",
-       "marca": "MERCUR",
-       "preco": 1.8,
-       "foto": "listas/fotos/276.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "4 lápis pretos nº 2, apontados",
-       "qtd": 4,
-       "cod": 7698,
-       "produto": "LAPIS ESCREVER ACRILEX",
-       "marca": "ACRILEX",
-       "preco": 0.8,
-       "foto": "listas/fotos/7698.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caneta marca-texto",
-       "qtd": 1,
-       "cod": 6050,
-       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
-       "marca": "MASTERPRIN",
-       "preco": 2.0,
-       "obs": "Marca-texto Masterprint amarelo.",
-       "foto": "listas/fotos/6050.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 canetas de ponta porosa preta",
-       "qtd": 2,
-       "cod": 559,
-       "produto": "CANETA CIS FINE FUTURA PRETA",
-       "marca": "CIS",
-       "preco": 5.9,
-       "obs": "Caneta Cis Fine Futura preta.",
-       "foto": "listas/fotos/559.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caneta permanente preta (Artes)",
-       "qtd": 1,
-       "cod": 7533,
-       "produto": "PINCEL ATOM.SLIM.JOCAR-PRETO",
-       "marca": "JOCAR",
-       "preco": 2.5,
-       "obs": "Pincel atômico slim Jocar preto.",
-       "foto": "listas/fotos/7533.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor 12 cores",
-       "qtd": 1,
-       "cod": 13608,
-       "produto": "LAPIS 12CORES-TILIBRA",
-       "marca": "TILIBRA",
-       "preco": 8.9,
-       "obs": "Lápis de cor Tilibra com 12 cores.",
-       "foto": "listas/fotos/13608.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor aquarelável (Arte)",
-       "qtd": 1,
-       "cod": 1642,
-       "produto": "LAPIS 12CORES-ACRILEX (AQUARELAVEL)",
-       "marca": "ACRILEX",
-       "preco": 14.9,
-       "obs": "Lápis de cor aquarelável Acrilex com 12 cores.",
-       "foto": "listas/fotos/1642.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de giz pastel, 12 cores",
-       "qtd": 1,
-       "cod": 6794,
-       "produto": "GIZ PASTEL OLEOSO C/12 CORES PENTEL",
-       "marca": "PENTEL",
-       "preco": 15.9,
-       "obs": "Giz pastel oleoso Pentel com 12 cores.",
-       "foto": "listas/fotos/6794.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 conjunto de canetinhas, 12 cores",
-       "qtd": 1,
-       "cod": 7530,
-       "produto": "CANETINHA C/12-LEO",
-       "marca": "LEO E LEO",
-       "preco": 6.9,
-       "obs": "Canetinha Leo e Leo com 12 cores.",
-       "foto": "listas/fotos/7530.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 pacotes de massinha à base de cera com 12 unidades",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Massinha à base de cera: não temos no momento.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 tubos de tinta PVA 250 ml (cor a escolher)",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Tinta PVA 250 ml: não temos no momento.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "3 potes de tinta guache Acrilex 250 ml (cor a escolher)",
-       "qtd": 3,
-       "cod": 5764,
-       "produto": "GUACHE 250ML ACRILEX-AZUL",
-       "marca": "ACRILEX",
-       "preco": 10.9,
-       "obs": "Guache Acrilex 250 ml. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/5764.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 telas A3 para pintura (Arte)",
-       "qtd": 2,
-       "cod": 2955,
-       "produto": "TELA PINTURA 30X40",
-       "preco": 15.9,
-       "obs": "Não temos tela A3; vai a tela 30 x 40 cm.",
-       "foto": "listas/fotos/2955.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pincel 815 nº 10",
-       "qtd": 1,
-       "cod": 6378,
-       "produto": "PINCEL CHATO 10",
-       "marca": "TIGRE",
-       "preco": 2.5,
-       "obs": "Pincel chato nº 10.",
-       "foto": "listas/fotos/6378.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 jaleco branco de mangas compridas, para Laboratório",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Jaleco: não faz parte do nosso mix.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 camiseta grande para aulas práticas de Arte",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Camiseta: não faz parte do nosso mix. Temos avental escolar branco (consulte a vendedora).",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 livros literários para a Biblioteca de Sala (indicados no início do ano letivo)",
-       "qtd": 2,
-       "status": "consultar",
-       "obs": "Títulos indicados pela professora. Consulte a vendedora.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 gibis para compor a biblioteca de sala de aula",
-       "qtd": 2,
-       "cod": 14657,
-       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
-       "marca": "BICHO ESPE",
-       "preco": 1.5,
-       "obs": "Gibi Fábulas – Lições para a Vida.",
-       "foto": "listas/fotos/14657.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 kit de olho móvel 8 mm (ou similar) com 100 unidades",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Olhos móveis: não temos no momento.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
-       "qtd": 1,
-       "cod": 6044,
-       "produto": "FLAUTA",
-       "marca": "PLAST'SAND",
-       "preco": 21.9,
-       "foto": "listas/fotos/6044.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "Etiqueta para identificar o material",
-       "qtd": 1,
-       "cod": 6324,
-       "produto": "ETIQUETA PREÇO (M)-ROLO",
-       "marca": "READY",
-       "preco": 1.5,
-       "obs": "Rolo de etiquetas médias.",
-       "foto": "listas/fotos/6324.jpg",
-       "grupo": "Para marcar o material com o nome do aluno"
-      },
-      {
-       "descricao": "1 brinquedo (pode ser usado): panelinhas, bonecas, animais, carrinhos, blocos de montar…",
-       "qtd": 1,
-       "cod": 6043,
-       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
-       "marca": "GGB PLAST",
-       "preco": 11.9,
-       "obs": "Monte bloquinhos com 32 peças (temos outros brinquedos: consulte a vendedora).",
-       "foto": "listas/fotos/6043.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 livro de literatura infantil (adequado à idade, pode ser usado)",
-       "qtd": 1,
-       "status": "consultar",
-       "obs": "Consulte a vendedora.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "2 revistas Almanaque",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 caixa de canetinhas 12 cores",
-       "qtd": 1,
-       "cod": 7530,
-       "produto": "CANETINHA C/12-LEO",
-       "marca": "LEO E LEO",
-       "preco": 6.9,
-       "obs": "Canetinha Leo e Leo com 12 cores.",
-       "foto": "listas/fotos/7530.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor 12 cores",
-       "qtd": 1,
-       "cod": 13608,
-       "produto": "LAPIS 12CORES-TILIBRA",
-       "marca": "TILIBRA",
-       "preco": 8.9,
-       "obs": "Lápis de cor Tilibra com 12 cores.",
-       "foto": "listas/fotos/13608.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "30 folhas de papel vergê A4, 180 g",
-       "qtd": 1,
-       "cod": 2163,
-       "produto": "VERGE 180G C/50 BRANCO (CASCA OVO) MASTERPRINT",
-       "marca": "MASTERPRIN",
-       "preco": 19.9,
-       "obs": "Papel vergê branco Masterprint 180 g com 50 folhas.",
-       "foto": "listas/fotos/2163.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "30 folhas coloridas tamanho A3",
-       "qtd": 2,
-       "cod": 14876,
-       "produto": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
-       "marca": "OFF PAPER",
-       "preco": 21.9,
-       "obs": "Papel criativo A3 com 20 folhas: 2 pacotes.",
-       "foto": "listas/fotos/14876.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "50 folhas brancas tamanho A3, 180 g",
-       "qtd": 1,
-       "cod": 6844,
-       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
-       "marca": "MINASPEL",
-       "preco": 29.9,
-       "obs": "Papel 60 kg (180 g) A3 com 50 folhas.",
-       "foto": "listas/fotos/6844.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 tinta guache 250 ml (cores variadas)",
-       "qtd": 1,
-       "cod": 3034,
-       "produto": "GUACHE 250ML MARIPEL-LARANJA",
-       "marca": "MARIPEL",
-       "preco": 6.9,
-       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/3034.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 metro de tecido malha (cores variadas)",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Tecido: não faz parte do nosso mix.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "30 palitos de picolé",
-       "qtd": 1,
-       "cod": 3864,
-       "produto": "PALITO PICOLE QUADRADO C/100",
-       "marca": "THEOTO",
-       "preco": 3.0,
-       "obs": "Palito de picolé, pacote com 100.",
-       "foto": "listas/fotos/3864.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 pote de massa de modelar 500 g",
-       "qtd": 1,
-       "cod": 11392,
-       "produto": "MASSA POTE ACRILEX 500GR-AZUL",
-       "marca": "ACRILEX",
-       "preco": 18.9,
-       "obs": "Massa de modelar Acrilex pote 500 g. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/11392.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
-       "qtd": 1,
-       "cod": 14659,
-       "produto": "LENÇO UMEDECIDO JOE BABY",
-       "preco": 4.9,
-       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
-       "foto": "listas/fotos/14659.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: avental (padrão Marista) ou camisa velha grande",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Material específico da escola (modelo Marista): adquirir no Colégio Marista.",
-       "da_escola": true,
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 20 folhas tamanho A3 branco, 180 g",
-       "qtd": 1,
-       "cod": 3580,
-       "produto": "PAPEL 60KG A3 C/20FL-GRIFFE",
-       "preco": 15.0,
-       "obs": "Papel 60 kg (180 g) A3 com 20 folhas.",
-       "foto": "listas/fotos/3580.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 tinta guache 250 ml",
-       "qtd": 1,
-       "cod": 3034,
-       "produto": "GUACHE 250ML MARIPEL-LARANJA",
-       "marca": "MARIPEL",
-       "preco": 6.9,
-       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/3034.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 pincel nº 433, tamanho 4",
-       "qtd": 1,
-       "cod": 10371,
-       "produto": "PINCEL CHATO 04",
-       "preco": 2.2,
-       "obs": "Pincel chato nº 4.",
-       "foto": "listas/fotos/10371.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 pincel nº 433, tamanho 12",
-       "qtd": 1,
-       "cod": 10997,
-       "produto": "PINCEL CHATO 12",
-       "preco": 2.8,
-       "obs": "Pincel chato nº 12.",
-       "foto": "listas/fotos/10997.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Arte: 1 marcador para retroprojetor preto",
-       "qtd": 1,
-       "cod": 7533,
-       "produto": "PINCEL ATOM.SLIM.JOCAR-PRETO",
-       "marca": "JOCAR",
-       "preco": 2.5,
-       "obs": "Pincel atômico slim Jocar preto.",
-       "foto": "listas/fotos/7533.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      }
-     ],
-     "observacoes": [
-      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
-      "Identificar todo o material com o nome completo do estudante e a turma.",
-      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
-      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
-      "Início das aulas: 03/02/2027."
-     ],
-     "idade": "8 anos"
+     "idade": "2 anos"
     },
     {
      "totais_por_ano": [
@@ -11952,445 +10223,7 @@
       "No início do ano letivo a professora indicará 3 livros de literatura.",
       "O ISBN é a referência oficial dos livros."
      ],
-     "idade": "8 anos"
-    },
-    {
-     "totais_por_ano": [
-      {
-       "ano": "Meio período",
-       "inclui": "Lista",
-       "partes": []
-      },
-      {
-       "ano": "Integral",
-       "inclui": "Lista + materiais extras do Integral",
-       "partes": [
-        "Só Integral"
-       ]
-      }
-     ],
-     "original": "listas/originais/marista-ano4.pdf",
-     "id": "marista-ano4",
-     "ano": "4º Ano",
-     "orcamento": 667705,
-     "itens": [
-      {
-       "descricao": "6 cadernos brochurão 96 folhas: Língua Portuguesa, Matemática, História/Geografia, Ciências, Ensino Religioso e Inglês",
-       "qtd": 6,
-       "cod": 8885,
-       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
-       "marca": "CREDEAL",
-       "preco": 11.9,
-       "obs": "Caderno costurado capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/8885.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caderno de cartografia e desenho com folhas de seda, 48 folhas",
-       "qtd": 1,
-       "cod": 10911,
-       "produto": "CADERNO DESENHO CARTONADO 48F-CREDEAL",
-       "marca": "CREDEAL",
-       "preco": 6.9,
-       "obs": "Caderno de desenho cartonado Credeal 48 folhas (sem folhas de seda).",
-       "foto": "listas/fotos/10911.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta catálogo com 20 plásticos grossos (trabalhos e atividades de Arte)",
-       "qtd": 1,
-       "cod": 12929,
-       "produto": "PASTA CATALOGO TRANSP. C/20 (AZUL)",
-       "marca": "PLASCONY",
-       "preco": 19.9,
-       "obs": "Pasta catálogo transparente Plascony com 20 plásticos. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/12929.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta com elástico, tamanho A4 (para Dever de Casa)",
-       "qtd": 1,
-       "cod": 2231,
-       "produto": "PASTA PP 1CM-CRISTAL",
-       "preco": 3.5,
-       "obs": "Pasta PP 1 cm cristal.",
-       "foto": "listas/fotos/2231.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 estojo simples (com identificação)",
-       "qtd": 1,
-       "cod": 8223,
-       "produto": "ESTOJO DAC 1F",
-       "marca": "DAC",
-       "preco": 8.9,
-       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/8223.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 régua de 30 cm (dura), transparente",
-       "qtd": 1,
-       "cod": 2641,
-       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
-       "marca": "MAXCRIL",
-       "preco": 3.9,
-       "foto": "listas/fotos/2641.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 apontador com depósito",
-       "qtd": 1,
-       "cod": 7547,
-       "produto": "APONTADOR LEO C/D MINI-ROSA",
-       "marca": "LEO E LEO",
-       "preco": 0.5,
-       "obs": "Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/7547.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 tesoura sem ponta, com o nome gravado",
-       "qtd": 1,
-       "cod": 6634,
-       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
-       "marca": "NX13C/MAST",
-       "preco": 3.9,
-       "foto": "listas/fotos/6634.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "4 lápis pretos nº 2, apontados",
-       "qtd": 4,
-       "cod": 7698,
-       "produto": "LAPIS ESCREVER ACRILEX",
-       "marca": "ACRILEX",
-       "preco": 0.8,
-       "foto": "listas/fotos/7698.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 borracha branca e macia",
-       "qtd": 1,
-       "cod": 276,
-       "produto": "BORRACHA MERCUR 20",
-       "marca": "MERCUR",
-       "preco": 1.8,
-       "foto": "listas/fotos/276.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 cola líquida ou gel",
-       "qtd": 1,
-       "cod": 14419,
-       "produto": "COLA LIQUIDA 90GR-APLICOLA",
-       "marca": "APLICOLA",
-       "preco": 2.9,
-       "obs": "Cola branca líquida 90 g.",
-       "foto": "listas/fotos/14419.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 canetas marca-texto (cores claras)",
-       "qtd": 2,
-       "cod": 6050,
-       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
-       "marca": "MASTERPRIN",
-       "preco": 2.0,
-       "obs": "Marca-texto Masterprint amarelo.",
-       "foto": "listas/fotos/6050.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 estojo de canetinha hidrocor",
-       "qtd": 1,
-       "cod": 7530,
-       "produto": "CANETINHA C/12-LEO",
-       "marca": "LEO E LEO",
-       "preco": 6.9,
-       "obs": "Canetinha Leo e Leo com 12 cores.",
-       "foto": "listas/fotos/7530.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 bloco pautado comum/branco",
-       "qtd": 1,
-       "cod": 212,
-       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
-       "marca": "TAMOIOS",
-       "preco": 15.9,
-       "obs": "Bloco pautado grande com 50 folhas.",
-       "foto": "listas/fotos/212.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel branco A3, 60 kg, com 50 folhas",
-       "qtd": 1,
-       "cod": 6844,
-       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
-       "marca": "MINASPEL",
-       "preco": 29.9,
-       "obs": "Papel 60 kg A3 com 50 folhas.",
-       "foto": "listas/fotos/6844.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel A4, 70 g, com 50 folhas",
-       "qtd": 1,
-       "cod": 4502,
-       "produto": "PAPEL A4 C/100-BRANCO",
-       "marca": "CHAMEQUINH",
-       "preco": 7.9,
-       "obs": "Papel A4 branco, pacote com 100 folhas.",
-       "foto": "listas/fotos/4502.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel pardo, 180 g, com 50 folhas",
-       "qtd": 3,
-       "cod": 14085,
-       "produto": "PAPEL KRAFT A4 C/20 (180GR)",
-       "preco": 8.9,
-       "obs": "Papel kraft A4 180 g com 20 folhas: 3 pacotes (60 folhas).",
-       "foto": "listas/fotos/14085.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel fluorescente de 5 cores, com 50 folhas",
-       "qtd": 1,
-       "cod": 6667,
-       "produto": "PAPEL LUMIPAPER A4 75G C/48-GRIFFE",
-       "marca": "GRIFFE",
-       "preco": 13.9,
-       "obs": "Papel Lumipaper A4 com 48 folhas.",
-       "foto": "listas/fotos/6667.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pote de tinta PVA 250 ml (cor a escolher), Artes",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Tinta PVA 250 ml: não temos no momento.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 telas A3 para pintura (Arte)",
-       "qtd": 2,
-       "cod": 2955,
-       "produto": "TELA PINTURA 30X40",
-       "preco": 15.9,
-       "obs": "Não temos tela A3; vai a tela 30 x 40 cm.",
-       "foto": "listas/fotos/2955.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 jaleco branco de mangas compridas, para Laboratório",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Jaleco: não faz parte do nosso mix.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 camiseta grande para aulas práticas de Arte",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Camiseta: não faz parte do nosso mix. Temos avental escolar branco (consulte a vendedora).",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
-       "qtd": 1,
-       "cod": 6044,
-       "produto": "FLAUTA",
-       "marca": "PLAST'SAND",
-       "preco": 21.9,
-       "foto": "listas/fotos/6044.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 gibis para compor a biblioteca de sala de aula",
-       "qtd": 2,
-       "cod": 14657,
-       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
-       "marca": "BICHO ESPE",
-       "preco": 1.5,
-       "obs": "Gibi Fábulas – Lições para a Vida.",
-       "foto": "listas/fotos/14657.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 livros literários para a Biblioteca de Sala (indicados no início do ano letivo)",
-       "qtd": 2,
-       "status": "consultar",
-       "obs": "Títulos indicados pela professora. Consulte a vendedora.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 canetas de ponta porosa preta",
-       "qtd": 2,
-       "cod": 559,
-       "produto": "CANETA CIS FINE FUTURA PRETA",
-       "marca": "CIS",
-       "preco": 5.9,
-       "obs": "Caneta Cis Fine Futura preta.",
-       "foto": "listas/fotos/559.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de giz pastel, 12 cores",
-       "qtd": 1,
-       "cod": 6794,
-       "produto": "GIZ PASTEL OLEOSO C/12 CORES PENTEL",
-       "marca": "PENTEL",
-       "preco": 15.9,
-       "obs": "Giz pastel oleoso Pentel com 12 cores.",
-       "foto": "listas/fotos/6794.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor 12 cores",
-       "qtd": 1,
-       "cod": 13608,
-       "produto": "LAPIS 12CORES-TILIBRA",
-       "marca": "TILIBRA",
-       "preco": 8.9,
-       "obs": "Lápis de cor Tilibra com 12 cores.",
-       "foto": "listas/fotos/13608.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor aquarelável (Arte)",
-       "qtd": 1,
-       "cod": 1642,
-       "produto": "LAPIS 12CORES-ACRILEX (AQUARELAVEL)",
-       "marca": "ACRILEX",
-       "preco": 14.9,
-       "obs": "Lápis de cor aquarelável Acrilex com 12 cores.",
-       "foto": "listas/fotos/1642.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "Etiqueta para identificar o material",
-       "qtd": 1,
-       "cod": 6324,
-       "produto": "ETIQUETA PREÇO (M)-ROLO",
-       "marca": "READY",
-       "preco": 1.5,
-       "obs": "Rolo de etiquetas médias.",
-       "foto": "listas/fotos/6324.jpg",
-       "grupo": "Para marcar o material com o nome do aluno"
-      },
-      {
-       "descricao": "1 jogo adequado à idade (memória, sequência lógica, UNO, cartas…; pode ser usado)",
-       "qtd": 1,
-       "cod": 10192,
-       "produto": "QUEBRA CABEÇA DINOSSAUROS C/30PÇ",
-       "marca": "PAIS&FILHO",
-       "preco": 21.9,
-       "obs": "Quebra-cabeça com 30 peças (temos outros jogos: consulte a vendedora).",
-       "foto": "listas/fotos/10192.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "2 revistas (Coquetel, Picolé, cruzadinha, caça-palavras, Sudoku)",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 gibi",
-       "qtd": 1,
-       "cod": 14657,
-       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
-       "marca": "BICHO ESPE",
-       "preco": 1.5,
-       "obs": "Gibi Fábulas – Lições para a Vida.",
-       "foto": "listas/fotos/14657.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "50 folhas de papel colorido tamanho A4",
-       "qtd": 1,
-       "cod": 3340,
-       "produto": "PAPEL CRIATIVE PAPER A4 C/48-GRIFFE",
-       "marca": "GRIFFE",
-       "preco": 8.9,
-       "obs": "Papel Criative Paper A4 Griffe com 48 folhas.",
-       "foto": "listas/fotos/3340.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "50 folhas de papel branco A4, 180 g",
-       "qtd": 1,
-       "cod": 5973,
-       "produto": "PAPEL 60KG A4 C/50",
-       "preco": 15.9,
-       "obs": "Papel 60 kg (180 g) A4 com 50 folhas.",
-       "foto": "listas/fotos/5973.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 bloco pautado",
-       "qtd": 1,
-       "cod": 212,
-       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
-       "marca": "TAMOIOS",
-       "preco": 15.9,
-       "obs": "Bloco pautado grande com 50 folhas.",
-       "foto": "listas/fotos/212.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 pote de massa de modelar 500 g",
-       "qtd": 1,
-       "cod": 11392,
-       "produto": "MASSA POTE ACRILEX 500GR-AZUL",
-       "marca": "ACRILEX",
-       "preco": 18.9,
-       "obs": "Massa de modelar Acrilex pote 500 g. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/11392.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 tinta guache 250 ml (cores variadas)",
-       "qtd": 1,
-       "cod": 3034,
-       "produto": "GUACHE 250ML MARIPEL-LARANJA",
-       "marca": "MARIPEL",
-       "preco": 6.9,
-       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/3034.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
-       "qtd": 1,
-       "cod": 14659,
-       "produto": "LENÇO UMEDECIDO JOE BABY",
-       "preco": 4.9,
-       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
-       "foto": "listas/fotos/14659.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      }
-     ],
-     "observacoes": [
-      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
-      "Identificar todo o material com o nome completo do estudante e a turma.",
-      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
-      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
-      "Início das aulas: 03/02/2027."
-     ],
-     "idade": "9 anos"
+     "idade": "3 anos"
     },
     {
      "totais_por_ano": [
@@ -13017,452 +10850,7 @@
       "O Caderno de Registros (volume 1) é do serviço do Marista e não é comprado pela família.",
       "O ISBN é a referência oficial dos livros."
      ],
-     "idade": "9 anos"
-    },
-    {
-     "totais_por_ano": [
-      {
-       "ano": "Meio período",
-       "inclui": "Lista",
-       "partes": []
-      },
-      {
-       "ano": "Integral",
-       "inclui": "Lista + materiais extras do Integral",
-       "partes": [
-        "Só Integral"
-       ]
-      }
-     ],
-     "original": "listas/originais/marista-ano5.pdf",
-     "id": "marista-ano5",
-     "ano": "5º Ano",
-     "orcamento": 667706,
-     "itens": [
-      {
-       "descricao": "7 cadernos brochurão 96 folhas: Língua Portuguesa, Produção de Texto e Literatura, Matemática, Ciências, História/Geografia, Ensino Religioso e Inglês",
-       "qtd": 7,
-       "cod": 8885,
-       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
-       "marca": "CREDEAL",
-       "preco": 11.9,
-       "obs": "Caderno costurado capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/8885.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caderno de cartografia e desenho com folhas de seda, 48 folhas",
-       "qtd": 1,
-       "cod": 10911,
-       "produto": "CADERNO DESENHO CARTONADO 48F-CREDEAL",
-       "marca": "CREDEAL",
-       "preco": 6.9,
-       "obs": "Caderno de desenho cartonado Credeal 48 folhas (sem folhas de seda).",
-       "foto": "listas/fotos/10911.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta catálogo com 20 plásticos grossos (trabalhos e atividades de Arte)",
-       "qtd": 1,
-       "cod": 12929,
-       "produto": "PASTA CATALOGO TRANSP. C/20 (AZUL)",
-       "marca": "PLASCONY",
-       "preco": 19.9,
-       "obs": "Pasta catálogo transparente Plascony com 20 plásticos. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/12929.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pasta com elástico, tamanho A4 (para Dever de Casa)",
-       "qtd": 1,
-       "cod": 2231,
-       "produto": "PASTA PP 1CM-CRISTAL",
-       "preco": 3.5,
-       "obs": "Pasta PP 1 cm cristal.",
-       "foto": "listas/fotos/2231.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 estojo simples (com identificação)",
-       "qtd": 1,
-       "cod": 8223,
-       "produto": "ESTOJO DAC 1F",
-       "marca": "DAC",
-       "preco": 8.9,
-       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/8223.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 régua de 30 cm (dura), transparente",
-       "qtd": 1,
-       "cod": 2641,
-       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
-       "marca": "MAXCRIL",
-       "preco": 3.9,
-       "foto": "listas/fotos/2641.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 apontador com depósito",
-       "qtd": 1,
-       "cod": 7547,
-       "produto": "APONTADOR LEO C/D MINI-ROSA",
-       "marca": "LEO E LEO",
-       "preco": 0.5,
-       "obs": "Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/7547.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 tesoura sem ponta, com o nome gravado",
-       "qtd": 1,
-       "cod": 6634,
-       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
-       "marca": "NX13C/MAST",
-       "preco": 3.9,
-       "foto": "listas/fotos/6634.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "4 lápis pretos nº 2, apontados",
-       "qtd": 4,
-       "cod": 7698,
-       "produto": "LAPIS ESCREVER ACRILEX",
-       "marca": "ACRILEX",
-       "preco": 0.8,
-       "foto": "listas/fotos/7698.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 borracha branca e macia",
-       "qtd": 1,
-       "cod": 276,
-       "produto": "BORRACHA MERCUR 20",
-       "marca": "MERCUR",
-       "preco": 1.8,
-       "foto": "listas/fotos/276.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 cola líquida ou gel",
-       "qtd": 1,
-       "cod": 14419,
-       "produto": "COLA LIQUIDA 90GR-APLICOLA",
-       "marca": "APLICOLA",
-       "preco": 2.9,
-       "obs": "Cola branca líquida 90 g.",
-       "foto": "listas/fotos/14419.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 canetas marca-texto (cores claras)",
-       "qtd": 2,
-       "cod": 6050,
-       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
-       "marca": "MASTERPRIN",
-       "preco": 2.0,
-       "obs": "Marca-texto Masterprint amarelo.",
-       "foto": "listas/fotos/6050.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caneta de ponta porosa preta",
-       "qtd": 1,
-       "cod": 559,
-       "produto": "CANETA CIS FINE FUTURA PRETA",
-       "marca": "CIS",
-       "preco": 5.9,
-       "obs": "Caneta Cis Fine Futura preta.",
-       "foto": "listas/fotos/559.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caneta esferográfica preta",
-       "qtd": 1,
-       "cod": 553,
-       "produto": "CANETA BIC CRISTAL-PRETA",
-       "marca": "BIC",
-       "preco": 1.3,
-       "obs": "Caneta BIC cristal preta.",
-       "foto": "listas/fotos/553.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de lápis de cor 12 cores",
-       "qtd": 1,
-       "cod": 13608,
-       "produto": "LAPIS 12CORES-TILIBRA",
-       "marca": "TILIBRA",
-       "preco": 8.9,
-       "obs": "Lápis de cor Tilibra com 12 cores.",
-       "foto": "listas/fotos/13608.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 caixa de giz pastel, 12 cores",
-       "qtd": 1,
-       "cod": 6794,
-       "produto": "GIZ PASTEL OLEOSO C/12 CORES PENTEL",
-       "marca": "PENTEL",
-       "preco": 15.9,
-       "obs": "Giz pastel oleoso Pentel com 12 cores.",
-       "foto": "listas/fotos/6794.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "8 folhas A4 de papel vegetal",
-       "qtd": 1,
-       "cod": 2159,
-       "produto": "VEGETAL A4 (60GR) C/10-USA FOLIEN",
-       "marca": "USA FOLIEN",
-       "preco": 6.9,
-       "obs": "Papel vegetal A4 com 10 folhas.",
-       "foto": "listas/fotos/2159.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 bloco de papel quadriculado 1 cm x 1 cm",
-       "qtd": 1,
-       "cod": 2132,
-       "produto": "BLOCO QUADRICULADO A4 (1X1) C/50F",
-       "marca": "TAMOIO",
-       "preco": 18.9,
-       "obs": "Bloco quadriculado A4 1 x 1 cm com 50 folhas.",
-       "foto": "listas/fotos/2132.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel branco A3, 60 kg, com 50 folhas",
-       "qtd": 1,
-       "cod": 6844,
-       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
-       "marca": "MINASPEL",
-       "preco": 29.9,
-       "obs": "Papel 60 kg A3 com 50 folhas.",
-       "foto": "listas/fotos/6844.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel A4, 70 g, com 50 folhas",
-       "qtd": 1,
-       "cod": 4502,
-       "produto": "PAPEL A4 C/100-BRANCO",
-       "marca": "CHAMEQUINH",
-       "preco": 7.9,
-       "obs": "Papel A4 branco, pacote com 100 folhas.",
-       "foto": "listas/fotos/4502.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pacote de papel criativo, formato A4, com 50 folhas",
-       "qtd": 1,
-       "cod": 3340,
-       "produto": "PAPEL CRIATIVE PAPER A4 C/48-GRIFFE",
-       "marca": "GRIFFE",
-       "preco": 8.9,
-       "obs": "Papel Criative Paper A4 Griffe com 48 folhas.",
-       "foto": "listas/fotos/3340.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 conjunto de tinta guache 12 cores, 15 ml",
-       "qtd": 1,
-       "cod": 3017,
-       "produto": "GUACHE 15ML C/12-ACRILEX",
-       "marca": "ACRILEX",
-       "preco": 14.9,
-       "obs": "Guache Acrilex com 12 cores.",
-       "foto": "listas/fotos/3017.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pote de tinta PVA 250 ml (cor a escolher)",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Tinta PVA 250 ml: não temos no momento.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pincel 815 nº 10",
-       "qtd": 1,
-       "cod": 6378,
-       "produto": "PINCEL CHATO 10",
-       "marca": "TIGRE",
-       "preco": 2.5,
-       "obs": "Pincel chato nº 10.",
-       "foto": "listas/fotos/6378.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 pincel 815 nº 14",
-       "qtd": 1,
-       "cod": 10998,
-       "produto": "PINCEL CHATO 14",
-       "preco": 3.0,
-       "obs": "Pincel chato nº 14.",
-       "foto": "listas/fotos/10998.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 telas A3 para pintura (Arte)",
-       "qtd": 2,
-       "cod": 2955,
-       "produto": "TELA PINTURA 30X40",
-       "preco": 15.9,
-       "obs": "Não temos tela A3; vai a tela 30 x 40 cm.",
-       "foto": "listas/fotos/2955.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 jaleco branco de mangas compridas, para Laboratório",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Jaleco: não faz parte do nosso mix.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 camiseta grande para aulas práticas de Arte",
-       "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Camiseta: não faz parte do nosso mix. Temos avental escolar branco (consulte a vendedora).",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
-       "qtd": 1,
-       "cod": 6044,
-       "produto": "FLAUTA",
-       "marca": "PLAST'SAND",
-       "preco": 21.9,
-       "foto": "listas/fotos/6044.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 gibis para compor a biblioteca de sala de aula",
-       "qtd": 2,
-       "cod": 14657,
-       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
-       "marca": "BICHO ESPE",
-       "preco": 1.5,
-       "obs": "Gibi Fábulas – Lições para a Vida.",
-       "foto": "listas/fotos/14657.jpg",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "2 livros literários para a Biblioteca de Sala (indicados no início do ano letivo)",
-       "qtd": 2,
-       "status": "consultar",
-       "obs": "Títulos indicados pela professora. Consulte a vendedora.",
-       "grupo": "Materiais gerais"
-      },
-      {
-       "descricao": "Etiqueta para identificar o material",
-       "qtd": 1,
-       "cod": 6324,
-       "produto": "ETIQUETA PREÇO (M)-ROLO",
-       "marca": "READY",
-       "preco": 1.5,
-       "obs": "Rolo de etiquetas médias.",
-       "foto": "listas/fotos/6324.jpg",
-       "grupo": "Para marcar o material com o nome do aluno"
-      },
-      {
-       "descricao": "1 jogo adequado à idade (memória, sequência lógica, UNO, cartas…; pode ser usado)",
-       "qtd": 1,
-       "cod": 10192,
-       "produto": "QUEBRA CABEÇA DINOSSAUROS C/30PÇ",
-       "marca": "PAIS&FILHO",
-       "preco": 21.9,
-       "obs": "Quebra-cabeça com 30 peças (temos outros jogos: consulte a vendedora).",
-       "foto": "listas/fotos/10192.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "2 revistas (Coquetel, Picolé, cruzadinha ou caça-palavras)",
-       "qtd": 2,
-       "status": "nao_temos",
-       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 livro de literatura infantil (adequado à idade, pode ser usado)",
-       "qtd": 1,
-       "status": "consultar",
-       "obs": "Consulte a vendedora.",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 gibi",
-       "qtd": 1,
-       "cod": 14657,
-       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
-       "marca": "BICHO ESPE",
-       "preco": 1.5,
-       "obs": "Gibi Fábulas – Lições para a Vida.",
-       "foto": "listas/fotos/14657.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "1 bloco pautado",
-       "qtd": 1,
-       "cod": 212,
-       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
-       "marca": "TAMOIOS",
-       "preco": 15.9,
-       "obs": "Bloco pautado grande com 50 folhas.",
-       "foto": "listas/fotos/212.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "50 folhas de papel colorido tamanho A4, 180 g",
-       "qtd": 1,
-       "cod": 4765,
-       "produto": "COLORSETE A4 C/48 CORES SORTIDAS",
-       "marca": "GRIFFE",
-       "preco": 18.9,
-       "obs": "Colorsete A4 cores sortidas com 48 folhas.",
-       "foto": "listas/fotos/4765.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "50 folhas de papel branco A4",
-       "qtd": 1,
-       "cod": 4502,
-       "produto": "PAPEL A4 C/100-BRANCO",
-       "marca": "CHAMEQUINH",
-       "preco": 7.9,
-       "obs": "Papel A4 branco, pacote com 100 folhas.",
-       "foto": "listas/fotos/4502.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      },
-      {
-       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
-       "qtd": 1,
-       "cod": 14659,
-       "produto": "LENÇO UMEDECIDO JOE BABY",
-       "preco": 4.9,
-       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
-       "foto": "listas/fotos/14659.jpg",
-       "grupo": "Materiais extras do Integral",
-       "parte": "Só Integral"
-      }
-     ],
-     "observacoes": [
-      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
-      "Identificar todo o material com o nome completo do estudante e a turma.",
-      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
-      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
-      "Início das aulas: 03/02/2027."
-     ],
-     "idade": "10 anos"
+     "idade": "4 anos"
     },
     {
      "totais_por_ano": [
@@ -14229,6 +11617,2618 @@
       "No início do ano letivo a professora indicará, pela agenda, 3 livros de literatura e 1 jogo pedagógico.",
       "O Caderno de Registro (volume 2) é do serviço do Marista e não é comprado pela família.",
       "O ISBN é a referência oficial dos livros."
+     ],
+     "idade": "5 anos"
+    },
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Meio período",
+       "inclui": "Lista",
+       "partes": []
+      },
+      {
+       "ano": "Integral",
+       "inclui": "Lista + materiais extras do Integral",
+       "partes": [
+        "Só Integral"
+       ]
+      }
+     ],
+     "original": "listas/originais/marista-ano1.pdf",
+     "id": "marista-ano1",
+     "ano": "1º Ano",
+     "orcamento": 667702,
+     "itens": [
+      {
+       "descricao": "3 cadernos de caligrafia, pauta 1, 2, 3 e X, brochurão, 60 folhas (reposição ao longo do ano, se necessário)",
+       "qtd": 3,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno brochurão capa dura Credeal 80 folhas (a escola pede brochurão 60 folhas com pauta 1, 2 e 3). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta catálogo A4 com 50 plásticos grossos, capa transparente",
+       "qtd": 1,
+       "cod": 6195,
+       "produto": "PASTA CATALOGO PRETA C/50",
+       "marca": "ACP",
+       "preco": 25.9,
+       "obs": "Pasta catálogo preta com 50 plásticos (a de capa transparente com 50 custa R$ 35,90: consulte a vendedora).",
+       "foto": "listas/fotos/6195.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta de plástico com elástico",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 estojo simples (com identificação)",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 tesoura sem ponta, com o nome gravado",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 régua de 30 cm (dura), transparente",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 apontador com depósito",
+       "qtd": 1,
+       "cod": 7547,
+       "produto": "APONTADOR LEO C/D MINI-ROSA",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7547.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 borracha branca e macia",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 cola líquida de 40 g",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola branca líquida 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "3 lápis pretos nº 2, apontados",
+       "qtd": 3,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caneta marca-texto amarela",
+       "qtd": 1,
+       "cod": 6050,
+       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
+       "marca": "MASTERPRIN",
+       "preco": 2.0,
+       "obs": "Marca-texto Masterprint amarelo.",
+       "foto": "listas/fotos/6050.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "5 canetas de ponta porosa preta",
+       "qtd": 5,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine Futura preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor 12 cores",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 estojo de aquarela 12 cores",
+       "qtd": 1,
+       "cod": 6237,
+       "produto": "AQUARELA LEO C/12 CORES",
+       "marca": "LEO E LEO",
+       "preco": 9.9,
+       "obs": "Aquarela Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/6237.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 bloco A3 colorido",
+       "qtd": 1,
+       "cod": 14876,
+       "produto": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
+       "marca": "OFF PAPER",
+       "preco": 21.9,
+       "obs": "Papel criativo A3 colorido com 20 folhas.",
+       "foto": "listas/fotos/14876.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "25 folhas A3 brancas, encadernadas",
+       "qtd": 1,
+       "cod": 15232,
+       "produto": "PAPEL 60KG A3 + ENCAD. C/25F",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg A3 encadernado com 25 folhas.",
+       "foto": "listas/fotos/15232.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "20 folhas A4 brancas, 180 g",
+       "qtd": 1,
+       "cod": 11378,
+       "produto": "BLOCO DESENHO A4 (180G) C/20-PAUTA BRC",
+       "marca": "PAUTA BRC",
+       "preco": 12.9,
+       "obs": "Bloco de desenho A4 180 g com 20 folhas.",
+       "foto": "listas/fotos/11378.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de folhas A4 kraft",
+       "qtd": 1,
+       "cod": 6081,
+       "produto": "PAPEL KRAFT A4 C/25 (80GR)",
+       "preco": 5.9,
+       "obs": "Papel kraft A4 com 25 folhas.",
+       "foto": "listas/fotos/6081.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 pacotes de papel A4 colorset colorido (24 folhas)",
+       "qtd": 1,
+       "cod": 4765,
+       "produto": "COLORSETE A4 C/48 CORES SORTIDAS",
+       "marca": "GRIFFE",
+       "preco": 18.9,
+       "obs": "Colorsete A4 cores sortidas com 48 folhas (equivale aos 2 pacotes de 24).",
+       "foto": "listas/fotos/4765.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel A4 branco (50 folhas)",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco, pacote com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel textura visual, 180 g (36 folhas)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 potes de massa de modelar macia (150 g cada)",
+       "qtd": 2,
+       "cod": 3539,
+       "produto": "MASSA POTE ACRILEX 150GR-AMARELO LIMAO",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Massa de modelar Acrilex pote 150 g. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3539.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 revistas Picolé",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Revistas de passatempo: não fazem parte do nosso mix.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 revistinhas em quadrinhos para a Biblioteca de Sala",
+       "qtd": 2,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 almanacão (lançamento nas férias)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Almanaque: não faz parte do nosso mix.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
+       "qtd": 1,
+       "cod": 6044,
+       "produto": "FLAUTA",
+       "marca": "PLAST'SAND",
+       "preco": 21.9,
+       "foto": "listas/fotos/6044.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 avental modelo Marista",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (modelo Marista): adquirir no Colégio Marista.",
+       "da_escola": true,
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 jogo pedagógico (será solicitado pela professora)",
+       "qtd": 1,
+       "status": "consultar",
+       "obs": "Será solicitado pela professora. Consulte a vendedora.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 merendeira",
+       "qtd": 1,
+       "status": "consultar",
+       "obs": "Consulte a vendedora.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Guardanapo de pano: não faz parte do nosso mix.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "1 garrafinha para água, identificada com o nome",
+       "qtd": 1,
+       "cod": 14675,
+       "produto": "GARRAFINHA ESCOLAR 250ML-ESPORTES",
+       "marca": "TIBA",
+       "preco": 6.9,
+       "obs": "Garrafinha escolar 250 ml. Modelo de amostra: temos outros modelos.",
+       "foto": "listas/fotos/14675.jpg",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "1 mochila com o nome da criança (agenda, estojo e demais materiais)",
+       "qtd": 1,
+       "status": "consultar",
+       "obs": "Consulte a vendedora.",
+       "grupo": "Materiais de uso diário"
+      },
+      {
+       "descricao": "Etiqueta para identificar o material",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Rolo de etiquetas médias.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Para marcar o material com o nome do aluno"
+      },
+      {
+       "descricao": "1 brinquedo (pode ser usado): panelinhas, bonecas, animais, carrinhos, blocos de montar…",
+       "qtd": 1,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Monte bloquinhos com 32 peças (temos outros brinquedos: consulte a vendedora).",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 livro de literatura infantil (adequado à idade, pode ser usado)",
+       "qtd": 1,
+       "cod": 14801,
+       "produto": "LIVRO INFAN.MEU PRIMEIRO CONTO DE FADA",
+       "marca": "TODO LIVRO",
+       "preco": 4.9,
+       "obs": "Livro infantil Meu Primeiro Conto de Fada (letra caixa alta).",
+       "foto": "listas/fotos/14801.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "2 revistas Almanaque",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 caixa de canetinhas 12 cores",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor 12 cores",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "30 folhas de papel vergê A4, 180 g",
+       "qtd": 1,
+       "cod": 2163,
+       "produto": "VERGE 180G C/50 BRANCO (CASCA OVO) MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 19.9,
+       "obs": "Papel vergê branco Masterprint 180 g com 50 folhas.",
+       "foto": "listas/fotos/2163.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "30 folhas coloridas tamanho A3",
+       "qtd": 2,
+       "cod": 14876,
+       "produto": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
+       "marca": "OFF PAPER",
+       "preco": 21.9,
+       "obs": "Papel criativo A3 com 20 folhas: 2 pacotes.",
+       "foto": "listas/fotos/14876.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "50 folhas brancas tamanho A3, 180 g",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg (180 g) A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 tinta guache 250 ml (cores variadas)",
+       "qtd": 1,
+       "cod": 3034,
+       "produto": "GUACHE 250ML MARIPEL-LARANJA",
+       "marca": "MARIPEL",
+       "preco": 6.9,
+       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3034.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 metro de tecido malha (cores variadas)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Tecido: não faz parte do nosso mix.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "30 palitos de picolé",
+       "qtd": 1,
+       "cod": 3864,
+       "produto": "PALITO PICOLE QUADRADO C/100",
+       "marca": "THEOTO",
+       "preco": 3.0,
+       "obs": "Palito de picolé, pacote com 100.",
+       "foto": "listas/fotos/3864.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 pote de massa de modelar 500 g",
+       "qtd": 1,
+       "cod": 11392,
+       "produto": "MASSA POTE ACRILEX 500GR-AZUL",
+       "marca": "ACRILEX",
+       "preco": 18.9,
+       "obs": "Massa de modelar Acrilex pote 500 g. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11392.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
+       "qtd": 1,
+       "cod": 14659,
+       "produto": "LENÇO UMEDECIDO JOE BABY",
+       "preco": 4.9,
+       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
+       "foto": "listas/fotos/14659.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 20 folhas tamanho A3 branco, 180 g",
+       "qtd": 1,
+       "cod": 3580,
+       "produto": "PAPEL 60KG A3 C/20FL-GRIFFE",
+       "preco": 15.0,
+       "obs": "Papel 60 kg (180 g) A3 com 20 folhas.",
+       "foto": "listas/fotos/3580.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 tinta guache 250 ml",
+       "qtd": 1,
+       "cod": 3034,
+       "produto": "GUACHE 250ML MARIPEL-LARANJA",
+       "marca": "MARIPEL",
+       "preco": 6.9,
+       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3034.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 pincel nº 433, tamanho 4",
+       "qtd": 1,
+       "cod": 10371,
+       "produto": "PINCEL CHATO 04",
+       "preco": 2.2,
+       "obs": "Pincel chato nº 4.",
+       "foto": "listas/fotos/10371.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 pincel nº 433, tamanho 12",
+       "qtd": 1,
+       "cod": 10997,
+       "produto": "PINCEL CHATO 12",
+       "preco": 2.8,
+       "obs": "Pincel chato nº 12.",
+       "foto": "listas/fotos/10997.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 marcador para retroprojetor preto",
+       "qtd": 1,
+       "cod": 7533,
+       "produto": "PINCEL ATOM.SLIM.JOCAR-PRETO",
+       "marca": "JOCAR",
+       "preco": 2.5,
+       "obs": "Pincel atômico slim Jocar preto.",
+       "foto": "listas/fotos/7533.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      }
+     ],
+     "observacoes": [
+      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
+      "Identificar todo o material com o nome completo do estudante e a turma.",
+      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
+      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
+      "Início das aulas: 03/02/2027."
+     ],
+     "idade": "6 anos"
+    },
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Meio período",
+       "inclui": "Lista",
+       "partes": []
+      },
+      {
+       "ano": "Integral",
+       "inclui": "Lista + materiais extras do Integral",
+       "partes": [
+        "Só Integral"
+       ]
+      }
+     ],
+     "original": "listas/originais/marista-ano2.pdf",
+     "id": "marista-ano2",
+     "ano": "2º Ano",
+     "orcamento": 667703,
+     "itens": [
+      {
+       "descricao": "7 cadernos com pauta 1, 2 e 3 (brochurão), 60 folhas: Língua Portuguesa, Produção de Textos, Matemática, Ciências, História/Geografia, Inglês e Ensino Religioso",
+       "qtd": 7,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno brochurão capa dura Credeal 80 folhas (a escola pede brochurão 60 folhas com pauta 1, 2 e 3). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta com elástico, tamanho A4 (para Dever de Casa)",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta catálogo com 20 plásticos grossos (trabalhos e atividades de Arte)",
+       "qtd": 1,
+       "cod": 12929,
+       "produto": "PASTA CATALOGO TRANSP. C/20 (AZUL)",
+       "marca": "PLASCONY",
+       "preco": 19.9,
+       "obs": "Pasta catálogo transparente Plascony com 20 plásticos. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12929.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 bloco pautado A4 (produção de textos)",
+       "qtd": 1,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel branco A4, 60 kg, com 50 folhas, para Artes",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg (180 g) A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel branco A4, 180 g, com 50 folhas, para Artes",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg (180 g) A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel criativo, formato A4, com 50 folhas",
+       "qtd": 1,
+       "cod": 3340,
+       "produto": "PAPEL CRIATIVE PAPER A4 C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 8.9,
+       "obs": "Papel Criative Paper A4 Griffe com 48 folhas.",
+       "foto": "listas/fotos/3340.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 apontador com depósito",
+       "qtd": 1,
+       "cod": 7547,
+       "produto": "APONTADOR LEO C/D MINI-ROSA",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7547.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 régua de 30 cm (dura), transparente",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 tesoura sem ponta, com o nome gravado",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 borracha branca e macia",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 cola líquida ou gel",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola branca líquida 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 estojo simples (com identificação)",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor com 24 cores",
+       "qtd": 1,
+       "cod": 1658,
+       "produto": "LAPIS 24CORES-LEO E LEO",
+       "marca": "LEO E LEO",
+       "preco": 12.9,
+       "obs": "Lápis de cor Leo e Leo com 24 cores.",
+       "foto": "listas/fotos/1658.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor aquarelável (Arte)",
+       "qtd": 1,
+       "cod": 1642,
+       "produto": "LAPIS 12CORES-ACRILEX (AQUARELAVEL)",
+       "marca": "ACRILEX",
+       "preco": 14.9,
+       "obs": "Lápis de cor aquarelável Acrilex com 12 cores.",
+       "foto": "listas/fotos/1642.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de caneta hidrocor com 12 cores (Arte)",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 canetas de ponta porosa preta",
+       "qtd": 2,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine Futura preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caneta marca-texto",
+       "qtd": 1,
+       "cod": 6050,
+       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
+       "marca": "MASTERPRIN",
+       "preco": 2.0,
+       "obs": "Marca-texto Masterprint amarelo.",
+       "foto": "listas/fotos/6050.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "4 lápis pretos nº 2, apontados",
+       "qtd": 4,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 conjunto de tinta guache 12 cores, 15 ml",
+       "qtd": 1,
+       "cod": 3017,
+       "produto": "GUACHE 15ML C/12-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 14.9,
+       "obs": "Guache Acrilex com 12 cores.",
+       "foto": "listas/fotos/3017.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 potes de tinta PVA 250 ml (cores a escolher)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Tinta PVA 250 ml: não temos no momento.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 telas A3 para pintura (Arte)",
+       "qtd": 2,
+       "cod": 2955,
+       "produto": "TELA PINTURA 30X40",
+       "preco": 15.9,
+       "obs": "Não temos tela A3; vai a tela 30 x 40 cm.",
+       "foto": "listas/fotos/2955.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pincel chato reto 815 nº 4 (Artes)",
+       "qtd": 1,
+       "cod": 10371,
+       "produto": "PINCEL CHATO 04",
+       "preco": 2.2,
+       "obs": "Pincel chato nº 4.",
+       "foto": "listas/fotos/10371.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pincel chato reto 815 nº 16 (Artes)",
+       "qtd": 1,
+       "cod": 10994,
+       "produto": "PINCEL CHATO 16",
+       "preco": 3.2,
+       "obs": "Pincel chato nº 16.",
+       "foto": "listas/fotos/10994.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 pacotes de massinha à base de cera com 12 unidades (Artes)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Massinha à base de cera: não temos no momento.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 jaleco branco de mangas compridas, para Laboratório",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Jaleco: não faz parte do nosso mix.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 camiseta grande para aulas práticas de Arte",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Camiseta: não faz parte do nosso mix. Temos avental escolar branco (consulte a vendedora).",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
+       "qtd": 1,
+       "cod": 6044,
+       "produto": "FLAUTA",
+       "marca": "PLAST'SAND",
+       "preco": 21.9,
+       "foto": "listas/fotos/6044.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 ábaco aberto de pinos",
+       "qtd": 1,
+       "cod": 14781,
+       "produto": "BRINQUEDO PEDAG. ABACO 5 HASTERS C/50 BOLINHAS",
+       "marca": "YINS",
+       "preco": 9.9,
+       "obs": "Ábaco com 5 hastes e 50 bolinhas.",
+       "foto": "listas/fotos/14781.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 livros literários para a Biblioteca de Sala (indicados no início do ano letivo)",
+       "qtd": 2,
+       "status": "consultar",
+       "obs": "Títulos indicados pela professora. Consulte a vendedora.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 gibis para compor a biblioteca de sala de aula",
+       "qtd": 2,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "Etiqueta para identificar o material",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Rolo de etiquetas médias.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Para marcar o material com o nome do aluno"
+      },
+      {
+       "descricao": "1 brinquedo (pode ser usado): panelinhas, bonecas, animais, carrinhos, blocos de montar…",
+       "qtd": 1,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Monte bloquinhos com 32 peças (temos outros brinquedos: consulte a vendedora).",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 jogo adequado à idade (memória, sequência lógica, UNO, cartas…; pode ser usado)",
+       "qtd": 1,
+       "cod": 10192,
+       "produto": "QUEBRA CABEÇA DINOSSAUROS C/30PÇ",
+       "marca": "PAIS&FILHO",
+       "preco": 21.9,
+       "obs": "Quebra-cabeça com 30 peças (temos outros jogos: consulte a vendedora).",
+       "foto": "listas/fotos/10192.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "2 revistas caça-palavras ou Almanaque",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "50 folhas de papel branco A3, 180 g",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg (180 g) A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "50 folhas de papel colorido A3, 180 g",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Papel colorido A3 180 g: não temos no momento.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "50 folhas de papel vergê A4, 180 g",
+       "qtd": 1,
+       "cod": 2163,
+       "produto": "VERGE 180G C/50 BRANCO (CASCA OVO) MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 19.9,
+       "obs": "Papel vergê branco Masterprint 180 g com 50 folhas.",
+       "foto": "listas/fotos/2163.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 caixa de canetinha com 12 cores",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 caixa de cola colorida com 6 cores",
+       "qtd": 1,
+       "cod": 3322,
+       "produto": "COLA COLORIDA C/6 ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 15.9,
+       "obs": "Cola colorida Acrilex com 6 cores.",
+       "foto": "listas/fotos/3322.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "2 lápis",
+       "qtd": 2,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "2 borrachas",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 cola branca",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola branca líquida 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "2 potes de massa de modelar de 250 g (1 pote de 500 g)",
+       "qtd": 1,
+       "cod": 11392,
+       "produto": "MASSA POTE ACRILEX 500GR-AZUL",
+       "marca": "ACRILEX",
+       "preco": 18.9,
+       "obs": "Massa de modelar Acrilex pote 500 g. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11392.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "4 durex coloridos (cores variadas)",
+       "qtd": 4,
+       "cod": 1022,
+       "produto": "DUREX COLOR.12X10M-AZUL",
+       "marca": "EUROCEL",
+       "preco": 1.5,
+       "obs": "Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/1022.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 bloco pautado",
+       "qtd": 1,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: avental (padrão Marista) ou camisa velha grande",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (modelo Marista): adquirir no Colégio Marista.",
+       "da_escola": true,
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 20 folhas tamanho A3 branco, 180 g",
+       "qtd": 1,
+       "cod": 3580,
+       "produto": "PAPEL 60KG A3 C/20FL-GRIFFE",
+       "preco": 15.0,
+       "obs": "Papel 60 kg (180 g) A3 com 20 folhas.",
+       "foto": "listas/fotos/3580.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 tinta guache 250 ml",
+       "qtd": 1,
+       "cod": 3034,
+       "produto": "GUACHE 250ML MARIPEL-LARANJA",
+       "marca": "MARIPEL",
+       "preco": 6.9,
+       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3034.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 pincel nº 433, tamanho 4",
+       "qtd": 1,
+       "cod": 10371,
+       "produto": "PINCEL CHATO 04",
+       "preco": 2.2,
+       "obs": "Pincel chato nº 4.",
+       "foto": "listas/fotos/10371.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 pincel nº 433, tamanho 12",
+       "qtd": 1,
+       "cod": 10997,
+       "produto": "PINCEL CHATO 12",
+       "preco": 2.8,
+       "obs": "Pincel chato nº 12.",
+       "foto": "listas/fotos/10997.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 marcador para retroprojetor preto",
+       "qtd": 1,
+       "cod": 7533,
+       "produto": "PINCEL ATOM.SLIM.JOCAR-PRETO",
+       "marca": "JOCAR",
+       "preco": 2.5,
+       "obs": "Pincel atômico slim Jocar preto.",
+       "foto": "listas/fotos/7533.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
+       "qtd": 1,
+       "cod": 14659,
+       "produto": "LENÇO UMEDECIDO JOE BABY",
+       "preco": 4.9,
+       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
+       "foto": "listas/fotos/14659.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      }
+     ],
+     "observacoes": [
+      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
+      "Identificar todo o material com o nome completo do estudante e a turma.",
+      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
+      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
+      "Início das aulas: 03/02/2027."
+     ],
+     "idade": "7 anos"
+    },
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Meio período",
+       "inclui": "Lista",
+       "partes": []
+      },
+      {
+       "ano": "Integral",
+       "inclui": "Lista + materiais extras do Integral",
+       "partes": [
+        "Só Integral"
+       ]
+      }
+     ],
+     "original": "listas/originais/marista-ano3.pdf",
+     "id": "marista-ano3",
+     "ano": "3º Ano",
+     "orcamento": 667704,
+     "itens": [
+      {
+       "descricao": "6 cadernos brochurão, pauta 1, 2 e 3, 60 folhas: Língua Portuguesa, Matemática, Ciências, História/Geografia, Ensino Religioso e Inglês",
+       "qtd": 6,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno brochurão capa dura Credeal 80 folhas (a escola pede brochurão 60 folhas com pauta 1, 2 e 3). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 bloco pautado A4 (pauta branca)",
+       "qtd": 1,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel textura visual, 50 folhas (Artes)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel criativo A3, 120 g/m², 50 folhas (Artes)",
+       "qtd": 3,
+       "cod": 14876,
+       "produto": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
+       "marca": "OFF PAPER",
+       "preco": 21.9,
+       "obs": "Papel criativo A3 com 20 folhas: 3 pacotes (60 folhas).",
+       "foto": "listas/fotos/14876.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de 24 folhas de papel colorset A3, 180 g (Artes)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Colorset A3 colorido: não temos no momento (temos color-set 48 x 66 por folha: consulte a vendedora).",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel branco A4, 180 g, com 50 folhas",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg (180 g) A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta com elástico, tamanho A4 (para Dever de Casa)",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta catálogo com 20 plásticos grossos (trabalhos e atividades de Arte)",
+       "qtd": 1,
+       "cod": 12929,
+       "produto": "PASTA CATALOGO TRANSP. C/20 (AZUL)",
+       "marca": "PLASCONY",
+       "preco": 19.9,
+       "obs": "Pasta catálogo transparente Plascony com 20 plásticos. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12929.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 estojo simples (com identificação)",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 régua de 30 cm (dura), transparente",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 apontador com depósito",
+       "qtd": 1,
+       "cod": 7547,
+       "produto": "APONTADOR LEO C/D MINI-ROSA",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7547.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 tesoura sem ponta, com o nome gravado",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 cola líquida ou gel",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola branca líquida 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 cola bastão pequena",
+       "qtd": 1,
+       "cod": 808,
+       "produto": "COLA BASTAO 10GR-LEO E LEO",
+       "marca": "LEO E LEO",
+       "preco": 1.3,
+       "obs": "Cola bastão Leo e Leo 10 g.",
+       "foto": "listas/fotos/808.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 borracha branca e macia",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "4 lápis pretos nº 2, apontados",
+       "qtd": 4,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caneta marca-texto",
+       "qtd": 1,
+       "cod": 6050,
+       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
+       "marca": "MASTERPRIN",
+       "preco": 2.0,
+       "obs": "Marca-texto Masterprint amarelo.",
+       "foto": "listas/fotos/6050.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 canetas de ponta porosa preta",
+       "qtd": 2,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine Futura preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caneta permanente preta (Artes)",
+       "qtd": 1,
+       "cod": 7533,
+       "produto": "PINCEL ATOM.SLIM.JOCAR-PRETO",
+       "marca": "JOCAR",
+       "preco": 2.5,
+       "obs": "Pincel atômico slim Jocar preto.",
+       "foto": "listas/fotos/7533.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor 12 cores",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor aquarelável (Arte)",
+       "qtd": 1,
+       "cod": 1642,
+       "produto": "LAPIS 12CORES-ACRILEX (AQUARELAVEL)",
+       "marca": "ACRILEX",
+       "preco": 14.9,
+       "obs": "Lápis de cor aquarelável Acrilex com 12 cores.",
+       "foto": "listas/fotos/1642.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de giz pastel, 12 cores",
+       "qtd": 1,
+       "cod": 6794,
+       "produto": "GIZ PASTEL OLEOSO C/12 CORES PENTEL",
+       "marca": "PENTEL",
+       "preco": 15.9,
+       "obs": "Giz pastel oleoso Pentel com 12 cores.",
+       "foto": "listas/fotos/6794.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 conjunto de canetinhas, 12 cores",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 pacotes de massinha à base de cera com 12 unidades",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Massinha à base de cera: não temos no momento.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 tubos de tinta PVA 250 ml (cor a escolher)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Tinta PVA 250 ml: não temos no momento.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "3 potes de tinta guache Acrilex 250 ml (cor a escolher)",
+       "qtd": 3,
+       "cod": 5764,
+       "produto": "GUACHE 250ML ACRILEX-AZUL",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/5764.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 telas A3 para pintura (Arte)",
+       "qtd": 2,
+       "cod": 2955,
+       "produto": "TELA PINTURA 30X40",
+       "preco": 15.9,
+       "obs": "Não temos tela A3; vai a tela 30 x 40 cm.",
+       "foto": "listas/fotos/2955.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pincel 815 nº 10",
+       "qtd": 1,
+       "cod": 6378,
+       "produto": "PINCEL CHATO 10",
+       "marca": "TIGRE",
+       "preco": 2.5,
+       "obs": "Pincel chato nº 10.",
+       "foto": "listas/fotos/6378.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 jaleco branco de mangas compridas, para Laboratório",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Jaleco: não faz parte do nosso mix.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 camiseta grande para aulas práticas de Arte",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Camiseta: não faz parte do nosso mix. Temos avental escolar branco (consulte a vendedora).",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 livros literários para a Biblioteca de Sala (indicados no início do ano letivo)",
+       "qtd": 2,
+       "status": "consultar",
+       "obs": "Títulos indicados pela professora. Consulte a vendedora.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 gibis para compor a biblioteca de sala de aula",
+       "qtd": 2,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 kit de olho móvel 8 mm (ou similar) com 100 unidades",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Olhos móveis: não temos no momento.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
+       "qtd": 1,
+       "cod": 6044,
+       "produto": "FLAUTA",
+       "marca": "PLAST'SAND",
+       "preco": 21.9,
+       "foto": "listas/fotos/6044.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "Etiqueta para identificar o material",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Rolo de etiquetas médias.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Para marcar o material com o nome do aluno"
+      },
+      {
+       "descricao": "1 brinquedo (pode ser usado): panelinhas, bonecas, animais, carrinhos, blocos de montar…",
+       "qtd": 1,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Monte bloquinhos com 32 peças (temos outros brinquedos: consulte a vendedora).",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 livro de literatura infantil (adequado à idade, pode ser usado)",
+       "qtd": 1,
+       "status": "consultar",
+       "obs": "Consulte a vendedora.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "2 revistas Almanaque",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 caixa de canetinhas 12 cores",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor 12 cores",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "30 folhas de papel vergê A4, 180 g",
+       "qtd": 1,
+       "cod": 2163,
+       "produto": "VERGE 180G C/50 BRANCO (CASCA OVO) MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 19.9,
+       "obs": "Papel vergê branco Masterprint 180 g com 50 folhas.",
+       "foto": "listas/fotos/2163.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "30 folhas coloridas tamanho A3",
+       "qtd": 2,
+       "cod": 14876,
+       "produto": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
+       "marca": "OFF PAPER",
+       "preco": 21.9,
+       "obs": "Papel criativo A3 com 20 folhas: 2 pacotes.",
+       "foto": "listas/fotos/14876.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "50 folhas brancas tamanho A3, 180 g",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg (180 g) A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 tinta guache 250 ml (cores variadas)",
+       "qtd": 1,
+       "cod": 3034,
+       "produto": "GUACHE 250ML MARIPEL-LARANJA",
+       "marca": "MARIPEL",
+       "preco": 6.9,
+       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3034.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 metro de tecido malha (cores variadas)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Tecido: não faz parte do nosso mix.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "30 palitos de picolé",
+       "qtd": 1,
+       "cod": 3864,
+       "produto": "PALITO PICOLE QUADRADO C/100",
+       "marca": "THEOTO",
+       "preco": 3.0,
+       "obs": "Palito de picolé, pacote com 100.",
+       "foto": "listas/fotos/3864.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 pote de massa de modelar 500 g",
+       "qtd": 1,
+       "cod": 11392,
+       "produto": "MASSA POTE ACRILEX 500GR-AZUL",
+       "marca": "ACRILEX",
+       "preco": 18.9,
+       "obs": "Massa de modelar Acrilex pote 500 g. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11392.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
+       "qtd": 1,
+       "cod": 14659,
+       "produto": "LENÇO UMEDECIDO JOE BABY",
+       "preco": 4.9,
+       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
+       "foto": "listas/fotos/14659.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: avental (padrão Marista) ou camisa velha grande",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Material específico da escola (modelo Marista): adquirir no Colégio Marista.",
+       "da_escola": true,
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 20 folhas tamanho A3 branco, 180 g",
+       "qtd": 1,
+       "cod": 3580,
+       "produto": "PAPEL 60KG A3 C/20FL-GRIFFE",
+       "preco": 15.0,
+       "obs": "Papel 60 kg (180 g) A3 com 20 folhas.",
+       "foto": "listas/fotos/3580.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 tinta guache 250 ml",
+       "qtd": 1,
+       "cod": 3034,
+       "produto": "GUACHE 250ML MARIPEL-LARANJA",
+       "marca": "MARIPEL",
+       "preco": 6.9,
+       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3034.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 pincel nº 433, tamanho 4",
+       "qtd": 1,
+       "cod": 10371,
+       "produto": "PINCEL CHATO 04",
+       "preco": 2.2,
+       "obs": "Pincel chato nº 4.",
+       "foto": "listas/fotos/10371.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 pincel nº 433, tamanho 12",
+       "qtd": 1,
+       "cod": 10997,
+       "produto": "PINCEL CHATO 12",
+       "preco": 2.8,
+       "obs": "Pincel chato nº 12.",
+       "foto": "listas/fotos/10997.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Arte: 1 marcador para retroprojetor preto",
+       "qtd": 1,
+       "cod": 7533,
+       "produto": "PINCEL ATOM.SLIM.JOCAR-PRETO",
+       "marca": "JOCAR",
+       "preco": 2.5,
+       "obs": "Pincel atômico slim Jocar preto.",
+       "foto": "listas/fotos/7533.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      }
+     ],
+     "observacoes": [
+      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
+      "Identificar todo o material com o nome completo do estudante e a turma.",
+      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
+      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
+      "Início das aulas: 03/02/2027."
+     ],
+     "idade": "8 anos"
+    },
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Meio período",
+       "inclui": "Lista",
+       "partes": []
+      },
+      {
+       "ano": "Integral",
+       "inclui": "Lista + materiais extras do Integral",
+       "partes": [
+        "Só Integral"
+       ]
+      }
+     ],
+     "original": "listas/originais/marista-ano4.pdf",
+     "id": "marista-ano4",
+     "ano": "4º Ano",
+     "orcamento": 667705,
+     "itens": [
+      {
+       "descricao": "6 cadernos brochurão 96 folhas: Língua Portuguesa, Matemática, História/Geografia, Ciências, Ensino Religioso e Inglês",
+       "qtd": 6,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno costurado capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caderno de cartografia e desenho com folhas de seda, 48 folhas",
+       "qtd": 1,
+       "cod": 10911,
+       "produto": "CADERNO DESENHO CARTONADO 48F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 6.9,
+       "obs": "Caderno de desenho cartonado Credeal 48 folhas (sem folhas de seda).",
+       "foto": "listas/fotos/10911.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta catálogo com 20 plásticos grossos (trabalhos e atividades de Arte)",
+       "qtd": 1,
+       "cod": 12929,
+       "produto": "PASTA CATALOGO TRANSP. C/20 (AZUL)",
+       "marca": "PLASCONY",
+       "preco": 19.9,
+       "obs": "Pasta catálogo transparente Plascony com 20 plásticos. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12929.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta com elástico, tamanho A4 (para Dever de Casa)",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 estojo simples (com identificação)",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 régua de 30 cm (dura), transparente",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 apontador com depósito",
+       "qtd": 1,
+       "cod": 7547,
+       "produto": "APONTADOR LEO C/D MINI-ROSA",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7547.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 tesoura sem ponta, com o nome gravado",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "4 lápis pretos nº 2, apontados",
+       "qtd": 4,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 borracha branca e macia",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 cola líquida ou gel",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola branca líquida 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 canetas marca-texto (cores claras)",
+       "qtd": 2,
+       "cod": 6050,
+       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
+       "marca": "MASTERPRIN",
+       "preco": 2.0,
+       "obs": "Marca-texto Masterprint amarelo.",
+       "foto": "listas/fotos/6050.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 estojo de canetinha hidrocor",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 bloco pautado comum/branco",
+       "qtd": 1,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel branco A3, 60 kg, com 50 folhas",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel A4, 70 g, com 50 folhas",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco, pacote com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel pardo, 180 g, com 50 folhas",
+       "qtd": 3,
+       "cod": 14085,
+       "produto": "PAPEL KRAFT A4 C/20 (180GR)",
+       "preco": 8.9,
+       "obs": "Papel kraft A4 180 g com 20 folhas: 3 pacotes (60 folhas).",
+       "foto": "listas/fotos/14085.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel fluorescente de 5 cores, com 50 folhas",
+       "qtd": 1,
+       "cod": 6667,
+       "produto": "PAPEL LUMIPAPER A4 75G C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 13.9,
+       "obs": "Papel Lumipaper A4 com 48 folhas.",
+       "foto": "listas/fotos/6667.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pote de tinta PVA 250 ml (cor a escolher), Artes",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Tinta PVA 250 ml: não temos no momento.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 telas A3 para pintura (Arte)",
+       "qtd": 2,
+       "cod": 2955,
+       "produto": "TELA PINTURA 30X40",
+       "preco": 15.9,
+       "obs": "Não temos tela A3; vai a tela 30 x 40 cm.",
+       "foto": "listas/fotos/2955.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 jaleco branco de mangas compridas, para Laboratório",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Jaleco: não faz parte do nosso mix.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 camiseta grande para aulas práticas de Arte",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Camiseta: não faz parte do nosso mix. Temos avental escolar branco (consulte a vendedora).",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
+       "qtd": 1,
+       "cod": 6044,
+       "produto": "FLAUTA",
+       "marca": "PLAST'SAND",
+       "preco": 21.9,
+       "foto": "listas/fotos/6044.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 gibis para compor a biblioteca de sala de aula",
+       "qtd": 2,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 livros literários para a Biblioteca de Sala (indicados no início do ano letivo)",
+       "qtd": 2,
+       "status": "consultar",
+       "obs": "Títulos indicados pela professora. Consulte a vendedora.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 canetas de ponta porosa preta",
+       "qtd": 2,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine Futura preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de giz pastel, 12 cores",
+       "qtd": 1,
+       "cod": 6794,
+       "produto": "GIZ PASTEL OLEOSO C/12 CORES PENTEL",
+       "marca": "PENTEL",
+       "preco": 15.9,
+       "obs": "Giz pastel oleoso Pentel com 12 cores.",
+       "foto": "listas/fotos/6794.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor 12 cores",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor aquarelável (Arte)",
+       "qtd": 1,
+       "cod": 1642,
+       "produto": "LAPIS 12CORES-ACRILEX (AQUARELAVEL)",
+       "marca": "ACRILEX",
+       "preco": 14.9,
+       "obs": "Lápis de cor aquarelável Acrilex com 12 cores.",
+       "foto": "listas/fotos/1642.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "Etiqueta para identificar o material",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Rolo de etiquetas médias.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Para marcar o material com o nome do aluno"
+      },
+      {
+       "descricao": "1 jogo adequado à idade (memória, sequência lógica, UNO, cartas…; pode ser usado)",
+       "qtd": 1,
+       "cod": 10192,
+       "produto": "QUEBRA CABEÇA DINOSSAUROS C/30PÇ",
+       "marca": "PAIS&FILHO",
+       "preco": 21.9,
+       "obs": "Quebra-cabeça com 30 peças (temos outros jogos: consulte a vendedora).",
+       "foto": "listas/fotos/10192.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "2 revistas (Coquetel, Picolé, cruzadinha, caça-palavras, Sudoku)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 gibi",
+       "qtd": 1,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "50 folhas de papel colorido tamanho A4",
+       "qtd": 1,
+       "cod": 3340,
+       "produto": "PAPEL CRIATIVE PAPER A4 C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 8.9,
+       "obs": "Papel Criative Paper A4 Griffe com 48 folhas.",
+       "foto": "listas/fotos/3340.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "50 folhas de papel branco A4, 180 g",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg (180 g) A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 bloco pautado",
+       "qtd": 1,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 pote de massa de modelar 500 g",
+       "qtd": 1,
+       "cod": 11392,
+       "produto": "MASSA POTE ACRILEX 500GR-AZUL",
+       "marca": "ACRILEX",
+       "preco": 18.9,
+       "obs": "Massa de modelar Acrilex pote 500 g. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11392.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 tinta guache 250 ml (cores variadas)",
+       "qtd": 1,
+       "cod": 3034,
+       "produto": "GUACHE 250ML MARIPEL-LARANJA",
+       "marca": "MARIPEL",
+       "preco": 6.9,
+       "obs": "Guache Maripel 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3034.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
+       "qtd": 1,
+       "cod": 14659,
+       "produto": "LENÇO UMEDECIDO JOE BABY",
+       "preco": 4.9,
+       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
+       "foto": "listas/fotos/14659.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      }
+     ],
+     "observacoes": [
+      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
+      "Identificar todo o material com o nome completo do estudante e a turma.",
+      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
+      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
+      "Início das aulas: 03/02/2027."
+     ],
+     "idade": "9 anos"
+    },
+    {
+     "totais_por_ano": [
+      {
+       "ano": "Meio período",
+       "inclui": "Lista",
+       "partes": []
+      },
+      {
+       "ano": "Integral",
+       "inclui": "Lista + materiais extras do Integral",
+       "partes": [
+        "Só Integral"
+       ]
+      }
+     ],
+     "original": "listas/originais/marista-ano5.pdf",
+     "id": "marista-ano5",
+     "ano": "5º Ano",
+     "orcamento": 667706,
+     "itens": [
+      {
+       "descricao": "7 cadernos brochurão 96 folhas: Língua Portuguesa, Produção de Texto e Literatura, Matemática, Ciências, História/Geografia, Ensino Religioso e Inglês",
+       "qtd": 7,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno costurado capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caderno de cartografia e desenho com folhas de seda, 48 folhas",
+       "qtd": 1,
+       "cod": 10911,
+       "produto": "CADERNO DESENHO CARTONADO 48F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 6.9,
+       "obs": "Caderno de desenho cartonado Credeal 48 folhas (sem folhas de seda).",
+       "foto": "listas/fotos/10911.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta catálogo com 20 plásticos grossos (trabalhos e atividades de Arte)",
+       "qtd": 1,
+       "cod": 12929,
+       "produto": "PASTA CATALOGO TRANSP. C/20 (AZUL)",
+       "marca": "PLASCONY",
+       "preco": 19.9,
+       "obs": "Pasta catálogo transparente Plascony com 20 plásticos. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12929.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pasta com elástico, tamanho A4 (para Dever de Casa)",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 estojo simples (com identificação)",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F",
+       "marca": "DAC",
+       "preco": 8.9,
+       "obs": "Estojo DAC 1 fecho. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 régua de 30 cm (dura), transparente",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 apontador com depósito",
+       "qtd": 1,
+       "cod": 7547,
+       "produto": "APONTADOR LEO C/D MINI-ROSA",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/7547.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 tesoura sem ponta, com o nome gravado",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "4 lápis pretos nº 2, apontados",
+       "qtd": 4,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 borracha branca e macia",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 cola líquida ou gel",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola branca líquida 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 canetas marca-texto (cores claras)",
+       "qtd": 2,
+       "cod": 6050,
+       "produto": "MARCA TEXTO MASTERPRINT-AMARELO",
+       "marca": "MASTERPRIN",
+       "preco": 2.0,
+       "obs": "Marca-texto Masterprint amarelo.",
+       "foto": "listas/fotos/6050.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caneta de ponta porosa preta",
+       "qtd": 1,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine Futura preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caneta esferográfica preta",
+       "qtd": 1,
+       "cod": 553,
+       "produto": "CANETA BIC CRISTAL-PRETA",
+       "marca": "BIC",
+       "preco": 1.3,
+       "obs": "Caneta BIC cristal preta.",
+       "foto": "listas/fotos/553.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor 12 cores",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra com 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 caixa de giz pastel, 12 cores",
+       "qtd": 1,
+       "cod": 6794,
+       "produto": "GIZ PASTEL OLEOSO C/12 CORES PENTEL",
+       "marca": "PENTEL",
+       "preco": 15.9,
+       "obs": "Giz pastel oleoso Pentel com 12 cores.",
+       "foto": "listas/fotos/6794.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "8 folhas A4 de papel vegetal",
+       "qtd": 1,
+       "cod": 2159,
+       "produto": "VEGETAL A4 (60GR) C/10-USA FOLIEN",
+       "marca": "USA FOLIEN",
+       "preco": 6.9,
+       "obs": "Papel vegetal A4 com 10 folhas.",
+       "foto": "listas/fotos/2159.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 bloco de papel quadriculado 1 cm x 1 cm",
+       "qtd": 1,
+       "cod": 2132,
+       "produto": "BLOCO QUADRICULADO A4 (1X1) C/50F",
+       "marca": "TAMOIO",
+       "preco": 18.9,
+       "obs": "Bloco quadriculado A4 1 x 1 cm com 50 folhas.",
+       "foto": "listas/fotos/2132.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel branco A3, 60 kg, com 50 folhas",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel A4, 70 g, com 50 folhas",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco, pacote com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pacote de papel criativo, formato A4, com 50 folhas",
+       "qtd": 1,
+       "cod": 3340,
+       "produto": "PAPEL CRIATIVE PAPER A4 C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 8.9,
+       "obs": "Papel Criative Paper A4 Griffe com 48 folhas.",
+       "foto": "listas/fotos/3340.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 conjunto de tinta guache 12 cores, 15 ml",
+       "qtd": 1,
+       "cod": 3017,
+       "produto": "GUACHE 15ML C/12-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 14.9,
+       "obs": "Guache Acrilex com 12 cores.",
+       "foto": "listas/fotos/3017.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pote de tinta PVA 250 ml (cor a escolher)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Tinta PVA 250 ml: não temos no momento.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pincel 815 nº 10",
+       "qtd": 1,
+       "cod": 6378,
+       "produto": "PINCEL CHATO 10",
+       "marca": "TIGRE",
+       "preco": 2.5,
+       "obs": "Pincel chato nº 10.",
+       "foto": "listas/fotos/6378.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 pincel 815 nº 14",
+       "qtd": 1,
+       "cod": 10998,
+       "produto": "PINCEL CHATO 14",
+       "preco": 3.0,
+       "obs": "Pincel chato nº 14.",
+       "foto": "listas/fotos/10998.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 telas A3 para pintura (Arte)",
+       "qtd": 2,
+       "cod": 2955,
+       "produto": "TELA PINTURA 30X40",
+       "preco": 15.9,
+       "obs": "Não temos tela A3; vai a tela 30 x 40 cm.",
+       "foto": "listas/fotos/2955.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 jaleco branco de mangas compridas, para Laboratório",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Jaleco: não faz parte do nosso mix.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 camiseta grande para aulas práticas de Arte",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Camiseta: não faz parte do nosso mix. Temos avental escolar branco (consulte a vendedora).",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "1 flauta doce soprano, barroca (aulas de Música)",
+       "qtd": 1,
+       "cod": 6044,
+       "produto": "FLAUTA",
+       "marca": "PLAST'SAND",
+       "preco": 21.9,
+       "foto": "listas/fotos/6044.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 gibis para compor a biblioteca de sala de aula",
+       "qtd": 2,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "2 livros literários para a Biblioteca de Sala (indicados no início do ano letivo)",
+       "qtd": 2,
+       "status": "consultar",
+       "obs": "Títulos indicados pela professora. Consulte a vendedora.",
+       "grupo": "Materiais gerais"
+      },
+      {
+       "descricao": "Etiqueta para identificar o material",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Rolo de etiquetas médias.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Para marcar o material com o nome do aluno"
+      },
+      {
+       "descricao": "1 jogo adequado à idade (memória, sequência lógica, UNO, cartas…; pode ser usado)",
+       "qtd": 1,
+       "cod": 10192,
+       "produto": "QUEBRA CABEÇA DINOSSAUROS C/30PÇ",
+       "marca": "PAIS&FILHO",
+       "preco": 21.9,
+       "obs": "Quebra-cabeça com 30 peças (temos outros jogos: consulte a vendedora).",
+       "foto": "listas/fotos/10192.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "2 revistas (Coquetel, Picolé, cruzadinha ou caça-palavras)",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Revistas de passatempo/almanaque: não fazem parte do nosso mix.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 livro de literatura infantil (adequado à idade, pode ser usado)",
+       "qtd": 1,
+       "status": "consultar",
+       "obs": "Consulte a vendedora.",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 gibi",
+       "qtd": 1,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "1 bloco pautado",
+       "qtd": 1,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "50 folhas de papel colorido tamanho A4, 180 g",
+       "qtd": 1,
+       "cod": 4765,
+       "produto": "COLORSETE A4 C/48 CORES SORTIDAS",
+       "marca": "GRIFFE",
+       "preco": 18.9,
+       "obs": "Colorsete A4 cores sortidas com 48 folhas.",
+       "foto": "listas/fotos/4765.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "50 folhas de papel branco A4",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco, pacote com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      },
+      {
+       "descricao": "Lenço umedecido (fica na mochila do escaninho)",
+       "qtd": 1,
+       "cod": 14659,
+       "produto": "LENÇO UMEDECIDO JOE BABY",
+       "preco": 4.9,
+       "obs": "Lenço umedecido Joe Baby refil com 75 unidades.",
+       "foto": "listas/fotos/14659.jpg",
+       "grupo": "Materiais extras do Integral",
+       "parte": "Só Integral"
+      }
+     ],
+     "observacoes": [
+      "O Colégio Marista tem lista de meio período e lista do Integral: os itens marcados 'Só Integral' são apenas para alunos do Integral.",
+      "Identificar todo o material com o nome completo do estudante e a turma.",
+      "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
+      "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
+      "Início das aulas: 03/02/2027."
      ],
      "idade": "10 anos"
     },
@@ -32306,5 +32306,5 @@
    ]
   }
  ],
- "atualizado": "01/12/2026 14:52"
+ "atualizado": "01/12/2026 15:11"
 }
