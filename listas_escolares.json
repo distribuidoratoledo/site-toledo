@@ -3572,7 +3572,7 @@
        "descricao": "1 lancheira térmica",
        "qtd": 1,
        "status": "consultar",
-       "obs": "Temos lancheiras: consulte a vendedora.",
+       "obs": "Temos lancheiras a partir de R$ 39,90: consulte a vendedora.",
        "grupo": "Trazer na lancheira térmica todos os dias",
        "grupo_aviso": "Temos lancheiras a partir de R$ 39,90"
       },
@@ -4204,7 +4204,7 @@
        "descricao": "1 lancheira térmica",
        "qtd": 1,
        "status": "consultar",
-       "obs": "Temos lancheiras: consulte a vendedora.",
+       "obs": "Temos lancheiras a partir de R$ 39,90: consulte a vendedora.",
        "grupo": "Uso individual"
       },
       {
@@ -5041,7 +5041,7 @@
        "descricao": "1 lancheira térmica",
        "qtd": 1,
        "status": "consultar",
-       "obs": "Temos lancheiras: consulte a vendedora.",
+       "obs": "Temos lancheiras a partir de R$ 39,90: consulte a vendedora.",
        "grupo": "Uso individual"
       },
       {
@@ -5478,7 +5478,7 @@
        "descricao": "1 lancheira térmica",
        "qtd": 1,
        "status": "consultar",
-       "obs": "Temos lancheiras: consulte a vendedora.",
+       "obs": "Temos lancheiras a partir de R$ 39,90: consulte a vendedora.",
        "grupo": "Uso individual"
       },
       {
@@ -8849,7 +8849,8 @@
       "É obrigatório o uso do uniforme oficial Marista, inclusive o agasalho de frio.",
       "Ao longo do ano serão solicitados alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais extras.",
       "No início do ano letivo a professora indicará 2 livros de literatura e 1 jogo pedagógico."
-     ]
+     ],
+     "idade": "1 ano"
     },
     {
      "totais_por_ano": [
@@ -9579,7 +9580,8 @@
       "É obrigatório o uso do uniforme oficial Marista, inclusive o agasalho de frio.",
       "Ao longo do ano serão solicitados alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais extras.",
       "No início do ano letivo a professora indicará 2 livros de literatura e 1 jogo pedagógico."
-     ]
+     ],
+     "idade": "2 anos"
     },
     {
      "totais_por_ano": [
@@ -10220,7 +10222,8 @@
       "Ao longo do ano serão solicitados alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais extras.",
       "No início do ano letivo a professora indicará 3 livros de literatura.",
       "O ISBN é a referência oficial dos livros."
-     ]
+     ],
+     "idade": "3 anos"
     },
     {
      "totais_por_ano": [
@@ -10846,7 +10849,8 @@
       "No início do ano letivo a professora indicará 3 livros de literatura.",
       "O Caderno de Registros (volume 1) é do serviço do Marista e não é comprado pela família.",
       "O ISBN é a referência oficial dos livros."
-     ]
+     ],
+     "idade": "4 anos"
     },
     {
      "totais_por_ano": [
@@ -11613,7 +11617,8 @@
       "No início do ano letivo a professora indicará, pela agenda, 3 livros de literatura e 1 jogo pedagógico.",
       "O Caderno de Registro (volume 2) é do serviço do Marista e não é comprado pela família.",
       "O ISBN é a referência oficial dos livros."
-     ]
+     ],
+     "idade": "5 anos"
     },
     {
      "totais_por_ano": [
@@ -11921,7 +11926,7 @@
        "descricao": "1 merendeira",
        "qtd": 1,
        "status": "consultar",
-       "obs": "Consulte a vendedora.",
+       "obs": "Temos lancheiras a partir de R$ 39,90: consulte a vendedora.",
        "grupo": "Materiais de uso diário"
       },
       {
@@ -11946,7 +11951,7 @@
        "descricao": "1 mochila com o nome da criança (agenda, estojo e demais materiais)",
        "qtd": 1,
        "status": "consultar",
-       "obs": "Consulte a vendedora.",
+       "obs": "Temos mochilas de costas reforçadas a partir de R$ 79,90: consulte a vendedora.",
        "grupo": "Materiais de uso diário"
       },
       {
@@ -12171,7 +12176,8 @@
       "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
       "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
       "Início das aulas: 03/02/2027."
-     ]
+     ],
+     "idade": "4 anos"
     },
     {
      "totais_por_ano": [
@@ -12756,7 +12762,8 @@
       "Os materiais didáticos (Marista Sistema de Ensino, livros de inglês, minidicionário e paradidáticos) não estão nesta lista.",
       "Serão solicitados ao longo do ano: alimentos para práticas de culinária, sucatas, revistas e taxas para eventos culturais.",
       "Início das aulas: 03/02/2027."
-     ]
+     ],
+     "idade": "5 anos"
     },
     {
      "totais_por_ano": [
@@ -30586,7 +30593,7 @@
        "descricao": "1 mochila de fácil transporte, de costas ou com rodinhas",
        "qtd": 1,
        "status": "consultar",
-       "obs": "Consulte a vendedora.",
+       "obs": "Temos mochilas de costas reforçadas a partir de R$ 79,90: consulte a vendedora.",
        "grupo": "Material de uso pessoal"
       },
       {
@@ -31342,7 +31349,7 @@
        "descricao": "1 mochila de fácil transporte, de costas ou com rodinhas",
        "qtd": 1,
        "status": "consultar",
-       "obs": "Consulte a vendedora.",
+       "obs": "Temos mochilas de costas reforçadas a partir de R$ 79,90: consulte a vendedora.",
        "grupo": "Material de uso pessoal"
       },
       {
@@ -32239,7 +32246,7 @@
        "descricao": "1 mochila de fácil transporte, de costas ou com rodinhas",
        "qtd": 1,
        "status": "consultar",
-       "obs": "Consulte a vendedora.",
+       "obs": "Temos mochilas de costas reforçadas a partir de R$ 79,90: consulte a vendedora.",
        "grupo": "Material de uso pessoal"
       },
       {
@@ -32296,5 +32303,5 @@
    ]
   }
  ],
- "atualizado": "01/12/2026 15:14"
+ "atualizado": "01/12/2026 15:15"
 }
