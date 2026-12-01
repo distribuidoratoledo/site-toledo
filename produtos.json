@@ -7153,7 +7153,7 @@
      "marca": "S. DOMINGO",
      "preco": 31.9,
      "img": "produtos/8103.jpg",
-     "saldo": 14
+     "saldo": 11
     },
     {
      "cod": 8245,
@@ -7425,7 +7425,7 @@
      "marca": "SD",
      "preco": 22.9,
      "img": "produtos/5726.jpg",
-     "saldo": 16
+     "saldo": 15
     },
     {
      "cod": 12776,
@@ -7449,7 +7449,7 @@
      "marca": "CREDEAL",
      "preco": 14.9,
      "img": "produtos/8890.jpg",
-     "saldo": 30
+     "saldo": 29
     },
     {
      "cod": 12978,
@@ -7633,7 +7633,7 @@
      "marca": "SD",
      "preco": 24.9,
      "img": "produtos/12990.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 14746,
@@ -8285,14 +8285,6 @@
      "marca": "TILIBRA",
      "preco": 17.9,
      "img": "produtos/7831.jpg",
-     "saldo": 1
-    },
-    {
-     "cod": 11489,
-     "nome": "CADERNO DESENHO CD 80F-REI LEAO",
-     "marca": "TILIBRA",
-     "preco": 12.9,
-     "img": "produtos/11489.jpg",
      "saldo": 1
     },
     {
@@ -9584,7 +9576,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/832.jpg",
-     "saldo": 119
+     "saldo": 116
     },
     {
      "cod": 7905,
@@ -9824,7 +9816,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1896
+     "saldo": 1893
     },
     {
      "cod": 7904,
@@ -9958,7 +9950,7 @@
      "marca": "KORETECH",
      "preco": 2.5,
      "img": "produtos/1031.jpg",
-     "saldo": 3424
+     "saldo": 3411
     },
     {
      "cod": 14619,
@@ -10066,7 +10058,7 @@
      "marca": "ADELBRAS",
      "preco": 7.5,
      "img": "produtos/1293.jpg",
-     "saldo": 307
+     "saldo": 306
     },
     {
      "cod": 1294,
@@ -10176,7 +10168,7 @@
      "marca": "ADELBRAS",
      "preco": 20.9,
      "img": "produtos/11807.jpg",
-     "saldo": 50
+     "saldo": 47
     },
     {
      "cod": 6836,
@@ -11529,7 +11521,7 @@
      "marca": "MINASPEL",
      "preco": 1.5,
      "img": "produtos/5083.jpg",
-     "saldo": 70
+     "saldo": 69
     },
     {
      "cod": 740,
@@ -11565,7 +11557,7 @@
        "cor": "Branco",
        "nome": "CARTAO-BRANCO",
        "img": "produtos/3308.jpg",
-       "saldo": 26
+       "saldo": 24
       },
       {
        "cod": 744,
@@ -12219,14 +12211,14 @@
      "marca": "CHAMEQUINH",
      "preco": 10.9,
      "img": "produtos/2007.jpg",
-     "saldo": 275,
+     "saldo": 274,
      "cores": [
       {
        "cod": 2007,
        "cor": "Amarelo",
        "nome": "PAPEL A4 COLOR. C/100-AMARELO",
        "img": "produtos/2007.jpg",
-       "saldo": 275
+       "saldo": 274
       },
       {
        "cod": 3975,
@@ -12305,7 +12297,7 @@
      "marca": "MASTERPRIN",
      "preco": 39.9,
      "img": "produtos/2096.jpg",
-     "saldo": 3
+     "saldo": 1
     },
     {
      "cod": 11784,
@@ -12585,7 +12577,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/7182.jpg",
-     "saldo": 26
+     "saldo": 25
     },
     {
      "cod": 13876,
@@ -15857,7 +15849,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/14441.jpg",
-     "saldo": 47
+     "saldo": 46
     },
     {
      "cod": 6744,
@@ -16063,7 +16055,7 @@
        "cor": "Fume",
        "nome": "PASTA PP 1CM-FUME",
        "img": "produtos/6797.jpg",
-       "saldo": 121
+       "saldo": 116
       }
      ]
     },
@@ -20545,7 +20537,7 @@
      "marca": "SCRITY",
      "preco": 0.5,
      "img": "produtos/1049.jpg",
-     "saldo": 11272
+     "saldo": 11267
     },
     {
      "cod": 1051,
@@ -20650,26 +20642,34 @@
    "nome": "Encadernação",
    "itens": [
     {
+     "cod": 8715,
+     "nome": "ACETATO A4 (0.17) C/10",
+     "marca": "USA FOLIEN",
+     "preco": 10.9,
+     "img": "produtos/8715.jpg",
+     "saldo": 1
+    },
+    {
      "cod": 660,
      "nome": "CAPA ENCADERNACAO A4 C/10",
      "marca": "PROLAM",
      "preco": 7.9,
      "img": "produtos/660.jpg",
-     "saldo": 174,
+     "saldo": 173,
      "cores": [
       {
        "cod": 660,
        "cor": "Cristal",
        "nome": "CAPA ENCADERNAÇAO A4 C/10 CRISTAL",
        "img": "produtos/660.jpg",
-       "saldo": 174
+       "saldo": 173
       },
       {
        "cod": 661,
        "cor": "Preta",
        "nome": "CAPA ENCADERNAÇAO A4 C/10 PRETA",
        "img": "produtos/661.jpg",
-       "saldo": 208
+       "saldo": 207
       }
      ]
     },
@@ -21423,7 +21423,7 @@
      "marca": "",
      "preco": 29.9,
      "img": "produtos/11738.jpg",
-     "saldo": 50
+     "saldo": 47
     },
     {
      "cod": 2616,
@@ -24708,7 +24708,7 @@
      "marca": "",
      "preco": 26.9,
      "img": "produtos/5937.jpg",
-     "saldo": 22
+     "saldo": 21
     },
     {
      "cod": 2460,
@@ -24796,7 +24796,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 121
+     "saldo": 118
     },
     {
      "cod": 4146,
@@ -24812,7 +24812,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 126
+     "saldo": 123
     },
     {
      "cod": 3887,
@@ -27333,7 +27333,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2710.jpg",
-     "saldo": 133,
+     "saldo": 128,
      "un": "KG"
     },
     {
@@ -28291,7 +28291,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 212,
+     "saldo": 182,
      "un": "KG"
     },
     {
@@ -28734,7 +28734,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 2143
+     "saldo": 2133
     },
     {
      "cod": 2896,
@@ -28750,7 +28750,7 @@
      "marca": "GERAPLAST",
      "preco": 96.9,
      "img": "produtos/4314.jpg",
-     "saldo": 129
+     "saldo": 128
     },
     {
      "cod": 2897,
@@ -28790,7 +28790,7 @@
      "marca": "GERAPLAST",
      "preco": 58.9,
      "img": "produtos/7358.jpg",
-     "saldo": 183
+     "saldo": 182
     },
     {
      "cod": 2902,
@@ -28876,7 +28876,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 5196
+     "saldo": 5106
     },
     {
      "cod": 236,
@@ -32138,7 +32138,7 @@
      "marca": "ENCOPA",
      "preco": 21.9,
      "img": "produtos/89.jpg",
-     "saldo": 30
+     "saldo": 24
     },
     {
      "cod": 168,
@@ -32754,14 +32754,6 @@
      "preco": 2.9,
      "img": "produtos/11562.jpg",
      "saldo": 6
-    },
-    {
-     "cod": 11584,
-     "nome": "APONTADOR MAPED C/D 1F-CANHOTO ROSA",
-     "marca": "MAPED",
-     "preco": 4.9,
-     "img": "produtos/11584.jpg",
-     "saldo": 16
     },
     {
      "cod": 13687,
@@ -34176,7 +34168,7 @@
      "marca": "LEOTACK",
      "preco": 3.9,
      "img": "produtos/933.jpg",
-     "saldo": 1445
+     "saldo": 1441
     },
     {
      "cod": 14579,
