@@ -177,6 +177,8 @@
     .tag.parte { background: #ece6fb; color: #5b3fa8; }
     .tag.breve { background: #e8f0ff; color: #2954a3; }
     .tag.nao { background: #f1f2f4; color: #6b7686; }
+    /* MATERIAL DA ESCOLA (01/12/2026: "quando pedir modelo da escola sempre colocar que e' um material especifico da escola") */
+    .tag.escola { background: #e8eef8; color: #1a2f52; font-weight: 700; }
     .item .qtd { text-align: center; min-width: 56px; font-size: 0.9rem; color: var(--suave); }
     .item .qtd b { display: block; font-size: 1.1rem; color: var(--azul); }
     .item .preco { text-align: right; min-width: 110px; }
@@ -769,9 +771,9 @@
         else if (it.opcional) opcionais += q * p; else total += q * p;
         n++;
         var tag = it.parte ? '<span class="tag parte">' + esc(it.parte) + '</span>' : it.opcional ? '<span class="tag op">Opcional</span>' : it.status === 'em_breve' ? '<span class="tag breve">Em breve</span>'
-                : it.status === 'nao_temos' ? '<span class="tag nao">Não disponível</span>' : it.status === 'consultar' ? '<span class="tag op">Consulte a vendedora</span>' : '';
+                : it.da_escola ? '<span class="tag escola">Material da escola</span>' : it.status === 'nao_temos' ? '<span class="tag nao">Não disponível</span>' : it.status === 'consultar' ? '<span class="tag op">Consulte a vendedora</span>' : '';
         var foto = it.foto ? '<img src="' + esc(it.foto) + '" alt="">' : (it.status === 'nao_temos' || it.status === 'consultar' ? '<span class="sem-foto">—</span>' : '📦')   /* sem a cama (10/11/2026: "o que significa essa imagem?") */;
-        var semP = it.status === 'nao_temos' ? 'Não disponível' : it.status === 'consultar' ? 'Consulte' : 'Em breve';
+        var semP = it.da_escola ? 'Na escola' : it.status === 'nao_temos' ? 'Não disponível' : it.status === 'consultar' ? 'Consulte' : 'Em breve';
         var temSaldo = it.saldo != null, baixo = temSaldo && saldoBaixo(it);
         html += '<tr' + (baixo ? ' class="saldo-baixo"' : '') + '><td class="c-n">' + n + '</td>' +
           '<td class="c-foto"><div class="foto">' + foto + '</div></td>' +
@@ -979,7 +981,7 @@
         var txt3 = [it.obs, txtSaldo].filter(Boolean).join('\n');
         doc.setFont('helvetica', 'italic'); var l3 = txt3 ? doc.splitTextToSize(txt3, W.item - 2 * PAD) : [];
         partes[i] = [l1, l2, l3];
-        var semP = it.status === 'nao_temos' ? 'Não disponível' : it.status === 'consultar' ? 'Consulte' : 'Em breve';
+        var semP = it.da_escola ? 'Na escola' : it.status === 'nao_temos' ? 'Não disponível' : it.status === 'consultar' ? 'Consulte' : 'Em breve';
         return [String(i + 1), '', it.cod ? String(it.cod) : '—', l1.concat(l2, l3).join('\n'), it.marca ? titulo(it.marca) : '—',
                 String(it.qtd == null ? '' : it.qtd), p == null ? semP : rs(p), p == null ? '—' : rs(q * p)];
       }
