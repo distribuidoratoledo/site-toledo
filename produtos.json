@@ -118,7 +118,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1915
+       "saldo": 1914
       },
       {
        "cod": 554,
@@ -1303,7 +1303,7 @@
      "marca": "MOLIN",
      "preco": 7.9,
      "img": "produtos/14481.jpg",
-     "saldo": 33
+     "saldo": 32
     },
     {
      "cod": 14476,
@@ -4952,7 +4952,7 @@
      "marca": "PANAMERICA",
      "preco": 4.5,
      "img": "produtos/319.jpg",
-     "saldo": 34
+     "saldo": 32
     },
     {
      "cod": 13535,
@@ -8538,7 +8538,7 @@
      "marca": "TILIBRA",
      "preco": 18.9,
      "img": "produtos/12800.jpg",
-     "saldo": 22
+     "saldo": 21
     },
     {
      "cod": 5855,
@@ -9204,7 +9204,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/12234.jpg",
-     "saldo": 65
+     "saldo": 63
     },
     {
      "cod": 2575,
@@ -9212,7 +9212,7 @@
      "marca": "JOCAR/CIS",
      "preco": 4.9,
      "img": "produtos/2575.jpg",
-     "saldo": 22
+     "saldo": 20
     }
    ]
   },
@@ -11470,77 +11470,34 @@
      "saldo": 1
     },
     {
-     "cod": 2018,
-     "nome": "CAMURCA",
+     "cod": 15231,
+     "nome": "CAMURÇA-CORES",
      "marca": "ART FLOC",
      "preco": 1.8,
-     "img": "produtos/2018.jpg",
-     "saldo": 21,
-     "cores": [
-      {
-       "cod": 2018,
-       "cor": "Amarelo",
-       "nome": "CAMURÇA-AMARELO",
-       "img": "produtos/2018.jpg",
-       "saldo": 21
-      },
-      {
-       "cod": 2019,
-       "cor": "Azul Royal",
-       "nome": "CAMURÇA-AZUL ROYAL",
-       "img": "produtos/2019.jpg",
-       "saldo": 5
-      },
-      {
-       "cod": 2023,
-       "cor": "Laranja",
-       "nome": "CAMURÇA-LARANJA",
-       "img": "produtos/2023.jpg",
-       "saldo": 11
-      },
-      {
-       "cod": 2024,
-       "cor": "Lilas",
-       "nome": "CAMURÇA-LILAS",
-       "img": "produtos/2024.jpg",
-       "saldo": 2
-      },
-      {
-       "cod": 2025,
-       "cor": "Marrom",
-       "nome": "CAMURÇA-MARROM",
-       "img": "produtos/2025.jpg",
-       "saldo": 1
-      },
-      {
-       "cod": 2026,
-       "cor": "Preto",
-       "nome": "CAMURÇA-PRETO",
-       "img": "produtos/2026.jpg",
-       "saldo": 15
-      },
-      {
-       "cod": 2028,
-       "cor": "Rosa Escuro",
-       "nome": "CAMURÇA-ROSA ESCURO",
-       "img": "produtos/2028.jpg",
-       "saldo": 14
-      },
-      {
-       "cod": 2029,
-       "cor": "Verde Bandeira",
-       "nome": "CAMURÇA-VERDE BANDEIRA",
-       "img": "produtos/2029.jpg",
-       "saldo": 121
-      },
-      {
-       "cod": 2030,
-       "cor": "Vermelho",
-       "nome": "CAMURÇA-VERMELHO",
-       "img": "produtos/2030.jpg",
-       "saldo": 2
-      }
-     ]
+     "img": "produtos/15231.jpg",
+     "saldo": 192,
+     "controle": [
+      "AMARELO",
+      "AZUL ROY",
+      "LARANJA",
+      "LILAS",
+      "MARROM",
+      "PINK",
+      "PRETO",
+      "VERDE BAND",
+      "VERMELHO"
+     ],
+     "saldo_cor": {
+      "AMARELO": 21,
+      "AZUL ROY": 5,
+      "LARANJA": 11,
+      "LILAS": 2,
+      "MARROM": 1,
+      "PINK": 14,
+      "PRETO": 15,
+      "VERDE BAND": 121,
+      "VERMELHO": 2
+     }
     },
     {
      "cod": 673,
@@ -13797,6 +13754,13 @@
        "nome": "TINTA PINCEL 37ML PILOT-PRETO",
        "img": "produtos/2995.jpg",
        "saldo": 42
+      },
+      {
+       "cod": 2996,
+       "cor": "Vermelho",
+       "nome": "TINTA PINCEL 37ML PILOT-VERMELHO",
+       "img": "produtos/2996.jpg",
+       "saldo": 1
       }
      ]
     },
@@ -14961,7 +14925,7 @@
      "marca": "KIT",
      "preco": 10.9,
      "img": "produtos/13579.jpg",
-     "saldo": 4
+     "saldo": 2
     },
     {
      "cod": 13782,
@@ -21187,7 +21151,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/6618.jpg",
-     "saldo": 5
+     "saldo": 2
     },
     {
      "cod": 2478,
@@ -28509,7 +28473,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/252.jpg",
-     "saldo": 9,
+     "saldo": 7,
      "un": "KG"
     },
     {
@@ -28543,7 +28507,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/254.jpg",
-     "saldo": 196,
+     "saldo": 192,
      "un": "KG"
     },
     {
@@ -28863,7 +28827,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1728
+     "saldo": 1727
     },
     {
      "cod": 6646,
@@ -30731,7 +30695,7 @@
      "marca": "",
      "preco": 24.9,
      "img": "produtos/1195.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 1197,
@@ -33687,7 +33651,7 @@
      "marca": "TRIS",
      "preco": 1.5,
      "img": "produtos/11735.jpg",
-     "saldo": 86,
+     "saldo": 85,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -33700,7 +33664,7 @@
       "AMARELO": 20,
       "AZUL": 13,
       "LARANJA": 16,
-      "LILAS": 11,
+      "LILAS": 10,
       "ROSA": 13,
       "VERDE": 13
      }
