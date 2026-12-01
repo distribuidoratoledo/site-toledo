@@ -1002,14 +1002,14 @@
      "marca": "MOLIN",
      "preco": 9.5,
      "img": "produtos/572.jpg",
-     "saldo": 21,
+     "saldo": 16,
      "cores": [
       {
        "cod": 572,
        "cor": "Branca",
        "nome": "CANETA GEL/CONVITE MOLIN-BRANCA",
        "img": "produtos/572.jpg",
-       "saldo": 21
+       "saldo": 16
       },
       {
        "cod": 573,
@@ -2625,7 +2625,7 @@
      "marca": "FABER",
      "preco": 2.0,
      "img": "produtos/5836.jpg",
-     "saldo": 77
+     "saldo": 76
     },
     {
      "cod": 1683,
@@ -2673,7 +2673,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/11566.jpg",
-     "saldo": 273
+     "saldo": 272
     },
     {
      "cod": 11564,
@@ -4233,7 +4233,7 @@
      "marca": "MERCUR",
      "preco": 1.8,
      "img": "produtos/276.jpg",
-     "saldo": 1937
+     "saldo": 1936
     },
     {
      "cod": 4341,
@@ -9584,7 +9584,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/832.jpg",
-     "saldo": 121
+     "saldo": 120
     },
     {
      "cod": 7905,
@@ -9800,7 +9800,7 @@
      "marca": "APLICOLA",
      "preco": 12.9,
      "img": "produtos/14420.jpg",
-     "saldo": 178
+     "saldo": 177
     },
     {
      "cod": 818,
@@ -13007,7 +13007,7 @@
        "cor": "Lilas",
        "nome": "GUACHE 250ML ACRILEX-LILAS",
        "img": "produtos/11882.jpg",
-       "saldo": 89
+       "saldo": 88
       },
       {
        "cod": 11881,
@@ -13035,7 +13035,7 @@
        "cor": "Rosa",
        "nome": "GUACHE 250ML ACRILEX-ROSA",
        "img": "produtos/3026.jpg",
-       "saldo": 71
+       "saldo": 70
       },
       {
        "cod": 3028,
@@ -13233,7 +13233,7 @@
      "marca": "",
      "preco": 3.2,
      "img": "produtos/10994.jpg",
-     "saldo": 183
+     "saldo": 182
     },
     {
      "cod": 10995,
@@ -16992,7 +16992,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14587.jpg",
-     "saldo": 232,
+     "saldo": 231,
      "controle": [
       "AZUL",
       "ROSA",
@@ -17001,7 +17001,7 @@
      ],
      "saldo_cor": {
       "AZUL": 79,
-      "ROSA": 76,
+      "ROSA": 75,
       "ROXO": 38,
       "VERDE": 39
      }
@@ -17050,14 +17050,14 @@
      "marca": "LEO/DUB",
      "preco": 3.9,
      "img": "produtos/6665.jpg",
-     "saldo": 141,
+     "saldo": 139,
      "cores": [
       {
        "cod": 6665,
        "cor": "Azul Celeste / Royal",
        "nome": "EVA GLITER-AZUL CELESTE/ROYAL",
        "img": "produtos/6665.jpg",
-       "saldo": 141
+       "saldo": 139
       },
       {
        "cod": 4829,
@@ -17181,7 +17181,7 @@
        "cor": "Azul Escuro",
        "nome": "EVA LISO-AZUL ESCURO",
        "img": "produtos/1231.jpg",
-       "saldo": 110
+       "saldo": 109
       },
       {
        "cod": 6669,
@@ -17297,7 +17297,7 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3058.jpg",
-     "saldo": 566
+     "saldo": 564
     },
     {
      "cod": 7000,
@@ -20950,7 +20950,7 @@
        "cor": "Azul",
        "nome": "ARQUIVO MORTO (DUPLO)-AZUL",
        "img": "produtos/68.jpg",
-       "saldo": 196
+       "saldo": 192
       },
       {
        "cod": 5170,
@@ -21020,7 +21020,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/9226.jpg",
-     "saldo": 495
+     "saldo": 470
     }
    ]
   },
@@ -21474,7 +21474,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/2616.jpg",
-     "saldo": 45
+     "saldo": 42
     },
     {
      "cod": 11833,
@@ -21664,7 +21664,7 @@
      "marca": "SD",
      "preco": 13.9,
      "img": "produtos/13108.jpg",
-     "saldo": 30
+     "saldo": 29
     },
     {
      "cod": 12462,
@@ -21680,7 +21680,7 @@
      "marca": "SD",
      "preco": 6.9,
      "img": "produtos/13220.jpg",
-     "saldo": 33
+     "saldo": 32
     },
     {
      "cod": 14655,
@@ -21766,14 +21766,14 @@
      "marca": "DELTA",
      "preco": 7.9,
      "img": "produtos/1465.jpg",
-     "saldo": 20,
+     "saldo": 19,
      "cores": [
       {
        "cod": 1465,
        "cor": "Branco",
        "nome": "GIZ DELTA C/64 BRANCO",
        "img": "produtos/1465.jpg",
-       "saldo": 20
+       "saldo": 19
       },
       {
        "cod": 6465,
@@ -23563,7 +23563,7 @@
      "marca": "TRIS",
      "preco": 2.9,
      "img": "produtos/14572.jpg",
-     "saldo": 69,
+     "saldo": 68,
      "controle": [
       "AZUL CL",
       "AZUL ESC",
@@ -23575,7 +23575,7 @@
      "saldo_cor": {
       "AZUL CL": 12,
       "AZUL ESC": 11,
-      "LARANJA": 11,
+      "LARANJA": 10,
       "ROXO": 12,
       "VERDE": 11,
       "VERMELHO": 12
@@ -23631,7 +23631,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14612.jpg",
-     "saldo": 26,
+     "saldo": 25,
      "controle": [
       "AZUL",
       "PINK",
@@ -23641,7 +23641,7 @@
      "saldo_cor": {
       "AZUL": 6,
       "PINK": 6,
-      "ROSA": 8,
+      "ROSA": 7,
       "ROXO": 6
      }
     }
@@ -23817,7 +23817,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 5262
+     "saldo": 5237
     },
     {
      "cod": 944,
@@ -23905,7 +23905,7 @@
      "marca": "COPOPLAST",
      "preco": 3.5,
      "img": "produtos/3342.jpg",
-     "saldo": 132
+     "saldo": 67
     },
     {
      "cod": 14405,
@@ -24871,7 +24871,7 @@
      "marca": "COPOBRAS",
      "preco": 39.9,
      "img": "produtos/2489.jpg",
-     "saldo": 10
+     "saldo": 9
     },
     {
      "cod": 7352,
@@ -25045,7 +25045,7 @@
      "marca": "PLAZAPEL",
      "preco": 5.9,
      "img": "produtos/1444.jpg",
-     "saldo": 56
+     "saldo": 54
     },
     {
      "cod": 4277,
@@ -26711,7 +26711,7 @@
      "marca": "INOVEN",
      "preco": 5.9,
      "img": "produtos/11895.jpg",
-     "saldo": 79
+     "saldo": 78
     },
     {
      "cod": 11896,
@@ -28092,7 +28092,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2840.jpg",
-     "saldo": 201,
+     "saldo": 199,
      "un": "KG"
     },
     {
@@ -28506,7 +28506,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/251.jpg",
-     "saldo": 70,
+     "saldo": 68,
      "un": "KG"
     },
     {
@@ -28791,7 +28791,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 2173
+     "saldo": 2153
     },
     {
      "cod": 2896,
@@ -29795,14 +29795,14 @@
      "marca": "EMFESTA",
      "preco": 3.9,
      "img": "produtos/1321.jpg",
-     "saldo": 7,
+     "saldo": 5,
      "cores": [
       {
        "cod": 1321,
        "cor": "Branco",
        "nome": "FITILHO 50MT BRANCO",
        "img": "produtos/1321.jpg",
-       "saldo": 7
+       "saldo": 5
       },
       {
        "cod": 1323,
@@ -31573,7 +31573,7 @@
      "marca": "",
      "preco": 28.9,
      "img": "produtos/11852.jpg",
-     "saldo": 14
+     "saldo": 12
     },
     {
      "cod": 7015,
@@ -32545,7 +32545,7 @@
        "cor": "Lilas / Rosa",
        "nome": "APONTADOR CIS C/D SPIRO 2F-LILAS/ROSA",
        "img": "produtos/8158.jpg",
-       "saldo": 5
+       "saldo": 4
       }
      ]
     },
@@ -33733,7 +33733,7 @@
      "marca": "TRIS",
      "preco": 7.9,
      "img": "produtos/14565.jpg",
-     "saldo": 70,
+     "saldo": 69,
      "controle": [
       "AM/LARANJA",
       "AM/ROSA",
@@ -33741,7 +33741,7 @@
      ],
      "saldo_cor": {
       "AM/LARANJA": 23,
-      "AM/ROSA": 24,
+      "AM/ROSA": 23,
       "AM/VERDE": 23
      }
     },
