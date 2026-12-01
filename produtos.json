@@ -10042,7 +10042,7 @@
      "marca": "ADELBRAS",
      "preco": 2.0,
      "img": "produtos/1291.jpg",
-     "saldo": 245
+     "saldo": 244
     },
     {
      "cod": 11652,
@@ -10404,7 +10404,7 @@
      "marca": "JOCAR",
      "preco": 15.9,
      "img": "produtos/2301.jpg",
-     "saldo": 12
+     "saldo": 10
     },
     {
      "cod": 2303,
@@ -10933,7 +10933,7 @@
      "marca": "MERCUR",
      "preco": 4.9,
      "img": "produtos/4212.jpg",
-     "saldo": 123
+     "saldo": 122
     },
     {
      "cod": 2618,
@@ -11500,37 +11500,6 @@
      }
     },
     {
-     "cod": 2023,
-     "nome": "CAMURCA",
-     "marca": "ART FLOC",
-     "preco": 1.8,
-     "img": "produtos/2023.jpg",
-     "saldo": 0,
-     "cores": [
-      {
-       "cod": 2023,
-       "cor": "Laranja",
-       "nome": "CAMURÇA-LARANJA",
-       "img": "produtos/2023.jpg",
-       "saldo": 0
-      },
-      {
-       "cod": 2024,
-       "cor": "Lilas",
-       "nome": "CAMURÇA-LILAS",
-       "img": "produtos/2024.jpg",
-       "saldo": 1
-      },
-      {
-       "cod": 2028,
-       "cor": "Rosa Escuro",
-       "nome": "CAMURÇA-ROSA ESCURO",
-       "img": "produtos/2028.jpg",
-       "saldo": 14
-      }
-     ]
-    },
-    {
      "cod": 673,
      "nome": "CARBONO 1F CIS AZUL",
      "marca": "CIS",
@@ -11544,7 +11513,7 @@
      "marca": "CIS",
      "preco": 1.0,
      "img": "produtos/674.jpg",
-     "saldo": 246
+     "saldo": 146
     },
     {
      "cod": 738,
@@ -12234,7 +12203,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 773
+     "saldo": 769
     },
     {
      "cod": 9052,
@@ -12352,7 +12321,7 @@
      "marca": "MASTERPRIN",
      "preco": 12.9,
      "img": "produtos/2099.jpg",
-     "saldo": 182
+     "saldo": 181
     },
     {
      "cod": 2100,
@@ -14377,7 +14346,15 @@
      "marca": "PIM/REFL",
      "preco": 6.9,
      "img": "produtos/13743.jpg",
-     "saldo": 3
+     "saldo": 2
+    },
+    {
+     "cod": 9783,
+     "nome": "SELO CONVITE VERDE BANDEIRA 15MM C/210",
+     "marca": "GRESPAN",
+     "preco": 6.9,
+     "img": "produtos/9783.jpg",
+     "saldo": 1
     },
     {
      "cod": 14668,
@@ -16336,7 +16313,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/12934.jpg",
-     "saldo": 139
+     "saldo": 136
     },
     {
      "cod": 12935,
@@ -16784,7 +16761,7 @@
      "marca": "MASTERPRIN",
      "preco": 11.9,
      "img": "produtos/6633.jpg",
-     "saldo": 92
+     "saldo": 91
     },
     {
      "cod": 2959,
@@ -20681,14 +20658,6 @@
    "nome": "Encadernação",
    "itens": [
     {
-     "cod": 8715,
-     "nome": "ACETATO A4 (0.17) C/10",
-     "marca": "USA FOLIEN",
-     "preco": 10.9,
-     "img": "produtos/8715.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 660,
      "nome": "CAPA ENCADERNACAO A4 C/10",
      "marca": "PROLAM",
@@ -21468,7 +21437,7 @@
      "cod": 2616,
      "nome": "REFIL COLA QUENTE FINO (UNIDADE)",
      "marca": "",
-     "preco": 1.0,
+     "preco": 1.5,
      "img": "produtos/2616.jpg",
      "saldo": 42
     },
@@ -28070,7 +28039,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2838.jpg",
-     "saldo": 247,
+     "saldo": 244,
      "un": "KG"
     },
     {
@@ -28866,7 +28835,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1727
+     "saldo": 1723
     },
     {
      "cod": 6646,
@@ -29879,7 +29848,7 @@
      "marca": "WER",
      "preco": 17.9,
      "img": "produtos/1420.jpg",
-     "saldo": 45
+     "saldo": 38
     },
     {
      "cod": 6948,
@@ -31674,7 +31643,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 1052
+     "saldo": 1050
     },
     {
      "cod": 2155,
