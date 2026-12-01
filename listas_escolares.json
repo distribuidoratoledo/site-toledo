@@ -6991,7 +6991,8 @@
        "descricao": "Agenda",
        "qtd": 1,
        "status": "nao_temos",
-       "obs": "Não disponível.",
+       "obs": "Presente da escola.",
+       "da_escola": true,
        "grupo": "Trazer dentro da mochila",
        "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
       },
@@ -7313,7 +7314,8 @@
        "descricao": "Agenda",
        "qtd": 1,
        "status": "nao_temos",
-       "obs": "Não disponível.",
+       "obs": "Presente da escola.",
+       "da_escola": true,
        "grupo": "Trazer dentro da mochila",
        "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
       },
@@ -7675,7 +7677,8 @@
        "descricao": "Agenda",
        "qtd": 1,
        "status": "nao_temos",
-       "obs": "Não disponível.",
+       "obs": "Presente da escola.",
+       "da_escola": true,
        "grupo": "Trazer dentro da mochila",
        "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
       },
@@ -8061,7 +8064,8 @@
        "descricao": "Agenda",
        "qtd": 1,
        "status": "nao_temos",
-       "obs": "Não disponível.",
+       "obs": "Presente da escola.",
+       "da_escola": true,
        "grupo": "Trazer dentro da mochila",
        "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
       },
@@ -8414,7 +8418,8 @@
        "descricao": "Agenda",
        "qtd": 1,
        "status": "nao_temos",
-       "obs": "Não disponível.",
+       "obs": "Presente da escola.",
+       "da_escola": true,
        "grupo": "Trazer dentro da mochila",
        "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
       },
@@ -15271,28 +15276,32 @@
        "descricao": "Marista Sistema de Ensino",
        "qtd": 1,
        "status": "nao_temos",
-       "obs": "Não disponível.",
+       "obs": "Material integrado ao serviço do Marista: não é adquirido separadamente pelas famílias.",
+       "da_escola": true,
        "grupo": "Materiais didáticos"
       },
       {
        "descricao": "Caderno de Produção Textual",
        "qtd": 1,
        "status": "nao_temos",
-       "obs": "Não disponível.",
+       "obs": "Material integrado ao serviço do Marista: não é adquirido separadamente pelas famílias.",
+       "da_escola": true,
        "grupo": "Materiais didáticos"
       },
       {
        "descricao": "Coleção PREPARA - FTD",
        "qtd": 1,
        "status": "nao_temos",
-       "obs": "Não disponível.",
+       "obs": "Material integrado ao serviço do Marista: não é adquirido separadamente pelas famílias.",
+       "da_escola": true,
        "grupo": "Materiais didáticos"
       },
       {
        "descricao": "Guia da UFMG - Vestibular Seriado",
        "qtd": 1,
        "status": "nao_temos",
-       "obs": "Não disponível.",
+       "obs": "Material integrado ao serviço do Marista: não é adquirido separadamente pelas famílias.",
+       "da_escola": true,
        "grupo": "Materiais didáticos"
       }
      ],
