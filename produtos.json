@@ -183,6 +183,7 @@
      "preco": 3.9,
      "img": "produtos/14904.jpg",
      "saldo": 59,
+     "nova": 1,
      "controle": [
       "1MM",
       "4MM"
@@ -529,7 +530,8 @@
      "marca": "COMPACTOR",
      "preco": 1.9,
      "img": "produtos/14374.jpg",
-     "saldo": 202
+     "saldo": 202,
+     "nova": 1
     },
     {
      "cod": 5084,
@@ -683,7 +685,8 @@
      "marca": "MOLIN",
      "preco": 1.9,
      "img": "produtos/14460.jpg",
-     "saldo": 23
+     "saldo": 23,
+     "nova": 1
     },
     {
      "cod": 10256,
@@ -747,7 +750,8 @@
      "marca": "COMPACOTOR",
      "preco": 6.9,
      "img": "produtos/14399.jpg",
-     "saldo": 70
+     "saldo": 70,
+     "nova": 1
     },
     {
      "cod": 14465,
@@ -762,16 +766,19 @@
        "cor": "Azul",
        "nome": "CANETA GEL MOLIN-AZUL",
        "img": "produtos/14465.jpg",
-       "saldo": 20
+       "saldo": 20,
+       "nova": 1
       },
       {
        "cod": 14466,
        "cor": "Preta",
        "nome": "CANETA GEL MOLIN-PRETA",
        "img": "produtos/14466.jpg",
-       "saldo": 36
+       "saldo": 36,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14469,
@@ -779,7 +786,8 @@
      "marca": "MOLIN",
      "preco": 1.9,
      "img": "produtos/14469.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 14467,
@@ -794,16 +802,19 @@
        "cor": "Laranja",
        "nome": "CANETA GEL MOLIN-LARANJA NEON",
        "img": "produtos/14467.jpg",
-       "saldo": 24
+       "saldo": 24,
+       "nova": 1
       },
       {
        "cod": 14468,
        "cor": "Rosa",
        "nome": "CANETA GEL MOLIN-ROSA NEON",
        "img": "produtos/14468.jpg",
-       "saldo": 23
+       "saldo": 23,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14462,
@@ -811,7 +822,8 @@
      "marca": "MOLIN",
      "preco": 1.9,
      "img": "produtos/14462.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 5240,
@@ -850,7 +862,8 @@
      "marca": "",
      "preco": 14.9,
      "img": "produtos/14597.jpg",
-     "saldo": 36
+     "saldo": 36,
+     "nova": 1
     },
     {
      "cod": 14545,
@@ -859,6 +872,7 @@
      "preco": 21.9,
      "img": "produtos/14545.jpg",
      "saldo": 19,
+     "nova": 1,
      "controle": [
       "BRANCO",
       "LILAS",
@@ -877,6 +891,7 @@
      "preco": 18.9,
      "img": "produtos/14558.jpg",
      "saldo": 14,
+     "nova": 1,
      "controle": [
       "AZUL",
       "AZUL CL",
@@ -895,6 +910,7 @@
      "preco": 12.9,
      "img": "produtos/14598.jpg",
      "saldo": 35,
+     "nova": 1,
      "controle": [
       "AZUL",
       "PRETO"
@@ -911,6 +927,7 @@
      "preco": 16.9,
      "img": "produtos/14550.jpg",
      "saldo": 23,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA",
@@ -985,16 +1002,19 @@
        "cor": "Branca",
        "nome": "CANETA GEL/CONVITE COMPACTOR-BRANCA",
        "img": "produtos/14400.jpg",
-       "saldo": 69
+       "saldo": 69,
+       "nova": 1
       },
       {
        "cod": 5598,
        "cor": "Prata",
        "nome": "CANETA GEL/CONVITE COMPACTOR-PRATA",
        "img": "produtos/5598.jpg",
-       "saldo": 71
+       "saldo": 71,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 572,
@@ -1033,7 +1053,8 @@
      "marca": "COMPACTOR",
      "preco": 42.9,
      "img": "produtos/14398.jpg",
-     "saldo": 17
+     "saldo": 17,
+     "nova": 1
     },
     {
      "cod": 8823,
@@ -1175,7 +1196,8 @@
      "marca": "MOLIN",
      "preco": 6.9,
      "img": "produtos/14464.jpg",
-     "saldo": 23
+     "saldo": 23,
+     "nova": 1
     },
     {
      "cod": 591,
@@ -1191,7 +1213,8 @@
      "marca": "COMPACTOR",
      "preco": 25.9,
      "img": "produtos/14379.jpg",
-     "saldo": 19
+     "saldo": 19,
+     "nova": 1
     },
     {
      "cod": 14397,
@@ -1199,7 +1222,8 @@
      "marca": "COMPACTOR",
      "preco": 25.9,
      "img": "produtos/14397.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14671,
@@ -1207,7 +1231,8 @@
      "marca": "MOLIN",
      "preco": 18.9,
      "img": "produtos/14671.jpg",
-     "saldo": 19
+     "saldo": 19,
+     "nova": 1
     },
     {
      "cod": 12296,
@@ -1223,7 +1248,8 @@
      "marca": "MOLIN",
      "preco": 18.9,
      "img": "produtos/14457.jpg",
-     "saldo": 19
+     "saldo": 19,
+     "nova": 1
     },
     {
      "cod": 12328,
@@ -1239,7 +1265,8 @@
      "marca": "MOLIN",
      "preco": 18.9,
      "img": "produtos/14459.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 12345,
@@ -1271,7 +1298,8 @@
      "marca": "MOLIN",
      "preco": 18.9,
      "img": "produtos/14474.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 12280,
@@ -1287,7 +1315,8 @@
      "marca": "MOLIN",
      "preco": 8.9,
      "img": "produtos/14480.jpg",
-     "saldo": 35
+     "saldo": 35,
+     "nova": 1
     },
     {
      "cod": 12295,
@@ -1303,7 +1332,8 @@
      "marca": "MOLIN",
      "preco": 7.9,
      "img": "produtos/14481.jpg",
-     "saldo": 32
+     "saldo": 32,
+     "nova": 1
     },
     {
      "cod": 14476,
@@ -1311,7 +1341,8 @@
      "marca": "MOLIN",
      "preco": 12.9,
      "img": "produtos/14476.jpg",
-     "saldo": 23
+     "saldo": 23,
+     "nova": 1
     },
     {
      "cod": 14482,
@@ -1319,7 +1350,8 @@
      "marca": "MOLIN",
      "preco": 7.9,
      "img": "produtos/14482.jpg",
-     "saldo": 35
+     "saldo": 35,
+     "nova": 1
     },
     {
      "cod": 14471,
@@ -1327,7 +1359,8 @@
      "marca": "MOLIN",
      "preco": 8.9,
      "img": "produtos/14471.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 12294,
@@ -1778,7 +1811,8 @@
      "marca": "MOLIN",
      "preco": 49.9,
      "img": "produtos/14475.jpg",
-     "saldo": 3
+     "saldo": 3,
+     "nova": 1
     },
     {
      "cod": 14477,
@@ -1786,7 +1820,8 @@
      "marca": "MOLIN",
      "preco": 49.9,
      "img": "produtos/14477.jpg",
-     "saldo": 3
+     "saldo": 3,
+     "nova": 1
     },
     {
      "cod": 13055,
@@ -1834,7 +1869,8 @@
      "marca": "COMPACTOR",
      "preco": 16.9,
      "img": "produtos/14370.jpg",
-     "saldo": 49
+     "saldo": 49,
+     "nova": 1
     },
     {
      "cod": 10826,
@@ -1850,7 +1886,8 @@
      "marca": "COMPACTOR",
      "preco": 11.9,
      "img": "produtos/14378.jpg",
-     "saldo": 29
+     "saldo": 29,
+     "nova": 1
     },
     {
      "cod": 14566,
@@ -1858,7 +1895,8 @@
      "marca": "TRIS",
      "preco": 39.9,
      "img": "produtos/14566.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 14567,
@@ -1866,7 +1904,8 @@
      "marca": "TRIS",
      "preco": 39.9,
      "img": "produtos/14567.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     }
    ]
   },
@@ -2040,7 +2079,8 @@
      "marca": "TRIS",
      "preco": 25.9,
      "img": "produtos/14585.jpg",
-     "saldo": 72
+     "saldo": 72,
+     "nova": 1
     },
     {
      "cod": 12626,
@@ -2056,7 +2096,8 @@
      "marca": "TRIS",
      "preco": 13.9,
      "img": "produtos/14582.jpg",
-     "saldo": 16
+     "saldo": 16,
+     "nova": 1
     },
     {
      "cod": 12683,
@@ -2072,7 +2113,8 @@
      "marca": "TRIS",
      "preco": 26.9,
      "img": "produtos/14583.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 14806,
@@ -2080,7 +2122,8 @@
      "marca": "BIC",
      "preco": 19.9,
      "img": "produtos/14806.jpg",
-     "saldo": 23
+     "saldo": 23,
+     "nova": 1
     },
     {
      "cod": 13447,
@@ -2088,7 +2131,8 @@
      "marca": "CIS",
      "preco": 18.9,
      "img": "produtos/13447.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 14807,
@@ -2096,7 +2140,8 @@
      "marca": "FABER",
      "preco": 49.9,
      "img": "produtos/14807.jpg",
-     "saldo": 71
+     "saldo": 71,
+     "nova": 1
     },
     {
      "cod": 1657,
@@ -2136,7 +2181,8 @@
      "marca": "TRIS",
      "preco": 52.9,
      "img": "produtos/14584.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 1661,
@@ -2168,7 +2214,8 @@
      "marca": "ACRILEX",
      "preco": 59.9,
      "img": "produtos/14625.jpg",
-     "saldo": 36
+     "saldo": 36,
+     "nova": 1
     },
     {
      "cod": 1664,
@@ -2233,6 +2280,7 @@
      "preco": 4.9,
      "img": "produtos/14564.jpg",
      "saldo": 29,
+     "nova": 1,
      "controle": [
       "AZUL",
       "PRETO",
@@ -2737,7 +2785,8 @@
      "marca": "MOLIN",
      "preco": 3.9,
      "img": "produtos/14540.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 12282,
@@ -2833,6 +2882,7 @@
      "preco": 2.0,
      "img": "produtos/14561.jpg",
      "saldo": 23,
+     "nova": 1,
      "controle": [
       "AZUL",
       "CINZA",
@@ -2853,11 +2903,12 @@
      "preco": 1.5,
      "img": "produtos/14560.jpg",
      "saldo": 4,
+     "nova": 1,
      "controle": [
       "AMARELO"
      ],
      "saldo_cor": {
-      "AMARELO": 4
+      "AMARELO": 3
      }
     },
     {
@@ -3112,7 +3163,8 @@
      "marca": "TRIS",
      "preco": 35.9,
      "img": "produtos/14602.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 14570,
@@ -3120,7 +3172,8 @@
      "marca": "TRIS",
      "preco": 35.9,
      "img": "produtos/14570.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 12687,
@@ -3313,7 +3366,8 @@
        "cor": "Azul",
        "nome": "PINCEL COMPACTOR-AZUL",
        "img": "produtos/2330.jpg",
-       "saldo": 358
+       "saldo": 358,
+       "nova": 1
       },
       {
        "cod": 2331,
@@ -3327,7 +3381,8 @@
        "cor": "Verde",
        "nome": "PINCEL COMPACTOR-VERDE",
        "img": "produtos/2332.jpg",
-       "saldo": 72
+       "saldo": 72,
+       "nova": 1
       },
       {
        "cod": 2333,
@@ -3336,7 +3391,8 @@
        "img": "produtos/2333.jpg",
        "saldo": 235
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14367,
@@ -3344,7 +3400,8 @@
      "marca": "COMPACTOR",
      "preco": 10.9,
      "img": "produtos/14367.jpg",
-     "saldo": 143
+     "saldo": 143,
+     "nova": 1
     },
     {
      "cod": 11855,
@@ -3383,23 +3440,27 @@
        "cor": "Azul",
        "nome": "PINCEL Q.BRC RECAR. COMPACTOR-AZUL",
        "img": "produtos/14366.jpg",
-       "saldo": 278
+       "saldo": 278,
+       "nova": 1
       },
       {
        "cod": 14369,
        "cor": "Preto",
        "nome": "PINCEL Q.BRC RECAR. COMPACTOR-PRETO",
        "img": "produtos/14369.jpg",
-       "saldo": 428
+       "saldo": 428,
+       "nova": 1
       },
       {
        "cod": 14368,
        "cor": "Verde",
        "nome": "PINCEL Q.BRC RECAR. COMPACTOR-VERDE",
        "img": "produtos/14368.jpg",
-       "saldo": 71
+       "saldo": 71,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 7731,
@@ -3711,7 +3772,8 @@
      "marca": "MOLIN",
      "preco": 5.9,
      "img": "produtos/14534.jpg",
-     "saldo": 40
+     "saldo": 40,
+     "nova": 1
     },
     {
      "cod": 12247,
@@ -3751,7 +3813,8 @@
      "marca": "FABER",
      "preco": 8.9,
      "img": "produtos/14442.jpg",
-     "saldo": 18
+     "saldo": 18,
+     "nova": 1
     },
     {
      "cod": 7037,
@@ -3783,7 +3846,8 @@
      "marca": "CIS",
      "preco": 12.9,
      "img": "produtos/14222.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 5048,
@@ -3799,7 +3863,8 @@
      "marca": "CIS",
      "preco": 12.9,
      "img": "produtos/14438.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 14237,
@@ -3823,7 +3888,8 @@
      "marca": "COMPACTOR",
      "preco": 8.9,
      "img": "produtos/14371.jpg",
-     "saldo": 67
+     "saldo": 67,
+     "nova": 1
     },
     {
      "cod": 14372,
@@ -3831,7 +3897,8 @@
      "marca": "COMPACTOR",
      "preco": 3.9,
      "img": "produtos/14372.jpg",
-     "saldo": 69
+     "saldo": 69,
+     "nova": 1
     },
     {
      "cod": 14380,
@@ -3839,7 +3906,8 @@
      "marca": "COMPACTOR",
      "preco": 3.9,
      "img": "produtos/14380.jpg",
-     "saldo": 107
+     "saldo": 107,
+     "nova": 1
     },
     {
      "cod": 14376,
@@ -3847,7 +3915,8 @@
      "marca": "COMPACTOR",
      "preco": 9.9,
      "img": "produtos/14376.jpg",
-     "saldo": 102
+     "saldo": 102,
+     "nova": 1
     },
     {
      "cod": 14437,
@@ -3855,7 +3924,8 @@
      "marca": "FABER",
      "preco": 12.9,
      "img": "produtos/14437.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 9158,
@@ -3872,6 +3942,7 @@
      "preco": 5.9,
      "img": "produtos/14555.jpg",
      "saldo": 40,
+     "nova": 1,
      "controle": [
       "AZUL",
       "CINZA",
@@ -3892,6 +3963,7 @@
      "preco": 6.9,
      "img": "produtos/14549.jpg",
      "saldo": 41,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LILAS",
@@ -3912,6 +3984,7 @@
      "preco": 4.9,
      "img": "produtos/14559.jpg",
      "saldo": 45,
+     "nova": 1,
      "controle": [
       "AZUL",
       "PRETO",
@@ -3939,7 +4012,8 @@
      "marca": "COMPACTOR",
      "preco": 8.9,
      "img": "produtos/1713.jpg",
-     "saldo": 69
+     "saldo": 69,
+     "nova": 1
     },
     {
      "cod": 14690,
@@ -3948,6 +4022,7 @@
      "preco": 4.9,
      "img": "produtos/14690.jpg",
      "saldo": 21,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LILAS",
@@ -3976,6 +4051,7 @@
      "preco": 4.9,
      "img": "produtos/14689.jpg",
      "saldo": 21,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -3996,6 +4072,7 @@
      "preco": 5.9,
      "img": "produtos/14605.jpg",
      "saldo": 74,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA",
@@ -4052,6 +4129,7 @@
      "preco": 6.9,
      "img": "produtos/14556.jpg",
      "saldo": 41,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA",
@@ -4072,6 +4150,7 @@
      "preco": 8.9,
      "img": "produtos/14544.jpg",
      "saldo": 32,
+     "nova": 1,
      "controle": [
       "LILAS",
       "ROSA",
@@ -4092,6 +4171,7 @@
      "preco": 7.9,
      "img": "produtos/14606.jpg",
      "saldo": 19,
+     "nova": 1,
      "controle": [
       "LARANJA",
       "ROSA",
@@ -4265,7 +4345,8 @@
      "marca": "MERCUR",
      "preco": 4.9,
      "img": "produtos/14517.jpg",
-     "saldo": 66
+     "saldo": 66,
+     "nova": 1
     },
     {
      "cod": 14520,
@@ -4274,6 +4355,7 @@
      "preco": 5.9,
      "img": "produtos/14520.jpg",
      "saldo": 176,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LILAS",
@@ -4294,6 +4376,7 @@
      "preco": 2.9,
      "img": "produtos/14519.jpg",
      "saldo": 138,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA",
@@ -4314,6 +4397,7 @@
      "preco": 2.9,
      "img": "produtos/14486.jpg",
      "saldo": 216,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LILAS",
@@ -4349,7 +4433,8 @@
      "marca": "MERCUR",
      "preco": 2.9,
      "img": "produtos/14522.jpg",
-     "saldo": 70
+     "saldo": 70,
+     "nova": 1
     },
     {
      "cod": 3223,
@@ -4373,7 +4458,8 @@
      "marca": "MERCUR",
      "preco": 2.9,
      "img": "produtos/14622.jpg",
-     "saldo": 104
+     "saldo": 104,
+     "nova": 1
     },
     {
      "cod": 13083,
@@ -4405,7 +4491,8 @@
      "marca": "MOLIN",
      "preco": 3.9,
      "img": "produtos/14680.jpg",
-     "saldo": 19
+     "saldo": 19,
+     "nova": 1
     },
     {
      "cod": 293,
@@ -4468,6 +4555,7 @@
      "preco": 1.9,
      "img": "produtos/14590.jpg",
      "saldo": 60,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA",
@@ -4488,6 +4576,7 @@
      "preco": 1.9,
      "img": "produtos/14589.jpg",
      "saldo": 67,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -4506,6 +4595,7 @@
      "preco": 5.9,
      "img": "produtos/14548.jpg",
      "saldo": 22,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LILAS",
@@ -4524,6 +4614,7 @@
      "preco": 6.9,
      "img": "produtos/14563.jpg",
      "saldo": 46,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -4541,7 +4632,8 @@
      "marca": "MOLIN",
      "preco": 12.9,
      "img": "produtos/14473.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 7915,
@@ -4557,7 +4649,8 @@
      "marca": "MERCUR",
      "preco": 7.9,
      "img": "produtos/14518.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     }
    ]
   },
@@ -4699,7 +4792,8 @@
      "marca": "TILIBRA",
      "preco": 52.9,
      "img": "produtos/14276.jpg",
-     "saldo": 15
+     "saldo": 15,
+     "nova": 1
     },
     {
      "cod": 10984,
@@ -4984,7 +5078,8 @@
      "marca": "TAMOIO",
      "preco": 7.9,
      "img": "produtos/14790.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14791,
@@ -4992,7 +5087,8 @@
      "marca": "TILIBRA",
      "preco": 7.9,
      "img": "produtos/14791.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14789,
@@ -5000,7 +5096,8 @@
      "marca": "TAMOIO",
      "preco": 5.9,
      "img": "produtos/14789.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 13114,
@@ -5064,7 +5161,8 @@
      "marca": "TILIBRA",
      "preco": 42.9,
      "img": "produtos/14722.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 11438,
@@ -5096,7 +5194,8 @@
      "marca": "TILIBRA",
      "preco": 29.9,
      "img": "produtos/14708.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 5970,
@@ -5120,7 +5219,8 @@
      "marca": "TILIBRA",
      "preco": 67.9,
      "img": "produtos/14729.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 14905,
@@ -5128,7 +5228,8 @@
      "marca": "TILIBRA",
      "preco": 42.9,
      "img": "produtos/14905.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 14723,
@@ -5136,7 +5237,8 @@
      "marca": "TILIBRA",
      "preco": 49.9,
      "img": "produtos/14723.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 12899,
@@ -5160,7 +5262,8 @@
      "marca": "TILIBRA",
      "preco": 67.9,
      "img": "produtos/14730.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 12814,
@@ -5272,7 +5375,8 @@
      "marca": "TILIBRA",
      "preco": 72.9,
      "img": "produtos/14731.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 8252,
@@ -5336,7 +5440,8 @@
      "marca": "TILIBRA",
      "preco": 42.9,
      "img": "produtos/14724.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 12982,
@@ -5464,7 +5569,8 @@
      "marca": "TILIBRA",
      "preco": 67.9,
      "img": "produtos/14732.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 14906,
@@ -5472,7 +5578,8 @@
      "marca": "TILIBRA",
      "preco": 42.9,
      "img": "produtos/14906.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 5623,
@@ -5645,7 +5752,8 @@
      "marca": "TILIBRA",
      "preco": 29.9,
      "img": "produtos/14711.jpg",
-     "saldo": 16
+     "saldo": 16,
+     "nova": 1
     },
     {
      "cod": 13103,
@@ -5701,7 +5809,8 @@
      "marca": "TILIBRA",
      "preco": 25.9,
      "img": "produtos/14700.jpg",
-     "saldo": 120
+     "saldo": 120,
+     "nova": 1
     },
     {
      "cod": 7742,
@@ -5757,7 +5866,8 @@
      "marca": "TILIBRA",
      "preco": 35.9,
      "img": "produtos/14709.jpg",
-     "saldo": 16
+     "saldo": 16,
+     "nova": 1
     },
     {
      "cod": 14710,
@@ -5765,7 +5875,8 @@
      "marca": "TILIBRA",
      "preco": 35.9,
      "img": "produtos/14710.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 12988,
@@ -5875,7 +5986,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14717.jpg",
-     "saldo": 19
+     "saldo": 19,
+     "nova": 1
     },
     {
      "cod": 14703,
@@ -5883,7 +5995,8 @@
      "marca": "TILIBRA",
      "preco": 17.9,
      "img": "produtos/14703.jpg",
-     "saldo": 64
+     "saldo": 64,
+     "nova": 1
     },
     {
      "cod": 8253,
@@ -5899,7 +6012,8 @@
      "marca": "TILIBRA",
      "preco": 42.9,
      "img": "produtos/14726.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14718,
@@ -5907,7 +6021,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14718.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14727,
@@ -5915,7 +6030,8 @@
      "marca": "TILIBRA",
      "preco": 42.9,
      "img": "produtos/14727.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14719,
@@ -5923,7 +6039,8 @@
      "marca": "TILIBRA",
      "preco": 29.9,
      "img": "produtos/14719.jpg",
-     "saldo": 31
+     "saldo": 31,
+     "nova": 1
     },
     {
      "cod": 5610,
@@ -5939,7 +6056,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14716.jpg",
-     "saldo": 32
+     "saldo": 32,
+     "nova": 1
     },
     {
      "cod": 13200,
@@ -6035,7 +6153,8 @@
      "marca": "TILIBRA",
      "preco": 17.9,
      "img": "produtos/14706.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 10469,
@@ -6067,7 +6186,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14721.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 5738,
@@ -6091,7 +6211,8 @@
      "marca": "TILIBRA",
      "preco": 42.9,
      "img": "produtos/14728.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 8402,
@@ -6171,7 +6292,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14720.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 11460,
@@ -6503,7 +6625,8 @@
      "marca": "TILIBRA",
      "preco": 17.9,
      "img": "produtos/14707.jpg",
-     "saldo": 32
+     "saldo": 32,
+     "nova": 1
     },
     {
      "cod": 10926,
@@ -6559,7 +6682,8 @@
      "marca": "TILIBRA",
      "preco": 14.9,
      "img": "produtos/14699.jpg",
-     "saldo": 239
+     "saldo": 239,
+     "nova": 1
     },
     {
      "cod": 7825,
@@ -6607,7 +6731,8 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14704.jpg",
-     "saldo": 64
+     "saldo": 64,
+     "nova": 1
     },
     {
      "cod": 14705,
@@ -6615,7 +6740,8 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14705.jpg",
-     "saldo": 64
+     "saldo": 64,
+     "nova": 1
     },
     {
      "cod": 14783,
@@ -6623,7 +6749,8 @@
      "marca": "ANIMATIVA",
      "preco": 12.9,
      "img": "produtos/14783.jpg",
-     "saldo": 39
+     "saldo": 39,
+     "nova": 1
     },
     {
      "cod": 12387,
@@ -6639,7 +6766,8 @@
      "marca": "TILIBRA",
      "preco": 59.9,
      "img": "produtos/14712.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 8148,
@@ -6663,7 +6791,8 @@
      "marca": "TILIBRA",
      "preco": 51.9,
      "img": "produtos/14701.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 14715,
@@ -6671,7 +6800,8 @@
      "marca": "TILIBRA",
      "preco": 59.9,
      "img": "produtos/14715.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 7780,
@@ -6687,7 +6817,8 @@
      "marca": "TILIBRA",
      "preco": 51.9,
      "img": "produtos/14702.jpg",
-     "saldo": 36
+     "saldo": 36,
+     "nova": 1
     },
     {
      "cod": 13215,
@@ -6711,7 +6842,8 @@
      "marca": "TILIBRA",
      "preco": 69.9,
      "img": "produtos/14713.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 14714,
@@ -6719,7 +6851,8 @@
      "marca": "TILIBRA",
      "preco": 69.9,
      "img": "produtos/14714.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 9335,
@@ -6877,7 +7010,8 @@
      "marca": "MOLIN",
      "preco": 85.9,
      "img": "produtos/14793.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 14794,
@@ -6885,7 +7019,8 @@
      "marca": "MOLIN",
      "preco": 85.9,
      "img": "produtos/14794.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 12318,
@@ -6909,7 +7044,8 @@
      "marca": "MOLIN",
      "preco": 59.9,
      "img": "produtos/14456.jpg",
-     "saldo": 11
+     "saldo": 11,
+     "nova": 1
     },
     {
      "cod": 12341,
@@ -7053,7 +7189,8 @@
      "marca": "TILIBRA",
      "preco": 18.9,
      "img": "produtos/14765.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 11342,
@@ -7092,7 +7229,8 @@
      "marca": "TILIBRA",
      "preco": 12.9,
      "img": "produtos/14737.jpg",
-     "saldo": 50
+     "saldo": 50,
+     "nova": 1
     },
     {
      "cod": 14738,
@@ -7100,7 +7238,8 @@
      "marca": "TILIBRA",
      "preco": 12.9,
      "img": "produtos/14738.jpg",
-     "saldo": 50
+     "saldo": 50,
+     "nova": 1
     },
     {
      "cod": 9989,
@@ -7201,7 +7340,8 @@
      "marca": "TILIBRA",
      "preco": 18.9,
      "img": "produtos/14739.jpg",
-     "saldo": 25
+     "saldo": 25,
+     "nova": 1
     },
     {
      "cod": 14747,
@@ -7209,7 +7349,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14747.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14756,
@@ -7217,7 +7358,8 @@
      "marca": "TILIBRA",
      "preco": 36.9,
      "img": "produtos/14756.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 12786,
@@ -7233,7 +7375,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14745.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 12796,
@@ -7257,7 +7400,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14749.jpg",
-     "saldo": 25
+     "saldo": 25,
+     "nova": 1
     },
     {
      "cod": 5929,
@@ -7273,7 +7417,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14754.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14757,
@@ -7281,7 +7426,8 @@
      "marca": "TILIBRA",
      "preco": 36.9,
      "img": "produtos/14757.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 5658,
@@ -7305,7 +7451,8 @@
      "marca": "TILIBRA",
      "preco": 39.9,
      "img": "produtos/14758.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 7796,
@@ -7345,7 +7492,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14753.jpg",
-     "saldo": 25
+     "saldo": 25,
+     "nova": 1
     },
     {
      "cod": 6294,
@@ -7553,7 +7701,8 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/14750.jpg",
-     "saldo": 25
+     "saldo": 25,
+     "nova": 1
     },
     {
      "cod": 5662,
@@ -7617,7 +7766,8 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/14751.jpg",
-     "saldo": 25
+     "saldo": 25,
+     "nova": 1
     },
     {
      "cod": 12405,
@@ -7641,7 +7791,8 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/14746.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 12971,
@@ -7665,7 +7816,8 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/14752.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 12863,
@@ -7742,23 +7894,27 @@
        "cor": "Laranja",
        "nome": "CADERNO CD 96F TILIBRA (LARANJA)",
        "img": "produtos/14760.jpg",
-       "saldo": 94
+       "saldo": 94,
+       "nova": 1
       },
       {
        "cod": 14761,
        "cor": "Rosa",
        "nome": "CADERNO CD 96F TILIBRA (ROSA)",
        "img": "produtos/14761.jpg",
-       "saldo": 98
+       "saldo": 98,
+       "nova": 1
       },
       {
        "cod": 14762,
        "cor": "Roxo",
        "nome": "CADERNO CD 96F TILIBRA (ROXO)",
        "img": "produtos/14762.jpg",
-       "saldo": 97
+       "saldo": 97,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 6061,
@@ -7790,7 +7946,8 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14740.jpg",
-     "saldo": 100
+     "saldo": 100,
+     "nova": 1
     },
     {
      "cod": 389,
@@ -7908,7 +8065,8 @@
        "cor": "Vermelho",
        "nome": "CADERNO CD S/P 80F TILIBRA (VERMELHO)",
        "img": "produtos/14759.jpg",
-       "saldo": 95
+       "saldo": 95,
+       "nova": 1
       }
      ]
     },
@@ -8054,7 +8212,8 @@
      "marca": "TILIBRA",
      "preco": 16.9,
      "img": "produtos/14770.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 14772,
@@ -8062,7 +8221,8 @@
      "marca": "TILIBRA",
      "preco": 16.9,
      "img": "produtos/14772.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 13171,
@@ -8173,7 +8333,8 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14769.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 12809,
@@ -8189,7 +8350,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14776.jpg",
-     "saldo": 11
+     "saldo": 11,
+     "nova": 1
     },
     {
      "cod": 14777,
@@ -8197,7 +8359,8 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/14777.jpg",
-     "saldo": 16
+     "saldo": 16,
+     "nova": 1
     },
     {
      "cod": 14775,
@@ -8205,7 +8368,8 @@
      "marca": "TILIBRA",
      "preco": 17.9,
      "img": "produtos/14775.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14779,
@@ -8213,7 +8377,8 @@
      "marca": "TILIBRA",
      "preco": 36.9,
      "img": "produtos/14779.jpg",
-     "saldo": 16
+     "saldo": 16,
+     "nova": 1
     },
     {
      "cod": 5669,
@@ -8325,7 +8490,8 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/14778.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14767,
@@ -8333,7 +8499,8 @@
      "marca": "TILIBRA",
      "preco": 16.9,
      "img": "produtos/14767.jpg",
-     "saldo": 60
+     "saldo": 60,
+     "nova": 1
     },
     {
      "cod": 14768,
@@ -8341,7 +8508,8 @@
      "marca": "TILIBRA",
      "preco": 16.9,
      "img": "produtos/14768.jpg",
-     "saldo": 40
+     "saldo": 40,
+     "nova": 1
     },
     {
      "cod": 15029,
@@ -8349,7 +8517,8 @@
      "marca": "TAMOIO",
      "preco": 27.9,
      "img": "produtos/15029.jpg",
-     "saldo": 36
+     "saldo": 36,
+     "nova": 1
     },
     {
      "cod": 13042,
@@ -8405,7 +8574,8 @@
      "marca": "TILIBRA",
      "preco": 159.9,
      "img": "produtos/14792.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 12785,
@@ -8461,7 +8631,8 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14787.jpg",
-     "saldo": 47
+     "saldo": 47,
+     "nova": 1
     },
     {
      "cod": 14788,
@@ -8469,7 +8640,8 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14788.jpg",
-     "saldo": 39
+     "saldo": 39,
+     "nova": 1
     },
     {
      "cod": 12443,
@@ -8546,7 +8718,8 @@
      "marca": "TILIBRA",
      "preco": 11.9,
      "img": "produtos/14908.jpg",
-     "saldo": 38
+     "saldo": 38,
+     "nova": 1
     },
     {
      "cod": 14907,
@@ -8554,7 +8727,8 @@
      "marca": "TILIBRA",
      "preco": 11.9,
      "img": "produtos/14907.jpg",
-     "saldo": 79
+     "saldo": 79,
+     "nova": 1
     },
     {
      "cod": 8755,
@@ -8586,7 +8760,8 @@
      "marca": "TILIBRA",
      "preco": 14.9,
      "img": "produtos/14742.jpg",
-     "saldo": 15
+     "saldo": 15,
+     "nova": 1
     },
     {
      "cod": 14755,
@@ -8594,7 +8769,8 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14755.jpg",
-     "saldo": 15
+     "saldo": 15,
+     "nova": 1
     },
     {
      "cod": 14741,
@@ -8602,7 +8778,8 @@
      "marca": "TILIBRA",
      "preco": 16.9,
      "img": "produtos/14741.jpg",
-     "saldo": 15
+     "saldo": 15,
+     "nova": 1
     },
     {
      "cod": 11479,
@@ -8626,7 +8803,8 @@
      "marca": "TILIBRA",
      "preco": 16.9,
      "img": "produtos/14743.jpg",
-     "saldo": 15
+     "saldo": 15,
+     "nova": 1
     },
     {
      "cod": 14744,
@@ -8634,7 +8812,8 @@
      "marca": "TILIBRA",
      "preco": 16.9,
      "img": "produtos/14744.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 9320,
@@ -8807,7 +8986,8 @@
      "marca": "TILIBRA",
      "preco": 18.9,
      "img": "produtos/14766.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 7031,
@@ -8823,7 +9003,8 @@
      "marca": "TILIBRA",
      "preco": 11.9,
      "img": "produtos/14764.jpg",
-     "saldo": 400
+     "saldo": 400,
+     "nova": 1
     },
     {
      "cod": 14763,
@@ -8831,7 +9012,8 @@
      "marca": "TILIBRA",
      "preco": 11.9,
      "img": "produtos/14763.jpg",
-     "saldo": 100
+     "saldo": 100,
+     "nova": 1
     },
     {
      "cod": 14734,
@@ -8846,23 +9028,27 @@
        "cor": "Azul",
        "nome": "CADERNO TILIBOM CD 80F (AZUL)",
        "img": "produtos/14734.jpg",
-       "saldo": 100
+       "saldo": 100,
+       "nova": 1
       },
       {
        "cod": 14735,
        "cor": "Verde",
        "nome": "CADERNO TILIBOM CD 80F (VERDE)",
        "img": "produtos/14735.jpg",
-       "saldo": 245
+       "saldo": 245,
+       "nova": 1
       },
       {
        "cod": 14736,
        "cor": "Vermelho",
        "nome": "CADERNO TILIBOM CD 80F (VERMELHO)",
        "img": "produtos/14736.jpg",
-       "saldo": 650
+       "saldo": 650,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 8905,
@@ -8886,7 +9072,8 @@
      "marca": "TILIBRA",
      "preco": 26.9,
      "img": "produtos/14733.jpg",
-     "saldo": 25
+     "saldo": 25,
+     "nova": 1
     },
     {
      "cod": 11463,
@@ -8924,7 +9111,8 @@
      "marca": "ACC",
      "preco": 9.9,
      "img": "produtos/14636.jpg",
-     "saldo": 50
+     "saldo": 50,
+     "nova": 1
     },
     {
      "cod": 3993,
@@ -8964,7 +9152,8 @@
      "marca": "ACC",
      "preco": 8.5,
      "img": "produtos/14633.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14634,
@@ -8972,7 +9161,8 @@
      "marca": "ACC",
      "preco": 8.9,
      "img": "produtos/14634.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14635,
@@ -8980,7 +9170,8 @@
      "marca": "ACC",
      "preco": 11.9,
      "img": "produtos/14635.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 5155,
@@ -9124,7 +9315,8 @@
      "marca": "BACCHI",
      "preco": 4.5,
      "img": "produtos/14697.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 12346,
@@ -9140,7 +9332,8 @@
      "marca": "MOLIN",
      "preco": 29.9,
      "img": "produtos/14686.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 14687,
@@ -9148,7 +9341,8 @@
      "marca": "MOLIN",
      "preco": 27.9,
      "img": "produtos/14687.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 12219,
@@ -9384,7 +9578,8 @@
      "marca": "TRIS",
      "preco": 9.9,
      "img": "produtos/14591.jpg",
-     "saldo": 45
+     "saldo": 45,
+     "nova": 1
     },
     {
      "cod": 805,
@@ -9424,7 +9619,8 @@
      "marca": "MERCU",
      "preco": 5.9,
      "img": "produtos/14524.jpg",
-     "saldo": 70
+     "saldo": 70,
+     "nova": 1
     },
     {
      "cod": 811,
@@ -9521,6 +9717,7 @@
      "preco": 8.9,
      "img": "produtos/14604.jpg",
      "saldo": 43,
+     "nova": 1,
      "controle": [
       "LILAS",
       "ROSA"
@@ -9536,7 +9733,8 @@
      "marca": "MOLIN",
      "preco": 5.9,
      "img": "produtos/14478.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 3321,
@@ -9712,7 +9910,8 @@
      "marca": "APLICOLA",
      "preco": 22.9,
      "img": "produtos/14421.jpg",
-     "saldo": 200
+     "saldo": 200,
+     "nova": 1
     },
     {
      "cod": 823,
@@ -9744,7 +9943,8 @@
      "marca": "APLICOLA",
      "preco": 1.9,
      "img": "produtos/14418.jpg",
-     "saldo": 720
+     "saldo": 720,
+     "nova": 1
     },
     {
      "cod": 7903,
@@ -9768,7 +9968,8 @@
      "marca": "TRIS",
      "preco": 2.9,
      "img": "produtos/14601.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 14600,
@@ -9776,7 +9977,8 @@
      "marca": "TRIS",
      "preco": 2.9,
      "img": "produtos/14600.jpg",
-     "saldo": 45
+     "saldo": 45,
+     "nova": 1
     },
     {
      "cod": 12625,
@@ -9792,7 +9994,8 @@
      "marca": "APLICOLA",
      "preco": 12.9,
      "img": "produtos/14420.jpg",
-     "saldo": 177
+     "saldo": 177,
+     "nova": 1
     },
     {
      "cod": 818,
@@ -9816,7 +10019,8 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1893
+     "saldo": 1893,
+     "nova": 1
     },
     {
      "cod": 7904,
@@ -9832,7 +10036,8 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14523.jpg",
-     "saldo": 235
+     "saldo": 235,
+     "nova": 1
     },
     {
      "cod": 822,
@@ -9950,7 +10155,7 @@
      "marca": "KORETECH",
      "preco": 2.5,
      "img": "produtos/1031.jpg",
-     "saldo": 3411
+     "saldo": 3409
     },
     {
      "cod": 14619,
@@ -9958,7 +10163,8 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/14619.jpg",
-     "saldo": 683
+     "saldo": 683,
+     "nova": 1
     },
     {
      "cod": 1021,
@@ -10515,6 +10721,7 @@
      "preco": 9.9,
      "img": "produtos/14603.jpg",
      "saldo": 23,
+     "nova": 1,
      "controle": [
       "LILAS",
       "ROSA",
@@ -10549,6 +10756,7 @@
      "preco": 1.9,
      "img": "produtos/14593.jpg",
      "saldo": 31,
+     "nova": 1,
      "controle": [
       "AZUL",
       "CRISTAL",
@@ -10582,7 +10790,8 @@
      "marca": "ACRILEX",
      "preco": 8.9,
      "img": "produtos/3647.jpg",
-     "saldo": 22
+     "saldo": 22,
+     "nova": 1
     },
     {
      "cod": 7500,
@@ -10598,7 +10807,8 @@
      "marca": "ACRILEX",
      "preco": 8.9,
      "img": "produtos/2639.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 3646,
@@ -10606,7 +10816,8 @@
      "marca": "ACRILEX",
      "preco": 8.9,
      "img": "produtos/3646.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 14592,
@@ -10614,7 +10825,8 @@
      "marca": "TRIS",
      "preco": 13.9,
      "img": "produtos/14592.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 6385,
@@ -10663,6 +10875,7 @@
      "preco": 3.9,
      "img": "produtos/14594.jpg",
      "saldo": 31,
+     "nova": 1,
      "controle": [
       "AZUL",
       "CRISTAL",
@@ -11001,7 +11214,8 @@
      "marca": "THOMPSON",
      "preco": 13.9,
      "img": "produtos/14356.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 1532,
@@ -11017,7 +11231,8 @@
      "marca": "",
      "preco": 36.9,
      "img": "produtos/14396.jpg",
-     "saldo": 27
+     "saldo": 27,
+     "nova": 1
     },
     {
      "cod": 14613,
@@ -11025,7 +11240,8 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/14613.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 10248,
@@ -11121,7 +11337,8 @@
      "marca": "BACCHI",
      "preco": 42.9,
      "img": "produtos/14484.jpg",
-     "saldo": 9
+     "saldo": 9,
+     "nova": 1
     },
     {
      "cod": 1543,
@@ -12195,7 +12412,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 742
+     "saldo": 732
     },
     {
      "cod": 9052,
@@ -12281,7 +12498,8 @@
      "marca": "OFF PAPER",
      "preco": 21.9,
      "img": "produtos/14876.jpg",
-     "saldo": 40
+     "saldo": 40,
+     "nova": 1
     },
     {
      "cod": 6495,
@@ -12845,7 +13063,8 @@
      "marca": "ACRILEX",
      "preco": 19.9,
      "img": "produtos/5395.jpg",
-     "saldo": 47
+     "saldo": 47,
+     "nova": 1
     },
     {
      "cod": 3017,
@@ -13103,6 +13322,7 @@
      "preco": 7.9,
      "img": "produtos/15154.jpg",
      "saldo": 30,
+     "nova": 1,
      "controle": [
       "CHANFRADA",
       "FINA"
@@ -14114,7 +14334,8 @@
      "marca": "TILIBRA",
      "preco": 3.9,
      "img": "produtos/14786.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 7481,
@@ -14258,7 +14479,8 @@
      "marca": "PIMACO",
      "preco": 6.9,
      "img": "produtos/14802.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 13372,
@@ -14346,7 +14568,8 @@
      "marca": "PIM/REFL",
      "preco": 6.9,
      "img": "produtos/14668.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     }
    ]
   },
@@ -14560,7 +14783,8 @@
      "marca": "MAXCRIL",
      "preco": 1.2,
      "img": "produtos/14489.jpg",
-     "saldo": 298
+     "saldo": 298,
+     "nova": 1
     },
     {
      "cod": 9251,
@@ -14591,7 +14815,8 @@
        "cor": "Branco",
        "nome": "ENVELOPE SEGURANÇA ECOMMERCE-32X40 (BRANCO)",
        "img": "produtos/14490.jpg",
-       "saldo": 277
+       "saldo": 277,
+       "nova": 1
       },
       {
        "cod": 9253,
@@ -14600,7 +14825,8 @@
        "img": "produtos/9253.jpg",
        "saldo": 190
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 9254,
@@ -14837,7 +15063,8 @@
      "marca": "MOLIN",
      "preco": 10.9,
      "img": "produtos/14688.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 7493,
@@ -15053,7 +15280,8 @@
      "marca": "TRIS",
      "preco": 49.9,
      "img": "produtos/14595.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 2532,
@@ -15427,7 +15655,8 @@
      "marca": "CHIES",
      "preco": 49.9,
      "img": "produtos/14803.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 2197,
@@ -15753,7 +15982,8 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/14898.jpg",
-     "saldo": 50
+     "saldo": 50,
+     "nova": 1
     },
     {
      "cod": 6799,
@@ -15825,7 +16055,8 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/14451.jpg",
-     "saldo": 195
+     "saldo": 195,
+     "nova": 1
     },
     {
      "cod": 12476,
@@ -15849,7 +16080,8 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/14441.jpg",
-     "saldo": 46
+     "saldo": 46,
+     "nova": 1
     },
     {
      "cod": 6744,
@@ -16166,7 +16398,8 @@
      "marca": "AZUL",
      "preco": 9.31,
      "img": "produtos/14449.jpg",
-     "saldo": 40
+     "saldo": 40,
+     "nova": 1
     },
     {
      "cod": 14450,
@@ -16181,23 +16414,27 @@
        "cor": "Lilas",
        "nome": "PASTA PP 4CM PLASCONY-LOLIPOP LILAS",
        "img": "produtos/14450.jpg",
-       "saldo": 38
+       "saldo": 38,
+       "nova": 1
       },
       {
        "cod": 14448,
        "cor": "Rosa",
        "nome": "PASTA PP 4CM PLASCONY-LOLIPOP ROSA",
        "img": "produtos/14448.jpg",
-       "saldo": 37
+       "saldo": 37,
+       "nova": 1
       },
       {
        "cod": 14447,
        "cor": "Verde",
        "nome": "PASTA PP 4CM PLASCONY-LOLIPOP VERDE",
        "img": "produtos/14447.jpg",
-       "saldo": 40
+       "saldo": 40,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14209,
@@ -16273,21 +16510,24 @@
        "cor": "Lilas",
        "nome": "PASTA PP 5CM PLASCONY-LILAS",
        "img": "produtos/14444.jpg",
-       "saldo": 35
+       "saldo": 35,
+       "nova": 1
       },
       {
        "cod": 14445,
        "cor": "Rosa",
        "nome": "PASTA PP 5CM PLASCONY-ROSA",
        "img": "produtos/14445.jpg",
-       "saldo": 32
+       "saldo": 32,
+       "nova": 1
       },
       {
        "cod": 14446,
        "cor": "Verde",
        "nome": "PASTA PP 5CM PLASCONY-VERDE",
        "img": "produtos/14446.jpg",
-       "saldo": 34
+       "saldo": 34,
+       "nova": 1
       }
      ]
     },
@@ -16329,7 +16569,7 @@
      "marca": "POLIBRAS",
      "preco": 4.9,
      "img": "produtos/7166.jpg",
-     "saldo": 51
+     "saldo": 49
     },
     {
      "cod": 14203,
@@ -16400,7 +16640,8 @@
      "marca": "PLASCONY",
      "preco": 26.9,
      "img": "produtos/14453.jpg",
-     "saldo": 11
+     "saldo": 11,
+     "nova": 1
     },
     {
      "cod": 2267,
@@ -16504,7 +16745,8 @@
      "marca": "PLASCONY",
      "preco": 4.9,
      "img": "produtos/14452.jpg",
-     "saldo": 576
+     "saldo": 576,
+     "nova": 1
     },
     {
      "cod": 2278,
@@ -16590,7 +16832,7 @@
      "marca": "CIPATEX",
      "preco": 9.9,
      "img": "produtos/2412.jpg",
-     "saldo": 150
+     "saldo": 146
     },
     {
      "cod": 4432,
@@ -16778,6 +17020,7 @@
      "preco": 11.9,
      "img": "produtos/14632.jpg",
      "saldo": 120,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA"
@@ -16794,6 +17037,7 @@
      "preco": 9.9,
      "img": "produtos/14637.jpg",
      "saldo": 47,
+     "nova": 1,
      "controle": [
       "LILAS",
       "ROSA"
@@ -16810,6 +17054,7 @@
      "preco": 11.9,
      "img": "produtos/14631.jpg",
      "saldo": 48,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA"
@@ -16922,6 +17167,7 @@
      "preco": 7.9,
      "img": "produtos/14611.jpg",
      "saldo": 39,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA"
@@ -16938,6 +17184,7 @@
      "preco": 5.9,
      "img": "produtos/14596.jpg",
      "saldo": 70,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA",
@@ -16958,6 +17205,7 @@
      "preco": 4.9,
      "img": "produtos/14587.jpg",
      "saldo": 229,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA",
@@ -16977,7 +17225,8 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14588.jpg",
-     "saldo": 231
+     "saldo": 231,
+     "nova": 1
     }
    ]
   },
@@ -17294,7 +17543,8 @@
      "marca": "",
      "preco": 11.9,
      "img": "produtos/14800.jpg",
-     "saldo": 25
+     "saldo": 25,
+     "nova": 1
     },
     {
      "cod": 3062,
@@ -17404,7 +17654,8 @@
      "marca": "LUXCEL",
      "preco": 170.9,
      "img": "produtos/14950.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14951,
@@ -17412,7 +17663,8 @@
      "marca": "LUXCEL",
      "preco": 264.9,
      "img": "produtos/14951.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14949,
@@ -17420,7 +17672,8 @@
      "marca": "LUXCEL",
      "preco": 189.9,
      "img": "produtos/14949.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14948,
@@ -17428,7 +17681,8 @@
      "marca": "LUXCEL",
      "preco": 189.9,
      "img": "produtos/14948.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14867,
@@ -17436,7 +17690,8 @@
      "marca": "LUXCEL",
      "preco": 321.9,
      "img": "produtos/14867.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14868,
@@ -17444,7 +17699,8 @@
      "marca": "LUXCEL",
      "preco": 321.9,
      "img": "produtos/14868.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14947,
@@ -17452,7 +17708,8 @@
      "marca": "LUXCEL",
      "preco": 132.9,
      "img": "produtos/14947.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 12283,
@@ -17468,7 +17725,8 @@
      "marca": "MOLIN",
      "preco": 237.9,
      "img": "produtos/14669.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14670,
@@ -17476,7 +17734,8 @@
      "marca": "MOLIN",
      "preco": 244.9,
      "img": "produtos/14670.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 13413,
@@ -17602,7 +17861,8 @@
      "marca": "LUXCEL",
      "preco": 283.9,
      "img": "produtos/14844.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 15006,
@@ -17617,16 +17877,19 @@
        "cor": "Azul",
        "nome": "MOCHILA COSTAS LUXCEL-HOT WHEELS AZUL",
        "img": "produtos/15006.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 15007,
        "cor": "Preto",
        "nome": "MOCHILA COSTAS LUXCEL-HOT WHEELS PRETO",
        "img": "produtos/15007.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 15011,
@@ -17641,16 +17904,19 @@
        "cor": "Cinza",
        "nome": "MOCHILA COSTAS LUXCEL-LOUD LOUDER CINZA",
        "img": "produtos/15011.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 15010,
        "cor": "Preto",
        "nome": "MOCHILA COSTAS LUXCEL-LOUD LOUDER PRETO",
        "img": "produtos/15010.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 15008,
@@ -17665,16 +17931,19 @@
        "cor": "Azul",
        "nome": "MOCHILA COSTAS LUXCEL-LOUD NAILON AZUL",
        "img": "produtos/15008.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 15009,
        "cor": "Preto",
        "nome": "MOCHILA COSTAS LUXCEL-LOUD NAILON PRETO",
        "img": "produtos/15009.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 15004,
@@ -17682,7 +17951,8 @@
      "marca": "LUXCEL",
      "preco": 102.9,
      "img": "produtos/15004.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 12255,
@@ -17698,7 +17968,8 @@
      "marca": "LUXCEL",
      "preco": 219.9,
      "img": "produtos/15005.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 15012,
@@ -17713,16 +17984,19 @@
        "cor": "Azul",
        "nome": "MOCHILA COSTAS LUXCEL-STITCH BALAO AZUL",
        "img": "produtos/15012.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 15013,
        "cor": "Rosa",
        "nome": "MOCHILA COSTAS LUXCEL-STITCH BALAO ROSA",
        "img": "produtos/15013.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 15014,
@@ -17737,16 +18011,19 @@
        "cor": "Azul",
        "nome": "MOCHILA COSTAS LUXCEL-STITCH NAILON AZUL",
        "img": "produtos/15014.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 15015,
        "cor": "Violeta",
        "nome": "MOCHILA COSTAS LUXCEL-STITCH NAILON VIOLETA",
        "img": "produtos/15015.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14999,
@@ -17761,7 +18038,8 @@
        "cor": "Azul",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU CASUAL 17\" AZUL",
        "img": "produtos/14999.jpg",
-       "saldo": 3
+       "saldo": 3,
+       "nova": 1
       },
       {
        "cod": 12262,
@@ -17777,7 +18055,8 @@
        "img": "produtos/12261.jpg",
        "saldo": 4
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 15000,
@@ -17792,16 +18071,19 @@
        "cor": "Preto",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU CASUAL 18\" PRETO",
        "img": "produtos/15000.jpg",
-       "saldo": 3
+       "saldo": 3,
+       "nova": 1
       },
       {
        "cod": 15001,
        "cor": "Rosa",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU CASUAL 18\" ROSA",
        "img": "produtos/15001.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14881,
@@ -17816,23 +18098,27 @@
        "cor": "Preto",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU CASUAL PRETO",
        "img": "produtos/14881.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14883,
        "cor": "Verde",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU CASUAL VERDE",
        "img": "produtos/14883.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14882,
        "cor": "Violeta",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU CASUAL VIOLETA",
        "img": "produtos/14882.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 15003,
@@ -17847,16 +18133,19 @@
        "cor": "Cinza",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU FIRST CLASS 18\" CINZA",
        "img": "produtos/15003.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 15002,
        "cor": "Preto",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU FIRST CLASS 18\" PRETO",
        "img": "produtos/15002.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14879,
@@ -17871,16 +18160,19 @@
        "cor": "Azul",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU JUVENIL NA AZUL",
        "img": "produtos/14879.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14878,
        "cor": "Preto",
        "nome": "MOCHILA COSTAS LUXCEL-UP4YOU JUVENIL NA PRETO",
        "img": "produtos/14878.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14854,
@@ -17895,16 +18187,19 @@
        "cor": "Azul",
        "nome": "MOCHILA COSTAS LUXCEL-URBANA STITCH AZUL",
        "img": "produtos/14854.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14855,
        "cor": "Roxo",
        "nome": "MOCHILA COSTAS LUXCEL-URBANA STITCH ROXO",
        "img": "produtos/14855.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 10961,
@@ -18039,16 +18334,19 @@
        "cor": "Azul",
        "nome": "MOCHILA MATERNIDADE LUXCEL-GASH NINHO BABY AZUL",
        "img": "produtos/14850.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14851,
        "cor": "Rosa",
        "nome": "MOCHILA MATERNIDADE LUXCEL-GASH NINHO BABY ROSA",
        "img": "produtos/14851.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     }
    ]
   },
@@ -18086,7 +18384,8 @@
      "marca": "LUXCEL",
      "preco": 245.9,
      "img": "produtos/14945.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 15130,
@@ -18094,7 +18393,8 @@
      "marca": "LUXCEL",
      "preco": 360.16,
      "img": "produtos/15130.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14985,
@@ -18109,16 +18409,19 @@
        "cor": "Azul",
        "nome": "MOCHILA CARRINHO LUXCEL-HOT WHEELS AZUL",
        "img": "produtos/14985.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14986,
        "cor": "Preto",
        "nome": "MOCHILA CARRINHO LUXCEL-HOT WHEELS PRETO",
        "img": "produtos/14986.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14987,
@@ -18126,7 +18429,8 @@
      "marca": "LUXCEL",
      "preco": 340.9,
      "img": "produtos/14987.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14984,
@@ -18141,16 +18445,19 @@
        "cor": "Rosa",
        "nome": "MOCHILA CARRINHO LUXCEL-LULUZINHO 4R ROSA",
        "img": "produtos/14984.jpg",
-       "saldo": 4
+       "saldo": 4,
+       "nova": 1
       },
       {
        "cod": 15131,
        "cor": "Verde",
        "nome": "MOCHILA CARRINHO LUXCEL-LULUZINHO 4R VERDE",
        "img": "produtos/15131.jpg",
-       "saldo": 4
+       "saldo": 4,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14981,
@@ -18165,16 +18472,19 @@
        "cor": "Azul",
        "nome": "MOCHILA CARRINHO LUXCEL-LULUZINHO AZUL",
        "img": "produtos/14981.jpg",
-       "saldo": 4
+       "saldo": 4,
+       "nova": 1
       },
       {
        "cod": 14982,
        "cor": "Lilas",
        "nome": "MOCHILA CARRINHO LUXCEL-LULUZINHO LILAS",
        "img": "produtos/14982.jpg",
-       "saldo": 4
+       "saldo": 4,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14983,
@@ -18182,7 +18492,8 @@
      "marca": "LUXCEL",
      "preco": 415.9,
      "img": "produtos/14983.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 13660,
@@ -18198,7 +18509,8 @@
      "marca": "LUXCEL",
      "preco": 302.9,
      "img": "produtos/14944.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14943,
@@ -18206,7 +18518,8 @@
      "marca": "LUXCEL",
      "preco": 302.9,
      "img": "produtos/14943.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14990,
@@ -18214,7 +18527,8 @@
      "marca": "LUXCEL",
      "preco": 661.9,
      "img": "produtos/14990.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 14988,
@@ -18229,16 +18543,19 @@
        "cor": "Azul",
        "nome": "MOCHILA CARRINHO LUXCEL-SONIC AZUL",
        "img": "produtos/14988.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14989,
        "cor": "Preto",
        "nome": "MOCHILA CARRINHO LUXCEL-SONIC PRETO",
        "img": "produtos/14989.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14946,
@@ -18246,7 +18563,8 @@
      "marca": "LUXCEL",
      "preco": 415.9,
      "img": "produtos/14946.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14938,
@@ -18261,16 +18579,19 @@
        "cor": "Azul",
        "nome": "MOCHILA CARRINHO LUXCEL-STITCH AZUL",
        "img": "produtos/14938.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14939,
        "cor": "Rosa",
        "nome": "MOCHILA CARRINHO LUXCEL-STITCH ROSA",
        "img": "produtos/14939.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14991,
@@ -18285,16 +18606,19 @@
        "cor": "Azul",
        "nome": "MOCHILA CARRINHO LUXCEL-STITCH BALAO AZUL",
        "img": "produtos/14991.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14992,
        "cor": "Rosa",
        "nome": "MOCHILA CARRINHO LUXCEL-STITCH BALAO ROSA",
        "img": "produtos/14992.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14993,
@@ -18309,16 +18633,19 @@
        "cor": "Azul",
        "nome": "MOCHILA CARRINHO LUXCEL-STITCH NAILON AZUL",
        "img": "produtos/14993.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14994,
        "cor": "Violeta",
        "nome": "MOCHILA CARRINHO LUXCEL-STITCH NAILON VIOLETA",
        "img": "produtos/14994.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14978,
@@ -18326,7 +18653,8 @@
      "marca": "LUXCEL",
      "preco": 340.9,
      "img": "produtos/14978.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 15158,
@@ -18341,16 +18669,19 @@
        "cor": "Azul",
        "nome": "MOCHILA CARRINHO LUXCEL-UP4YOU EMBORRACHADO AZUL",
        "img": "produtos/15158.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 15159,
        "cor": "Preto",
        "nome": "MOCHILA CARRINHO LUXCEL-UP4YOU EMBORRACHADO PRETO",
        "img": "produtos/15159.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14940,
@@ -18358,7 +18689,8 @@
      "marca": "LUXCEL",
      "preco": 255.9,
      "img": "produtos/14940.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14977,
@@ -18366,7 +18698,8 @@
      "marca": "LUXCEL",
      "preco": 264.9,
      "img": "produtos/14977.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 14979,
@@ -18381,16 +18714,19 @@
        "cor": "Preto",
        "nome": "MOCHILA CARRINHO LUXCEL-UP4YOU SOFT PRETO",
        "img": "produtos/14979.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14980,
        "cor": "Roxo",
        "nome": "MOCHILA CARRINHO LUXCEL-UP4YOU SOFT ROXO",
        "img": "produtos/14980.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14942,
@@ -18398,7 +18734,8 @@
      "marca": "LUXCEL",
      "preco": 264.9,
      "img": "produtos/14942.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14941,
@@ -18406,7 +18743,8 @@
      "marca": "LUXCEL",
      "preco": 321.9,
      "img": "produtos/14941.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 13078,
@@ -18454,14 +18792,6 @@
      "marca": "MT KIDS",
      "preco": 199.9,
      "img": "produtos/7943.jpg",
-     "saldo": 1
-    },
-    {
-     "cod": 6030,
-     "nome": "MOCHILA CARRINHO SEANITE MR40048-SUPER SPIDER",
-     "marca": "SEANITE",
-     "preco": 139.0,
-     "img": "produtos/6030.jpg",
      "saldo": 1
     },
     {
@@ -18555,23 +18885,27 @@
        "cor": "Preto",
        "nome": "BOLSA BAÚ LUXCEL-UP4YOU TOTE NA PRETO",
        "img": "produtos/14884.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14886,
        "cor": "Verde",
        "nome": "BOLSA BAÚ LUXCEL-UP4YOU TOTE NA VERDE",
        "img": "produtos/14886.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14885,
        "cor": "Violeta",
        "nome": "BOLSA BAÚ LUXCEL-UP4YOU TOTE NA VIOLETA",
        "img": "produtos/14885.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14856,
@@ -18586,16 +18920,19 @@
        "cor": "Azul",
        "nome": "BOLSA CARTEIRO LUXCEL-STITCH AZUL",
        "img": "produtos/14856.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14857,
        "cor": "Roxo",
        "nome": "BOLSA CARTEIRO LUXCEL-STITCH ROXO",
        "img": "produtos/14857.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 15023,
@@ -18603,7 +18940,8 @@
      "marca": "LUXCEL",
      "preco": 139.9,
      "img": "produtos/15023.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 10965,
@@ -18651,7 +18989,8 @@
      "marca": "LUXCEL",
      "preco": 205.9,
      "img": "produtos/14846.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14841,
@@ -18666,23 +19005,27 @@
        "cor": "Azul",
        "nome": "BOLSA LUXCEL-GASH REGINA TRANSVERSAL AZUL",
        "img": "produtos/14841.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14840,
        "cor": "Cinza",
        "nome": "BOLSA LUXCEL-GASH REGINA TRANSVERSAL CINZA",
        "img": "produtos/14840.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14839,
        "cor": "Preta",
        "nome": "BOLSA LUXCEL-GASH REGINA TRANSVERSAL PRETA",
        "img": "produtos/14839.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14869,
@@ -18690,7 +19033,8 @@
      "marca": "LUXCEL",
      "preco": 220.9,
      "img": "produtos/14869.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14870,
@@ -18698,7 +19042,8 @@
      "marca": "LUXCEL",
      "preco": 220.9,
      "img": "produtos/14870.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14862,
@@ -18713,16 +19058,19 @@
        "cor": "Azul",
        "nome": "BOLSA LUXCEL-STITCH MATELASSE AZUL",
        "img": "produtos/14862.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14863,
        "cor": "Roxo",
        "nome": "BOLSA LUXCEL-STITCH MATELASSE ROXO",
        "img": "produtos/14863.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14864,
@@ -18737,16 +19085,19 @@
        "cor": "Azul",
        "nome": "BOLSA LUXCEL-STITCH SHOULDER AZUL",
        "img": "produtos/14864.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14866,
        "cor": "Roxo",
        "nome": "BOLSA LUXCEL-STITCH SHOULDER ROXO",
        "img": "produtos/14866.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14890,
@@ -18761,23 +19112,27 @@
        "cor": "Azul",
        "nome": "BOLSA LUXCEL-UP4YOU AZUL",
        "img": "produtos/14890.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14889,
        "cor": "Bege",
        "nome": "BOLSA LUXCEL-UP4YOU BEGE",
        "img": "produtos/14889.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14888,
        "cor": "Preto",
        "nome": "BOLSA LUXCEL-UP4YOU PRETO",
        "img": "produtos/14888.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14894,
@@ -18792,23 +19147,27 @@
        "cor": "Azul",
        "nome": "BOLSA LUXCEL-UP4YOU LUIZA AZUL",
        "img": "produtos/14894.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14893,
        "cor": "Bege",
        "nome": "BOLSA LUXCEL-UP4YOU LUIZA BEGE",
        "img": "produtos/14893.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14892,
        "cor": "Preto",
        "nome": "BOLSA LUXCEL-UP4YOU LUIZA PRETO",
        "img": "produtos/14892.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14875,
@@ -18823,16 +19182,19 @@
        "cor": "Azul",
        "nome": "BOLSA LUXCEL-UP4YOU TOTE COLLEGE AZUL",
        "img": "produtos/14875.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14874,
        "cor": "Lilas",
        "nome": "BOLSA LUXCEL-UP4YOU TOTE COLLEGE LILAS",
        "img": "produtos/14874.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14880,
@@ -18840,7 +19202,8 @@
      "marca": "LUXCEL",
      "preco": 132.9,
      "img": "produtos/14880.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 14887,
@@ -18848,7 +19211,8 @@
      "marca": "LUXCEL",
      "preco": 190.9,
      "img": "produtos/14887.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 14848,
@@ -18863,16 +19227,19 @@
        "cor": "Azul",
        "nome": "BOLSA MATERNIDADE LUXCEL-GASH NINHO BABY AZUL",
        "img": "produtos/14848.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14849,
        "cor": "Rosa",
        "nome": "BOLSA MATERNIDADE LUXCEL-GASH NINHO BABY ROSA",
        "img": "produtos/14849.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14871,
@@ -18880,7 +19247,8 @@
      "marca": "LUXCEL",
      "preco": 161.9,
      "img": "produtos/14871.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14872,
@@ -18888,7 +19256,8 @@
      "marca": "LUXCEL",
      "preco": 161.9,
      "img": "produtos/14872.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 12269,
@@ -18944,7 +19313,8 @@
      "marca": "LUXCEL",
      "preco": 285.9,
      "img": "produtos/14997.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14995,
@@ -18952,7 +19322,8 @@
      "marca": "LUXCEL",
      "preco": 311.9,
      "img": "produtos/14995.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14996,
@@ -18960,7 +19331,8 @@
      "marca": "LUXCEL",
      "preco": 311.9,
      "img": "produtos/14996.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14998,
@@ -18968,7 +19340,8 @@
      "marca": "LUXCEL",
      "preco": 324.9,
      "img": "produtos/14998.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 15018,
@@ -18976,7 +19349,8 @@
      "marca": "LUXCEL",
      "preco": 58.9,
      "img": "produtos/15018.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 15019,
@@ -18984,7 +19358,8 @@
      "marca": "LUXCEL",
      "preco": 88.9,
      "img": "produtos/15019.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 15020,
@@ -18992,7 +19367,8 @@
      "marca": "LUXCEL",
      "preco": 88.9,
      "img": "produtos/15020.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 12893,
@@ -19008,7 +19384,8 @@
      "marca": "LUXCEL",
      "preco": 54.9,
      "img": "produtos/15016.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 15021,
@@ -19016,7 +19393,8 @@
      "marca": "LUXCEL",
      "preco": 58.9,
      "img": "produtos/15021.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 15022,
@@ -19024,7 +19402,8 @@
      "marca": "LUXCEL",
      "preco": 58.9,
      "img": "produtos/15022.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 15132,
@@ -19039,16 +19418,19 @@
        "cor": "Preto",
        "nome": "NECESSAIRE LUXCEL-UP4YOU FITNESS PRETO",
        "img": "produtos/15132.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 15017,
        "cor": "Rosa",
        "nome": "NECESSAIRE LUXCEL-UP4YOU FITNESS ROSA",
        "img": "produtos/15017.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 15133,
@@ -19056,7 +19438,8 @@
      "marca": "LUXCEL",
      "preco": 73.9,
      "img": "produtos/15133.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 14684,
@@ -19064,7 +19447,8 @@
      "marca": "MOLIN",
      "preco": 29.9,
      "img": "produtos/14684.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 13331,
@@ -19080,7 +19464,8 @@
      "marca": "LUXCEL",
      "preco": 117.9,
      "img": "produtos/14930.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 8982,
@@ -19134,7 +19519,8 @@
      "marca": "LUXCEL",
      "preco": 80.9,
      "img": "produtos/14899.jpg",
-     "saldo": 3
+     "saldo": 3,
+     "nova": 1
     },
     {
      "cod": 14901,
@@ -19142,7 +19528,8 @@
      "marca": "LUXCEL",
      "preco": 58.9,
      "img": "produtos/14901.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14902,
@@ -19150,7 +19537,8 @@
      "marca": "LUXCEL",
      "preco": 80.9,
      "img": "produtos/14902.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14910,
@@ -19158,7 +19546,8 @@
      "marca": "LUXCEL",
      "preco": 73.9,
      "img": "produtos/14910.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14903,
@@ -19166,7 +19555,8 @@
      "marca": "LUXCEL",
      "preco": 80.9,
      "img": "produtos/14903.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14918,
@@ -19174,7 +19564,8 @@
      "marca": "LUXCEL",
      "preco": 88.9,
      "img": "produtos/14918.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14897,
@@ -19182,7 +19573,8 @@
      "marca": "LUXCEL",
      "preco": 73.9,
      "img": "produtos/14897.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14896,
@@ -19190,7 +19582,8 @@
      "marca": "LUXCEL",
      "preco": 73.9,
      "img": "produtos/14896.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14919,
@@ -19205,16 +19598,19 @@
        "cor": "Azul",
        "nome": "ESTOJO BOX LUXCEL-SONIC AZUL",
        "img": "produtos/14919.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14920,
        "cor": "Preto",
        "nome": "ESTOJO BOX LUXCEL-SONIC PRETO",
        "img": "produtos/14920.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14921,
@@ -19222,7 +19618,8 @@
      "marca": "LUXCEL",
      "preco": 88.9,
      "img": "produtos/14921.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14923,
@@ -19230,7 +19627,8 @@
      "marca": "LUXCEL",
      "preco": 80.9,
      "img": "produtos/14923.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14924,
@@ -19245,16 +19643,19 @@
        "cor": "Azul",
        "nome": "ESTOJO BOX LUXCEL-STITCH BALAO AZUL",
        "img": "produtos/14924.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14925,
        "cor": "Rosa",
        "nome": "ESTOJO BOX LUXCEL-STITCH BALAO ROSA",
        "img": "produtos/14925.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14911,
@@ -19269,16 +19670,19 @@
        "cor": "Azul",
        "nome": "ESTOJO BOX LUXCEL-UP4YOU EMBORRACHADO AZUL",
        "img": "produtos/14911.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14912,
        "cor": "Preto",
        "nome": "ESTOJO BOX LUXCEL-UP4YOU EMBORRACHADO PRETO",
        "img": "produtos/14912.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14895,
@@ -19286,7 +19690,8 @@
      "marca": "LUXCEL",
      "preco": 58.9,
      "img": "produtos/14895.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 13303,
@@ -19406,7 +19811,8 @@
      "marca": "LUXCEL",
      "preco": 29.9,
      "img": "produtos/14913.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 13445,
@@ -19454,7 +19860,8 @@
      "marca": "LUXCEL",
      "preco": 58.9,
      "img": "produtos/14900.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 13301,
@@ -19478,7 +19885,8 @@
      "marca": "LUXCEL",
      "preco": 59.9,
      "img": "produtos/15118.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 15119,
@@ -19486,7 +19894,8 @@
      "marca": "LUXCEL",
      "preco": 59.9,
      "img": "produtos/15119.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 12422,
@@ -19574,7 +19983,8 @@
      "marca": "MOLIN",
      "preco": 67.9,
      "img": "produtos/14529.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 14530,
@@ -19582,7 +19992,8 @@
      "marca": "MOLIN",
      "preco": 42.9,
      "img": "produtos/14530.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14533,
@@ -19590,7 +20001,8 @@
      "marca": "MOLIN",
      "preco": 36.9,
      "img": "produtos/14533.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 8021,
@@ -19653,16 +20065,19 @@
        "cor": "Azul",
        "nome": "ESTOJO TRIPLO LUXCEL-HOT WHEELS AZUL",
        "img": "produtos/14916.jpg",
-       "saldo": 4
+       "saldo": 4,
+       "nova": 1
       },
       {
        "cod": 14917,
        "cor": "Preto",
        "nome": "ESTOJO TRIPLO LUXCEL-HOT WHEELS PRETO",
        "img": "produtos/14917.jpg",
-       "saldo": 4
+       "saldo": 4,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14922,
@@ -19670,7 +20085,8 @@
      "marca": "LUXCEL",
      "preco": 58.9,
      "img": "produtos/14922.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14926,
@@ -19685,16 +20101,19 @@
        "cor": "Azul",
        "nome": "ESTOJO TRIPLO LUXCEL-STITCH BALAO AZUL",
        "img": "produtos/14926.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14927,
        "cor": "Rosa",
        "nome": "ESTOJO TRIPLO LUXCEL-STITCH BALAO ROSA",
        "img": "produtos/14927.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14928,
@@ -19709,16 +20128,19 @@
        "cor": "Azul",
        "nome": "ESTOJO TRIPLO LUXCEL-STITCH NAILON AZUL",
        "img": "produtos/14928.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14929,
        "cor": "Violeta",
        "nome": "ESTOJO TRIPLO LUXCEL-STITCH NAILON VIOLETA",
        "img": "produtos/14929.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14914,
@@ -19733,16 +20155,19 @@
        "cor": "Preto",
        "nome": "ESTOJO TRIPLO LUXCEL-UP4YOU SOFT PRETO",
        "img": "produtos/14914.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14915,
        "cor": "Roxo",
        "nome": "ESTOJO TRIPLO LUXCEL-UP4YOU SOFT ROXO",
        "img": "produtos/14915.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 12587,
@@ -19806,7 +20231,8 @@
      "marca": "LUXCEL",
      "preco": 59.9,
      "img": "produtos/15120.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     }
    ]
   },
@@ -19836,7 +20262,8 @@
      "marca": "LUXCEL",
      "preco": 94.9,
      "img": "produtos/14957.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 8632,
@@ -19852,7 +20279,8 @@
      "marca": "LUXCEL",
      "preco": 113.9,
      "img": "produtos/14958.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14964,
@@ -19867,16 +20295,19 @@
        "cor": "Azul",
        "nome": "LANCHEIRA LUXCEL-HOT WHEELS AZUL",
        "img": "produtos/14964.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14965,
        "cor": "Preto",
        "nome": "LANCHEIRA LUXCEL-HOT WHEELS PRETO",
        "img": "produtos/14965.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14966,
@@ -19884,7 +20315,8 @@
      "marca": "LUXCEL",
      "preco": 132.9,
      "img": "produtos/14966.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14967,
@@ -19892,7 +20324,8 @@
      "marca": "LUXCEL",
      "preco": 132.9,
      "img": "produtos/14967.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 13664,
@@ -19916,7 +20349,8 @@
      "marca": "LUXCEL",
      "preco": 113.9,
      "img": "produtos/14956.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14955,
@@ -19924,7 +20358,8 @@
      "marca": "LUXCEL",
      "preco": 113.9,
      "img": "produtos/14955.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 15156,
@@ -19939,16 +20374,19 @@
        "cor": "Azul",
        "nome": "LANCHEIRA LUXCEL-SONIC AZUL",
        "img": "produtos/15156.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 15157,
        "cor": "Preto",
        "nome": "LANCHEIRA LUXCEL-SONIC PRETO",
        "img": "produtos/15157.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 13351,
@@ -19964,7 +20402,8 @@
      "marca": "LUXCEL",
      "preco": 132.9,
      "img": "produtos/14968.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14969,
@@ -19972,7 +20411,8 @@
      "marca": "LUXCEL",
      "preco": 151.9,
      "img": "produtos/14969.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 15155,
@@ -19980,7 +20420,8 @@
      "marca": "LUXCEL",
      "preco": 132.9,
      "img": "produtos/15155.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14970,
@@ -19995,16 +20436,19 @@
        "cor": "Azul",
        "nome": "LANCHEIRA LUXCEL-STITCH BALAO AZUL",
        "img": "produtos/14970.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14971,
        "cor": "Rosa",
        "nome": "LANCHEIRA LUXCEL-STITCH BALAO ROSA",
        "img": "produtos/14971.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14972,
@@ -20019,16 +20463,19 @@
        "cor": "Azul",
        "nome": "LANCHEIRA LUXCEL-STITCH NAILON AZUL",
        "img": "produtos/14972.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14973,
        "cor": "Violeta",
        "nome": "LANCHEIRA LUXCEL-STITCH NAILON VIOLETA",
        "img": "produtos/14973.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 12880,
@@ -20052,7 +20499,8 @@
      "marca": "LUXCEL",
      "preco": 94.9,
      "img": "produtos/14960.jpg",
-     "saldo": 16
+     "saldo": 16,
+     "nova": 1
     },
     {
      "cod": 12508,
@@ -20083,23 +20531,27 @@
        "cor": "Azul",
        "nome": "LANCHEIRA LUXCEL-UP4YOU CASUAL AZUL",
        "img": "produtos/14976.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14975,
        "cor": "Lilas",
        "nome": "LANCHEIRA LUXCEL-UP4YOU CASUAL LILAS",
        "img": "produtos/14975.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 14974,
        "cor": "Preto",
        "nome": "LANCHEIRA LUXCEL-UP4YOU CASUAL PRETO",
        "img": "produtos/14974.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14952,
@@ -20107,7 +20559,8 @@
      "marca": "LUXCEL",
      "preco": 75.9,
      "img": "produtos/14952.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14963,
@@ -20115,7 +20568,8 @@
      "marca": "LUXCEL",
      "preco": 113.9,
      "img": "produtos/14963.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 12877,
@@ -20131,7 +20585,8 @@
      "marca": "LUXCEL",
      "preco": 125.9,
      "img": "produtos/15121.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 14961,
@@ -20146,16 +20601,19 @@
        "cor": "Preto",
        "nome": "LANCHEIRA LUXCEL-UP4YOU SOFT PRETO",
        "img": "produtos/14961.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 14962,
        "cor": "Roxo",
        "nome": "LANCHEIRA LUXCEL-UP4YOU SOFT ROXO",
        "img": "produtos/14962.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14954,
@@ -20163,7 +20621,8 @@
      "marca": "LUXCEL",
      "preco": 94.9,
      "img": "produtos/14954.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 14953,
@@ -20171,7 +20630,8 @@
      "marca": "LUXCEL",
      "preco": 94.9,
      "img": "produtos/14953.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 12506,
@@ -20347,7 +20807,8 @@
      "marca": "LUXCEL",
      "preco": 56.9,
      "img": "produtos/14959.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 8528,
@@ -21063,7 +21524,8 @@
      "marca": "TAMOIOS",
      "preco": 15.9,
      "img": "produtos/212.jpg",
-     "saldo": 50
+     "saldo": 50,
+     "nova": 1
     },
     {
      "cod": 213,
@@ -21246,6 +21708,7 @@
      "preco": 5.9,
      "img": "produtos/14599.jpg",
      "saldo": 56,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -21270,6 +21733,7 @@
      "preco": 8.9,
      "img": "produtos/14547.jpg",
      "saldo": 33,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LILAS",
@@ -21399,7 +21863,8 @@
      "marca": "GRAMP LINE",
      "preco": 99.9,
      "img": "produtos/2369.jpg",
-     "saldo": 3
+     "saldo": 3,
+     "nova": 1
     },
     {
      "cod": 8937,
@@ -21525,7 +21990,8 @@
      "marca": "BICHO ESPE",
      "preco": 1.5,
      "img": "produtos/14657.jpg",
-     "saldo": 105
+     "saldo": 105,
+     "nova": 1
     },
     {
      "cod": 8061,
@@ -21549,7 +22015,8 @@
      "marca": "TODO LIVRO",
      "preco": 4.9,
      "img": "produtos/14801.jpg",
-     "saldo": 139
+     "saldo": 139,
+     "nova": 1
     },
     {
      "cod": 14663,
@@ -21557,7 +22024,8 @@
      "marca": "TODO LIVRO",
      "preco": 5.9,
      "img": "produtos/14663.jpg",
-     "saldo": 40
+     "saldo": 40,
+     "nova": 1
     },
     {
      "cod": 14662,
@@ -21565,7 +22033,8 @@
      "marca": "TODOLIVRO",
      "preco": 1.8,
      "img": "produtos/14662.jpg",
-     "saldo": 167
+     "saldo": 167,
+     "nova": 1
     },
     {
      "cod": 13557,
@@ -21637,7 +22106,8 @@
      "marca": "CULTURAMA",
      "preco": 4.9,
      "img": "produtos/14655.jpg",
-     "saldo": 141
+     "saldo": 141,
+     "nova": 1
     },
     {
      "cod": 12465,
@@ -21653,7 +22123,8 @@
      "marca": "TODO LIVRO",
      "preco": 1.5,
      "img": "produtos/14658.jpg",
-     "saldo": 185
+     "saldo": 185,
+     "nova": 1
     },
     {
      "cod": 5281,
@@ -21683,7 +22154,8 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/14435.jpg",
-     "saldo": 48
+     "saldo": 48,
+     "nova": 1
     },
     {
      "cod": 13270,
@@ -21699,7 +22171,8 @@
      "marca": "TRIS",
      "preco": 22.9,
      "img": "produtos/14569.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 14576,
@@ -21707,7 +22180,8 @@
      "marca": "TRIS",
      "preco": 18.9,
      "img": "produtos/14576.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 1465,
@@ -21844,6 +22318,7 @@
      "preco": 13.9,
      "img": "produtos/14434.jpg",
      "saldo": 18,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -21868,6 +22343,7 @@
      "preco": 13.9,
      "img": "produtos/14433.jpg",
      "saldo": 18,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -21892,6 +22368,7 @@
      "preco": 10.9,
      "img": "produtos/14432.jpg",
      "saldo": 21,
+     "nova": 1,
      "controle": [
       "AZUL",
       "DOURADO",
@@ -21915,7 +22392,8 @@
      "marca": "TRIS",
      "preco": 26.9,
      "img": "produtos/14577.jpg",
-     "saldo": 23
+     "saldo": 23,
+     "nova": 1
     },
     {
      "cod": 14578,
@@ -21923,7 +22401,8 @@
      "marca": "TRIS",
      "preco": 32.9,
      "img": "produtos/14578.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 1877,
@@ -22077,7 +22556,8 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/14651.jpg",
-     "saldo": 37
+     "saldo": 37,
+     "nova": 1
     },
     {
      "cod": 14653,
@@ -22085,7 +22565,8 @@
      "marca": "ELKA",
      "preco": 92.9,
      "img": "produtos/14653.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14652,
@@ -22093,7 +22574,8 @@
      "marca": "BUBA",
      "preco": 57.9,
      "img": "produtos/14652.jpg",
-     "saldo": 3
+     "saldo": 3,
+     "nova": 1
     },
     {
      "cod": 14654,
@@ -22101,7 +22583,8 @@
      "marca": "ELKA",
      "preco": 92.9,
      "img": "produtos/14654.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14781,
@@ -22109,7 +22592,8 @@
      "marca": "YINS",
      "preco": 9.9,
      "img": "produtos/14781.jpg",
-     "saldo": 21
+     "saldo": 21,
+     "nova": 1
     },
     {
      "cod": 219,
@@ -22117,7 +22601,8 @@
      "marca": "CARLU",
      "preco": 59.9,
      "img": "produtos/219.jpg",
-     "saldo": 11
+     "saldo": 11,
+     "nova": 1
     },
     {
      "cod": 14644,
@@ -22125,7 +22610,8 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/14644.jpg",
-     "saldo": 37
+     "saldo": 37,
+     "nova": 1
     },
     {
      "cod": 14649,
@@ -22133,7 +22619,8 @@
      "marca": "PICA PAU",
      "preco": 11.9,
      "img": "produtos/14649.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 6107,
@@ -22149,7 +22636,8 @@
      "marca": "PAIS&FILHO",
      "preco": 76.9,
      "img": "produtos/14648.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 8912,
@@ -22165,7 +22653,8 @@
      "marca": "TOY MIX",
      "preco": 30.9,
      "img": "produtos/14650.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 306,
@@ -22221,7 +22710,8 @@
      "marca": "GGB PLAST",
      "preco": 28.9,
      "img": "produtos/14646.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 13505,
@@ -22269,7 +22759,8 @@
      "marca": "MAGIC KIDS",
      "preco": 12.9,
      "img": "produtos/14661.jpg",
-     "saldo": 36
+     "saldo": 36,
+     "nova": 1
     },
     {
      "cod": 6086,
@@ -22285,7 +22776,8 @@
      "marca": "PAIS&FILHO",
      "preco": 62.9,
      "img": "produtos/14642.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 13510,
@@ -22301,7 +22793,8 @@
      "marca": "ELKA",
      "preco": 74.9,
      "img": "produtos/14647.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 14643,
@@ -22309,7 +22802,8 @@
      "marca": "CARLU",
      "preco": 14.9,
      "img": "produtos/14643.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 13511,
@@ -22325,7 +22819,8 @@
      "marca": "GGB PLAST",
      "preco": 19.9,
      "img": "produtos/14640.jpg",
-     "saldo": 48
+     "saldo": 48,
+     "nova": 1
     },
     {
      "cod": 6043,
@@ -22341,7 +22836,8 @@
      "marca": "GGB PLAST",
      "preco": 31.9,
      "img": "produtos/14641.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 14639,
@@ -22349,7 +22845,8 @@
      "marca": "KENDY BRIN",
      "preco": 71.9,
      "img": "produtos/14639.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 13718,
@@ -22381,7 +22878,8 @@
      "marca": "AQUARELA B",
      "preco": 28.9,
      "img": "produtos/14361.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 14360,
@@ -22389,7 +22887,8 @@
      "marca": "PAIS E F",
      "preco": 22.9,
      "img": "produtos/14360.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 5523,
@@ -22413,7 +22912,8 @@
      "marca": "PAIS E F.",
      "preco": 49.9,
      "img": "produtos/14363.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 14364,
@@ -22421,7 +22921,8 @@
      "marca": "PAIS E F",
      "preco": 49.9,
      "img": "produtos/14364.jpg",
-     "saldo": 3
+     "saldo": 3,
+     "nova": 1
     },
     {
      "cod": 1880,
@@ -22445,7 +22946,8 @@
      "marca": "BRINQ.TOIA",
      "preco": 22.9,
      "img": "produtos/14362.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 9192,
@@ -22501,7 +23003,8 @@
      "marca": "BRINQ.TOIA",
      "preco": 26.9,
      "img": "produtos/14656.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 13562,
@@ -23188,14 +23691,15 @@
        "cor": "Branco",
        "nome": "GLITER 3GR-BRANCO",
        "img": "produtos/10285.jpg",
-       "saldo": 21
+       "saldo": 21,
+       "nova": 1
       },
       {
        "cod": 1477,
        "cor": "Ouro",
        "nome": "GLITER 3GR-OURO",
        "img": "produtos/1477.jpg",
-       "saldo": 5
+       "saldo": 4
       },
       {
        "cod": 1478,
@@ -23496,7 +24000,8 @@
      "marca": "TRIS",
      "preco": 14.9,
      "img": "produtos/14574.jpg",
-     "saldo": 11
+     "saldo": 11,
+     "nova": 1
     },
     {
      "cod": 9492,
@@ -23513,6 +24018,7 @@
      "preco": 2.9,
      "img": "produtos/14572.jpg",
      "saldo": 68,
+     "nova": 1,
      "controle": [
       "AZUL CL",
       "AZUL ESC",
@@ -23537,6 +24043,7 @@
      "preco": 3.9,
      "img": "produtos/14573.jpg",
      "saldo": 24,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -23557,6 +24064,7 @@
      "preco": 2.9,
      "img": "produtos/14571.jpg",
      "saldo": 55,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "LARANJA",
@@ -23581,6 +24089,7 @@
      "preco": 3.9,
      "img": "produtos/14612.jpg",
      "saldo": 25,
+     "nova": 1,
      "controle": [
       "AZUL",
       "PINK",
@@ -23712,7 +24221,8 @@
      "marca": "",
      "preco": 54.9,
      "img": "produtos/14515.jpg",
-     "saldo": 9
+     "saldo": 9,
+     "nova": 1
     },
     {
      "cod": 6936,
@@ -23734,7 +24244,8 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 793
+     "saldo": 793,
+     "nova": 1
     },
     {
      "cod": 938,
@@ -23766,7 +24277,8 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 5114
+     "saldo": 5109,
+     "nova": 1
     },
     {
      "cod": 944,
@@ -23790,7 +24302,8 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 858
+     "saldo": 858,
+     "nova": 1
     },
     {
      "cod": 949,
@@ -23798,7 +24311,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 619
+     "saldo": 617
     },
     {
      "cod": 14407,
@@ -23806,7 +24319,8 @@
      "marca": "COPOMAIS",
      "preco": 8.9,
      "img": "produtos/14407.jpg",
-     "saldo": 145
+     "saldo": 145,
+     "nova": 1
     },
     {
      "cod": 8806,
@@ -23830,7 +24344,8 @@
      "marca": "COPOMAIS",
      "preco": 10.9,
      "img": "produtos/14408.jpg",
-     "saldo": 93
+     "saldo": 93,
+     "nova": 1
     },
     {
      "cod": 954,
@@ -23846,7 +24361,8 @@
      "marca": "COPOMAIS",
      "preco": 2.9,
      "img": "produtos/14403.jpg",
-     "saldo": 564
+     "saldo": 564,
+     "nova": 1
     },
     {
      "cod": 3342,
@@ -23862,7 +24378,8 @@
      "marca": "COPOMAIS",
      "preco": 5.9,
      "img": "produtos/14405.jpg",
-     "saldo": 177
+     "saldo": 177,
+     "nova": 1
     },
     {
      "cod": 960,
@@ -24022,7 +24539,8 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 491
+     "saldo": 491,
+     "nova": 1
     },
     {
      "cod": 2923,
@@ -24046,7 +24564,8 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14412.jpg",
-     "saldo": 496
+     "saldo": 496,
+     "nova": 1
     },
     {
      "cod": 2934,
@@ -24780,7 +25299,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/1867.jpg",
-     "saldo": 33
+     "saldo": 29
     },
     {
      "cod": 2937,
@@ -24788,7 +25307,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 117
+     "saldo": 112
     },
     {
      "cod": 4146,
@@ -24804,7 +25323,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 122
+     "saldo": 120
     },
     {
      "cod": 3887,
@@ -24938,7 +25457,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 1198
+     "saldo": 1197
     },
     {
      "cod": 880,
@@ -24954,7 +25473,8 @@
      "marca": "STRAWPLAST",
      "preco": 3.9,
      "img": "produtos/14417.jpg",
-     "saldo": 39
+     "saldo": 39,
+     "nova": 1
     },
     {
      "cod": 11601,
@@ -25088,7 +25608,8 @@
      "marca": "PLASZOM",
      "preco": 36.9,
      "img": "produtos/15027.jpg",
-     "saldo": 114
+     "saldo": 114,
+     "nova": 1
     },
     {
      "cod": 2495,
@@ -25136,7 +25657,8 @@
      "marca": "ULTRA",
      "preco": 10.9,
      "img": "produtos/15025.jpg",
-     "saldo": 297
+     "saldo": 297,
+     "nova": 1
     },
     {
      "cod": 15028,
@@ -25144,7 +25666,8 @@
      "marca": "PLASZOM",
      "preco": 11.9,
      "img": "produtos/15028.jpg",
-     "saldo": 195
+     "saldo": 195,
+     "nova": 1
     },
     {
      "cod": 15026,
@@ -25152,7 +25675,8 @@
      "marca": "ULTRA",
      "preco": 11.9,
      "img": "produtos/15026.jpg",
-     "saldo": 909
+     "saldo": 909,
+     "nova": 1
     },
     {
      "cod": 14835,
@@ -25160,7 +25684,8 @@
      "marca": "GALVANOTEK",
      "preco": 15.9,
      "img": "produtos/14835.jpg",
-     "saldo": 17
+     "saldo": 17,
+     "nova": 1
     },
     {
      "cod": 11853,
@@ -25208,7 +25733,8 @@
      "marca": "COPOMAIS",
      "preco": 5.9,
      "img": "produtos/14410.jpg",
-     "saldo": 489
+     "saldo": 489,
+     "nova": 1
     },
     {
      "cod": 7343,
@@ -25224,7 +25750,8 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14411.jpg",
-     "saldo": 584
+     "saldo": 584,
+     "nova": 1
     },
     {
      "cod": 13873,
@@ -25304,7 +25831,8 @@
      "marca": "ULTRA",
      "preco": 17.9,
      "img": "produtos/14823.jpg",
-     "saldo": 165
+     "saldo": 165,
+     "nova": 1
     },
     {
      "cod": 11690,
@@ -25670,7 +26198,8 @@
      "marca": "",
      "preco": 89.9,
      "img": "produtos/14427.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 1367,
@@ -25726,7 +26255,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 46
+     "saldo": 44
     },
     {
      "cod": 1376,
@@ -25782,7 +26311,8 @@
      "marca": "",
      "preco": 26.9,
      "img": "produtos/14621.jpg",
-     "saldo": 3
+     "saldo": 3,
+     "nova": 1
     }
    ]
   },
@@ -25986,7 +26516,7 @@
      "marca": "PLASTIBOX",
      "preco": 5.5,
      "img": "produtos/2131.jpg",
-     "saldo": 504
+     "saldo": 502
     },
     {
      "cod": 7019,
@@ -26050,7 +26580,8 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/14665.jpg",
-     "saldo": 7
+     "saldo": 7,
+     "nova": 1
     },
     {
      "cod": 14664,
@@ -26058,7 +26589,8 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/14664.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 14666,
@@ -26066,7 +26598,8 @@
      "marca": "",
      "preco": 38.9,
      "img": "produtos/14666.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 9056,
@@ -26248,7 +26781,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 284
+     "saldo": 282
     },
     {
      "cod": 3951,
@@ -26288,7 +26821,8 @@
      "marca": "LIMPMAX",
      "preco": 2.9,
      "img": "produtos/14698.jpg",
-     "saldo": 230
+     "saldo": 230,
+     "nova": 1
     },
     {
      "cod": 1555,
@@ -26494,7 +27028,8 @@
      "marca": "MELLO",
      "preco": 79.9,
      "img": "produtos/14487.jpg",
-     "saldo": 7
+     "saldo": 7,
+     "nova": 1
     },
     {
      "cod": 1348,
@@ -26914,7 +27449,8 @@
      "marca": "LANCHERO",
      "preco": 10.9,
      "img": "produtos/14415.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 2699,
@@ -26992,7 +27528,7 @@
      "marca": "DECOPLAST",
      "preco": 92.9,
      "img": "produtos/1452.jpg",
-     "saldo": 34
+     "saldo": 33
     },
     {
      "cod": 14933,
@@ -27000,7 +27536,8 @@
      "marca": "LUXCEL",
      "preco": 68.9,
      "img": "produtos/14933.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 14937,
@@ -27008,7 +27545,8 @@
      "marca": "LUXCEL",
      "preco": 102.9,
      "img": "produtos/14937.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 14936,
@@ -27023,16 +27561,19 @@
        "cor": "Branco",
        "nome": "GARRAFA INOX 600ML LUXCEL-UP4YOU BRANCO",
        "img": "produtos/14936.jpg",
-       "saldo": 6
+       "saldo": 6,
+       "nova": 1
       },
       {
        "cod": 14935,
        "cor": "Verde",
        "nome": "GARRAFA INOX 600ML LUXCEL-UP4YOU VERDE",
        "img": "produtos/14935.jpg",
-       "saldo": 6
+       "saldo": 6,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14934,
@@ -27040,7 +27581,8 @@
      "marca": "LUXCEL",
      "preco": 75.9,
      "img": "produtos/14934.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 14931,
@@ -27055,16 +27597,19 @@
        "cor": "Azul",
        "nome": "GARRAFA INOX 800ML LUXCEL-UP4YOU AZUL",
        "img": "produtos/14931.jpg",
-       "saldo": 6
+       "saldo": 6,
+       "nova": 1
       },
       {
        "cod": 14932,
        "cor": "Preto",
        "nome": "GARRAFA INOX 800ML LUXCEL-UP4YOU PRETO",
        "img": "produtos/14932.jpg",
-       "saldo": 6
+       "saldo": 6,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 14678,
@@ -27072,7 +27617,8 @@
      "marca": "TERMOLAR",
      "preco": 42.9,
      "img": "produtos/14678.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 7553,
@@ -27088,7 +27634,8 @@
      "marca": "TIBA",
      "preco": 6.9,
      "img": "produtos/14675.jpg",
-     "saldo": 23
+     "saldo": 23,
+     "nova": 1
     },
     {
      "cod": 14674,
@@ -27096,7 +27643,8 @@
      "marca": "TIBA",
      "preco": 6.9,
      "img": "produtos/14674.jpg",
-     "saldo": 24
+     "saldo": 24,
+     "nova": 1
     },
     {
      "cod": 14685,
@@ -27105,6 +27653,7 @@
      "preco": 9.9,
      "img": "produtos/14685.jpg",
      "saldo": 22,
+     "nova": 1,
      "controle": [
       "AZUL",
       "PRETO",
@@ -27122,7 +27671,8 @@
      "marca": "BANDEIRANT",
      "preco": 14.9,
      "img": "produtos/14694.jpg",
-     "saldo": 4
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 11581,
@@ -27138,7 +27688,8 @@
      "marca": "",
      "preco": 14.9,
      "img": "produtos/14693.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 13316,
@@ -27179,6 +27730,7 @@
      "preco": 12.9,
      "img": "produtos/14677.jpg",
      "saldo": 24,
+     "nova": 1,
      "controle": [
       "AZUL",
       "PRETO",
@@ -27212,7 +27764,8 @@
      "marca": "BANDEIRANT",
      "preco": 13.9,
      "img": "produtos/14696.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 13321,
@@ -27298,7 +27851,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2707.jpg",
-     "saldo": 10,
+     "saldo": 8,
      "un": "KG"
     },
     {
@@ -27415,7 +27968,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/2719.jpg",
-     "saldo": 105,
+     "saldo": 102,
      "un": "KG"
     },
     {
@@ -27632,7 +28185,8 @@
      "preco": 32.9,
      "img": "produtos/14426.jpg",
      "saldo": 116,
-     "un": "KG"
+     "un": "KG",
+     "nova": 1
     },
     {
      "cod": 2738,
@@ -27640,7 +28194,7 @@
      "marca": "KROMASSA",
      "preco": 17.9,
      "img": "produtos/2738.jpg",
-     "saldo": 116
+     "saldo": 111
     },
     {
      "cod": 2766,
@@ -27848,7 +28402,8 @@
      "marca": "ALIPROT",
      "preco": 196.9,
      "img": "produtos/14624.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14514,
@@ -27856,7 +28411,8 @@
      "marca": "",
      "preco": 289.0,
      "img": "produtos/14514.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 7178,
@@ -27974,7 +28530,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 327
+     "saldo": 317
     },
     {
      "cod": 10972,
@@ -28255,7 +28811,8 @@
        "cor": "Rosa Bebe",
        "nome": "SACOLA PH 40X50 C/50-ROSA BEBE",
        "img": "produtos/14516.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       }
      ]
     },
@@ -28283,7 +28840,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 180,
+     "saldo": 179,
      "un": "KG"
     },
     {
@@ -28292,7 +28849,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 389,
+     "saldo": 388,
      "un": "KG"
     },
     {
@@ -28310,7 +28867,7 @@
      "marca": "",
      "preco": 35.9,
      "img": "produtos/3964.jpg",
-     "saldo": 32
+     "saldo": 29
     },
     {
      "cod": 2877,
@@ -28318,7 +28875,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 144
+     "saldo": 139
     }
    ]
   },
@@ -28774,7 +29331,7 @@
      "marca": "GERAPLAST",
      "preco": 34.9,
      "img": "produtos/2901.jpg",
-     "saldo": 92
+     "saldo": 91
     },
     {
      "cod": 7358,
@@ -28812,7 +29369,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1662
+     "saldo": 1661
     },
     {
      "cod": 6646,
@@ -29088,7 +29645,7 @@
      "marca": "RIO BRANCO",
      "preco": 5.9,
      "img": "produtos/4935.jpg",
-     "saldo": 474
+     "saldo": 469
     },
     {
      "cod": 4285,
@@ -30247,7 +30804,8 @@
      "preco": 29.9,
      "img": "produtos/260.jpg",
      "saldo": 6,
-     "un": "KG"
+     "un": "KG",
+     "nova": 1
     },
     {
      "cod": 9257,
@@ -30264,7 +30822,8 @@
      "preco": 29.9,
      "img": "produtos/263.jpg",
      "saldo": 8,
-     "un": "KG"
+     "un": "KG",
+     "nova": 1
     },
     {
      "cod": 264,
@@ -30790,7 +31349,8 @@
      "marca": "VIEL",
      "preco": 389.9,
      "img": "produtos/14402.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 7146,
@@ -30878,7 +31438,8 @@
      "marca": "VIEL",
      "preco": 119.9,
      "img": "produtos/14401.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 13734,
@@ -30972,7 +31533,8 @@
      "marca": "",
      "preco": 40.9,
      "img": "produtos/14784.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 14127,
@@ -31524,7 +32086,7 @@
      "marca": "INTERFORTY",
      "preco": 89.9,
      "img": "produtos/2103.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 2104,
@@ -31580,7 +32142,8 @@
      "marca": "SULLEG",
      "preco": 7.9,
      "img": "produtos/14357.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 2154,
@@ -31604,7 +32167,7 @@
      "marca": "INTERFORTY",
      "preco": 24.9,
      "img": "produtos/2153.jpg",
-     "saldo": 400
+     "saldo": 395
     },
     {
      "cod": 2151,
@@ -32146,7 +32709,8 @@
      "marca": "INNPRO",
      "preco": 91.9,
      "img": "produtos/9019.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 4608,
@@ -32226,7 +32790,8 @@
      "marca": "BRILHEX",
      "preco": 31.9,
      "img": "produtos/14623.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 1991,
@@ -32298,7 +32863,8 @@
      "marca": "",
      "preco": 21.9,
      "img": "produtos/14483.jpg",
-     "saldo": 11
+     "saldo": 11,
+     "nova": 1
     }
    ]
   },
@@ -32313,6 +32879,7 @@
      "preco": 7.9,
      "img": "produtos/14626.jpg",
      "saldo": 48,
+     "nova": 1,
      "controle": [
       "AZUL",
       "PINK",
@@ -32333,6 +32900,7 @@
      "preco": 8.9,
      "img": "produtos/14627.jpg",
      "saldo": 45,
+     "nova": 1,
      "controle": [
       "LILAS",
       "ROSA",
@@ -32351,6 +32919,7 @@
      "preco": 5.9,
      "img": "produtos/14628.jpg",
      "saldo": 44,
+     "nova": 1,
      "controle": [
       "ROSA",
       "ROXO"
@@ -32367,6 +32936,7 @@
      "preco": 9.9,
      "img": "produtos/14629.jpg",
      "saldo": 47,
+     "nova": 1,
      "controle": [
       "ROSA",
       "ROXO",
@@ -32385,6 +32955,7 @@
      "preco": 7.9,
      "img": "produtos/14630.jpg",
      "saldo": 41,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "ROSA",
@@ -32913,6 +33484,7 @@
      "preco": 2.9,
      "img": "produtos/14551.jpg",
      "saldo": 69,
+     "nova": 1,
      "controle": [
       "AZUL",
       "ROSA",
@@ -32933,6 +33505,7 @@
      "preco": 4.9,
      "img": "produtos/14608.jpg",
      "saldo": 40,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LILAS",
@@ -33017,6 +33590,7 @@
      "preco": 6.9,
      "img": "produtos/14607.jpg",
      "saldo": 31,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LARANJA",
@@ -33037,6 +33611,7 @@
      "preco": 11.9,
      "img": "produtos/14586.jpg",
      "saldo": 16,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "ROSA",
@@ -33057,6 +33632,7 @@
      "preco": 9.9,
      "img": "produtos/14553.jpg",
      "saldo": 30,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "VERDE"
@@ -33081,6 +33657,7 @@
      "preco": 11.9,
      "img": "produtos/14554.jpg",
      "saldo": 29,
+     "nova": 1,
      "controle": [
       "PINK",
       "ROSA",
@@ -33099,6 +33676,7 @@
      "preco": 15.9,
      "img": "produtos/14568.jpg",
      "saldo": 22,
+     "nova": 1,
      "controle": [
       "BRANCO",
       "CINZA",
@@ -33117,6 +33695,7 @@
      "preco": 14.9,
      "img": "produtos/14552.jpg",
      "saldo": 13,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LILAS",
@@ -33137,6 +33716,7 @@
      "preco": 14.9,
      "img": "produtos/14609.jpg",
      "saldo": 30,
+     "nova": 1,
      "controle": [
       "AZUL",
       "PRETO",
@@ -33157,6 +33737,7 @@
      "preco": 12.9,
      "img": "produtos/14610.jpg",
      "saldo": 22,
+     "nova": 1,
      "controle": [
       "MARROM",
       "ROSA"
@@ -33186,7 +33767,8 @@
      "marca": "COMPACTOR",
      "preco": 17.9,
      "img": "produtos/14377.jpg",
-     "saldo": 19
+     "saldo": 19,
+     "nova": 1
     },
     {
      "cod": 14241,
@@ -33280,16 +33862,19 @@
        "cor": "Amarelo",
        "nome": "MARCA TEXTO (GEL) TRIS TWIST-AMARELO",
        "img": "produtos/9132.jpg",
-       "saldo": 16
+       "saldo": 16,
+       "nova": 1
       },
       {
        "cod": 9137,
        "cor": "Rosa",
        "nome": "MARCA TEXTO (GEL) TRIS TWIST-ROSA",
        "img": "produtos/9137.jpg",
-       "saldo": 20
+       "saldo": 20,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 13796,
@@ -33419,7 +34004,8 @@
        "cor": "Verde",
        "nome": "MARCA TEXTO JOCAR-VERDE",
        "img": "produtos/14355.jpg",
-       "saldo": 22
+       "saldo": 22,
+       "nova": 1
       }
      ]
     },
@@ -33515,6 +34101,7 @@
      "preco": 5.9,
      "img": "produtos/14526.jpg",
      "saldo": 63,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LILAS",
@@ -33534,7 +34121,8 @@
      "marca": "MOLIN",
      "preco": 9.9,
      "img": "produtos/14672.jpg",
-     "saldo": 22
+     "saldo": 22,
+     "nova": 1
     },
     {
      "cod": 14691,
@@ -33543,6 +34131,7 @@
      "preco": 11.9,
      "img": "produtos/14691.jpg",
      "saldo": 34,
+     "nova": 1,
      "controle": [
       "AMARELO",
       "LARANJA",
@@ -33645,6 +34234,7 @@
      "preco": 7.9,
      "img": "produtos/14565.jpg",
      "saldo": 69,
+     "nova": 1,
      "controle": [
       "AM/LARANJA",
       "AM/ROSA",
@@ -33663,6 +34253,7 @@
      "preco": 8.9,
      "img": "produtos/14562.jpg",
      "saldo": 42,
+     "nova": 1,
      "controle": [
       "AM/AZUL",
       "LA/ROXO",
@@ -34072,7 +34663,7 @@
      "marca": "LEOTACK",
      "preco": 5.9,
      "img": "produtos/919.jpg",
-     "saldo": 12
+     "saldo": 11
     },
     {
      "cod": 920,
@@ -34168,7 +34759,8 @@
      "marca": "TRIS",
      "preco": 29.9,
      "img": "produtos/14579.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 13554,
