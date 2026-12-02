@@ -2705,7 +2705,7 @@
      "marca": "FABER",
      "preco": 1.8,
      "img": "produtos/1671.jpg",
-     "saldo": 118
+     "saldo": 113
     },
     {
      "cod": 6355,
@@ -4313,7 +4313,7 @@
      "marca": "MERCUR",
      "preco": 1.8,
      "img": "produtos/276.jpg",
-     "saldo": 1934
+     "saldo": 1932
     },
     {
      "cod": 4341,
@@ -11273,7 +11273,7 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6612.jpg",
-     "saldo": 6
+     "saldo": 2
     },
     {
      "cod": 4361,
@@ -23683,7 +23683,7 @@
        "cor": "Ouro",
        "nome": "GLITER 3GR-OURO",
        "img": "produtos/1477.jpg",
-       "saldo": 4
+       "saldo": 3
       },
       {
        "cod": 1478,
@@ -23725,7 +23725,7 @@
        "cor": "Vermelho",
        "nome": "GLITER 3GR-VERMELHO",
        "img": "produtos/1484.jpg",
-       "saldo": 71
+       "saldo": 70
       }
      ]
     },
@@ -24261,7 +24261,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 5046,
+     "saldo": 4996,
      "nova": 1
     },
     {
@@ -24295,7 +24295,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 617
+     "saldo": 612
     },
     {
      "cod": 14407,
@@ -24303,7 +24303,7 @@
      "marca": "COPOMAIS",
      "preco": 8.9,
      "img": "produtos/14407.jpg",
-     "saldo": 145,
+     "saldo": 143,
      "nova": 1
     },
     {
@@ -25283,7 +25283,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 88
+     "saldo": 86
     },
     {
      "cod": 4146,
@@ -25299,7 +25299,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 101
+     "saldo": 99
     },
     {
      "cod": 3887,
@@ -25433,7 +25433,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 1193
+     "saldo": 1188
     },
     {
      "cod": 880,
@@ -25775,7 +25775,7 @@
      "marca": "TOTALPLAST",
      "preco": 38.9,
      "img": "produtos/11683.jpg",
-     "saldo": 42
+     "saldo": 41
     },
     {
      "cod": 11682,
@@ -27267,7 +27267,7 @@
      "marca": "THEOTO",
      "preco": 5.9,
      "img": "produtos/1118.jpg",
-     "saldo": 107
+     "saldo": 97
     },
     {
      "cod": 7237,
@@ -27811,7 +27811,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/2706.jpg",
-     "saldo": 894
+     "saldo": 890
     },
     {
      "cod": 6862,
@@ -29008,7 +29008,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/253.jpg",
-     "saldo": 25,
+     "saldo": 18,
      "un": "KG"
     },
     {
@@ -29025,7 +29025,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/254.jpg",
-     "saldo": 185,
+     "saldo": 182,
      "un": "KG"
     },
     {
@@ -29060,7 +29060,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 7970
+     "saldo": 7964
     },
     {
      "cod": 1337,
@@ -29291,7 +29291,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 764
+     "saldo": 753
     },
     {
      "cod": 2900,
@@ -29315,7 +29315,7 @@
      "marca": "GERAPLAST",
      "preco": 58.9,
      "img": "produtos/7358.jpg",
-     "saldo": 181
+     "saldo": 180
     },
     {
      "cod": 2902,
@@ -29479,7 +29479,7 @@
      "marca": "",
      "preco": 79.9,
      "img": "produtos/1279.jpg",
-     "saldo": 334
+     "saldo": 328
     },
     {
      "cod": 3427,
@@ -31247,7 +31247,7 @@
      "marca": "READY",
      "preco": 2.5,
      "img": "produtos/6468.jpg",
-     "saldo": 302
+     "saldo": 301
     },
     {
      "cod": 6324,
@@ -33135,49 +33135,26 @@
      "saldo": 7
     },
     {
-     "cod": 7588,
-     "nome": "APONTADOR LEO C/D BLOCO 60",
+     "cod": 15330,
+     "nome": "APONTADOR LEO C/D BLOCO 60-CORES",
      "marca": "LEO E LEO",
      "preco": 1.0,
-     "img": "produtos/7588.jpg",
-     "saldo": 35,
-     "cores": [
-      {
-       "cod": 7588,
-       "cor": "Laranja",
-       "nome": "APONTADOR LEO C/D BLOCO 60-LARANJA",
-       "img": "produtos/7588.jpg",
-       "saldo": 35
-      },
-      {
-       "cod": 7590,
-       "cor": "Preto",
-       "nome": "APONTADOR LEO C/D BLOCO 60-PRETO",
-       "img": "produtos/7590.jpg",
-       "saldo": 40
-      },
-      {
-       "cod": 7589,
-       "cor": "Rosa",
-       "nome": "APONTADOR LEO C/D BLOCO 60-ROSA",
-       "img": "produtos/7589.jpg",
-       "saldo": 37
-      },
-      {
-       "cod": 7592,
-       "cor": "Roxo",
-       "nome": "APONTADOR LEO C/D BLOCO 60-ROXO",
-       "img": "produtos/7592.jpg",
-       "saldo": 45
-      },
-      {
-       "cod": 7591,
-       "cor": "Verde",
-       "nome": "APONTADOR LEO C/D BLOCO 60-VERDE",
-       "img": "produtos/7591.jpg",
-       "saldo": 63
-      }
-     ]
+     "img": "produtos/15330.jpg",
+     "saldo": 220,
+     "controle": [
+      "LARANJA",
+      "PRETO",
+      "ROSA",
+      "ROXO",
+      "VERDE"
+     ],
+     "saldo_cor": {
+      "LARANJA": 35,
+      "PRETO": 40,
+      "ROSA": 37,
+      "ROXO": 45,
+      "VERDE": 63
+     }
     },
     {
      "cod": 4370,
@@ -33188,42 +33165,24 @@
      "saldo": 8
     },
     {
-     "cod": 7545,
-     "nome": "APONTADOR LEO C/D MINI",
+     "cod": 15332,
+     "nome": "APONTADOR LEO C/D MINI-CORES",
      "marca": "LEO E LEO",
      "preco": 0.5,
-     "img": "produtos/7545.jpg",
-     "saldo": 3,
-     "cores": [
-      {
-       "cod": 7545,
-       "cor": "Azul",
-       "nome": "APONTADOR LEO C/D MINI-AZUL",
-       "img": "produtos/7545.jpg",
-       "saldo": 3
-      },
-      {
-       "cod": 7546,
-       "cor": "Laranja",
-       "nome": "APONTADOR LEO C/D MINI-LARANJA",
-       "img": "produtos/7546.jpg",
-       "saldo": 13
-      },
-      {
-       "cod": 7547,
-       "cor": "Rosa",
-       "nome": "APONTADOR LEO C/D MINI-ROSA",
-       "img": "produtos/7547.jpg",
-       "saldo": 91
-      },
-      {
-       "cod": 7548,
-       "cor": "Verde",
-       "nome": "APONTADOR LEO C/D MINI-VERDE",
-       "img": "produtos/7548.jpg",
-       "saldo": 3
-      }
-     ]
+     "img": "produtos/15332.jpg",
+     "saldo": 110,
+     "controle": [
+      "AZUL",
+      "LARANJA",
+      "ROSA",
+      "VERDE"
+     ],
+     "saldo_cor": {
+      "AZUL": 3,
+      "LARANJA": 13,
+      "ROSA": 91,
+      "VERDE": 3
+     }
     },
     {
      "cod": 3189,
