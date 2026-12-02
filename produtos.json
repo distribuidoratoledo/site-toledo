@@ -1110,21 +1110,21 @@
      "marca": "JOCAR",
      "preco": 1.0,
      "img": "produtos/9369.jpg",
-     "saldo": 18,
+     "saldo": 1218,
      "cores": [
       {
        "cod": 9369,
        "cor": "Azul",
        "nome": "CANETA JOCAR 1.0-AZUL",
        "img": "produtos/9369.jpg",
-       "saldo": 18
+       "saldo": 1218
       },
       {
        "cod": 9370,
        "cor": "Preta",
        "nome": "CANETA JOCAR 1.0-PRETA",
        "img": "produtos/9370.jpg",
-       "saldo": 3
+       "saldo": 1203
       },
       {
        "cod": 9371,
@@ -1376,7 +1376,7 @@
      "marca": "JOCAR",
      "preco": 7.9,
      "img": "produtos/596.jpg",
-     "saldo": 19
+     "saldo": 43
     },
     {
      "cod": 4392,
@@ -1991,7 +1991,15 @@
      "marca": "LEO E LEO",
      "preco": 12.9,
      "img": "produtos/3496.jpg",
-     "saldo": 5
+     "saldo": 53
+    },
+    {
+     "cod": 1644,
+     "nome": "LAPIS 12CORES-LEO AQUARELAVEL (PINCEL+APONT)",
+     "marca": "LEO E LEO",
+     "preco": 16.9,
+     "img": "produtos/1644.jpg",
+     "saldo": 24
     },
     {
      "cod": 1650,
@@ -1999,7 +2007,7 @@
      "marca": "LEO E LEO",
      "preco": 5.9,
      "img": "produtos/1650.jpg",
-     "saldo": 79
+     "saldo": 199
     },
     {
      "cod": 7710,
@@ -2157,7 +2165,7 @@
      "marca": "LEO E LEO",
      "preco": 12.9,
      "img": "produtos/1658.jpg",
-     "saldo": 22
+     "saldo": 94
     },
     {
      "cod": 1659,
@@ -2198,7 +2206,7 @@
      "marca": "LEO E LEO",
      "preco": 19.9,
      "img": "produtos/1662.jpg",
-     "saldo": 11
+     "saldo": 59
     },
     {
      "cod": 12629,
@@ -2716,6 +2724,14 @@
      "saldo": 121
     },
     {
+     "cod": 3528,
+     "nome": "LAPIS ESCREVER LEO E LEO-SEXTAVADO (MADEIRA)",
+     "marca": "LEO E LEO",
+     "preco": 0.5,
+     "img": "produtos/3528.jpg",
+     "saldo": 2880
+    },
+    {
      "cod": 11566,
      "nome": "LAPIS ESCREVER MAPED BLACK'PEPS C/BORRACHA",
      "marca": "MAPED",
@@ -3083,7 +3099,7 @@
      "marca": "LEO E LEO",
      "preco": 12.9,
      "img": "produtos/7528.jpg",
-     "saldo": 1
+     "saldo": 49
     },
     {
      "cod": 13379,
@@ -3126,12 +3142,20 @@
      "saldo": 13
     },
     {
+     "cod": 7527,
+     "nome": "JOGO PINCEL BIG LEO E LEO C/12",
+     "marca": "LEO E LEO",
+     "preco": 12.9,
+     "img": "produtos/7527.jpg",
+     "saldo": 120
+    },
+    {
      "cod": 7526,
      "nome": "JOGO PINCEL BIG LEO E LEO C/6",
      "marca": "LEO E LEO",
      "preco": 6.9,
      "img": "produtos/7526.jpg",
-     "saldo": 13
+     "saldo": 133
     },
     {
      "cod": 6467,
@@ -3645,12 +3669,28 @@
      ]
     },
     {
-     "cod": 9405,
-     "nome": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+     "cod": 3643,
+     "nome": "RETRO 0.4/2.0 JOCAR (PONTA DUPLA)",
      "marca": "JOCAR",
      "preco": 3.5,
-     "img": "produtos/9405.jpg",
-     "saldo": 32
+     "img": "produtos/3643.jpg",
+     "saldo": 288,
+     "cores": [
+      {
+       "cod": 3643,
+       "cor": "Azul",
+       "nome": "RETRO 0.4/2.0 JOCAR -AZUL (PONTA DUPLA)",
+       "img": "produtos/3643.jpg",
+       "saldo": 288
+      },
+      {
+       "cod": 9405,
+       "cor": "Preto",
+       "nome": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "img": "produtos/9405.jpg",
+       "saldo": 464
+      }
+     ]
     },
     {
      "cod": 2652,
@@ -3825,6 +3865,14 @@
      "saldo": 35
     },
     {
+     "cod": 7584,
+     "nome": "LAPISEIRA 0.5-JOCAR TECNICA CORES",
+     "marca": "JOCAR",
+     "preco": 5.9,
+     "img": "produtos/7584.jpg",
+     "saldo": 60
+    },
+    {
      "cod": 13811,
      "nome": "LAPISEIRA 0.5-JOCAR TUBE CORES",
      "marca": "JOCAR",
@@ -3933,7 +3981,7 @@
      "marca": "JOCAR",
      "preco": 7.9,
      "img": "produtos/9158.jpg",
-     "saldo": 15
+     "saldo": 183
     },
     {
      "cod": 14555,
@@ -4104,7 +4152,7 @@
      "marca": "LEO E LEO",
      "preco": 0.7,
      "img": "produtos/275.jpg",
-     "saldo": 451
+     "saldo": 651
     },
     {
      "cod": 277,
@@ -4112,7 +4160,7 @@
      "marca": "LEO E LEO",
      "preco": 0.5,
      "img": "produtos/277.jpg",
-     "saldo": 158
+     "saldo": 558
     },
     {
      "cod": 278,
@@ -4120,7 +4168,7 @@
      "marca": "LEO E LEO",
      "preco": 0.25,
      "img": "produtos/278.jpg",
-     "saldo": 323
+     "saldo": 923
     },
     {
      "cod": 14556,
@@ -9191,7 +9239,7 @@
     },
     {
      "cod": 781,
-     "nome": "CLIPS (GR) 10/0 C/430 (120 UN)-TOP",
+     "nome": "CLIPS (GR) 10/0 (MEDIA 120 UN)-TOP",
      "marca": "TOP",
      "preco": 15.9,
      "img": "produtos/781.jpg",
@@ -9199,7 +9247,7 @@
     },
     {
      "cod": 783,
-     "nome": "CLIPS (GR) 2/0 C/380 (725 UN)-TOP",
+     "nome": "CLIPS (GR) 2/0 (MEDIA 720 UN)",
      "marca": "TOP",
      "preco": 15.9,
      "img": "produtos/783.jpg",
@@ -9207,7 +9255,7 @@
     },
     {
      "cod": 785,
-     "nome": "CLIPS (GR) 3/0 C/355 (440 UN)-TOP",
+     "nome": "CLIPS (GR) 3/0 (MEDIA 440 UN)-TOP",
      "marca": "TOP",
      "preco": 15.9,
      "img": "produtos/785.jpg",
@@ -9215,24 +9263,24 @@
     },
     {
      "cod": 788,
-     "nome": "CLIPS (GR) 4/0 C/320 (420 UN)",
-     "marca": "TOP",
+     "nome": "CLIPS (GR) 4/0 (MEDIA 420 UN)",
+     "marca": "",
      "preco": 15.9,
      "img": "produtos/788.jpg",
      "saldo": 1
     },
     {
      "cod": 793,
-     "nome": "CLIPS (GR) 6/0 C/320 (220 UN)-TOP",
-     "marca": "TOP",
+     "nome": "CLIPS (GR) 6/0 (MEDIA 220 UN)",
+     "marca": "",
      "preco": 15.9,
      "img": "produtos/793.jpg",
      "saldo": 9
     },
     {
      "cod": 798,
-     "nome": "CLIPS (GR) 8/0 C/350 (170UN)-TOP",
-     "marca": "TOP",
+     "nome": "CLIPS (GR) 8/0 (MEDIA 170 UN)",
+     "marca": "",
      "preco": 15.9,
      "img": "produtos/798.jpg",
      "saldo": 3
@@ -9287,8 +9335,8 @@
     },
     {
      "cod": 787,
-     "nome": "CLIPS (PEQ) 3/0 C/50-TOP",
-     "marca": "TOP",
+     "nome": "CLIPS (PEQ) 3/0 C/50",
+     "marca": "",
      "preco": 2.9,
      "img": "produtos/787.jpg",
      "saldo": 10
@@ -9369,12 +9417,20 @@
      "saldo": 8
     },
     {
+     "cod": 2573,
+     "nome": "PRENDEDOR PAPEL 25MM-JOCAR",
+     "marca": "JOCAR",
+     "preco": 0.4,
+     "img": "produtos/2573.jpg",
+     "saldo": 576
+    },
+    {
      "cod": 7554,
      "nome": "PRENDEDOR PAPEL 32MM",
      "marca": "JOCAR",
      "preco": 1.9,
      "img": "produtos/7554.jpg",
-     "saldo": 13
+     "saldo": 301
     },
     {
      "cod": 12223,
@@ -9398,7 +9454,7 @@
      "marca": "JOCAR/CIS",
      "preco": 4.9,
      "img": "produtos/2575.jpg",
-     "saldo": 18
+     "saldo": 162
     }
    ]
   },
@@ -9668,7 +9724,7 @@
      "marca": "MARIPEL",
      "preco": 4.9,
      "img": "produtos/11622.jpg",
-     "saldo": 54
+     "saldo": 53
     },
     {
      "cod": 814,
@@ -10543,6 +10599,14 @@
      "saldo": 1
     },
     {
+     "cod": 5047,
+     "nome": "GRAMPEADOR MINI JOCAR P/12FL",
+     "marca": "JOCAR",
+     "preco": 8.9,
+     "img": "produtos/5047.jpg",
+     "saldo": 24
+    },
+    {
      "cod": 14244,
      "nome": "GRAMPEADOR MINI VIVO MAPED P/12FL",
      "marca": "MAPED",
@@ -10589,6 +10653,14 @@
      "saldo": 10
     },
     {
+     "cod": 2302,
+     "nome": "PERFURADOR PAPEL 20F JOCAR",
+     "marca": "JOCAR",
+     "preco": 23.9,
+     "img": "produtos/2302.jpg",
+     "saldo": 12
+    },
+    {
      "cod": 2303,
      "nome": "PERFURADOR PAPEL 30F JOCAR",
      "marca": "JOCAR",
@@ -10611,6 +10683,14 @@
      "preco": 41.9,
      "img": "produtos/6615.jpg",
      "saldo": 7
+    },
+    {
+     "cod": 10379,
+     "nome": "PERFURADOR PAPEL 65F JOCAR",
+     "marca": "JOCAR",
+     "preco": 99.9,
+     "img": "produtos/10379.jpg",
+     "saldo": 1
     }
    ]
   },
@@ -10739,7 +10819,7 @@
      "marca": "TRIS",
      "preco": 1.9,
      "img": "produtos/14593.jpg",
-     "saldo": 31,
+     "saldo": 30,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -10766,7 +10846,7 @@
      "marca": "CIS",
      "preco": 15.9,
      "img": "produtos/4958.jpg",
-     "saldo": 5
+     "saldo": 77
     },
     {
      "cod": 3647,
@@ -11082,7 +11162,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/982.jpg",
-     "saldo": 111
+     "saldo": 1551
     },
     {
      "cod": 6632,
@@ -11273,7 +11353,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 1
+     "saldo": 301
     },
     {
      "cod": 6612,
@@ -12191,18 +12271,11 @@
        "saldo": 64
       },
       {
-       "cod": 2079,
-       "cor": "Verde Bandeira",
-       "nome": "CREPOM VERDE BANDEIRA",
-       "img": "produtos/2079.jpg",
-       "saldo": 1
-      },
-      {
        "cod": 2081,
        "cor": "Vermelho",
        "nome": "CREPOM VERMELHO",
        "img": "produtos/2081.jpg",
-       "saldo": 197
+       "saldo": 196
       }
      ]
     },
@@ -12404,7 +12477,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 639
+     "saldo": 629
     },
     {
      "cod": 9052,
@@ -12731,7 +12804,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2146.jpg",
-     "saldo": 455
+     "saldo": 454
     },
     {
      "cod": 2147,
@@ -12763,7 +12836,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2150.jpg",
-     "saldo": 1328
+     "saldo": 1316
     },
     {
      "cod": 2159,
@@ -13031,7 +13104,7 @@
      "marca": "LEONORA",
      "preco": 18.9,
      "img": "produtos/11641.jpg",
-     "saldo": 7
+     "saldo": 31
     },
     {
      "cod": 6237,
@@ -13039,7 +13112,7 @@
      "marca": "LEO E LEO",
      "preco": 9.9,
      "img": "produtos/6237.jpg",
-     "saldo": 34
+     "saldo": 94
     },
     {
      "cod": 12338,
@@ -15412,6 +15485,14 @@
      "saldo": 23
     },
     {
+     "cod": 7531,
+     "nome": "SUPORTE DUREX GRD JOCAR",
+     "marca": "JOCAR",
+     "preco": 24.9,
+     "img": "produtos/7531.jpg",
+     "saldo": 24
+    },
+    {
      "cod": 2912,
      "nome": "SUPORTE DUREX MEDIO JOCAR",
      "marca": "JOCAR",
@@ -16323,6 +16404,14 @@
      ]
     },
     {
+     "cod": 13947,
+     "nome": "PASTA PP 2CM- CORES",
+     "marca": "POLIBRAS",
+     "preco": 10.9,
+     "img": "produtos/13947.jpg",
+     "saldo": 16
+    },
+    {
      "cod": 12542,
      "nome": "PASTA PP 2CM PASTEL",
      "marca": "",
@@ -16350,13 +16439,6 @@
        "nome": "PASTA PP 2CM-ROSA PASTEL",
        "img": "produtos/12541.jpg",
        "saldo": 12
-      },
-      {
-       "cod": 13947,
-       "cor": "Verde",
-       "nome": "PASTA PP 2CM-VERDE PASTEL",
-       "img": "produtos/13947.jpg",
-       "saldo": 16
       }
      ]
     },
@@ -16923,7 +17005,7 @@
      "marca": "",
      "preco": 2.8,
      "img": "produtos/1139.jpg",
-     "saldo": 21
+     "saldo": 93
     },
     {
      "cod": 3390,
@@ -16963,7 +17045,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/7201.jpg",
-     "saldo": 61
+     "saldo": 157
     },
     {
      "cod": 13124,
@@ -16972,6 +17054,14 @@
      "preco": 9.9,
      "img": "produtos/13124.jpg",
      "saldo": 26
+    },
+    {
+     "cod": 2958,
+     "nome": "TESOURA GRD JOCAR (21CM)",
+     "marca": "JOCAR",
+     "preco": 9.9,
+     "img": "produtos/2958.jpg",
+     "saldo": 96
     },
     {
      "cod": 6633,
@@ -16996,6 +17086,14 @@
      "preco": 59.9,
      "img": "produtos/6635.jpg",
      "saldo": 2
+    },
+    {
+     "cod": 2961,
+     "nome": "TESOURA PICOTAR PEQUENA LEO",
+     "marca": "LEO E LEO",
+     "preco": 9.9,
+     "img": "produtos/2961.jpg",
+     "saldo": 12
     },
     {
      "cod": 14632,
@@ -17248,21 +17346,21 @@
      "marca": "LEO/DUB",
      "preco": 3.9,
      "img": "produtos/6665.jpg",
-     "saldo": 135,
+     "saldo": 235,
      "cores": [
       {
        "cod": 6665,
        "cor": "Azul Celeste / Royal",
        "nome": "EVA GLITER-AZUL CELESTE/ROYAL",
        "img": "produtos/6665.jpg",
-       "saldo": 135
+       "saldo": 235
       },
       {
        "cod": 4829,
        "cor": "Azul Claro",
        "nome": "EVA GLITER-AZUL CLARO",
        "img": "produtos/4829.jpg",
-       "saldo": 110
+       "saldo": 210
       },
       {
        "cod": 1217,
@@ -17276,14 +17374,14 @@
        "cor": "Laranja",
        "nome": "EVA GLITER-LARANJA",
        "img": "produtos/9160.jpg",
-       "saldo": 86
+       "saldo": 136
       },
       {
        "cod": 4830,
        "cor": "Lilas",
        "nome": "EVA GLITER-LILAS",
        "img": "produtos/4830.jpg",
-       "saldo": 79
+       "saldo": 179
       },
       {
        "cod": 1219,
@@ -17297,42 +17395,49 @@
        "cor": "Ouro",
        "nome": "EVA GLITER-OURO",
        "img": "produtos/1220.jpg",
-       "saldo": 142
+       "saldo": 642
       },
       {
        "cod": 1221,
        "cor": "Prata",
        "nome": "EVA GLITER-PRATA",
        "img": "produtos/1221.jpg",
-       "saldo": 170
+       "saldo": 370
       },
       {
        "cod": 1222,
        "cor": "Preto",
        "nome": "EVA GLITER-PRETO",
        "img": "produtos/1222.jpg",
-       "saldo": 79
+       "saldo": 279
+      },
+      {
+       "cod": 5368,
+       "cor": "Rosa Claro",
+       "nome": "EVA GLITER-ROSA CLARO",
+       "img": "produtos/5368.jpg",
+       "saldo": 50
       },
       {
        "cod": 1223,
        "cor": "Rosa Pink",
        "nome": "EVA GLITER-ROSA PINK",
        "img": "produtos/1223.jpg",
-       "saldo": 88
+       "saldo": 188
       },
       {
        "cod": 5366,
        "cor": "Verde Claro",
        "nome": "EVA GLITER-VERDE CLARO",
        "img": "produtos/5366.jpg",
-       "saldo": 108
+       "saldo": 158
       },
       {
        "cod": 1226,
        "cor": "Vermelho",
        "nome": "EVA GLITER-VERMELHO",
        "img": "produtos/1226.jpg",
-       "saldo": 69
+       "saldo": 568
       }
      ]
     },
@@ -17350,7 +17455,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/1225.jpg",
-     "saldo": 87
+     "saldo": 187
     },
     {
      "cod": 1228,
@@ -17584,7 +17689,7 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3069.jpg",
-     "saldo": 636
+     "saldo": 633
     },
     {
      "cod": 3070,
@@ -20838,7 +20943,7 @@
      "marca": "",
      "preco": 0.1,
      "img": "produtos/1065.jpg",
-     "saldo": 7229
+     "saldo": 7228
     },
     {
      "cod": 1039,
@@ -21859,6 +21964,14 @@
      "saldo": 47
     },
     {
+     "cod": 8808,
+     "nome": "PISTOLA COLA QUENTE PEQUENA",
+     "marca": "",
+     "preco": 19.9,
+     "img": "produtos/8808.jpg",
+     "saldo": 36
+    },
+    {
      "cod": 2616,
      "nome": "REFIL COLA QUENTE FINO (UNIDADE)",
      "marca": "",
@@ -22165,14 +22278,14 @@
      "marca": "DELTA",
      "preco": 7.9,
      "img": "produtos/1465.jpg",
-     "saldo": 19,
+     "saldo": 7,
      "cores": [
       {
        "cod": 1465,
        "cor": "Branco",
        "nome": "GIZ DELTA C/64 BRANCO",
        "img": "produtos/1465.jpg",
-       "saldo": 19
+       "saldo": 7
       },
       {
        "cod": 6465,
@@ -23874,7 +23987,7 @@
      "marca": "LEO E LEO",
      "preco": 10.9,
      "img": "produtos/4725.jpg",
-     "saldo": 10
+     "saldo": 70
     },
     {
      "cod": 7555,
@@ -23882,7 +23995,7 @@
      "marca": "LEO E LEO",
      "preco": 18.9,
      "img": "produtos/7555.jpg",
-     "saldo": 7
+     "saldo": 31
     },
     {
      "cod": 13315,
@@ -25251,7 +25364,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/1867.jpg",
-     "saldo": 18
+     "saldo": 16
     },
     {
      "cod": 2937,
@@ -25259,7 +25372,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 53
+     "saldo": 50
     },
     {
      "cod": 4146,
@@ -25267,7 +25380,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 69
+     "saldo": 67
     },
     {
      "cod": 2491,
@@ -25283,7 +25396,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 51
+     "saldo": 49
     },
     {
      "cod": 2489,
@@ -25291,7 +25404,7 @@
      "marca": "COPOBRAS",
      "preco": 39.9,
      "img": "produtos/2489.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 7352,
@@ -25385,7 +25498,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/8361.jpg",
-     "saldo": 1303
+     "saldo": 1301
     },
     {
      "cod": 11964,
@@ -27581,6 +27694,14 @@
      "saldo": 2
     },
     {
+     "cod": 7538,
+     "nome": "GARRAFA TERMICA 400ML JOCAR-PRETA",
+     "marca": "JOCAR",
+     "preco": 45.9,
+     "img": "produtos/7538.jpg",
+     "saldo": 12
+    },
+    {
      "cod": 14675,
      "nome": "GARRAFINHA ESCOLAR 250ML-ESPORTES",
      "marca": "TIBA",
@@ -28226,7 +28347,7 @@
      "marca": "KROMASA",
      "preco": 16.9,
      "img": "produtos/4944.jpg",
-     "saldo": 205
+     "saldo": 204
     },
     {
      "cod": 4945,
@@ -28490,7 +28611,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 1036
+     "saldo": 1026
     },
     {
      "cod": 2826,
@@ -28993,7 +29114,7 @@
      "marca": "HIPER ROLL",
      "preco": 39.9,
      "img": "produtos/6965.jpg",
-     "saldo": 10
+     "saldo": 9
     },
     {
      "cod": 254,
@@ -29361,7 +29482,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 4814
+     "saldo": 4784
     },
     {
      "cod": 236,
@@ -29423,7 +29544,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/1272.jpg",
-     "saldo": 139
+     "saldo": 138
     },
     {
      "cod": 1273,
@@ -29829,7 +29950,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/7128.jpg",
-     "saldo": 73
+     "saldo": 71
     },
     {
      "cod": 6860,
@@ -31033,7 +31154,7 @@
      "marca": "GERSELE",
      "preco": 0.5,
      "img": "produtos/2773.jpg",
-     "saldo": 503
+     "saldo": 501
     },
     {
      "cod": 2774,
@@ -32175,7 +32296,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 932
+     "saldo": 931
     },
     {
      "cod": 2155,
@@ -32799,7 +32920,7 @@
      "marca": "TIBA",
      "preco": 7.9,
      "img": "produtos/9093.jpg",
-     "saldo": 20
+     "saldo": 19
     },
     {
      "cod": 3543,
@@ -33164,12 +33285,23 @@
      "marca": "LEO E LEO",
      "preco": 2.5,
      "img": "produtos/14145.jpg",
-     "saldo": 8,
+     "saldo": 128,
+     "nova": 1,
      "controle": [
+      "AZUL",
+      "LARANJA",
+      "PRETO",
+      "ROSA",
+      "ROXO",
       "VERDE"
      ],
      "saldo_cor": {
-      "VERDE": 8
+      "AZUL": 20,
+      "LARANJA": 20,
+      "PRETO": 20,
+      "ROSA": 20,
+      "ROXO": 20,
+      "VERDE": 28
      }
     },
     {
@@ -33178,12 +33310,23 @@
      "marca": "LEO E LEO",
      "preco": 0.8,
      "img": "produtos/15336.jpg",
-     "saldo": 7,
+     "saldo": 391,
+     "nova": 1,
      "controle": [
-      "LARANJA"
+      "AMARELO",
+      "AZUL",
+      "LARANJA",
+      "LILAS",
+      "ROSA",
+      "VERDE"
      ],
      "saldo_cor": {
-      "LARANJA": 7
+      "AMARELO": 64,
+      "AZUL": 64,
+      "ROSA": 64,
+      "VERDE": 64,
+      "LARANJA": 71,
+      "LILAS": 64
      }
     },
     {
@@ -33192,8 +33335,10 @@
      "marca": "LEO E LEO",
      "preco": 1.0,
      "img": "produtos/15330.jpg",
-     "saldo": 220,
+     "saldo": 243,
+     "nova": 1,
      "controle": [
+      "AZUL",
       "LARANJA",
       "PRETO",
       "ROSA",
@@ -33201,11 +33346,12 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "ROXO": 45,
-      "VERDE": 63,
-      "LARANJA": 35,
-      "PRETO": 40,
-      "ROSA": 37
+      "AZUL": 4,
+      "ROXO": 49,
+      "VERDE": 67,
+      "LARANJA": 39,
+      "PRETO": 44,
+      "ROSA": 40
      }
     },
     {
@@ -33214,7 +33360,8 @@
      "marca": "LEO E LEO",
      "preco": 0.5,
      "img": "produtos/15332.jpg",
-     "saldo": 110,
+     "saldo": 398,
+     "nova": 1,
      "controle": [
       "AZUL",
       "LARANJA",
@@ -33222,10 +33369,10 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 3,
-      "LARANJA": 13,
-      "ROSA": 91,
-      "VERDE": 3
+      "AZUL": 75,
+      "LARANJA": 85,
+      "ROSA": 163,
+      "VERDE": 75
      }
     },
     {
@@ -33234,20 +33381,23 @@
      "marca": "LEO E LEO",
      "preco": 0.4,
      "img": "produtos/14144.jpg",
-     "saldo": 146,
+     "saldo": 434,
+     "nova": 1,
      "controle": [
       "AZUL",
+      "LARANJA",
       "PRETO",
       "ROSA",
       "ROXO",
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 25,
-      "PRETO": 31,
-      "ROSA": 19,
-      "ROXO": 52,
-      "VERDE": 19
+      "AZUL": 73,
+      "LARANJA": 48,
+      "PRETO": 79,
+      "ROSA": 67,
+      "ROXO": 100,
+      "VERDE": 67
      }
     },
     {
@@ -33918,6 +34068,14 @@
      ]
     },
     {
+     "cod": 11981,
+     "nome": "MARCA TEXTO JOCAR-AMARELO",
+     "marca": "JOCAR",
+     "preco": 2.0,
+     "img": "produtos/11981.jpg",
+     "saldo": 720
+    },
+    {
      "cod": 13364,
      "nome": "MARCA TEXTO JOCAR",
      "marca": "JOCAR",
@@ -33944,7 +34102,7 @@
        "cor": "Verde",
        "nome": "MARCA TEXTO JOCAR-VERDE",
        "img": "produtos/14355.jpg",
-       "saldo": 22,
+       "saldo": 742,
        "nova": 1
       }
      ]
