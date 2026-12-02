@@ -143,28 +143,28 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 630,
+     "saldo": 629,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 630
+       "saldo": 629
       },
       {
        "cod": 556,
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 373
+       "saldo": 372
       },
       {
        "cod": 557,
        "cor": "Vermelha",
        "nome": "CANETA BIC FINE PLUS-VERMELHA",
        "img": "produtos/557.jpg",
-       "saldo": 383
+       "saldo": 382
       }
      ]
     },
@@ -499,28 +499,28 @@
      "marca": "COMPACTOR",
      "preco": 1.5,
      "img": "produtos/569.jpg",
-     "saldo": 820,
+     "saldo": 819,
      "cores": [
       {
        "cod": 569,
        "cor": "Azul",
        "nome": "CANETA COMPACTOR-AZUL",
        "img": "produtos/569.jpg",
-       "saldo": 820
+       "saldo": 819
       },
       {
        "cod": 570,
        "cor": "Preta",
        "nome": "CANETA COMPACTOR-PRETA",
        "img": "produtos/570.jpg",
-       "saldo": 707
+       "saldo": 706
       },
       {
        "cod": 571,
        "cor": "Vermelha",
        "nome": "CANETA COMPACTOR-VERMELHA",
        "img": "produtos/571.jpg",
-       "saldo": 493
+       "saldo": 492
       }
      ]
     },
@@ -2314,7 +2314,7 @@
      "marca": "ACRILEX",
      "preco": 0.8,
      "img": "produtos/7698.jpg",
-     "saldo": 746
+     "saldo": 745
     },
     {
      "cod": 1670,
@@ -4119,7 +4119,7 @@
      "marca": "TRIS",
      "preco": 5.9,
      "img": "produtos/14605.jpg",
-     "saldo": 72,
+     "saldo": 70,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4127,9 +4127,9 @@
       "ROXO"
      ],
      "saldo_cor": {
-      "AZUL": 19,
+      "AZUL": 18,
       "ROSA": 27,
-      "ROXO": 26
+      "ROXO": 25
      }
     }
    ]
@@ -4329,7 +4329,7 @@
      "marca": "FABER",
      "preco": 3.9,
      "img": "produtos/283.jpg",
-     "saldo": 55
+     "saldo": 54
     },
     {
      "cod": 12771,
@@ -4800,7 +4800,7 @@
      "marca": "TILIBRA",
      "preco": 55.9,
      "img": "produtos/14274.jpg",
-     "saldo": 17
+     "saldo": 16
     },
     {
      "cod": 14273,
@@ -6649,7 +6649,7 @@
      "marca": "TILIBRA",
      "preco": 29.9,
      "img": "produtos/7767.jpg",
-     "saldo": 22
+     "saldo": 21
     },
     {
      "cod": 15134,
@@ -9034,7 +9034,7 @@
      "marca": "TILIBRA",
      "preco": 18.9,
      "img": "produtos/14766.jpg",
-     "saldo": 20,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -10203,7 +10203,7 @@
      "marca": "KORETECH",
      "preco": 2.5,
      "img": "produtos/1031.jpg",
-     "saldo": 3351
+     "saldo": 3348
     },
     {
      "cod": 14619,
@@ -10304,7 +10304,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 437
+     "saldo": 431
     },
     {
      "cod": 1293,
@@ -11043,7 +11043,7 @@
      "marca": "CIS",
      "preco": 7.9,
      "img": "produtos/4176.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 13808,
@@ -12437,7 +12437,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 652
+     "saldo": 647
     },
     {
      "cod": 5082,
@@ -13153,7 +13153,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/3018.jpg",
-     "saldo": 139
+     "saldo": 138
     },
     {
      "cod": 11626,
@@ -13747,7 +13747,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/2954.jpg",
-     "saldo": 189
+     "saldo": 188
     },
     {
      "cod": 2955,
@@ -13937,7 +13937,7 @@
      "marca": "JOCAR",
      "preco": 89.9,
      "img": "produtos/9382.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 10550,
@@ -14896,7 +14896,7 @@
        "cor": "Cinza",
        "nome": "ENVELOPE SEGURANÇA ECOMMERCE-32X40 (CINZA)",
        "img": "produtos/9253.jpg",
-       "saldo": 190
+       "saldo": 188
       }
      ],
      "nova": 1
@@ -17437,7 +17437,7 @@
        "cor": "Vermelho",
        "nome": "EVA GLITER-VERMELHO",
        "img": "produtos/1226.jpg",
-       "saldo": 566
+       "saldo": 561
       }
      ]
     },
@@ -19030,7 +19030,7 @@
      "marca": "CYC",
      "preco": 44.9,
      "img": "produtos/10965.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 10963,
@@ -20011,14 +20011,6 @@
      "saldo": 1
     },
     {
-     "cod": 13350,
-     "nome": "ESTOJO LUXCEL BOX-BARBIE PRETO (ET49934BB-PT)",
-     "marca": "LUXCEL",
-     "preco": 102.9,
-     "img": "produtos/13350.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 13387,
      "nome": "ESTOJO LUXCEL BOX-BARBIE ROXO (EI42654BB-RX)",
      "marca": "LUXCEL",
@@ -20584,14 +20576,6 @@
      "saldo": 3
     },
     {
-     "cod": 12876,
-     "nome": "LANCHEIRA LUXCEL-UP4YOU AZUL (LA49644UP-AZ)",
-     "marca": "LUXCEL",
-     "preco": 81.9,
-     "img": "produtos/12876.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 14976,
      "nome": "LANCHEIRA LUXCEL-UP4YOU CASUAL",
      "marca": "LUXCEL",
@@ -20705,14 +20689,6 @@
      "img": "produtos/14953.jpg",
      "saldo": 4,
      "nova": 1
-    },
-    {
-     "cod": 12506,
-     "nome": "LANCHEIRA LUXCEL-UP4YOU VERDE (LA49634UP-VD)",
-     "marca": "LUXCEL",
-     "preco": 81.9,
-     "img": "produtos/12506.jpg",
-     "saldo": 1
     },
     {
      "cod": 8358,
@@ -21969,7 +21945,7 @@
      "marca": "",
      "preco": 19.9,
      "img": "produtos/8808.jpg",
-     "saldo": 36
+     "saldo": 31
     },
     {
      "cod": 2616,
@@ -21993,7 +21969,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11832.jpg",
-     "saldo": 94
+     "saldo": 89
     },
     {
      "cod": 14261,
@@ -24345,20 +24321,12 @@
      "saldo": 337
     },
     {
-     "cod": 945,
-     "nome": "COPO 200ML PS C/100-COPOFLEX",
-     "marca": "COPOFLEX",
-     "preco": 4.9,
-     "img": "produtos/945.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 14406,
      "nome": "COPO 200ML PS C/100-COPOJU",
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 4830,
+     "saldo": 4827,
      "nova": 1
     },
     {
@@ -25372,7 +25340,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 49
+     "saldo": 48
     },
     {
      "cod": 4146,
@@ -25404,7 +25372,7 @@
      "marca": "COPOBRAS",
      "preco": 39.9,
      "img": "produtos/2489.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 7352,
@@ -25740,7 +25708,7 @@
      "marca": "ULTRA",
      "preco": 11.9,
      "img": "produtos/15026.jpg",
-     "saldo": 886,
+     "saldo": 882,
      "nova": 1
     },
     {
@@ -26664,7 +26632,7 @@
      "marca": "SANTECK",
      "preco": 2.0,
      "img": "produtos/9056.jpg",
-     "saldo": 51
+     "saldo": 49
     },
     {
      "cod": 469,
@@ -27276,7 +27244,7 @@
      "marca": "INOVEN",
      "preco": 5.9,
      "img": "produtos/11897.jpg",
-     "saldo": 70
+     "saldo": 69
     },
     {
      "cod": 3301,
@@ -27340,7 +27308,7 @@
      "marca": "M. E MOTA",
      "preco": 6.9,
      "img": "produtos/1113.jpg",
-     "saldo": 54
+     "saldo": 53
     },
     {
      "cod": 7108,
@@ -28579,7 +28547,7 @@
      "marca": "GRESPAN",
      "preco": 2.9,
      "img": "produtos/7487.jpg",
-     "saldo": 94
+     "saldo": 90
     },
     {
      "cod": 7486,
@@ -28587,7 +28555,7 @@
      "marca": "GRESPAN",
      "preco": 2.5,
      "img": "produtos/7486.jpg",
-     "saldo": 640
+     "saldo": 636
     },
     {
      "cod": 2823,
@@ -28895,7 +28863,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 2145,
+     "saldo": 2144,
      "un": "KG"
     },
     {
@@ -29114,7 +29082,7 @@
      "marca": "HIPER ROLL",
      "preco": 39.9,
      "img": "produtos/6965.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 254,
@@ -29157,7 +29125,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 7844
+     "saldo": 7842
     },
     {
      "cod": 1337,
@@ -29190,7 +29158,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 1706
+     "saldo": 1704
     },
     {
      "cod": 5547,
@@ -29482,7 +29450,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 4784
+     "saldo": 4844
     },
     {
      "cod": 236,
@@ -32121,7 +32089,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/10988.jpg",
-     "saldo": 45
+     "saldo": 43
     },
     {
      "cod": 8296,
@@ -32145,7 +32113,7 @@
      "marca": "",
      "preco": 19.9,
      "img": "produtos/1874.jpg",
-     "saldo": 324
+     "saldo": 320
     },
     {
      "cod": 3085,
@@ -32991,7 +32959,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/14626.jpg",
-     "saldo": 47,
+     "saldo": 46,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -33002,7 +32970,7 @@
      "saldo_cor": {
       "AZUL": 12,
       "PINK": 12,
-      "PRETO": 11,
+      "PRETO": 10,
       "VERDE-ÁGUA": 12
      }
     },
@@ -34985,13 +34953,6 @@
    "marca": "ECO",
    "preco": 69.9,
    "img": "produtos/1363.jpg"
-  },
-  {
-   "cod": 945,
-   "nome": "COPO 200ML PS C/100-COPOFLEX",
-   "marca": "COPOFLEX",
-   "preco": 4.9,
-   "img": "produtos/945.jpg"
   },
   {
    "cod": 2491,
