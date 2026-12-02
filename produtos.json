@@ -439,7 +439,7 @@
        "cor": "Azul Escuro",
        "nome": "CANETA CIS SPIRO-AZUL ESCURO",
        "img": "produtos/562.jpg",
-       "saldo": 69
+       "saldo": 189
       },
       {
        "cod": 563,
@@ -460,7 +460,7 @@
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO-PRETA",
        "img": "produtos/565.jpg",
-       "saldo": 49
+       "saldo": 169
       },
       {
        "cod": 566,
@@ -578,14 +578,14 @@
      "marca": "FABER",
      "preco": 2.5,
      "img": "produtos/576.jpg",
-     "saldo": 87,
+     "saldo": 82,
      "cores": [
       {
        "cod": 576,
        "cor": "Azul",
        "nome": "CANETA FABER TRILUX-AZUL",
        "img": "produtos/576.jpg",
-       "saldo": 87
+       "saldo": 82
       },
       {
        "cod": 5398,
@@ -1341,7 +1341,7 @@
      "marca": "MOLIN",
      "preco": 12.9,
      "img": "produtos/14476.jpg",
-     "saldo": 23,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -3189,14 +3189,14 @@
      "marca": "PILOT",
      "preco": 7.9,
      "img": "produtos/2343.jpg",
-     "saldo": 15,
+     "saldo": 63,
      "cores": [
       {
        "cod": 2343,
        "cor": "Azul",
        "nome": "PINCEL ATOM.1100 PILOT-AZUL",
        "img": "produtos/2343.jpg",
-       "saldo": 15
+       "saldo": 63
       },
       {
        "cod": 2344,
@@ -3492,21 +3492,21 @@
      "marca": "PILOT",
      "preco": 14.9,
      "img": "produtos/2346.jpg",
-     "saldo": 36,
+     "saldo": 72,
      "cores": [
       {
        "cod": 2346,
        "cor": "Azul",
        "nome": "PINCEL Q.BRC RECAR.PILOT-AZUL (WBM-7)",
        "img": "produtos/2346.jpg",
-       "saldo": 36
+       "saldo": 72
       },
       {
        "cod": 2347,
        "cor": "Preto",
        "nome": "PINCEL Q.BRC RECAR.PILOT-PRETO (WBM-7)",
        "img": "produtos/2347.jpg",
-       "saldo": 36
+       "saldo": 72
       },
       {
        "cod": 2348,
@@ -3520,7 +3520,7 @@
        "cor": "Vermelho",
        "nome": "PINCEL Q.BRC RECAR.PILOT-VERMELHO (WBM-7)",
        "img": "produtos/2349.jpg",
-       "saldo": 1
+       "saldo": 37
       }
      ]
     },
@@ -3710,7 +3710,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 38
+       "saldo": 278
       },
       {
        "cod": 2658,
@@ -3724,7 +3724,7 @@
        "cor": "Vermelho",
        "nome": "RETRO 2.0 PILOT-VERMELHO",
        "img": "produtos/2659.jpg",
-       "saldo": 5
+       "saldo": 77
       }
      ]
     }
@@ -9476,7 +9476,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/14287.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 14110,
@@ -10045,7 +10045,7 @@
      "marca": "REND/LEO",
      "preco": 8.9,
      "img": "produtos/11926.jpg",
-     "saldo": 9
+     "saldo": 69
     },
     {
      "cod": 10944,
@@ -11153,6 +11153,22 @@
    "nome": "Grampo",
    "itens": [
     {
+     "cod": 9449,
+     "nome": "COLCHETE 10 C/72",
+     "marca": "CHAPARRAU",
+     "preco": 16.9,
+     "img": "produtos/9449.jpg",
+     "saldo": 15
+    },
+    {
+     "cod": 874,
+     "nome": "COLCHETE 8 C/72",
+     "marca": "CHAPARRAU",
+     "preco": 13.9,
+     "img": "produtos/874.jpg",
+     "saldo": 14
+    },
+    {
      "cod": 5156,
      "nome": "GRAMPO 106/6 C/2500-ACC",
      "marca": "ACC",
@@ -11338,7 +11354,7 @@
      "marca": "ACC",
      "preco": 32.9,
      "img": "produtos/1547.jpg",
-     "saldo": 4
+     "saldo": 9
     },
     {
      "cod": 4155,
@@ -11690,7 +11706,7 @@
      "marca": "CIS",
      "preco": 0.8,
      "img": "produtos/673.jpg",
-     "saldo": 185
+     "saldo": 685
     },
     {
      "cod": 674,
@@ -12356,7 +12372,7 @@
      "marca": "CHAMEX",
      "preco": 17.9,
      "img": "produtos/5082.jpg",
-     "saldo": 57
+     "saldo": 107
     },
     {
      "cod": 4502,
@@ -12388,7 +12404,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 659
+     "saldo": 657
     },
     {
      "cod": 9052,
@@ -14464,7 +14480,7 @@
      "marca": "PIMACO",
      "preco": 6.9,
      "img": "produtos/13372.jpg",
-     "saldo": 1
+     "saldo": 6
     },
     {
      "cod": 7391,
@@ -14488,7 +14504,7 @@
      "marca": "PIMACO",
      "preco": 6.9,
      "img": "produtos/4334.jpg",
-     "saldo": 2
+     "saldo": 12
     },
     {
      "cod": 2907,
@@ -14513,6 +14529,14 @@
      "preco": 6.9,
      "img": "produtos/13926.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 13712,
+     "nome": "SELO CONVITE PRETO 19MM C/200",
+     "marca": "PIMACO",
+     "preco": 6.9,
+     "img": "produtos/13712.jpg",
+     "saldo": 10
     },
     {
      "cod": 13373,
@@ -14544,7 +14568,7 @@
      "marca": "PIM/REFL",
      "preco": 6.9,
      "img": "produtos/14668.jpg",
-     "saldo": 2,
+     "saldo": 12,
      "nova": 1
     }
    ]
@@ -15860,21 +15884,21 @@
      "marca": "POLYCART",
      "preco": 3.5,
      "img": "produtos/2218.jpg",
-     "saldo": 7,
+     "saldo": 67,
      "cores": [
       {
        "cod": 2218,
        "cor": "Amarela",
        "nome": "PASTA GRAMPO TRILHO-AMARELA",
        "img": "produtos/2218.jpg",
-       "saldo": 7
+       "saldo": 67
       },
       {
        "cod": 2219,
        "cor": "Azul",
        "nome": "PASTA GRAMPO TRILHO AZUL",
        "img": "produtos/2219.jpg",
-       "saldo": 44
+       "saldo": 104
       },
       {
        "cod": 2220,
@@ -15934,14 +15958,14 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2223.jpg",
-     "saldo": 188,
+     "saldo": 158,
      "cores": [
       {
        "cod": 2223,
        "cor": "Cristal",
        "nome": "PASTA GRAMPO TRILHO PLAST. CRISTAL",
        "img": "produtos/2223.jpg",
-       "saldo": 188
+       "saldo": 158
       },
       {
        "cod": 2222,
@@ -16760,7 +16784,7 @@
      "marca": "",
      "preco": 25.9,
      "img": "produtos/4918.jpg",
-     "saldo": 7
+     "saldo": 17
     },
     {
      "cod": 4919,
@@ -16784,7 +16808,7 @@
      "marca": "DAC",
      "preco": 29.9,
      "img": "produtos/4921.jpg",
-     "saldo": 3
+     "saldo": 13
     },
     {
      "cod": 4922,
@@ -19683,14 +19707,6 @@
      "marca": "DAC",
      "preco": 45.9,
      "img": "produtos/8199.jpg",
-     "saldo": 1
-    },
-    {
-     "cod": 10711,
-     "nome": "ESTOJO DAC 1F-HELLO STICKERS",
-     "marca": "DAC",
-     "preco": 38.9,
-     "img": "produtos/10711.jpg",
      "saldo": 1
     },
     {
@@ -23936,7 +23952,7 @@
      "marca": "RADEX",
      "preco": 11.9,
      "img": "produtos/25.jpg",
-     "saldo": 10
+     "saldo": 34
     },
     {
      "cod": 9495,
@@ -24667,7 +24683,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/4618.jpg",
-     "saldo": 536
+     "saldo": 535
     },
     {
      "cod": 4617,
@@ -26725,7 +26741,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 280
+     "saldo": 279
     },
     {
      "cod": 3951,
@@ -28444,7 +28460,7 @@
      "marca": "GRESPAN",
      "preco": 2.5,
      "img": "produtos/4045.jpg",
-     "saldo": 197
+     "saldo": 187
     }
    ]
   },
@@ -28522,7 +28538,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2837.jpg",
-     "saldo": 364,
+     "saldo": 362,
      "un": "KG"
     },
     {
@@ -28540,7 +28556,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2839.jpg",
-     "saldo": 409,
+     "saldo": 405,
      "un": "KG"
     },
     {
@@ -28774,7 +28790,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 2160,
+     "saldo": 2155,
      "un": "KG"
     },
     {
@@ -28783,7 +28799,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 275,
+     "saldo": 270,
      "un": "KG"
     },
     {
@@ -29321,7 +29337,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1651
+     "saldo": 1595
     },
     {
      "cod": 6646,
@@ -29353,7 +29369,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 583
+     "saldo": 553
     },
     {
      "cod": 235,
@@ -29383,7 +29399,7 @@
      "marca": "PACKSEVEN",
      "preco": 69.9,
      "img": "produtos/269.jpg",
-     "saldo": 143
+     "saldo": 137
     },
     {
      "cod": 10990,
@@ -30287,14 +30303,14 @@
      "marca": "EMFESTA",
      "preco": 3.9,
      "img": "produtos/1321.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "cores": [
       {
        "cod": 1321,
        "cor": "Branco",
        "nome": "FITILHO 50MT BRANCO",
        "img": "produtos/1321.jpg",
-       "saldo": 5
+       "saldo": 4
       },
       {
        "cod": 1323,
@@ -31239,7 +31255,7 @@
      "marca": "",
      "preco": 24.9,
      "img": "produtos/1195.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 1197,
@@ -32183,7 +32199,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 993
+     "saldo": 988
     },
     {
      "cod": 2155,
