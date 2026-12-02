@@ -1262,6 +1262,10 @@
       if (BF_EXTRA[p.cod] || (p.cores && p.cores.some(function (c) { return BF_EXTRA[c.cod]; }))) { return true; }
       if (BF_FORA[p.cod] || (p.cores && p.cores.some(function (c) { return BF_FORA[c.cod]; }))) { return false; }
       var n = String(p.nome || '').toUpperCase();
+      /* 02/12/2026 (Adriana: "mochila, estojo e lancheiras nova colecao nao entram na black como os cadernos"): produto da
+         COLECAO NOVA (1a compra desde 01/10/2026, campo "nova" que o gerar_catalogo.py marca sozinho) fica fora da Black.
+         Com cores: fora quando todas as cores sao da colecao nova. Cadernos seguem a lista BF_CADERNOS. */
+      if (!/^CADERNO\b/.test(n) && p.nova && (!p.cores || p.cores.every(function (c) { return c.nova; }))) { return false; }
       if (/^CADERNO\b/.test(n)) {
         return !!(BF_CADERNOS[p.cod] || (p.cores && p.cores.some(function (c) { return BF_CADERNOS[c.cod]; })));
       }
