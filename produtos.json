@@ -104,28 +104,28 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 293,
+     "saldo": 287,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 293
+       "saldo": 287
       },
       {
        "cod": 553,
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1898
+       "saldo": 1897
       },
       {
        "cod": 554,
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 208
+       "saldo": 206
       }
      ]
     },
@@ -810,7 +810,7 @@
        "cor": "Rosa",
        "nome": "CANETA GEL MOLIN-ROSA NEON",
        "img": "produtos/14468.jpg",
-       "saldo": 23,
+       "saldo": 22,
        "nova": 1
       }
      ],
@@ -2338,7 +2338,7 @@
      "marca": "CIS",
      "preco": 4.9,
      "img": "produtos/10636.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 10477,
@@ -4554,7 +4554,7 @@
      "marca": "TRIS",
      "preco": 1.9,
      "img": "produtos/14590.jpg",
-     "saldo": 60,
+     "saldo": 59,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4565,7 +4565,7 @@
      "saldo_cor": {
       "AZUL": 14,
       "ROSA": 16,
-      "ROXO": 14,
+      "ROXO": 13,
       "VERDE-ÁGUA": 16
      }
     },
@@ -5970,7 +5970,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/8247.jpg",
-     "saldo": 12
+     "saldo": 9
     },
     {
      "cod": 12403,
@@ -6553,7 +6553,7 @@
      "marca": "TILIBRA",
      "preco": 39.9,
      "img": "produtos/5613.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 12841,
@@ -6577,7 +6577,7 @@
      "marca": "SD",
      "preco": 26.9,
      "img": "produtos/12963.jpg",
-     "saldo": 51
+     "saldo": 48
     },
     {
      "cod": 351,
@@ -6609,7 +6609,7 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/15134.jpg",
-     "saldo": 36
+     "saldo": 34
     },
     {
      "cod": 8895,
@@ -8727,7 +8727,7 @@
      "marca": "TILIBRA",
      "preco": 11.9,
      "img": "produtos/14907.jpg",
-     "saldo": 79,
+     "saldo": 78,
      "nova": 1
     },
     {
@@ -9211,7 +9211,7 @@
      "marca": "TOP",
      "preco": 15.9,
      "img": "produtos/785.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 788,
@@ -9668,7 +9668,7 @@
      "marca": "MARIPEL",
      "preco": 4.9,
      "img": "produtos/11622.jpg",
-     "saldo": 55
+     "saldo": 54
     },
     {
      "cod": 814,
@@ -10155,7 +10155,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/14619.jpg",
-     "saldo": 683,
+     "saldo": 679,
      "nova": 1
     },
     {
@@ -11090,7 +11090,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/982.jpg",
-     "saldo": 112
+     "saldo": 111
     },
     {
      "cod": 6632,
@@ -11138,7 +11138,7 @@
      "marca": "MERCUR",
      "preco": 12.9,
      "img": "produtos/2618.jpg",
-     "saldo": 97
+     "saldo": 96
     }
    ]
   },
@@ -11265,7 +11265,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 6612,
@@ -11456,7 +11456,7 @@
      "marca": "TILIBRA",
      "preco": 3.5,
      "img": "produtos/4320.jpg",
-     "saldo": 42
+     "saldo": 32
     },
     {
      "cod": 2283,
@@ -16939,7 +16939,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/1142.jpg",
-     "saldo": 114
+     "saldo": 113
     },
     {
      "cod": 1144,
@@ -17188,7 +17188,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14587.jpg",
-     "saldo": 229,
+     "saldo": 228,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -17199,7 +17199,7 @@
      "saldo_cor": {
       "AZUL": 78,
       "ROSA": 75,
-      "ROXO": 37,
+      "ROXO": 36,
       "VERDE": 39
      }
     },
@@ -24228,7 +24228,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 791,
+     "saldo": 790,
      "nova": 1
     },
     {
@@ -24523,7 +24523,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 489,
+     "saldo": 488,
      "nova": 1
     },
     {
@@ -25171,7 +25171,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 80
+     "saldo": 79
     },
     {
      "cod": 3731,
@@ -26231,7 +26231,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 42
+     "saldo": 41
     },
     {
      "cod": 1376,
@@ -27187,7 +27187,7 @@
      "marca": "INOVEN",
      "preco": 5.9,
      "img": "produtos/11897.jpg",
-     "saldo": 73
+     "saldo": 72
     },
     {
      "cod": 3301,
@@ -27211,7 +27211,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/4668.jpg",
-     "saldo": 53
+     "saldo": 52
     },
     {
      "cod": 654,
@@ -27803,7 +27803,7 @@
      "marca": "ROMA P.",
      "preco": 5.9,
      "img": "produtos/2705.jpg",
-     "saldo": 529
+     "saldo": 528
     },
     {
      "cod": 2706,
@@ -28079,7 +28079,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2732.jpg",
-     "saldo": 65,
+     "saldo": 64,
      "un": "KG"
     },
     {
@@ -29749,7 +29749,7 @@
      "marca": "CIPAPEL",
      "preco": 39.9,
      "img": "produtos/3675.jpg",
-     "saldo": 103
+     "saldo": 102
     },
     {
      "cod": 2802,
@@ -30412,7 +30412,7 @@
        "cor": "Prata",
        "nome": "LAÇO PRONTO (G)-PRATA",
        "img": "produtos/11917.jpg",
-       "saldo": 92
+       "saldo": 91
       }
      ]
     },
@@ -31017,7 +31017,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 283
+     "saldo": 282
     },
     {
      "cod": 2777,
@@ -33168,7 +33168,7 @@
        "cor": "Roxo",
        "nome": "APONTADOR LEO C/D BLOCO 60-ROXO",
        "img": "produtos/7592.jpg",
-       "saldo": 46
+       "saldo": 45
       },
       {
        "cod": 7591,
@@ -33957,7 +33957,7 @@
        "cor": "Rosa",
        "nome": "MARCA TEXTO JOCAR-ROSA",
        "img": "produtos/11016.jpg",
-       "saldo": 32
+       "saldo": 31
       },
       {
        "cod": 14355,
@@ -34169,7 +34169,7 @@
      "marca": "TRIS",
      "preco": 1.5,
      "img": "produtos/11735.jpg",
-     "saldo": 85,
+     "saldo": 84,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -34183,7 +34183,7 @@
       "AZUL": 13,
       "LARANJA": 16,
       "LILAS": 10,
-      "ROSA": 13,
+      "ROSA": 12,
       "VERDE": 13
      }
     },
@@ -34615,7 +34615,7 @@
      "marca": "DAC",
      "preco": 5.9,
      "img": "produtos/918.jpg",
-     "saldo": 4
+     "saldo": 14
     },
     {
      "cod": 919,
