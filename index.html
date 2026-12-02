@@ -1246,6 +1246,11 @@
        LINHA NOVA QUE CHEGOU NAO ENTRA ("se tiver linha nova que chegou nao entra na black"): 14759, 14770, 14772 (1a compra 04/11/2026) ficam fora. */
     /* CAMPANHA NOVA NAO TEM PROMOCAO (16/11/2026): estojos Molin que chegaram na compra de 05/11/2026 (campanha 2027). */
     var BF_FORA = { 14528: 1, 14529: 1, 14530: 1, 14531: 1, 14532: 1, 14533: 1 };
+    /* 02/12/2026 (Adriana: "tem mochilas novas na black ... retire imediatamente" / "as mochilas novas que chegaram tem a mesma
+       regra que os cadernos"): LINHA NOVA NAO ENTRA NA BLACK. Saem as mochilas carrinho, estojos e lancheiras com primeira
+       compra em nov/2026 (campanha 2027): mochilas 14938-14994, 15130, 15131, 15158, 15159; estojos 14895-14929, 15118, 15119;
+       lancheiras 14952-14976, 15121, 15155-15157. Toda mochila/estojo/lancheira que chegar daqui para frente entra aqui. */
+    '14529,14530,14533,14895,14896,14897,14899,14900,14901,14902,14903,14910,14911,14912,14913,14914,14915,14916,14917,14918,14919,14920,14921,14922,14923,14924,14925,14926,14927,14928,14929,14938,14939,14940,14941,14942,14943,14944,14945,14946,14952,14953,14954,14955,14956,14957,14958,14959,14960,14961,14962,14963,14964,14965,14966,14967,14968,14969,14970,14971,14972,14973,14974,14975,14976,14977,14978,14979,14980,14981,14982,14983,14984,14985,14986,14987,14988,14989,14990,14991,14992,14993,14994,15118,15119,15121,15130,15131,15155,15156,15157,15158,15159'.split(',').forEach(function (c) { BF_FORA[c] = 1; });
     /* 27/11/2026 (Adriana, print das vendas abaixo do custo: "todos estes aqui do print sao black ... marque no site como black"):
        cadernos 5604, 5662, 7796, 11484, 11485, 11486, 14776 (na lista acima) e a mochila mala Luxcel 12260 (fora da regra MOCHILA CARRINHO). */
     var BF_EXTRA = { 12260: 1 };
