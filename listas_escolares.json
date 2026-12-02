@@ -29338,6 +29338,334 @@
    "nome": "Colégio Virtus Dei",
    "listas": [
     {
+     "original": "listas/originais/virtusdei-periodo1.pdf",
+     "id": "virtusdei-periodo1",
+     "ano": "1º Período",
+     "orcamento": 668553,
+     "itens": [
+      {
+       "descricao": "3 cadernos grandes sem pauta (A4, 200 x 275 mm), brochura, 96 folhas (dois para uso geral e um para as aulas de Latim)",
+       "qtd": 3,
+       "cod": 417,
+       "produto": "CADERNO CD S/P 80F TILIBRA (AZUL)",
+       "marca": "TILIBRA",
+       "preco": 11.9,
+       "obs": "Caderno capa dura sem pauta Tilibra 80 folhas, azul ou vermelho (não temos o de 96 folhas sem pauta).",
+       "foto": "listas/fotos/417.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 pastas catálogo com 50 plásticos, A4 * (uma para o portfólio da professora e outra para as aulas extras, com 2 divisórias de papel identificadas: Inglês e Música)",
+       "qtd": 2,
+       "cod": 6195,
+       "produto": "PASTA CATALOGO PRETA C/50",
+       "marca": "ACP",
+       "preco": 25.9,
+       "obs": "Pasta catálogo preta com 50 plásticos. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/6195.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 pastas de polipropileno, tamanho ofício (332 x 232 mm) *",
+       "qtd": 2,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal ou fumê. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 pacotes de papel sulfite A4, 500 folhas *",
+       "qtd": 2,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel offset 180 g A4, 50 folhas",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 agenda para recados, 134 x 200 mm (de acordo com a sua preferência)",
+       "qtd": 1,
+       "cod": 6215,
+       "produto": "AGENDA 2027 TILIBRA COST. PEPPER PRETA 160F",
+       "marca": "TILIBRA",
+       "preco": 24.9,
+       "obs": "Agenda 2027 Tilibra Pepper, 160 folhas. Modelo de amostra.",
+       "foto": "listas/fotos/6215.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 prancheta de MDF A4 com prendedor *",
+       "qtd": 1,
+       "cod": 4265,
+       "produto": "PRANCHETA EUCATEX OF. MARROM",
+       "preco": 6.9,
+       "obs": "Prancheta Eucatex ofício. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/4265.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel color set colorido, mínimo 12 folhas",
+       "qtd": 1,
+       "cod": 2051,
+       "produto": "COLORSETE A4 C/50 AMARELO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2051.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 lápis grafite jumbo, triangular, 2HB",
+       "qtd": 2,
+       "cod": 7862,
+       "produto": "LAPIS ESCREVER MAPED JUMBO",
+       "marca": "MAPED",
+       "preco": 2.9,
+       "obs": "Lápis de escrever Maped jumbo.",
+       "foto": "listas/fotos/7862.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor jumbo, triangular, 12 cores",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 apontador com coletor",
+       "qtd": 1,
+       "cod": 4370,
+       "produto": "APONTADOR LEO C/D JUMBO OVAL-VERDE",
+       "marca": "LEO E LEO",
+       "preco": 2.5,
+       "obs": "Apontador Leo com depósito para lápis jumbo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/4370.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 borracha branca macia (sem tema; identificar na lateral)",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caixa de canetinha hidrográfica 12 cores (não usar caneta Touch / Bobbie Goods)",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caixa de giz de cera, 12 cores *",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 tinta têmpera guache, 12 cores *",
+       "qtd": 1,
+       "cod": 3017,
+       "produto": "GUACHE 15ML C/12-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 14.9,
+       "obs": "Guache Acrilex 15 ml com 12 cores. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/3017.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pincel nº 6, cerdas redondas *",
+       "qtd": 1,
+       "cod": 11000,
+       "produto": "PINCEL CHATO 06",
+       "preco": 2.3,
+       "obs": "Pincel chato nº 6 (não temos o redondo nº 6). Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/11000.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pincel chato nº 14, cerdas achatadas *",
+       "qtd": 1,
+       "cod": 10998,
+       "produto": "PINCEL CHATO 14",
+       "preco": 3.0,
+       "obs": "Pincel chato nº 14. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/10998.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 telas de pintura 30 x 20 cm *",
+       "qtd": 2,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "obs": "Tela de pintura 20 x 30 cm. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 argila natural de modelar, 1 kg (secagem ao ar, atóxica) *",
+       "qtd": 1,
+       "cod": 13713,
+       "produto": "ARGILA ESCOLAR-1KG",
+       "marca": "REZENDE",
+       "preco": 13.9,
+       "obs": "Argila escolar 1 kg. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/13713.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "3 caixas de massa de modelar, 12 cores *",
+       "qtd": 3,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12. Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 colas brancas de 90 g (uma para ficar na escola e outra para usar em casa)",
+       "qtd": 2,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 alfabeto móvel em MDF, 144 peças *",
+       "qtd": 1,
+       "cod": 6107,
+       "produto": "BRINQUEDO PEDAG. BRINC. LETRAS C/62",
+       "marca": "PAIS&FILHO",
+       "preco": 17.9,
+       "obs": "Alfabeto móvel Brincando com Letras com 62 peças (não temos o de 144 peças em MDF). Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/6107.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 livro de literatura infantil (será indicado posteriormente) *",
+       "qtd": 1,
+       "cod": 14658,
+       "produto": "LIVRO INFANTIL-HISTORIAS ENCANTADAS",
+       "marca": "TODO LIVRO",
+       "preco": 1.5,
+       "obs": "Livro infantil Histórias Encantadas (a escola ainda vai indicar o título). Entregar na secretaria da escola, identificado, de 21/12/2026 a 29/01/2027.",
+       "foto": "listas/fotos/14658.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Mochila",
+       "qtd": 1,
+       "status": "consultar",
+       "obs": "Temos mochilas de costas reforçadas a partir de R$ 79,90: consulte a vendedora.",
+       "grupo": "Uso pessoal"
+      },
+      {
+       "descricao": "1 bolsinha com 2 ou 3 divisórias, zíper até o meio (para os lápis não caírem)",
+       "qtd": 1,
+       "cod": 8289,
+       "produto": "ESTOJO JKF 2F-CORES (TACTEL)",
+       "marca": "JKF",
+       "preco": 12.9,
+       "obs": "Estojo JKF 2 fechos tactel. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8289.jpg",
+       "grupo": "Uso pessoal"
+      },
+      {
+       "descricao": "Garrafa de água com identificação",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Uso pessoal"
+      },
+      {
+       "descricao": "1 toalha de rosto",
+       "qtd": 1,
+       "cod": 8382,
+       "produto": "TOALHINHA ESCOLAR",
+       "marca": "CLAMATEX",
+       "preco": 8.9,
+       "obs": "Toalhinha escolar Clamatex.",
+       "foto": "listas/fotos/8382.jpg",
+       "grupo": "Higiene pessoal"
+      },
+      {
+       "descricao": "1 roupa reserva (enviar identificada na mochila)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Não disponível.",
+       "grupo": "Higiene pessoal"
+      },
+      {
+       "descricao": "1 bloco de montar magnético",
+       "qtd": 1,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças (não temos o bloco magnético).",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "Itens para doação à escola"
+      }
+     ],
+     "observacoes": [
+      "Os itens marcados com * devem ser entregues na secretaria da escola, identificados com o nome do aluno, de 21/12/2026 a 29/01/2027.",
+      "A escolha das cores e da marca de cada produto fica a critério da família."
+     ],
+     "idade": "4 anos"
+    },
+    {
      "original": "listas/originais/virtusdei-ano1.pdf",
      "id": "virtusdei-ano1",
      "ano": "1º Ano",
@@ -44085,5 +44413,5 @@
    ]
   }
  ],
- "atualizado": "01/12/2026 17:39"
+ "atualizado": "02/12/2026 11:21"
 }
