@@ -1359,7 +1359,7 @@
      "marca": "MOLIN",
      "preco": 8.9,
      "img": "produtos/14471.jpg",
-     "saldo": 23,
+     "saldo": 22,
      "nova": 1
     },
     {
@@ -3364,14 +3364,14 @@
      "marca": "JOCAR",
      "preco": 2.9,
      "img": "produtos/2338.jpg",
-     "saldo": 61,
+     "saldo": 60,
      "cores": [
       {
        "cod": 2338,
        "cor": "Azul",
        "nome": "PINCEL ATOM.GROSSO JOCAR TOP-AZUL",
        "img": "produtos/2338.jpg",
-       "saldo": 61
+       "saldo": 60
       },
       {
        "cod": 2339,
@@ -5311,7 +5311,7 @@
      "marca": "PANAMERICA",
      "preco": 1.5,
      "img": "produtos/315.jpg",
-     "saldo": 35
+     "saldo": 34
     },
     {
      "cod": 13533,
@@ -9492,7 +9492,7 @@
      "marca": "TOP",
      "preco": 15.9,
      "img": "produtos/783.jpg",
-     "saldo": 87
+     "saldo": 117
     },
     {
      "cod": 785,
@@ -9516,7 +9516,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/793.jpg",
-     "saldo": 8
+     "saldo": 38
     },
     {
      "cod": 798,
@@ -9524,7 +9524,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/798.jpg",
-     "saldo": 3
+     "saldo": 33
     },
     {
      "cod": 10918,
@@ -9580,7 +9580,7 @@
      "marca": "",
      "preco": 2.9,
      "img": "produtos/787.jpg",
-     "saldo": 10
+     "saldo": 30
     },
     {
      "cod": 790,
@@ -9604,7 +9604,7 @@
      "marca": "BACCHI",
      "preco": 4.5,
      "img": "produtos/14697.jpg",
-     "saldo": 20,
+     "saldo": 40,
      "nova": 1
     },
     {
@@ -10697,7 +10697,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4181
+     "saldo": 4180
     },
     {
      "cod": 4389,
@@ -10919,6 +10919,14 @@
      "preco": 15.9,
      "img": "produtos/2301.jpg",
      "saldo": 10
+    },
+    {
+     "cod": 2299,
+     "nome": "PERFURADOR PAPEL 20F BRW",
+     "marca": "BRW",
+     "preco": 35.9,
+     "img": "produtos/2299.jpg",
+     "saldo": 50
     },
     {
      "cod": 2302,
@@ -11518,6 +11526,31 @@
      "saldo": 15
     },
     {
+     "cod": 8041,
+     "nome": "COLCHETE 11 C/72",
+     "marca": "CHAPARRAU",
+     "preco": 17.9,
+     "img": "produtos/8041.jpg",
+     "saldo": 15
+    },
+    {
+     "cod": 14292,
+     "nome": "COLCHETE 12 C/72",
+     "marca": "CHAPARRAU",
+     "preco": 27.9,
+     "img": "produtos/14292.jpg",
+     "saldo": 22,
+     "nova": 1
+    },
+    {
+     "cod": 8040,
+     "nome": "COLCHETE 13 C/72",
+     "marca": "",
+     "preco": 28.9,
+     "img": "produtos/8040.jpg",
+     "saldo": 15
+    },
+    {
      "cod": 874,
      "nome": "COLCHETE 8 C/72",
      "marca": "CHAPARRAU",
@@ -12042,28 +12075,35 @@
      "marca": "ART FLOC",
      "preco": 1.8,
      "img": "produtos/15231.jpg",
-     "saldo": 192,
+     "saldo": 992,
+     "nova": 1,
      "controle": [
       "AMARELO",
+      "AZUL ESC",
       "AZUL ROY",
+      "BRANCO",
       "LARANJA",
       "LILAS",
       "MARROM",
       "PINK",
       "PRETO",
+      "ROSA",
       "VERDE BAND",
       "VERMELHO"
      ],
      "saldo_cor": {
-      "AMARELO": 21,
+      "AMARELO": 96,
+      "AZUL ESC": 75,
       "AZUL ROY": 5,
-      "LARANJA": 11,
-      "LILAS": 2,
-      "MARROM": 1,
+      "BRANCO": 50,
+      "LARANJA": 86,
+      "LILAS": 77,
+      "MARROM": 26,
       "PINK": 14,
-      "PRETO": 15,
+      "PRETO": 115,
+      "ROSA": 75,
       "VERDE BAND": 121,
-      "VERMELHO": 2
+      "VERMELHO": 252
      }
     },
     {
@@ -12243,14 +12283,14 @@
      "marca": "EMBALE",
      "preco": 1.5,
      "img": "produtos/3765.jpg",
-     "saldo": 65,
+     "saldo": 215,
      "cores": [
       {
        "cod": 3765,
        "cor": "Amarelo",
        "nome": "CELOFANE-AMARELO",
        "img": "produtos/3765.jpg",
-       "saldo": 65
+       "saldo": 215
       },
       {
        "cod": 3764,
@@ -12264,7 +12304,7 @@
        "cor": "Transparente",
        "nome": "CELOFANE-TRANSPARENTE",
        "img": "produtos/757.jpg",
-       "saldo": 41
+       "saldo": 791
       },
       {
        "cod": 758,
@@ -12296,14 +12336,14 @@
      "marca": "GRIFFE",
      "preco": 15.9,
      "img": "produtos/2051.jpg",
-     "saldo": 142,
+     "saldo": 141,
      "cores": [
       {
        "cod": 2051,
        "cor": "Amarelo",
        "nome": "COLORSETE A4 C/50 AMARELO",
        "img": "produtos/2051.jpg",
-       "saldo": 142
+       "saldo": 141
       },
       {
        "cod": 2054,
@@ -12359,7 +12399,7 @@
        "cor": "Verde Bandeira",
        "nome": "COLORSETE A4 C/50 VERDE BANDEIRA",
        "img": "produtos/2063.jpg",
-       "saldo": 130
+       "saldo": 128
       },
       {
        "cod": 2064,
@@ -12373,7 +12413,7 @@
        "cor": "Vermelho",
        "nome": "COLORSETE A4 C/50 VERMELHO",
        "img": "produtos/2065.jpg",
-       "saldo": 124
+       "saldo": 122
       },
       {
        "cod": 5162,
@@ -12491,7 +12531,7 @@
        "cor": "Azul Claro",
        "nome": "CREPOM AZUL CLARO",
        "img": "produtos/2069.jpg",
-       "saldo": 44
+       "saldo": 124
       },
       {
        "cod": 2070,
@@ -12505,7 +12545,7 @@
        "cor": "Azul Royal",
        "nome": "CREPOM AZUL ROYAL",
        "img": "produtos/4786.jpg",
-       "saldo": 25
+       "saldo": 105
       },
       {
        "cod": 4715,
@@ -12526,7 +12566,7 @@
        "cor": "Marrom",
        "nome": "CREPOM MARROM",
        "img": "produtos/4787.jpg",
-       "saldo": 17
+       "saldo": 97
       },
       {
        "cod": 6733,
@@ -12540,7 +12580,7 @@
        "cor": "Preto",
        "nome": "CREPOM PRETO",
        "img": "produtos/4788.jpg",
-       "saldo": 51
+       "saldo": 131
       },
       {
        "cod": 7379,
@@ -12555,6 +12595,13 @@
        "nome": "CREPOM ROXO",
        "img": "produtos/7894.jpg",
        "saldo": 64
+      },
+      {
+       "cod": 2079,
+       "cor": "Verde Bandeira",
+       "nome": "CREPOM VERDE BANDEIRA",
+       "img": "produtos/2079.jpg",
+       "saldo": 80
       },
       {
        "cod": 2081,
@@ -12633,13 +12680,20 @@
      ]
     },
     {
-     "cod": 2115,
+     "cod": 2114,
      "nome": "LAMINADO",
      "marca": "CROMUS",
      "preco": 1.5,
-     "img": "produtos/2115.jpg",
-     "saldo": 65,
+     "img": "produtos/2114.jpg",
+     "saldo": 200,
      "cores": [
+      {
+       "cod": 2114,
+       "cor": "Amarelo",
+       "nome": "LAMINADO-AMARELO",
+       "img": "produtos/2114.jpg",
+       "saldo": 200
+      },
       {
        "cod": 2115,
        "cor": "Azul",
@@ -12652,7 +12706,7 @@
        "cor": "Prata",
        "nome": "LAMINADO-PRATA",
        "img": "produtos/2116.jpg",
-       "saldo": 0
+       "saldo": 800
       },
       {
        "cod": 2117,
@@ -12986,7 +13040,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2134.jpg",
-     "saldo": 338
+     "saldo": 335
     },
     {
      "cod": 12760,
@@ -13018,7 +13072,7 @@
      "marca": "RIACHO",
      "preco": 0.4,
      "img": "produtos/7098.jpg",
-     "saldo": 960
+     "saldo": 930
     },
     {
      "cod": 2137,
@@ -13026,7 +13080,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2137.jpg",
-     "saldo": 830
+     "saldo": 1830
     },
     {
      "cod": 2139,
@@ -13074,7 +13128,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2144.jpg",
-     "saldo": 597
+     "saldo": 595
     },
     {
      "cod": 2145,
@@ -17283,7 +17337,7 @@
      "marca": "VABENE",
      "preco": 15.9,
      "img": "produtos/3656.jpg",
-     "saldo": 13
+     "saldo": 12
     }
    ]
   },
@@ -21744,7 +21798,7 @@
      "marca": "MASTERPRIN",
      "preco": 10.9,
      "img": "produtos/13982.jpg",
-     "saldo": 195
+     "saldo": 194
     },
     {
      "cod": 13980,
@@ -23055,7 +23109,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/14644.jpg",
-     "saldo": 37,
+     "saldo": 36,
      "nova": 1
     },
     {
@@ -25634,7 +25688,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 271
+     "saldo": 272
     },
     {
      "cod": 3731,
@@ -26270,7 +26324,7 @@
      "marca": "ULTRA",
      "preco": 17.9,
      "img": "produtos/14823.jpg",
-     "saldo": 164,
+     "saldo": 163,
      "nova": 1
     },
     {
@@ -28306,7 +28360,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2707.jpg",
-     "saldo": 6,
+     "saldo": 5,
      "un": "KG"
     },
     {
@@ -28540,7 +28594,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2728.jpg",
-     "saldo": 109,
+     "saldo": 107,
      "un": "KG"
     },
     {
@@ -29330,7 +29384,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 139
+     "saldo": 138
     }
    ]
   },
@@ -29754,7 +29808,7 @@
      "marca": "GERAPLAST",
      "preco": 96.9,
      "img": "produtos/4314.jpg",
-     "saldo": 126
+     "saldo": 125
     },
     {
      "cod": 2897,
@@ -30426,7 +30480,7 @@
      "marca": "SAO ROQUE",
      "preco": 16.9,
      "img": "produtos/98.jpg",
-     "saldo": 22
+     "saldo": 19
     },
     {
      "cod": 99,
@@ -30498,7 +30552,7 @@
      "marca": "SAO ROQUE",
      "preco": 10.9,
      "img": "produtos/10762.jpg",
-     "saldo": 40
+     "saldo": 37
     },
     {
      "cod": 128,
@@ -30810,7 +30864,7 @@
        "cor": "Ouro / Dourado",
        "nome": "FITILHO 50MT OURO/DOURADO",
        "img": "produtos/4778.jpg",
-       "saldo": 9
+       "saldo": 7
       },
       {
        "cod": 4779,
@@ -30853,13 +30907,6 @@
        "nome": "FITILHO 50MT VERDE ESCURO",
        "img": "produtos/1331.jpg",
        "saldo": 7
-      },
-      {
-       "cod": 1332,
-       "cor": "Vermelho",
-       "nome": "FITILHO 50MT VERMELHO",
-       "img": "produtos/1332.jpg",
-       "saldo": 2
       }
      ]
     },
@@ -32006,7 +32053,7 @@
      "marca": "ERCAPLAST",
      "preco": 32.9,
      "img": "produtos/11753.jpg",
-     "saldo": 5
+     "saldo": 4
     },
     {
      "cod": 13995,
@@ -32313,7 +32360,7 @@
      "marca": "PREMIER",
      "preco": 18.9,
      "img": "produtos/14182.jpg",
-     "saldo": 5
+     "saldo": 4
     },
     {
      "cod": 1823,
@@ -32463,7 +32510,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/10304.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 8294,
@@ -35166,7 +35213,7 @@
        "cor": "Azul Claro",
        "nome": "CONTACT LISO-AZUL CLARO",
        "img": "produtos/7636.jpg",
-       "saldo": 46
+       "saldo": 44
       },
       {
        "cod": 10000,
@@ -35307,7 +35354,7 @@
      "marca": "LEOTACK",
      "preco": 3.9,
      "img": "produtos/933.jpg",
-     "saldo": 1441
+     "saldo": 1440
     },
     {
      "cod": 14579,
