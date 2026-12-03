@@ -44991,8 +44991,12 @@
       {
        "descricao": "Brinquedos para o jogo simbólico (escolha da família)",
        "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Brinquedo: não faz parte do nosso mix.",
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico Monte Bloquinhos com 32 peças. Modelo de amostra.",
+       "foto": "listas/fotos/6043.jpg",
        "grupo": "Material escolar"
       },
       {
@@ -45014,17 +45018,24 @@
        "grupo": "Uso pessoal"
       },
       {
-       "descricao": "01 bola de borracha",
+       "descricao": "01 bola de borracha (identificada com o nome da criança)",
        "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Brinquedo: não faz parte do nosso mix.",
+       "cod": 14644,
+       "produto": "BRINQUEDO PEDAG. BOLA INFANTIL",
+       "preco": 9.9,
+       "obs": "Bola infantil.",
+       "foto": "listas/fotos/14644.jpg",
        "grupo": "Uso pessoal"
       },
       {
-       "descricao": "01 bambolê",
+       "descricao": "01 bambolê (identificado com o nome da criança)",
        "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Brinquedo: não faz parte do nosso mix.",
+       "cod": 6042,
+       "produto": "BRINQUEDO PEDAG.BAMBOLE",
+       "marca": "CARLU",
+       "preco": 5.9,
+       "obs": "Bambolê.",
+       "foto": "listas/fotos/6042.jpg",
        "grupo": "Uso pessoal"
       }
      ],
@@ -45303,8 +45314,12 @@
       {
        "descricao": "Brinquedos para o jogo simbólico (escolha da família)",
        "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Brinquedo: não faz parte do nosso mix.",
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico Monte Bloquinhos com 32 peças. Modelo de amostra.",
+       "foto": "listas/fotos/6043.jpg",
        "grupo": "Material escolar"
       },
       {
@@ -45326,17 +45341,24 @@
        "grupo": "Uso pessoal"
       },
       {
-       "descricao": "01 bola de borracha",
+       "descricao": "01 bola de borracha (identificada com o nome da criança)",
        "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Brinquedo: não faz parte do nosso mix.",
+       "cod": 14644,
+       "produto": "BRINQUEDO PEDAG. BOLA INFANTIL",
+       "preco": 9.9,
+       "obs": "Bola infantil.",
+       "foto": "listas/fotos/14644.jpg",
        "grupo": "Uso pessoal"
       },
       {
-       "descricao": "01 bambolê",
+       "descricao": "01 bambolê (identificado com o nome da criança)",
        "qtd": 1,
-       "status": "nao_temos",
-       "obs": "Brinquedo: não faz parte do nosso mix.",
+       "cod": 6042,
+       "produto": "BRINQUEDO PEDAG.BAMBOLE",
+       "marca": "CARLU",
+       "preco": 5.9,
+       "obs": "Bambolê.",
+       "foto": "listas/fotos/6042.jpg",
        "grupo": "Uso pessoal"
       }
      ],
@@ -47120,12 +47142,12 @@
       {
        "descricao": "11 cadernos",
        "qtd": 11,
-       "cod": 12408,
-       "produto": "CADERNO CD 48F CREDEAL (AZUL)",
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
        "marca": "CREDEAL",
-       "preco": 7.9,
-       "obs": "Caderno capa dura Credeal 48 folhas. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/12408.jpg",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas azul.",
+       "foto": "listas/fotos/10906.jpg",
        "grupo": "Material escolar"
       },
       {
@@ -47370,12 +47392,12 @@
       {
        "descricao": "11 cadernos",
        "qtd": 11,
-       "cod": 12408,
-       "produto": "CADERNO CD 48F CREDEAL (AZUL)",
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
        "marca": "CREDEAL",
-       "preco": 7.9,
-       "obs": "Caderno capa dura Credeal 48 folhas. Cor de amostra: escolha a cor desejada.",
-       "foto": "listas/fotos/12408.jpg",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas azul.",
+       "foto": "listas/fotos/10906.jpg",
        "grupo": "Material escolar"
       },
       {
@@ -47849,5 +47871,5 @@
    ]
   }
  ],
- "atualizado": "02/12/2026 18:16"
+ "atualizado": "03/12/2026 07:14"
 }
