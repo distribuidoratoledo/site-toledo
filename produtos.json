@@ -10641,7 +10641,7 @@
      "marca": "ADELBRAS",
      "preco": 8.9,
      "img": "produtos/1019.jpg",
-     "saldo": 118
+     "saldo": 117
     },
     {
      "cod": 1020,
@@ -10697,7 +10697,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4180
+     "saldo": 4179
     },
     {
      "cod": 4389,
@@ -11656,7 +11656,7 @@
      "marca": "ACC",
      "preco": 13.9,
      "img": "produtos/1537.jpg",
-     "saldo": 453
+     "saldo": 452
     },
     {
      "cod": 1538,
@@ -11672,7 +11672,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 299
+     "saldo": 298
     },
     {
      "cod": 6612,
@@ -12745,7 +12745,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/6114.jpg",
-     "saldo": 523
+     "saldo": 522
     },
     {
      "cod": 3580,
@@ -13665,7 +13665,7 @@
      "marca": "ACRILEX",
      "preco": 10.9,
      "img": "produtos/3029.jpg",
-     "saldo": 45
+     "saldo": 44
     },
     {
      "cod": 3033,
@@ -14117,20 +14117,20 @@
      "saldo": 188
     },
     {
+     "cod": 12550,
+     "nome": "TELA PINTURA 20X30 C/6 GUACHE-STITCH",
+     "marca": "DACART",
+     "preco": 36.9,
+     "img": "produtos/12550.jpg",
+     "saldo": 1
+    },
+    {
      "cod": 2955,
      "nome": "TELA PINTURA 30X40",
      "marca": "",
      "preco": 15.9,
      "img": "produtos/2955.jpg",
      "saldo": 201
-    },
-    {
-     "cod": 12550,
-     "nome": "TELA PINTURA C/6 GUACHE-STITCH",
-     "marca": "DACART",
-     "preco": 36.9,
-     "img": "produtos/12550.jpg",
-     "saldo": 1
     },
     {
      "cod": 2980,
@@ -17897,7 +17897,7 @@
        "cor": "Branco",
        "nome": "EVA LISO-BRANCO",
        "img": "produtos/1233.jpg",
-       "saldo": 31
+       "saldo": 29
       },
       {
        "cod": 1235,
@@ -17985,7 +17985,7 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3058.jpg",
-     "saldo": 564
+     "saldo": 561
     },
     {
      "cod": 7000,
@@ -25608,7 +25608,7 @@
      "marca": "ISOMAX",
      "preco": 17.9,
      "img": "produtos/776.jpg",
-     "saldo": 71
+     "saldo": 70
     },
     {
      "cod": 777,
@@ -26314,9 +26314,9 @@
      "cod": 11691,
      "nome": "POTE RETANG. 500ML C/24-TOTALPLAST",
      "marca": "TOTALPLAST",
-     "preco": 23.9,
+     "preco": 22.9,
      "img": "produtos/11691.jpg",
-     "saldo": 49
+     "saldo": 169
     },
     {
      "cod": 14823,
@@ -26333,7 +26333,7 @@
      "marca": "TOTALPLAST",
      "preco": 34.9,
      "img": "produtos/11690.jpg",
-     "saldo": 138
+     "saldo": 258
     },
     {
      "cod": 2524,
@@ -26521,9 +26521,9 @@
      "cod": 3957,
      "nome": "FORMA GA10 C/100",
      "marca": "GALVANOTEK",
-     "preco": 61.9,
+     "preco": 49.9,
      "img": "produtos/3957.jpg",
-     "saldo": 1
+     "saldo": 3
     },
     {
      "cod": 5774,
@@ -26923,7 +26923,7 @@
      "marca": "PITPRATOS",
      "preco": 25.9,
      "img": "produtos/2561.jpg",
-     "saldo": 16
+     "saldo": 15
     },
     {
      "cod": 2562,
@@ -27073,7 +27073,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/14665.jpg",
-     "saldo": 7,
+     "saldo": 27,
      "nova": 1
     },
     {
@@ -27552,9 +27552,9 @@
      "cod": 14192,
      "nome": "FORMA ALUM D8 (185X275) 1.500ML C/100-PRAVIAGEM",
      "marca": "PRAVIAGEM",
-     "preco": 177.9,
+     "preco": 175.9,
      "img": "produtos/14192.jpg",
-     "saldo": 1
+     "saldo": 3
     },
     {
      "cod": 7818,
@@ -28853,9 +28853,9 @@
      "cod": 9182,
      "nome": "SACO VACUO 15X30 C/500 (0.8)",
      "marca": "PARMA",
-     "preco": 89.9,
+     "preco": 75.9,
      "img": "produtos/9182.jpg",
-     "saldo": 1
+     "saldo": 5
     },
     {
      "cod": 4202,
@@ -28901,9 +28901,9 @@
      "cod": 5069,
      "nome": "SACO VACUO 20X35 C/500 (0.8)",
      "marca": "ALIPROT",
-     "preco": 122.9,
+     "preco": 119.9,
      "img": "produtos/5069.jpg",
-     "saldo": 1
+     "saldo": 5
     },
     {
      "cod": 14624,
@@ -29340,7 +29340,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 260,
+     "saldo": 255,
      "un": "KG"
     },
     {
@@ -30346,7 +30346,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/2805.jpg",
-     "saldo": 166
+     "saldo": 165
     },
     {
      "cod": 6102,
@@ -32210,7 +32210,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/194.jpg",
-     "saldo": 10
+     "saldo": 9
     },
     {
      "cod": 1035,
@@ -32717,7 +32717,7 @@
      "marca": "INTERFORTY",
      "preco": 19.9,
      "img": "produtos/2151.jpg",
-     "saldo": 769
+     "saldo": 767
     },
     {
      "cod": 6529,
