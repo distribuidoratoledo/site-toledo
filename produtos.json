@@ -2091,7 +2091,7 @@
      "cod": 6455,
      "nome": "LAPIS 12CORES-MAPED AQUARELAVEL (PINCEL)",
      "marca": "MAPED",
-     "preco": 34.9,
+     "preco": 15.9,
      "img": "produtos/6455.jpg",
      "saldo": 41
     },
@@ -2102,6 +2102,15 @@
      "preco": 12.9,
      "img": "produtos/11529.jpg",
      "saldo": 102
+    },
+    {
+     "cod": 6456,
+     "nome": "LAPIS 12CORES-MAPED+1 LAPIS+APONTADOR",
+     "marca": "MAPED",
+     "preco": 10.9,
+     "img": "produtos/6456.jpg",
+     "saldo": 60,
+     "nova": 1
     },
     {
      "cod": 8986,
@@ -2242,7 +2251,7 @@
      "cod": 1659,
      "nome": "LAPIS 24CORES-MAPED",
      "marca": "MAPED",
-     "preco": 28.9,
+     "preco": 21.9,
      "img": "produtos/1659.jpg",
      "saldo": 201
     },
@@ -2925,6 +2934,25 @@
      "preco": 1.5,
      "img": "produtos/7860.jpg",
      "saldo": 3
+    },
+    {
+     "cod": 15334,
+     "nome": "LAPIS ESCREVER MAPED NEON C/BORRACHA",
+     "marca": "MAPED",
+     "preco": 1.5,
+     "img": "produtos/15334.jpg",
+     "saldo": 288,
+     "nova": 1,
+     "controle": [
+      "AMARELO",
+      "LARANJA",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "AMARELO": 96,
+      "LARANJA": 96,
+      "ROSA": 96
+     }
     },
     {
      "cod": 4376,
@@ -5421,7 +5449,7 @@
      "marca": "PANAMERICA",
      "preco": 4.5,
      "img": "produtos/319.jpg",
-     "saldo": 30
+     "saldo": 29
     },
     {
      "cod": 13535,
@@ -6456,7 +6484,7 @@
      "marca": "CADERSIL",
      "preco": 27.9,
      "img": "produtos/12861.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 8143,
@@ -6611,7 +6639,7 @@
      "marca": "SD",
      "preco": 37.9,
      "img": "produtos/13179.jpg",
-     "saldo": 24
+     "saldo": 23
     },
     {
      "cod": 7764,
@@ -9015,7 +9043,7 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14788.jpg",
-     "saldo": 39,
+     "saldo": 38,
      "nova": 1
     },
     {
@@ -9085,7 +9113,7 @@
      "marca": "TILIBRA",
      "preco": 11.9,
      "img": "produtos/5855.jpg",
-     "saldo": 112
+     "saldo": 111
     },
     {
      "cod": 14908,
@@ -9289,7 +9317,7 @@
      "marca": "PAUTA BRC",
      "preco": 10.9,
      "img": "produtos/12381.jpg",
-     "saldo": 18
+     "saldo": 17
     },
     {
      "cod": 3249,
@@ -9602,7 +9630,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/793.jpg",
-     "saldo": 38
+     "saldo": 37
     },
     {
      "cod": 798,
@@ -9610,7 +9638,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/798.jpg",
-     "saldo": 32
+     "saldo": 31
     },
     {
      "cod": 10918,
@@ -9835,7 +9863,7 @@
      "marca": "DOTAD",
      "preco": 15.9,
      "img": "produtos/9567.jpg",
-     "saldo": 25
+     "saldo": 24
     },
     {
      "cod": 10235,
@@ -10524,7 +10552,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 591
+     "saldo": 589
     },
     {
      "cod": 4438,
@@ -10550,6 +10578,14 @@
      "img": "produtos/14619.jpg",
      "saldo": 678,
      "nova": 1
+    },
+    {
+     "cod": 1032,
+     "nome": "DUREX 24X50MT",
+     "marca": "",
+     "preco": 2.5,
+     "img": "produtos/1032.jpg",
+     "saldo": 1200
     },
     {
      "cod": 1021,
@@ -10727,7 +10763,7 @@
      "marca": "ADELBRAS",
      "preco": 13.9,
      "img": "produtos/1020.jpg",
-     "saldo": 54
+     "saldo": 53
     },
     {
      "cod": 6521,
@@ -10775,7 +10811,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4140
+     "saldo": 4160
     },
     {
      "cod": 4389,
@@ -10821,7 +10857,7 @@
      "marca": "JOCAR",
      "preco": 13.9,
      "img": "produtos/1518.jpg",
-     "saldo": 19
+     "saldo": 16
     },
     {
      "cod": 15344,
@@ -10878,7 +10914,7 @@
      "marca": "MAPED",
      "preco": 33.9,
      "img": "produtos/3971.jpg",
-     "saldo": 26
+     "saldo": 25
     },
     {
      "cod": 5148,
@@ -11059,6 +11095,15 @@
      "preco": 59.9,
      "img": "produtos/10600.jpg",
      "saldo": 7
+    },
+    {
+     "cod": 15061,
+     "nome": "CONJUNTO 1ºG MAPED-ESSENTIALS",
+     "marca": "MAPED",
+     "preco": 15.9,
+     "img": "produtos/15061.jpg",
+     "saldo": 48,
+     "nova": 1
     },
     {
      "cod": 4846,
@@ -11759,7 +11804,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 296
+     "saldo": 295
     },
     {
      "cod": 6612,
@@ -13223,7 +13268,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2145.jpg",
-     "saldo": 275
+     "saldo": 276
     },
     {
      "cod": 2146,
@@ -13231,7 +13276,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2146.jpg",
-     "saldo": 454
+     "saldo": 453
     },
     {
      "cod": 2147,
@@ -13303,7 +13348,7 @@
      "marca": "USAPEL",
      "preco": 22.9,
      "img": "produtos/7337.jpg",
-     "saldo": 3
+     "saldo": 1
     },
     {
      "cod": 7335,
@@ -17714,7 +17759,7 @@
      "cod": 11579,
      "nome": "TESOURA S/P MAPED SOFT TONS PASTEL",
      "marca": "MAPED",
-     "preco": 7.9,
+     "preco": 8.9,
      "img": "produtos/11579.jpg",
      "saldo": 72,
      "controle": [
@@ -21526,7 +21571,7 @@
      "marca": "SCRITY",
      "preco": 0.6,
      "img": "produtos/1041.jpg",
-     "saldo": 1078
+     "saldo": 1044
     },
     {
      "cod": 1044,
@@ -21622,7 +21667,7 @@
      "marca": "SCRITY",
      "preco": 0.3,
      "img": "produtos/1042.jpg",
-     "saldo": 4475
+     "saldo": 4465
     },
     {
      "cod": 1045,
@@ -21638,7 +21683,7 @@
      "marca": "SCRITY",
      "preco": 0.5,
      "img": "produtos/1049.jpg",
-     "saldo": 10446
+     "saldo": 10436
     },
     {
      "cod": 1051,
@@ -21789,14 +21834,6 @@
      "preco": 4.9,
      "img": "produtos/15105.jpg",
      "saldo": 4
-    },
-    {
-     "cod": 1131,
-     "nome": "ESPIRAL 09MM P/50F C/100",
-     "marca": "",
-     "preco": 47.9,
-     "img": "produtos/1131.jpg",
-     "saldo": 1
     },
     {
      "cod": 15106,
@@ -22262,7 +22299,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/6618.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 2478,
@@ -24913,7 +24950,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 779,
+     "saldo": 776,
      "nova": 1
     },
     {
@@ -24938,7 +24975,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 4764,
+     "saldo": 4164,
      "nova": 1
     },
     {
@@ -25200,7 +25237,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 477,
+     "saldo": 474,
      "nova": 1
     },
     {
@@ -25960,7 +25997,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 204
+     "saldo": 203
     },
     {
      "cod": 4146,
@@ -25968,7 +26005,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 45
+     "saldo": 75
     },
     {
      "cod": 2491,
@@ -25976,7 +26013,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 231
+     "saldo": 230
     },
     {
      "cod": 3887,
@@ -25984,7 +26021,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 25
+     "saldo": 55
     },
     {
      "cod": 2489,
@@ -26908,7 +26945,7 @@
      "marca": "",
      "preco": 52.9,
      "img": "produtos/1376.jpg",
-     "saldo": 7
+     "saldo": 13
     },
     {
      "cod": 9164,
@@ -26995,7 +27032,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/2550.jpg",
-     "saldo": 4100
+     "saldo": 4096
     },
     {
      "cod": 3857,
@@ -27458,7 +27495,7 @@
      "marca": "SANTEPEL",
      "preco": 2.9,
      "img": "produtos/1553.jpg",
-     "saldo": 69
+     "saldo": 66
     },
     {
      "cod": 11295,
@@ -27529,7 +27566,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/34.jpg",
-     "saldo": 98
+     "saldo": 96
     },
     {
      "cod": 3151,
@@ -27960,7 +27997,7 @@
      "marca": "BOMPACK",
      "preco": 1.0,
      "img": "produtos/7237.jpg",
-     "saldo": 173
+     "saldo": 170
     },
     {
      "cod": 7305,
@@ -28601,7 +28638,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2717.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "un": "KG"
     },
     {
@@ -29191,7 +29228,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 145
+     "saldo": 144
     },
     {
      "cod": 2824,
@@ -29207,7 +29244,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 1009
+     "saldo": 1006
     },
     {
      "cod": 2826,
@@ -29500,7 +29537,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 248,
+     "saldo": 95,
      "un": "KG"
     },
     {
@@ -29753,7 +29790,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 7532
+     "saldo": 7432
     },
     {
      "cod": 1337,
@@ -29952,7 +29989,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 2072
+     "saldo": 2071
     },
     {
      "cod": 2896,
@@ -29984,7 +30021,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 726
+     "saldo": 725
     },
     {
      "cod": 2900,
@@ -30482,7 +30519,7 @@
      "marca": "DALPAC",
      "preco": 48.9,
      "img": "produtos/14255.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 10104,
@@ -31775,7 +31812,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 844
+     "saldo": 843
     },
     {
      "cod": 2780,
@@ -32804,7 +32841,7 @@
      "marca": "NOAH",
      "preco": 69.9,
      "img": "produtos/7016.jpg",
-     "saldo": 47
+     "saldo": 46
     },
     {
      "cod": 15179,
@@ -32903,7 +32940,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 887
+     "saldo": 886
     },
     {
      "cod": 11840,
@@ -33029,14 +33066,6 @@
    "slug": "dispensers",
    "nome": "Dispensers e Saboneteiras",
    "itens": [
-    {
-     "cod": 11771,
-     "nome": "BISNAGA CONDIMENTOS PLASTICO",
-     "marca": "SANREMO",
-     "preco": 4.9,
-     "img": "produtos/11771.jpg",
-     "saldo": 4
-    },
     {
      "cod": 1012,
      "nome": "DISPENSER CAI CAI PREMISSE-BRANCO",
@@ -33591,7 +33620,7 @@
      "marca": "",
      "preco": 21.9,
      "img": "produtos/14483.jpg",
-     "saldo": 11,
+     "saldo": 10,
      "nova": 1
     }
    ]
