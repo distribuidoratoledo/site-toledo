@@ -104,14 +104,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 265,
+     "saldo": 263,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 265
+       "saldo": 263
       },
       {
        "cod": 553,
@@ -530,7 +530,7 @@
      "marca": "COMPACTOR",
      "preco": 1.9,
      "img": "produtos/14374.jpg",
-     "saldo": 200,
+     "saldo": 199,
      "nova": 1
     },
     {
@@ -2084,7 +2084,7 @@
      "marca": "MAPED",
      "preco": 34.9,
      "img": "produtos/6455.jpg",
-     "saldo": 17
+     "saldo": 41
     },
     {
      "cod": 11529,
@@ -2179,6 +2179,14 @@
      "nova": 1
     },
     {
+     "cod": 7706,
+     "nome": "LAPIS 24 CORES-MAPED INFINITY-LATA",
+     "marca": "MAPED",
+     "preco": 24.9,
+     "img": "produtos/7706.jpg",
+     "saldo": 72
+    },
+    {
      "cod": 13447,
      "nome": "LAPIS 24CORES-CIS",
      "marca": "CIS",
@@ -2227,7 +2235,7 @@
      "marca": "MAPED",
      "preco": 28.9,
      "img": "produtos/1659.jpg",
-     "saldo": 33
+     "saldo": 201
     },
     {
      "cod": 12627,
@@ -2263,6 +2271,14 @@
      "saldo": 59
     },
     {
+     "cod": 1663,
+     "nome": "LAPIS 36CORES-MAPED STAR",
+     "marca": "MAPED",
+     "preco": 42.9,
+     "img": "produtos/1663.jpg",
+     "saldo": 72
+    },
+    {
      "cod": 12629,
      "nome": "LAPIS 36CORES-TRIS MEGA SOFT COLOR",
      "marca": "TRIS",
@@ -2286,6 +2302,14 @@
      "preco": 106.9,
      "img": "produtos/1664.jpg",
      "saldo": 12
+    },
+    {
+     "cod": 1666,
+     "nome": "LAPIS 48CORES-MAPED",
+     "marca": "MAPED",
+     "preco": 59.9,
+     "img": "produtos/1666.jpg",
+     "saldo": 24
     },
     {
      "cod": 12740,
@@ -2318,6 +2342,14 @@
      "preco": 169.9,
      "img": "produtos/10301.jpg",
      "saldo": 3
+    },
+    {
+     "cod": 7709,
+     "nome": "LAPIS 72CORES-MAPED",
+     "marca": "MAPED",
+     "preco": 89.9,
+     "img": "produtos/7709.jpg",
+     "saldo": 12
     },
     {
      "cod": 12671,
@@ -2858,7 +2890,7 @@
      "marca": "MAPED",
      "preco": 2.9,
      "img": "produtos/7862.jpg",
-     "saldo": 111
+     "saldo": 203
     },
     {
      "cod": 13305,
@@ -2866,7 +2898,7 @@
      "marca": "MAPED",
      "preco": 1.9,
      "img": "produtos/13305.jpg",
-     "saldo": 14
+     "saldo": 374
     },
     {
      "cod": 7860,
@@ -2875,6 +2907,24 @@
      "preco": 1.5,
      "img": "produtos/7860.jpg",
      "saldo": 3
+    },
+    {
+     "cod": 4376,
+     "nome": "LAPIS ESCREVER MAPED PASTEL C/BORRACHA",
+     "marca": "MAPED",
+     "preco": 1.9,
+     "img": "produtos/4376.jpg",
+     "saldo": 288,
+     "controle": [
+      "AZUL",
+      "LILAS",
+      "SALMÃO"
+     ],
+     "saldo_cor": {
+      "AZUL": 96,
+      "LILAS": 96,
+      "SALMÃO": 96
+     }
     },
     {
      "cod": 14540,
@@ -4780,7 +4830,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/7907.jpg",
-     "saldo": 383
+     "saldo": 382
     },
     {
      "cod": 14680,
@@ -4851,7 +4901,7 @@
      "marca": "TRIS",
      "preco": 1.9,
      "img": "produtos/14590.jpg",
-     "saldo": 57,
+     "saldo": 56,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4861,7 +4911,7 @@
      ],
      "saldo_cor": {
       "AZUL": 13,
-      "ROSA": 16,
+      "ROSA": 15,
       "ROXO": 13,
       "VERDE-ÁGUA": 15
      }
@@ -5209,7 +5259,7 @@
      "marca": "LORIGRAF",
      "preco": 23.9,
      "img": "produtos/14311.jpg",
-     "saldo": 14
+     "saldo": 13
     },
     {
      "cod": 12512,
@@ -9441,7 +9491,7 @@
      "marca": "ACC",
      "preco": 8.5,
      "img": "produtos/14633.jpg",
-     "saldo": 20,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -9588,7 +9638,7 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/790.jpg",
-     "saldo": 15
+     "saldo": 14
     },
     {
      "cod": 797,
@@ -10064,7 +10114,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/832.jpg",
-     "saldo": 93
+     "saldo": 92
     },
     {
      "cod": 7905,
@@ -10689,7 +10739,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4147
+     "saldo": 4146
     },
     {
      "cod": 4389,
@@ -10697,7 +10747,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/4389.jpg",
-     "saldo": 647
+     "saldo": 645
     },
     {
      "cod": 1317,
@@ -10872,7 +10922,7 @@
      "marca": "MAPED",
      "preco": 11.9,
      "img": "produtos/14244.jpg",
-     "saldo": 1
+     "saldo": 21
     },
     {
      "cod": 1528,
@@ -12737,7 +12787,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/6114.jpg",
-     "saldo": 522
+     "saldo": 521
     },
     {
      "cod": 3580,
@@ -12809,7 +12859,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 562
+     "saldo": 559
     },
     {
      "cod": 9052,
@@ -12817,7 +12867,7 @@
      "marca": "PRIMUS",
      "preco": 25.9,
      "img": "produtos/9052.jpg",
-     "saldo": 16
+     "saldo": 14
     },
     {
      "cod": 2007,
@@ -13072,7 +13122,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2137.jpg",
-     "saldo": 1830
+     "saldo": 1829
     },
     {
      "cod": 2139,
@@ -17563,12 +17613,48 @@
      "saldo": 41
     },
     {
+     "cod": 13291,
+     "nome": "TESOURA S/P MAPED CORES",
+     "marca": "MAPED",
+     "preco": 4.9,
+     "img": "produtos/13291.jpg",
+     "saldo": 240,
+     "controle": [
+      "AZUL",
+      "ROSA",
+      "VERDE"
+     ],
+     "saldo_cor": {
+      "AZUL": 100,
+      "ROSA": 80,
+      "VERDE": 60
+     }
+    },
+    {
      "cod": 13281,
      "nome": "TESOURA S/P MAPED NEON",
      "marca": "MAPED",
      "preco": 7.9,
      "img": "produtos/13281.jpg",
      "saldo": 2
+    },
+    {
+     "cod": 11579,
+     "nome": "TESOURA S/P MAPED SOFT TONS PASTEL",
+     "marca": "MAPED",
+     "preco": 7.9,
+     "img": "produtos/11579.jpg",
+     "saldo": 72,
+     "controle": [
+      "AZUL",
+      "ROSA",
+      "ROXO"
+     ],
+     "saldo_cor": {
+      "AZUL": 24,
+      "ROSA": 24,
+      "ROXO": 24
+     }
     },
     {
      "cod": 6634,
@@ -17889,7 +17975,7 @@
        "cor": "Branco",
        "nome": "EVA LISO-BRANCO",
        "img": "produtos/1233.jpg",
-       "saldo": 28
+       "saldo": 25
       },
       {
        "cod": 1235,
@@ -21132,6 +21218,14 @@
      "saldo": 1
     },
     {
+     "cod": 7847,
+     "nome": "LANCHEIRA MAPED AZUL ESCURO",
+     "marca": "MAPED",
+     "preco": 89.9,
+     "img": "produtos/7847.jpg",
+     "saldo": 6
+    },
+    {
      "cod": 13079,
      "nome": "LANCHEIRA MT-BARBIE JEANS",
      "marca": "MT KIDS",
@@ -22379,7 +22473,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/2616.jpg",
-     "saldo": 35
+     "saldo": 31
     },
     {
      "cod": 11833,
@@ -22654,7 +22748,7 @@
      "marca": "MAPED",
      "preco": 18.9,
      "img": "produtos/13270.jpg",
-     "saldo": 13
+     "saldo": 49
     },
     {
      "cod": 14569,
@@ -25680,7 +25774,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 272
+     "saldo": 271
     },
     {
      "cod": 3731,
@@ -25784,7 +25878,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/1867.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 2937,
@@ -25792,7 +25886,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 207
+     "saldo": 204
     },
     {
      "cod": 4146,
@@ -25808,7 +25902,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 233
+     "saldo": 231
     },
     {
      "cod": 3887,
@@ -25942,7 +26036,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 1113
+     "saldo": 1112
     },
     {
      "cod": 880,
@@ -26194,7 +26288,7 @@
      "marca": "ULTRA",
      "preco": 15.9,
      "img": "produtos/4573.jpg",
-     "saldo": 529
+     "saldo": 528
     },
     {
      "cod": 2516,
@@ -26292,7 +26386,7 @@
      "marca": "TOTALPLAST",
      "preco": 16.9,
      "img": "produtos/11682.jpg",
-     "saldo": 75
+     "saldo": 73
     },
     {
      "cod": 2513,
@@ -26316,7 +26410,7 @@
      "marca": "ULTRA",
      "preco": 17.9,
      "img": "produtos/14823.jpg",
-     "saldo": 162,
+     "saldo": 160,
      "nova": 1
     },
     {
@@ -27282,7 +27376,7 @@
      "marca": "LIMPMAX",
      "preco": 2.9,
      "img": "produtos/14268.jpg",
-     "saldo": 2153
+     "saldo": 2148
     },
     {
      "cod": 1553,
@@ -28352,7 +28446,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2707.jpg",
-     "saldo": 5,
+     "saldo": 3,
      "un": "KG"
     },
     {
@@ -28397,7 +28491,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2711.jpg",
-     "saldo": 302,
+     "saldo": 301,
      "un": "KG"
     },
     {
@@ -29039,7 +29133,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 1022
+     "saldo": 1011
     },
     {
      "cod": 2826,
@@ -29376,7 +29470,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 138
+     "saldo": 137
     }
    ]
   },
@@ -29618,7 +29712,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 1674
+     "saldo": 1668
     },
     {
      "cod": 5547,
@@ -29792,7 +29886,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 113
+     "saldo": 112
     },
     {
      "cod": 4314,
@@ -29832,7 +29926,7 @@
      "marca": "GERAPLAST",
      "preco": 34.9,
      "img": "produtos/2901.jpg",
-     "saldo": 88
+     "saldo": 85
     },
     {
      "cod": 7358,
@@ -31615,7 +31709,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 414
+     "saldo": 411
     },
     {
      "cod": 6912,
@@ -32360,7 +32454,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/1823.jpg",
-     "saldo": 27
+     "saldo": 26
     },
     {
      "cod": 6983,
@@ -32637,6 +32731,24 @@
      "preco": 69.9,
      "img": "produtos/7016.jpg",
      "saldo": 47
+    },
+    {
+     "cod": 15179,
+     "nome": "PAPEL HIG.12X20MT-NEVE (FOLHA DUPLA)",
+     "marca": "NEVE",
+     "preco": 27.9,
+     "img": "produtos/15179.jpg",
+     "saldo": 15,
+     "nova": 1
+    },
+    {
+     "cod": 15180,
+     "nome": "PAPEL HIG.12X20MT-NEVE (FOLHA TRIPLA)",
+     "marca": "NEVE",
+     "preco": 38.9,
+     "img": "produtos/15180.jpg",
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 2105,
@@ -33905,12 +34017,39 @@
      "saldo": 6
     },
     {
+     "cod": 11580,
+     "nome": "APONTADOR MAPED C/D 1F-CANHOTO-CORES",
+     "marca": "MAPED",
+     "preco": 4.9,
+     "img": "produtos/11580.jpg",
+     "saldo": 48,
+     "nova": 1,
+     "controle": [
+      "AMARELO",
+      "AZUL",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "AMARELO": 12,
+      "AZUL": 18,
+      "ROSA": 18
+     }
+    },
+    {
+     "cod": 13685,
+     "nome": "APONTADOR MAPED C/D 1F-GLOBO",
+     "marca": "MAPED",
+     "preco": 8.9,
+     "img": "produtos/13685.jpg",
+     "saldo": 64
+    },
+    {
      "cod": 13687,
      "nome": "APONTADOR MAPED C/D 1F-KIDY LEARN",
      "marca": "MAPED",
      "preco": 9.9,
      "img": "produtos/13687.jpg",
-     "saldo": 1
+     "saldo": 25
     },
     {
      "cod": 11551,
@@ -33921,6 +34060,22 @@
      "saldo": 3
     },
     {
+     "cod": 11541,
+     "nome": "APONTADOR MAPED C/D CROC (CASTOR)",
+     "marca": "MAPED",
+     "preco": 13.9,
+     "img": "produtos/11541.jpg",
+     "saldo": 36
+    },
+    {
+     "cod": 7850,
+     "nome": "APONTADOR MAPED C/D CROC (COELHO)",
+     "marca": "MAPED",
+     "preco": 10.9,
+     "img": "produtos/7850.jpg",
+     "saldo": 40
+    },
+    {
      "cod": 11538,
      "nome": "APONTADOR MAPED C/D CROC (HIPOPOTAMO)",
      "marca": "MAPED",
@@ -33929,12 +34084,20 @@
      "saldo": 40
     },
     {
+     "cod": 11553,
+     "nome": "APONTADOR MAPED C/D CROC (JOANINHA/BALEIA)",
+     "marca": "MAPED",
+     "preco": 8.9,
+     "img": "produtos/11553.jpg",
+     "saldo": 48
+    },
+    {
      "cod": 11550,
      "nome": "APONTADOR MAPED C/D CROC (SAPO)",
      "marca": "MAPED",
      "preco": 11.9,
      "img": "produtos/11550.jpg",
-     "saldo": 11
+     "saldo": 35
     },
     {
      "cod": 7886,
@@ -33943,6 +34106,24 @@
      "preco": 3.9,
      "img": "produtos/7886.jpg",
      "saldo": 21
+    },
+    {
+     "cod": 11556,
+     "nome": "APONTADOR MAPED C/D+BORR 2F-CORES",
+     "marca": "MAPED",
+     "preco": 10.9,
+     "img": "produtos/11556.jpg",
+     "saldo": 40,
+     "controle": [
+      "AZUL",
+      "ROXO",
+      "VERDE"
+     ],
+     "saldo_cor": {
+      "AZUL": 14,
+      "ROXO": 14,
+      "VERDE": 12
+     }
     },
     {
      "cod": 7954,
@@ -34812,7 +34993,7 @@
      "marca": "TRIS",
      "preco": 1.5,
      "img": "produtos/11735.jpg",
-     "saldo": 72,
+     "saldo": 67,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -34822,12 +35003,12 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AMARELO": 19,
-      "AZUL": 4,
-      "LARANJA": 16,
+      "AMARELO": 18,
+      "AZUL": 3,
+      "LARANJA": 15,
       "LILAS": 9,
-      "ROSA": 11,
-      "VERDE": 13
+      "ROSA": 10,
+      "VERDE": 12
      }
     },
     {
