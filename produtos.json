@@ -2661,7 +2661,7 @@
      "marca": "FABER",
      "preco": 2.0,
      "img": "produtos/3512.jpg",
-     "saldo": 21
+     "saldo": 25
     },
     {
      "cod": 1680,
@@ -3748,7 +3748,7 @@
        "cor": "Vermelho",
        "nome": "PINCEL Q.BRC RECAR.PILOT-VERMELHO (WBM-7)",
        "img": "produtos/2349.jpg",
-       "saldo": 36
+       "saldo": 24
       }
      ]
     },
@@ -3916,7 +3916,7 @@
        "cor": "Preto",
        "nome": "RETRO 1.0 PILOT-PRETO",
        "img": "produtos/2653.jpg",
-       "saldo": 15
+       "saldo": 10
       },
       {
        "cod": 2654,
@@ -3954,7 +3954,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 243
+       "saldo": 231
       },
       {
        "cod": 2658,
@@ -4536,7 +4536,7 @@
      "marca": "TRIS",
      "preco": 7.9,
      "img": "produtos/14606.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1,
      "controle": [
       "LARANJA",
@@ -4545,7 +4545,7 @@
      ],
      "saldo_cor": {
       "LARANJA": 5,
-      "ROSA": 7,
+      "ROSA": 6,
       "ROXO": 7
      }
     },
@@ -7343,7 +7343,7 @@
      "marca": "PAULISTA",
      "preco": 34.9,
      "img": "produtos/11307.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 367,
@@ -9617,14 +9617,6 @@
      "saldo": 4
     },
     {
-     "cod": 788,
-     "nome": "CLIPS (GR) 4/0 (MEDIA 420 UN)",
-     "marca": "",
-     "preco": 15.9,
-     "img": "produtos/788.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 793,
      "nome": "CLIPS (GR) 6/0 (MEDIA 220 UN)",
      "marca": "",
@@ -9638,7 +9630,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/798.jpg",
-     "saldo": 31
+     "saldo": 27
     },
     {
      "cod": 10918,
@@ -10071,7 +10063,7 @@
      "marca": "MARIPEL",
      "preco": 4.9,
      "img": "produtos/11622.jpg",
-     "saldo": 52
+     "saldo": 51
     },
     {
      "cod": 814,
@@ -10811,7 +10803,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4160
+     "saldo": 4140
     },
     {
      "cod": 4389,
@@ -10857,7 +10849,7 @@
      "marca": "JOCAR",
      "preco": 13.9,
      "img": "produtos/1518.jpg",
-     "saldo": 12
+     "saldo": 11
     },
     {
      "cod": 15344,
@@ -11331,7 +11323,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/2641.jpg",
-     "saldo": 429
+     "saldo": 428
     },
     {
      "cod": 10030,
@@ -11540,14 +11532,6 @@
      "preco": 4.9,
      "img": "produtos/9874.jpg",
      "saldo": 3
-    },
-    {
-     "cod": 981,
-     "nome": "CORRETIVO FITA 12M-MERCUR",
-     "marca": "MERCUR",
-     "preco": 19.9,
-     "img": "produtos/981.jpg",
-     "saldo": 21
     },
     {
      "cod": 11867,
@@ -12211,7 +12195,7 @@
      "marca": "CIS",
      "preco": 0.8,
      "img": "produtos/673.jpg",
-     "saldo": 685
+     "saldo": 585
     },
     {
      "cod": 674,
@@ -12932,14 +12916,14 @@
      "marca": "CHAMEQUINH",
      "preco": 10.9,
      "img": "produtos/2007.jpg",
-     "saldo": 267,
+     "saldo": 266,
      "cores": [
       {
        "cod": 2007,
        "cor": "Amarelo",
        "nome": "PAPEL A4 COLOR. C/100-AMARELO",
        "img": "produtos/2007.jpg",
-       "saldo": 267
+       "saldo": 266
       },
       {
        "cod": 3975,
@@ -14371,7 +14355,7 @@
      "marca": "JOCAR",
      "preco": 6.5,
      "img": "produtos/2985.jpg",
-     "saldo": 47
+     "saldo": 46
     },
     {
      "cod": 2986,
@@ -17077,7 +17061,7 @@
      "marca": "POLIBRAS",
      "preco": 3.9,
      "img": "produtos/2260.jpg",
-     "saldo": 50
+     "saldo": 40
     },
     {
      "cod": 7166,
@@ -17372,7 +17356,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/13540.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 2741,
@@ -17914,7 +17898,7 @@
        "cor": "Branco",
        "nome": "EVA GLITER-BRANCO",
        "img": "produtos/1217.jpg",
-       "saldo": 144
+       "saldo": 140
       },
       {
        "cod": 9160,
@@ -17977,7 +17961,7 @@
        "cor": "Verde Claro",
        "nome": "EVA GLITER-VERDE CLARO",
        "img": "produtos/5366.jpg",
-       "saldo": 158
+       "saldo": 154
       },
       {
        "cod": 1226,
@@ -18212,7 +18196,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3065.jpg",
-     "saldo": 140
+     "saldo": 136
     },
     {
      "cod": 6999,
@@ -18260,7 +18244,7 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3071.jpg",
-     "saldo": 619
+     "saldo": 615
     },
     {
      "cod": 5066,
@@ -21722,7 +21706,7 @@
      "marca": "SCRITY",
      "preco": 0.15,
      "img": "produtos/1098.jpg",
-     "saldo": 880
+     "saldo": 830
     },
     {
      "cod": 1095,
@@ -22004,7 +21988,7 @@
        "cor": "Azul",
        "nome": "ARQUIVO MORTO (DUPLO)-AZUL",
        "img": "produtos/68.jpg",
-       "saldo": 192
+       "saldo": 189
       },
       {
        "cod": 5170,
@@ -22193,7 +22177,7 @@
      "marca": "",
      "preco": 2.9,
      "img": "produtos/6963.jpg",
-     "saldo": 35
+     "saldo": 32
     },
     {
      "cod": 11824,
@@ -22824,7 +22808,7 @@
      "marca": "TRIS",
      "preco": 22.9,
      "img": "produtos/14569.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -22837,28 +22821,12 @@
      "nova": 1
     },
     {
-     "cod": 1465,
-     "nome": "GIZ DELTA C/64",
+     "cod": 6465,
+     "nome": "GIZ DELTA C/64 COLORIDO",
      "marca": "DELTA",
      "preco": 7.9,
-     "img": "produtos/1465.jpg",
-     "saldo": 7,
-     "cores": [
-      {
-       "cod": 1465,
-       "cor": "Branco",
-       "nome": "GIZ DELTA C/64 BRANCO",
-       "img": "produtos/1465.jpg",
-       "saldo": 7
-      },
-      {
-       "cod": 6465,
-       "cor": "Colorido",
-       "nome": "GIZ DELTA C/64 COLORIDO",
-       "img": "produtos/6465.jpg",
-       "saldo": 30
-      }
-     ]
+     "img": "produtos/6465.jpg",
+     "saldo": 30
     },
     {
      "cod": 1469,
@@ -26004,7 +25972,7 @@
      "marca": "ULTRA",
      "preco": 12.9,
      "img": "produtos/3536.jpg",
-     "saldo": 85
+     "saldo": 83
     },
     {
      "cod": 3989,
@@ -26012,7 +25980,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/3989.jpg",
-     "saldo": 88
+     "saldo": 86
     },
     {
      "cod": 4129,
@@ -26999,7 +26967,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 922
+     "saldo": 915
     },
     {
      "cod": 2552,
@@ -29372,7 +29340,7 @@
        "cor": "Preta",
        "nome": "SACOLA PH 25X35 C/50-PRETA",
        "img": "produtos/9878.jpg",
-       "saldo": 23
+       "saldo": 22
       },
       {
        "cod": 9964,
@@ -29714,7 +29682,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/254.jpg",
-     "saldo": 445,
+     "saldo": 441,
      "un": "KG"
     },
     {
@@ -29782,7 +29750,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 1626
+     "saldo": 1624
     },
     {
      "cod": 5547,
@@ -30066,7 +30034,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 547
+     "saldo": 517
     },
     {
      "cod": 235,
@@ -31985,7 +31953,7 @@
      "marca": "READY",
      "preco": 2.5,
      "img": "produtos/6468.jpg",
-     "saldo": 233
+     "saldo": 231
     },
     {
      "cod": 6324,
@@ -32366,7 +32334,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/194.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 1035,
@@ -32454,7 +32422,7 @@
      "marca": "THEGA",
      "preco": 15.9,
      "img": "produtos/14135.jpg",
-     "saldo": 33
+     "saldo": 29
     }
    ]
   },
@@ -32476,7 +32444,7 @@
      "marca": "MAMUTH",
      "preco": 6.9,
      "img": "produtos/1494.jpg",
-     "saldo": 182
+     "saldo": 181
     },
     {
      "cod": 1495,
@@ -34976,7 +34944,7 @@
        "cor": "Rosa",
        "nome": "MARCA TEXTO MASTERPRINT-ROSA",
        "img": "produtos/6053.jpg",
-       "saldo": 223
+       "saldo": 221
       },
       {
        "cod": 6637,
@@ -35538,7 +35506,7 @@
        "cor": "Vermelho",
        "nome": "CONTACT LISO-VERMELHO",
        "img": "produtos/924.jpg",
-       "saldo": 93
+       "saldo": 92
       }
      ]
     },
