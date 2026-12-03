@@ -157,7 +157,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 372
+       "saldo": 422
       },
       {
        "cod": 557,
@@ -1949,6 +1949,15 @@
    "slug": "lapis",
    "nome": "Lápis",
    "itens": [
+    {
+     "cod": 15049,
+     "nome": "LAPIS 12CORES NEON-MAPED",
+     "marca": "MAPED",
+     "preco": 17.9,
+     "img": "produtos/15049.jpg",
+     "saldo": 24,
+     "nova": 1
+    },
     {
      "cod": 7707,
      "nome": "LAPIS 12CORES+3 DUO-MAPED",
@@ -3917,7 +3926,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 264
+       "saldo": 263
       },
       {
        "cod": 2658,
@@ -4654,6 +4663,15 @@
      "preco": 6.9,
      "img": "produtos/15055.jpg",
      "saldo": 80,
+     "nova": 1
+    },
+    {
+     "cod": 15056,
+     "nome": "BORRACHA MAPED STICK TUBE",
+     "marca": "MAPED",
+     "preco": 5.9,
+     "img": "produtos/15056.jpg",
+     "saldo": 60,
      "nova": 1
     },
     {
@@ -10747,7 +10765,7 @@
      "cod": 6836,
      "nome": "FITA PVC CRISTAL 45X100MT",
      "marca": "",
-     "preco": 7.9,
+     "preco": 5.9,
      "img": "produtos/6836.jpg",
      "saldo": 2623
     },
@@ -10757,7 +10775,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4145
+     "saldo": 4140
     },
     {
      "cod": 4389,
@@ -13681,7 +13699,7 @@
        "cor": "Marrom",
        "nome": "GUACHE 250ML ACRILEX-MARROM",
        "img": "produtos/3024.jpg",
-       "saldo": 49
+       "saldo": 48
       },
       {
        "cod": 3025,
@@ -17667,6 +17685,24 @@
      "nova": 1
     },
     {
+     "cod": 15053,
+     "nome": "TESOURA S/P MAPED KIDIPULSE",
+     "marca": "MAPED",
+     "preco": 7.9,
+     "img": "produtos/15053.jpg",
+     "saldo": 36,
+     "nova": 1
+    },
+    {
+     "cod": 15054,
+     "nome": "TESOURA S/P MAPED KOOPY",
+     "marca": "MAPED",
+     "preco": 12.9,
+     "img": "produtos/15054.jpg",
+     "saldo": 48,
+     "nova": 1
+    },
+    {
      "cod": 13281,
      "nome": "TESOURA S/P MAPED NEON",
      "marca": "MAPED",
@@ -17739,7 +17775,7 @@
      "marca": "TRAMONTINA",
      "preco": 15.9,
      "img": "produtos/2963.jpg",
-     "saldo": 55
+     "saldo": 54
     },
     {
      "cod": 14611,
@@ -17866,7 +17902,7 @@
        "cor": "Branco",
        "nome": "EVA GLITER-BRANCO",
        "img": "produtos/1217.jpg",
-       "saldo": 145
+       "saldo": 144
       },
       {
        "cod": 9160,
@@ -17936,7 +17972,7 @@
        "cor": "Vermelho",
        "nome": "EVA GLITER-VERMELHO",
        "img": "produtos/1226.jpg",
-       "saldo": 555
+       "saldo": 551
       }
      ]
     },
@@ -22509,7 +22545,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/2616.jpg",
-     "saldo": 31
+     "saldo": 28
     },
     {
      "cod": 11833,
@@ -24308,13 +24344,6 @@
        "nova": 1
       },
       {
-       "cod": 1477,
-       "cor": "Ouro",
-       "nome": "GLITER 3GR-OURO",
-       "img": "produtos/1477.jpg",
-       "saldo": 1
-      },
-      {
        "cod": 1478,
        "cor": "Pink",
        "nome": "GLITER 3GR-PINK",
@@ -24562,6 +24591,15 @@
      "preco": 5.9,
      "img": "produtos/4337.jpg",
      "saldo": 30
+    },
+    {
+     "cod": 15050,
+     "nome": "GRAFITE 2.0 MAPED C/10",
+     "marca": "MAPED",
+     "preco": 6.9,
+     "img": "produtos/15050.jpg",
+     "saldo": 30,
+     "nova": 1
     }
    ]
   },
@@ -24900,7 +24938,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 4776,
+     "saldo": 4764,
      "nova": 1
     },
     {
@@ -25826,7 +25864,7 @@
      "marca": "COPOPLAST",
      "preco": 31.9,
      "img": "produtos/1569.jpg",
-     "saldo": 86
+     "saldo": 87
     },
     {
      "cod": 5937,
@@ -26207,7 +26245,7 @@
      "marca": "RIOPLASTIC",
      "preco": 32.9,
      "img": "produtos/2493.jpg",
-     "saldo": 15
+     "saldo": 12
     },
     {
      "cod": 11829,
@@ -26438,7 +26476,7 @@
      "marca": "TOTALPLAST",
      "preco": 22.9,
      "img": "produtos/11691.jpg",
-     "saldo": 169
+     "saldo": 157
     },
     {
      "cod": 14823,
@@ -26749,7 +26787,7 @@
      "marca": "ECO",
      "preco": 69.9,
      "img": "produtos/1363.jpg",
-     "saldo": 18
+     "saldo": 13
     },
     {
      "cod": 14062,
@@ -27278,7 +27316,7 @@
      "marca": "SANTECK",
      "preco": 7.9,
      "img": "produtos/12122.jpg",
-     "saldo": 31
+     "saldo": 28
     },
     {
      "cod": 12125,
@@ -28491,7 +28529,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2709.jpg",
-     "saldo": 175,
+     "saldo": 174,
      "un": "KG"
     },
     {
@@ -28509,7 +28547,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2710.jpg",
-     "saldo": 126,
+     "saldo": 124,
      "un": "KG"
     },
     {
@@ -29587,7 +29625,7 @@
      "marca": "HIPERROLL",
      "preco": 20.9,
      "img": "produtos/13856.jpg",
-     "saldo": 147
+     "saldo": 145
     },
     {
      "cod": 13859,
@@ -29748,7 +29786,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 1628
+     "saldo": 1626
     },
     {
      "cod": 5547,
@@ -30126,7 +30164,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/1278.jpg",
-     "saldo": 88
+     "saldo": 87
     },
     {
      "cod": 1279,
@@ -32030,7 +32068,7 @@
      "marca": "ARQPLAST",
      "preco": 39.9,
      "img": "produtos/9025.jpg",
-     "saldo": 1
+     "saldo": 2
     },
     {
      "cod": 6890,
@@ -34115,6 +34153,15 @@
      "saldo": 3
     },
     {
+     "cod": 15059,
+     "nome": "APONTADOR MAPED C/D 1F-TONIC METAL",
+     "marca": "MAPED",
+     "preco": 8.9,
+     "img": "produtos/15059.jpg",
+     "saldo": 60,
+     "nova": 1
+    },
+    {
      "cod": 11541,
      "nome": "APONTADOR MAPED C/D CROC (CASTOR)",
      "marca": "MAPED",
@@ -34142,7 +34189,7 @@
      "cod": 11553,
      "nome": "APONTADOR MAPED C/D CROC (JOANINHA/BALEIA)",
      "marca": "MAPED",
-     "preco": 8.9,
+     "preco": 5.9,
      "img": "produtos/11553.jpg",
      "saldo": 48
     },
@@ -34161,6 +34208,25 @@
      "preco": 3.9,
      "img": "produtos/7886.jpg",
      "saldo": 21
+    },
+    {
+     "cod": 15331,
+     "nome": "APONTADOR MAPED C/D SHAKER-CORES",
+     "marca": "MAPED",
+     "preco": 4.9,
+     "img": "produtos/15331.jpg",
+     "saldo": 75,
+     "nova": 1,
+     "controle": [
+      "ROXO",
+      "VERDE CL",
+      "VERDE-ÁGUA"
+     ],
+     "saldo_cor": {
+      "ROXO": 24,
+      "VERDE CL": 15,
+      "VERDE-ÁGUA": 36
+     }
     },
     {
      "cod": 11556,
@@ -34836,7 +34902,7 @@
        "cor": "Rosa",
        "nome": "MARCA TEXTO JOCAR-ROSA",
        "img": "produtos/11016.jpg",
-       "saldo": 30
+       "saldo": 29
       },
       {
        "cod": 14355,
@@ -34915,7 +34981,7 @@
        "cor": "Laranja",
        "nome": "MARCA TEXTO MASTERPRINT-LARANJA",
        "img": "produtos/6052.jpg",
-       "saldo": 100
+       "saldo": 99
       },
       {
        "cod": 6053,
