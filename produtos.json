@@ -104,14 +104,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 271,
+     "saldo": 268,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 271
+       "saldo": 268
       },
       {
        "cod": 553,
@@ -2258,7 +2258,7 @@
      "cod": 1662,
      "nome": "LAPIS 36CORES-LEO E LEO",
      "marca": "LEO E LEO",
-     "preco": 16.9,
+     "preco": 19.9,
      "img": "produtos/1662.jpg",
      "saldo": 59
     },
@@ -3178,7 +3178,7 @@
      "cod": 7528,
      "nome": "CANETINHA C/24-LEO",
      "marca": "LEO E LEO",
-     "preco": 13.9,
+     "preco": 12.9,
      "img": "produtos/7528.jpg",
      "saldo": 49
     },
@@ -3226,7 +3226,7 @@
      "cod": 7527,
      "nome": "JOGO PINCEL BIG LEO E LEO C/12",
      "marca": "LEO E LEO",
-     "preco": 16.9,
+     "preco": 12.9,
      "img": "produtos/7527.jpg",
      "saldo": 120
     },
@@ -3234,7 +3234,7 @@
      "cod": 7526,
      "nome": "JOGO PINCEL BIG LEO E LEO C/6",
      "marca": "LEO E LEO",
-     "preco": 9.9,
+     "preco": 6.9,
      "img": "produtos/7526.jpg",
      "saldo": 133
     },
@@ -4087,7 +4087,7 @@
      "marca": "COMPACTOR",
      "preco": 3.9,
      "img": "produtos/14380.jpg",
-     "saldo": 105,
+     "saldo": 104,
      "nova": 1
     },
     {
@@ -9595,7 +9595,7 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/797.jpg",
-     "saldo": 19
+     "saldo": 16
     },
     {
      "cod": 14697,
@@ -10325,7 +10325,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1886,
+     "saldo": 1885,
      "nova": 1
     },
     {
@@ -10696,7 +10696,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4195
+     "saldo": 4193
     },
     {
      "cod": 4389,
@@ -10955,7 +10955,7 @@
      "cod": 10379,
      "nome": "PERFURADOR PAPEL 65F JOCAR",
      "marca": "JOCAR",
-     "preco": 132.9,
+     "preco": 99.9,
      "img": "produtos/10379.jpg",
      "saldo": 1
     }
@@ -11909,7 +11909,7 @@
      "marca": "TILIBRA",
      "preco": 4.0,
      "img": "produtos/2602.jpg",
-     "saldo": 56
+     "saldo": 55
     },
     {
      "cod": 2605,
@@ -12372,7 +12372,7 @@
        "cor": "Vermelho",
        "nome": "COLORSETE A4 C/50 VERMELHO",
        "img": "produtos/2065.jpg",
-       "saldo": 128
+       "saldo": 124
       },
       {
        "cod": 5162,
@@ -12466,7 +12466,7 @@
        "cor": "Vermelho",
        "nome": "COLORSETE-VERMELHO",
        "img": "produtos/2050.jpg",
-       "saldo": 98
+       "saldo": 88
       }
      ]
     },
@@ -12762,7 +12762,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 609
+     "saldo": 606
     },
     {
      "cod": 9052,
@@ -12770,7 +12770,7 @@
      "marca": "PRIMUS",
      "preco": 25.9,
      "img": "produtos/9052.jpg",
-     "saldo": 21
+     "saldo": 20
     },
     {
      "cod": 2007,
@@ -12806,7 +12806,7 @@
        "cor": "Verde",
        "nome": "PAPEL A4 COLOR. C/100-VERDE",
        "img": "produtos/6313.jpg",
-       "saldo": 286
+       "saldo": 285
       }
      ]
     },
@@ -12873,7 +12873,7 @@
      "marca": "MASTERPRIN",
      "preco": 12.9,
      "img": "produtos/2099.jpg",
-     "saldo": 180
+     "saldo": 179
     },
     {
      "cod": 2100,
@@ -13387,7 +13387,7 @@
      "cod": 11641,
      "nome": "AQUARELA JOY C/12 CORES",
      "marca": "LEONORA",
-     "preco": 14.9,
+     "preco": 18.9,
      "img": "produtos/11641.jpg",
      "saldo": 31
     },
@@ -15521,7 +15521,7 @@
      "marca": "MAXCRIL",
      "preco": 10.9,
      "img": "produtos/2465.jpg",
-     "saldo": 14
+     "saldo": 13
     },
     {
      "cod": 13579,
@@ -15529,14 +15529,6 @@
      "marca": "KIT",
      "preco": 10.9,
      "img": "produtos/13579.jpg",
-     "saldo": 2
-    },
-    {
-     "cod": 13782,
-     "nome": "PORTA OBJETO 1 LUG ARAMADO-PRETO (QUADRADO)",
-     "marca": "",
-     "preco": 10.9,
-     "img": "produtos/13782.jpg",
      "saldo": 1
     },
     {
@@ -15553,7 +15545,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/7219.jpg",
-     "saldo": 19
+     "saldo": 18
     },
     {
      "cod": 2464,
@@ -15800,7 +15792,7 @@
      "cod": 7531,
      "nome": "SUPORTE DUREX GRD JOCAR",
      "marca": "JOCAR",
-     "preco": 26.9,
+     "preco": 24.9,
      "img": "produtos/7531.jpg",
      "saldo": 24
     },
@@ -17210,7 +17202,7 @@
      "marca": "CIPATEX",
      "preco": 9.9,
      "img": "produtos/2412.jpg",
-     "saldo": 146
+     "saldo": 144
     },
     {
      "cod": 4432,
@@ -17741,7 +17733,7 @@
        "cor": "Ouro",
        "nome": "EVA GLITER-OURO",
        "img": "produtos/1220.jpg",
-       "saldo": 636
+       "saldo": 633
       },
       {
        "cod": 1221,
@@ -21409,7 +21401,7 @@
      "marca": "SCRITY",
      "preco": 0.25,
      "img": "produtos/1038.jpg",
-     "saldo": 12089
+     "saldo": 12055
     },
     {
      "cod": 1040,
@@ -21441,7 +21433,7 @@
      "marca": "SCRITY",
      "preco": 0.5,
      "img": "produtos/1049.jpg",
-     "saldo": 10716
+     "saldo": 10696
     },
     {
      "cod": 1051,
@@ -21881,7 +21873,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/9226.jpg",
-     "saldo": 445
+     "saldo": 443
     }
    ]
   },
@@ -22310,14 +22302,6 @@
      "saldo": 20
     },
     {
-     "cod": 2368,
-     "nome": "PIROGRAFO WESTERN",
-     "marca": "WESTERN",
-     "preco": 76.9,
-     "img": "produtos/2368.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 2369,
      "nome": "PISTOLA COLA PROFISSIONAL 60W-GRAMP LINE",
      "marca": "GRAMP LINE",
@@ -22458,7 +22442,7 @@
      "marca": "BICHO ESPE",
      "preco": 1.5,
      "img": "produtos/14657.jpg",
-     "saldo": 105,
+     "saldo": 102,
      "nova": 1
     },
     {
@@ -23633,7 +23617,7 @@
        "cor": "Verde",
        "nome": "LACRE 16CM C/100-VERDE",
        "img": "produtos/1599.jpg",
-       "saldo": 10
+       "saldo": 5
       },
       {
        "cod": 1600,
@@ -24233,7 +24217,7 @@
        "cor": "Ouro",
        "nome": "GLITER PESAVEL-OURO",
        "img": "produtos/1486.jpg",
-       "saldo": 2
+       "saldo": 1
       },
       {
        "cod": 1488,
@@ -24691,7 +24675,7 @@
      "marca": "CHIARA",
      "preco": 34.9,
      "img": "produtos/6878.jpg",
-     "saldo": 38
+     "saldo": 37
     },
     {
      "cod": 14515,
@@ -24739,7 +24723,7 @@
      "marca": "COPOBRAS",
      "preco": 6.9,
      "img": "produtos/943.jpg",
-     "saldo": 312
+     "saldo": 287
     },
     {
      "cod": 14406,
@@ -27053,7 +27037,7 @@
      "marca": "SANTECK",
      "preco": 2.0,
      "img": "produtos/9056.jpg",
-     "saldo": 49
+     "saldo": 48
     },
     {
      "cod": 469,
@@ -27069,7 +27053,7 @@
      "marca": "SANTECK",
      "preco": 2.9,
      "img": "produtos/7069.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 7070,
@@ -28574,7 +28558,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2731.jpg",
-     "saldo": 138,
+     "saldo": 137,
      "un": "KG"
     },
     {
@@ -29329,7 +29313,7 @@
      "marca": "",
      "preco": 35.9,
      "img": "produtos/3964.jpg",
-     "saldo": 29
+     "saldo": 28
     },
     {
      "cod": 2877,
@@ -29460,7 +29444,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/251.jpg",
-     "saldo": 345,
+     "saldo": 343,
      "un": "KG"
     },
     {
@@ -29537,7 +29521,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/4427.jpg",
-     "saldo": 285,
+     "saldo": 282,
      "un": "KG"
     },
     {
@@ -29546,7 +29530,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 7842
+     "saldo": 7742
     },
     {
      "cod": 1337,
@@ -29745,7 +29729,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 2085
+     "saldo": 2083
     },
     {
      "cod": 2896,
@@ -29965,7 +29949,7 @@
      "marca": "",
      "preco": 79.9,
      "img": "produtos/1279.jpg",
-     "saldo": 327
+     "saldo": 326
     },
     {
      "cod": 3427,
@@ -31535,7 +31519,7 @@
      "marca": "GERSELE",
      "preco": 0.3,
      "img": "produtos/2772.jpg",
-     "saldo": 540
+     "saldo": 539
     },
     {
      "cod": 2773,
@@ -32572,7 +32556,7 @@
      "marca": "SLIM PAPER",
      "preco": 39.9,
      "img": "produtos/7015.jpg",
-     "saldo": 38
+     "saldo": 37
     },
     {
      "cod": 2102,
@@ -32661,7 +32645,7 @@
      "marca": "INTERFORTY",
      "preco": 29.9,
      "img": "produtos/2152.jpg",
-     "saldo": 365
+     "saldo": 360
     },
     {
      "cod": 2153,
@@ -32685,7 +32669,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 927
+     "saldo": 926
     },
     {
      "cod": 2155,
@@ -33420,7 +33404,7 @@
      "marca": "ACRILEX",
      "preco": 5.9,
      "img": "produtos/14628.jpg",
-     "saldo": 44,
+     "saldo": 43,
      "nova": 1,
      "controle": [
       "ROSA",
@@ -33428,7 +33412,7 @@
      ],
      "saldo_cor": {
       "ROSA": 22,
-      "ROXO": 22
+      "ROXO": 21
      }
     },
     {
@@ -34684,7 +34668,7 @@
      "marca": "MOLIN",
      "preco": 9.9,
      "img": "produtos/14672.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1
     },
     {
