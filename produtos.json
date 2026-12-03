@@ -2901,6 +2901,15 @@
      "saldo": 374
     },
     {
+     "cod": 15060,
+     "nome": "LAPIS ESCREVER MAPED NAVY",
+     "marca": "MAPED",
+     "preco": 1.5,
+     "img": "produtos/15060.jpg",
+     "saldo": 432,
+     "nova": 1
+    },
+    {
      "cod": 7860,
      "nome": "LAPIS ESCREVER MAPED NAVY C/BORRACHA",
      "marca": "MAPED",
@@ -4636,6 +4645,15 @@
      "preco": 4.9,
      "img": "produtos/15082.jpg",
      "saldo": 60,
+     "nova": 1
+    },
+    {
+     "cod": 15055,
+     "nome": "BORRACHA MAPED AMASSAVEL LIMPA TIPOS",
+     "marca": "MAPED",
+     "preco": 6.9,
+     "img": "produtos/15055.jpg",
+     "saldo": 80,
      "nova": 1
     },
     {
@@ -10605,7 +10623,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 424
+     "saldo": 423
     },
     {
      "cod": 1293,
@@ -11064,6 +11082,15 @@
      "preco": 7.9,
      "img": "produtos/1135.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15051,
+     "nome": "ESQUADRO 21X60-MAPED",
+     "marca": "MAPED",
+     "preco": 5.9,
+     "img": "produtos/15051.jpg",
+     "saldo": 30,
+     "nova": 1
     },
     {
      "cod": 1137,
@@ -13090,7 +13117,7 @@
      "marca": "",
      "preco": 0.4,
      "img": "produtos/12760.jpg",
-     "saldo": 75
+     "saldo": 74
     },
     {
      "cod": 2135,
@@ -13122,7 +13149,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2137.jpg",
-     "saldo": 1829
+     "saldo": 1828
     },
     {
      "cod": 2139,
@@ -13138,7 +13165,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2140.jpg",
-     "saldo": 238
+     "saldo": 237
     },
     {
      "cod": 2141,
@@ -13178,7 +13205,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2145.jpg",
-     "saldo": 276
+     "saldo": 275
     },
     {
      "cod": 2146,
@@ -17616,7 +17643,7 @@
      "cod": 13291,
      "nome": "TESOURA S/P MAPED CORES",
      "marca": "MAPED",
-     "preco": 4.9,
+     "preco": 5.9,
      "img": "produtos/13291.jpg",
      "saldo": 240,
      "controle": [
@@ -17629,6 +17656,15 @@
       "ROSA": 80,
       "VERDE": 60
      }
+    },
+    {
+     "cod": 15052,
+     "nome": "TESOURA S/P MAPED ESSENTIALS-PRETA",
+     "marca": "MAPED",
+     "preco": 5.9,
+     "img": "produtos/15052.jpg",
+     "saldo": 120,
+     "nova": 1
     },
     {
      "cod": 13281,
@@ -22575,7 +22611,7 @@
      "marca": "BICHO ESPE",
      "preco": 1.5,
      "img": "produtos/14657.jpg",
-     "saldo": 102,
+     "saldo": 101,
      "nova": 1
     },
     {
@@ -22708,7 +22744,7 @@
      "marca": "TODO LIVRO",
      "preco": 1.5,
      "img": "produtos/14658.jpg",
-     "saldo": 173,
+     "saldo": 170,
      "nova": 1
     },
     {
@@ -22744,9 +22780,9 @@
     },
     {
      "cod": 13270,
-     "nome": "GIZ CERA MAPED C/6",
+     "nome": "GIZ CERA MAPED BABY C/6",
      "marca": "MAPED",
-     "preco": 18.9,
+     "preco": 12.9,
      "img": "produtos/13270.jpg",
      "saldo": 49
     },
@@ -24806,7 +24842,7 @@
      "cod": 6878,
      "nome": "ACOPLADO FRIOS 30X38 C/400",
      "marca": "CHIARA",
-     "preco": 34.9,
+     "preco": 29.9,
      "img": "produtos/6878.jpg",
      "saldo": 50
     },
@@ -24823,7 +24859,7 @@
      "cod": 6936,
      "nome": "ACOPLADO SANDUICHE 30X38 C/400",
      "marca": "",
-     "preco": 34.9,
+     "preco": 29.9,
      "img": "produtos/6936.jpg",
      "saldo": 117
     }
@@ -24864,7 +24900,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 4777,
+     "saldo": 4776,
      "nova": 1
     },
     {
@@ -24889,7 +24925,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 853,
+     "saldo": 852,
      "nova": 1
     },
     {
@@ -24965,7 +25001,7 @@
      "marca": "COPOMAIS",
      "preco": 5.9,
      "img": "produtos/14405.jpg",
-     "saldo": 177,
+     "saldo": 176,
      "nova": 1
     },
     {
@@ -26044,7 +26080,7 @@
      "marca": "",
      "preco": 2.9,
      "img": "produtos/880.jpg",
-     "saldo": 324
+     "saldo": 323
     },
     {
      "cod": 14417,
@@ -26085,7 +26121,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/4274.jpg",
-     "saldo": 830
+     "saldo": 829
     },
     {
      "cod": 1444,
@@ -26093,13 +26129,13 @@
      "marca": "PLAZAPEL",
      "preco": 5.9,
      "img": "produtos/1444.jpg",
-     "saldo": 48
+     "saldo": 47
     },
     {
      "cod": 4277,
      "nome": "GARFO SOBREMESA C/50",
      "marca": "RIOFESTA",
-     "preco": 4.9,
+     "preco": 2.9,
      "img": "produtos/4277.jpg",
      "saldo": 78
     },
@@ -26929,7 +26965,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 928
+     "saldo": 922
     },
     {
      "cod": 2552,
@@ -26961,7 +26997,7 @@
      "marca": "COPOPLAST",
      "preco": 4.9,
      "img": "produtos/11873.jpg",
-     "saldo": 88
+     "saldo": 82
     },
     {
      "cod": 9246,
@@ -27384,7 +27420,7 @@
      "marca": "SANTEPEL",
      "preco": 2.9,
      "img": "produtos/1553.jpg",
-     "saldo": 71
+     "saldo": 69
     },
     {
      "cod": 11295,
@@ -27392,7 +27428,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/11295.jpg",
-     "saldo": 79
+     "saldo": 78
     },
     {
      "cod": 14698,
@@ -29426,7 +29462,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 253,
+     "saldo": 248,
      "un": "KG"
     },
     {
@@ -29679,7 +29715,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 7542
+     "saldo": 7532
     },
     {
      "cod": 1337,
@@ -29712,7 +29748,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 1633
+     "saldo": 1628
     },
     {
      "cod": 5547,
@@ -34044,10 +34080,29 @@
      "saldo": 64
     },
     {
+     "cod": 15058,
+     "nome": "APONTADOR MAPED C/D 1F-I-GLOO CORES",
+     "marca": "MAPED",
+     "preco": 3.9,
+     "img": "produtos/15058.jpg",
+     "saldo": 90,
+     "nova": 1,
+     "controle": [
+      "AMARELO",
+      "AZUL",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "AMARELO": 24,
+      "AZUL": 36,
+      "ROSA": 30
+     }
+    },
+    {
      "cod": 13687,
      "nome": "APONTADOR MAPED C/D 1F-KIDY LEARN",
      "marca": "MAPED",
-     "preco": 9.9,
+     "preco": 10.9,
      "img": "produtos/13687.jpg",
      "saldo": 25
     },
