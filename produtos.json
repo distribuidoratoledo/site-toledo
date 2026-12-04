@@ -8454,14 +8454,14 @@
      "marca": "TILIBRA",
      "preco": 11.9,
      "img": "produtos/417.jpg",
-     "saldo": 99,
+     "saldo": 98,
      "cores": [
       {
        "cod": 417,
        "cor": "Azul",
        "nome": "CADERNO CD S/P 80F TILIBRA (AZUL)",
        "img": "produtos/417.jpg",
-       "saldo": 99
+       "saldo": 98
       },
       {
        "cod": 14759,
@@ -9238,14 +9238,14 @@
        "cor": "Azul",
        "nome": "CADERNO PEQ. CD 96F (AZUL)",
        "img": "produtos/9319.jpg",
-       "saldo": 72
+       "saldo": 71
       },
       {
        "cod": 12455,
        "cor": "Laranja",
        "nome": "CADERNO PEQ. CD 96F (LARANJA)",
        "img": "produtos/12455.jpg",
-       "saldo": 11
+       "saldo": 10
       },
       {
        "cod": 9321,
@@ -10560,7 +10560,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 3314
+     "saldo": 3313
     },
     {
      "cod": 14619,
@@ -11763,7 +11763,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 292
+     "saldo": 291
     },
     {
      "cod": 6612,
@@ -11946,7 +11946,7 @@
      "marca": "GRIFFE",
      "preco": 3.0,
      "img": "produtos/1981.jpg",
-     "saldo": 64
+     "saldo": 60
     },
     {
      "cod": 4320,
@@ -12952,7 +12952,7 @@
        "cor": "Verde",
        "nome": "PAPEL A4 COLOR. C/100-VERDE",
        "img": "produtos/6313.jpg",
-       "saldo": 284
+       "saldo": 278
       }
      ]
     },
@@ -14986,7 +14986,7 @@
      "marca": "LETRON",
      "preco": 59.9,
      "img": "produtos/13708.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 13371,
@@ -17396,7 +17396,7 @@
      "marca": "GALA",
      "preco": 7.9,
      "img": "produtos/4437.jpg",
-     "saldo": 21
+     "saldo": 20
     },
     {
      "cod": 2745,
@@ -17420,7 +17420,7 @@
      "marca": "",
      "preco": 11.9,
      "img": "produtos/2746.jpg",
-     "saldo": 20
+     "saldo": 19
     },
     {
      "cod": 3656,
@@ -20067,7 +20067,7 @@
      "marca": "MOLIN",
      "preco": 29.9,
      "img": "produtos/14684.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -21522,7 +21522,7 @@
      "marca": "SCRITY",
      "preco": 0.6,
      "img": "produtos/1041.jpg",
-     "saldo": 1044
+     "saldo": 999
     },
     {
      "cod": 1044,
@@ -21554,7 +21554,7 @@
      "marca": "SCRITY",
      "preco": 0.65,
      "img": "produtos/1053.jpg",
-     "saldo": 373
+     "saldo": 328
     },
     {
      "cod": 1055,
@@ -21952,7 +21952,7 @@
      "marca": "PROLAM",
      "preco": 10.9,
      "img": "produtos/13980.jpg",
-     "saldo": 24
+     "saldo": 14
     },
     {
      "cod": 2422,
@@ -22971,11 +22971,10 @@
      "marca": "ACRILEX",
      "preco": 13.9,
      "img": "produtos/14433.jpg",
-     "saldo": 18,
+     "saldo": 16,
      "nova": 1,
      "controle": [
       "AMARELO",
-      "AZUL",
       "PRETO",
       "ROXO",
       "VERDE",
@@ -22983,7 +22982,6 @@
      ],
      "saldo_cor": {
       "AMARELO": 3,
-      "AZUL": 1,
       "PRETO": 4,
       "ROXO": 2,
       "VERDE": 4,
@@ -22996,7 +22994,7 @@
      "marca": "ACRILEX",
      "preco": 10.9,
      "img": "produtos/14432.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -23010,7 +23008,7 @@
       "AZUL": 2,
       "DOURADO": 3,
       "PRATA": 4,
-      "ROSA": 4,
+      "ROSA": 3,
       "ROXO": 4,
       "VERDE": 4
      }
@@ -24910,7 +24908,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 4072,
+     "saldo": 4062,
      "nova": 1
     },
     {
@@ -24944,7 +24942,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 609
+     "saldo": 606
     },
     {
      "cod": 14407,
@@ -24994,7 +24992,7 @@
      "marca": "COPOMAIS",
      "preco": 2.9,
      "img": "produtos/14403.jpg",
-     "saldo": 432,
+     "saldo": 425,
      "nova": 1
     },
     {
@@ -25011,7 +25009,7 @@
      "marca": "COPOMAIS",
      "preco": 5.9,
      "img": "produtos/14405.jpg",
-     "saldo": 176,
+     "saldo": 172,
      "nova": 1
     },
     {
@@ -25924,7 +25922,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/1867.jpg",
-     "saldo": 4
+     "saldo": 64
     },
     {
      "cod": 2937,
@@ -25932,7 +25930,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 184
+     "saldo": 433
     },
     {
      "cod": 4146,
@@ -25948,7 +25946,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 211
+     "saldo": 400
     },
     {
      "cod": 3887,
@@ -25964,7 +25962,7 @@
      "marca": "COPOBRAS",
      "preco": 39.9,
      "img": "produtos/2489.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 7352,
@@ -25988,7 +25986,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/3989.jpg",
-     "saldo": 83
+     "saldo": 80
     },
     {
      "cod": 4129,
@@ -25996,7 +25994,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/4129.jpg",
-     "saldo": 77
+     "saldo": 74
     },
     {
      "cod": 5005,
@@ -28476,7 +28474,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/2706.jpg",
-     "saldo": 888
+     "saldo": 887
     },
     {
      "cod": 6862,
@@ -28501,7 +28499,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2709.jpg",
-     "saldo": 174,
+     "saldo": 173,
      "un": "KG"
     },
     {
@@ -28690,7 +28688,7 @@
      "marca": "SP",
      "preco": 32.9,
      "img": "produtos/2727.jpg",
-     "saldo": 165,
+     "saldo": 164,
      "un": "KG"
     },
     {
@@ -29171,7 +29169,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 307
+     "saldo": 306
     },
     {
      "cod": 10972,
@@ -29187,7 +29185,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/2826.jpg",
-     "saldo": 53
+     "saldo": 51
     },
     {
      "cod": 2827,
@@ -29211,7 +29209,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2837.jpg",
-     "saldo": 359,
+     "saldo": 358,
      "un": "KG"
     },
     {
@@ -29481,7 +29479,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 153,
+     "saldo": 113,
      "un": "KG"
     },
     {
@@ -29490,7 +29488,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 333,
+     "saldo": 303,
      "un": "KG"
     },
     {
@@ -29707,7 +29705,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/255.jpg",
-     "saldo": 487,
+     "saldo": 483,
      "un": "KG"
     },
     {
@@ -29956,7 +29954,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 715
+     "saldo": 711
     },
     {
      "cod": 2900,
@@ -30010,7 +30008,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1424
+     "saldo": 1360
     },
     {
      "cod": 6646,
@@ -30072,7 +30070,7 @@
      "marca": "PACKSEVEN",
      "preco": 69.9,
      "img": "produtos/269.jpg",
-     "saldo": 132
+     "saldo": 127
     },
     {
      "cod": 10990,
@@ -30144,7 +30142,7 @@
      "marca": "",
      "preco": 79.9,
      "img": "produtos/1279.jpg",
-     "saldo": 320
+     "saldo": 321
     },
     {
      "cod": 3427,
@@ -30160,7 +30158,7 @@
      "marca": "",
      "preco": 119.9,
      "img": "produtos/1282.jpg",
-     "saldo": 14
+     "saldo": 13
     }
    ]
   },
@@ -31707,7 +31705,7 @@
      "marca": "GERSELE",
      "preco": 0.3,
      "img": "produtos/2772.jpg",
-     "saldo": 518
+     "saldo": 517
     },
     {
      "cod": 2773,
@@ -31865,7 +31863,7 @@
      "marca": "PRIMUS",
      "preco": 24.9,
      "img": "produtos/1153.jpg",
-     "saldo": 159
+     "saldo": 158
     },
     {
      "cod": 1155,
@@ -31961,7 +31959,7 @@
      "marca": "READY",
      "preco": 2.5,
      "img": "produtos/6468.jpg",
-     "saldo": 231
+     "saldo": 226
     },
     {
      "cod": 6324,
@@ -34924,14 +34922,14 @@
      "marca": "MASTERPRIN",
      "preco": 2.0,
      "img": "produtos/6050.jpg",
-     "saldo": 220,
+     "saldo": 219,
      "cores": [
       {
        "cod": 6050,
        "cor": "Amarelo",
        "nome": "MARCA TEXTO MASTERPRINT-AMARELO",
        "img": "produtos/6050.jpg",
-       "saldo": 220
+       "saldo": 219
       },
       {
        "cod": 6051,
