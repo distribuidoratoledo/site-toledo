@@ -104,21 +104,21 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 193,
+     "saldo": 183,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 193
+       "saldo": 183
       },
       {
        "cod": 553,
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1884
+       "saldo": 1874
       },
       {
        "cod": 554,
@@ -1196,7 +1196,7 @@
      "marca": "MOLIN",
      "preco": 6.9,
      "img": "produtos/14464.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -1359,7 +1359,7 @@
      "marca": "MOLIN",
      "preco": 8.9,
      "img": "produtos/14471.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -4428,7 +4428,7 @@
      "marca": "TRIS",
      "preco": 5.9,
      "img": "produtos/14605.jpg",
-     "saldo": 69,
+     "saldo": 67,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4436,8 +4436,8 @@
       "ROXO"
      ],
      "saldo_cor": {
-      "AZUL": 17,
-      "ROSA": 27,
+      "AZUL": 16,
+      "ROSA": 26,
       "ROXO": 25
      }
     }
@@ -7904,7 +7904,7 @@
      "marca": "SD",
      "preco": 29.9,
      "img": "produtos/12973.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 8246,
@@ -7960,7 +7960,7 @@
      "marca": "SD",
      "preco": 29.9,
      "img": "produtos/8235.jpg",
-     "saldo": 15
+     "saldo": 14
     },
     {
      "cod": 5726,
@@ -9269,7 +9269,7 @@
      "marca": "TILIBRA",
      "preco": 15.9,
      "img": "produtos/438.jpg",
-     "saldo": 137
+     "saldo": 136
     },
     {
      "cod": 12456,
@@ -9602,11 +9602,11 @@
     },
     {
      "cod": 785,
-     "nome": "CLIPS (GR) 3/0 (MEDIA 440 UN)-TOP",
+     "nome": "CLIPS (GR) 3/0 (MEDIA 440 UN)",
      "marca": "TOP",
      "preco": 15.9,
      "img": "produtos/785.jpg",
-     "saldo": 4
+     "saldo": 34
     },
     {
      "cod": 793,
@@ -9622,7 +9622,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/798.jpg",
-     "saldo": 27
+     "saldo": 57
     },
     {
      "cod": 10918,
@@ -12789,7 +12789,7 @@
        "cor": "Prata",
        "nome": "LAMINADO-PRATA",
        "img": "produtos/2116.jpg",
-       "saldo": 800
+       "saldo": 680
       },
       {
        "cod": 2117,
@@ -12876,7 +12876,7 @@
      "marca": "CHAMEQUINH",
      "preco": 7.9,
      "img": "produtos/4502.jpg",
-     "saldo": 523
+     "saldo": 522
     },
     {
      "cod": 2015,
@@ -12900,7 +12900,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 489
+     "saldo": 479
     },
     {
      "cod": 9052,
@@ -12996,6 +12996,14 @@
      "preco": 19.9,
      "img": "produtos/6495.jpg",
      "saldo": 21
+    },
+    {
+     "cod": 13498,
+     "nome": "PAPEL FOTO A4-(ADESIVO) 130GR C/50-OFF PAPER",
+     "marca": "OFF PAPER",
+     "preco": 39.9,
+     "img": "produtos/13498.jpg",
+     "saldo": 50
     },
     {
      "cod": 11784,
@@ -15546,14 +15554,14 @@
      "marca": "MAXCRIL",
      "preco": 86.9,
      "img": "produtos/1989.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "cores": [
       {
        "cod": 1989,
        "cor": "Fume",
        "nome": "ORGAN. TRIPLO MAXCRIL OFFICE FUME",
        "img": "produtos/1989.jpg",
-       "saldo": 2
+       "saldo": 1
       },
       {
        "cod": 4858,
@@ -21143,14 +21151,6 @@
        "img": "produtos/14975.jpg",
        "saldo": 1,
        "nova": 1
-      },
-      {
-       "cod": 14974,
-       "cor": "Preto",
-       "nome": "LANCHEIRA LUXCEL-UP4YOU CASUAL PRETO",
-       "img": "produtos/14974.jpg",
-       "saldo": 1,
-       "nova": 1
       }
      ],
      "nova": 1
@@ -22717,7 +22717,7 @@
      "marca": "CULTURAMA",
      "preco": 4.9,
      "img": "produtos/14655.jpg",
-     "saldo": 138,
+     "saldo": 136,
      "nova": 1
     },
     {
@@ -24849,7 +24849,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 771,
+     "saldo": 769,
      "nova": 1
     },
     {
@@ -25136,7 +25136,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 470,
+     "saldo": 468,
      "nova": 1
     },
     {
@@ -26686,15 +26686,6 @@
      "saldo": 6
     },
     {
-     "cod": 14359,
-     "nome": "FORMA S10 C/100-SANPACK",
-     "marca": "SANPACK",
-     "preco": 65.9,
-     "img": "produtos/14359.jpg",
-     "saldo": 10,
-     "nova": 1
-    },
-    {
      "cod": 10971,
      "nome": "FORMA S13 C/100-BIPACK",
      "marca": "BIPACK",
@@ -27309,7 +27300,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/6861.jpg",
-     "saldo": 15
+     "saldo": 13
     },
     {
      "cod": 10002,
@@ -27325,7 +27316,7 @@
      "marca": "",
      "preco": 35.9,
      "img": "produtos/4322.jpg",
-     "saldo": 30
+     "saldo": 28
     },
     {
      "cod": 6100,
@@ -28556,7 +28547,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2716.jpg",
-     "saldo": 1,
+     "saldo": 151,
      "un": "KG"
     },
     {
@@ -29180,6 +29171,15 @@
      "un": "KG"
     },
     {
+     "cod": 5729,
+     "nome": "SACOLA LEITOSA (KILO) 30X45",
+     "marca": "MP",
+     "preco": 15.2,
+     "img": "produtos/5729.jpg",
+     "saldo": 50,
+     "un": "KG"
+    },
+    {
      "cod": 2838,
      "nome": "SACOLA LEITOSA (KILO) 40X50",
      "marca": "",
@@ -29233,7 +29233,7 @@
        "cor": "Dourada",
        "nome": "SACOLA PH 20X30 C/50-DOURADA",
        "img": "produtos/2845.jpg",
-       "saldo": 19
+       "saldo": 18
       },
       {
        "cod": 3670,
@@ -30884,7 +30884,7 @@
        "cor": "Vermelho",
        "nome": "FITA CETIM N2 10MMX10MT-VERMELHO",
        "img": "produtos/13754.jpg",
-       "saldo": 3
+       "saldo": 2
       }
      ]
     },
@@ -31703,7 +31703,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 193
+     "saldo": 191
     },
     {
      "cod": 2777,
@@ -31727,7 +31727,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 406
+     "saldo": 405
     },
     {
      "cod": 6912,
@@ -31845,7 +31845,7 @@
      "marca": "PRIMUS",
      "preco": 24.9,
      "img": "produtos/1155.jpg",
-     "saldo": 86
+     "saldo": 85
     },
     {
      "cod": 1156,
@@ -34397,7 +34397,7 @@
      "marca": "TRIS",
      "preco": 6.9,
      "img": "produtos/12689.jpg",
-     "saldo": 82
+     "saldo": 81
     },
     {
      "cod": 12638,
