@@ -104,28 +104,28 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 1313,
+     "saldo": 1312,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 1313
+       "saldo": 1312
       },
       {
        "cod": 553,
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1869
+       "saldo": 1868
       },
       {
        "cod": 554,
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 149
+       "saldo": 148
       }
      ]
     },
@@ -1861,7 +1861,7 @@
      "marca": "BIC",
      "preco": 11.9,
      "img": "produtos/1577.jpg",
-     "saldo": 23
+     "saldo": 22
     },
     {
      "cod": 14370,
@@ -2020,7 +2020,7 @@
      "marca": "FABER",
      "preco": 21.9,
      "img": "produtos/12914.jpg",
-     "saldo": 22
+     "saldo": 21
     },
     {
      "cod": 5227,
@@ -4000,7 +4000,7 @@
      "marca": "FABER",
      "preco": 4.9,
      "img": "produtos/4463.jpg",
-     "saldo": 534
+     "saldo": 528
     },
     {
      "cod": 1509,
@@ -4123,7 +4123,7 @@
      "marca": "CIS",
      "preco": 12.9,
      "img": "produtos/14222.jpg",
-     "saldo": 20,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -7004,7 +7004,7 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/15134.jpg",
-     "saldo": 29
+     "saldo": 28
     },
     {
      "cod": 8895,
@@ -15114,7 +15114,7 @@
      "marca": "MAXCRIL",
      "preco": 72.9,
      "img": "produtos/7502.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 11715,
@@ -17952,7 +17952,7 @@
        "cor": "Vermelho",
        "nome": "EVA GLITER-VERMELHO",
        "img": "produtos/1226.jpg",
-       "saldo": 544
+       "saldo": 543
       }
      ]
     },
@@ -24850,7 +24850,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 3887,
+     "saldo": 3862,
      "nova": 1
     },
     {
@@ -24934,7 +24934,7 @@
      "marca": "COPOMAIS",
      "preco": 2.9,
      "img": "produtos/14403.jpg",
-     "saldo": 420,
+     "saldo": 370,
      "nova": 1
     },
     {
@@ -29464,7 +29464,7 @@
      "marca": "",
      "preco": 35.9,
      "img": "produtos/3964.jpg",
-     "saldo": 26
+     "saldo": 24
     },
     {
      "cod": 2877,
@@ -29472,7 +29472,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 135
+     "saldo": 133
     }
    ]
   },
@@ -33097,6 +33097,14 @@
      "saldo": 17
     },
     {
+     "cod": 6345,
+     "nome": "POUPA COPO BELL PLUS",
+     "marca": "BELL PLUS",
+     "preco": 45.9,
+     "img": "produtos/6345.jpg",
+     "saldo": 12
+    },
+    {
      "cod": 2651,
      "nome": "RESERVATORIO PREMISSE",
      "marca": "PREMISSE",
@@ -33260,7 +33268,7 @@
      "marca": "BELL PLUS",
      "preco": 48.9,
      "img": "produtos/3072.jpg",
-     "saldo": 14
+     "saldo": 32
     },
     {
      "cod": 3073,
@@ -35077,7 +35085,7 @@
      "marca": "TRIS",
      "preco": 1.5,
      "img": "produtos/11735.jpg",
-     "saldo": 59,
+     "saldo": 57,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -35090,8 +35098,8 @@
       "AMARELO": 16,
       "AZUL": 3,
       "LARANJA": 15,
-      "LILAS": 7,
-      "ROSA": 8,
+      "LILAS": 6,
+      "ROSA": 7,
       "VERDE": 10
      }
     },
