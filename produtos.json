@@ -4545,7 +4545,7 @@
      ],
      "saldo_cor": {
       "LARANJA": 5,
-      "ROSA": 6,
+      "ROSA": 5,
       "ROXO": 7
      }
     },
@@ -10569,7 +10569,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/1032.jpg",
-     "saldo": 1198
+     "saldo": 1188
     },
     {
      "cod": 1021,
@@ -10795,7 +10795,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 4070
+     "saldo": 4065
     },
     {
      "cod": 4389,
@@ -16187,14 +16187,14 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/4153.jpg",
-     "saldo": 536,
+     "saldo": 530,
      "cores": [
       {
        "cod": 4153,
        "cor": "Cristal",
        "nome": "PASTA CANALETA A4 CRISTAL",
        "img": "produtos/4153.jpg",
-       "saldo": 536
+       "saldo": 530
       },
       {
        "cod": 11014,
@@ -25312,7 +25312,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 651
+     "saldo": 650
     },
     {
      "cod": 177,
@@ -25320,7 +25320,7 @@
      "marca": "",
      "preco": 29.9,
      "img": "produtos/177.jpg",
-     "saldo": 42
+     "saldo": 41
     },
     {
      "cod": 3772,
@@ -26939,7 +26939,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 914
+     "saldo": 908
     },
     {
      "cod": 2552,
@@ -27864,7 +27864,7 @@
      "marca": "INOVEN",
      "preco": 4.9,
      "img": "produtos/11674.jpg",
-     "saldo": 62
+     "saldo": 61
     },
     {
      "cod": 1113,
@@ -28895,7 +28895,7 @@
      "marca": "KROMASA",
      "preco": 18.9,
      "img": "produtos/4946.jpg",
-     "saldo": 129
+     "saldo": 119
     },
     {
      "cod": 4947,
@@ -30038,7 +30038,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 4450
+     "saldo": 4446
     },
     {
      "cod": 236,
@@ -31706,7 +31706,7 @@
      "marca": "GERSELE",
      "preco": 0.2,
      "img": "produtos/3674.jpg",
-     "saldo": 60
+     "saldo": 58
     },
     {
      "cod": 2772,
@@ -34469,7 +34469,7 @@
      "marca": "TRIS",
      "preco": 11.9,
      "img": "produtos/14586.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -34479,7 +34479,7 @@
      ],
      "saldo_cor": {
       "AMARELO": 4,
-      "ROSA": 4,
+      "ROSA": 3,
       "ROXO": 4,
       "VERMELHO": 4
      }
