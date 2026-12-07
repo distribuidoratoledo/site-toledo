@@ -104,14 +104,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 1291,
+     "saldo": 1286,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 1291
+       "saldo": 1286
       },
       {
        "cod": 553,
@@ -759,14 +759,14 @@
      "marca": "MOLIN",
      "preco": 6.9,
      "img": "produtos/14465.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "cores": [
       {
        "cod": 14465,
        "cor": "Azul",
        "nome": "CANETA GEL MOLIN-AZUL",
        "img": "produtos/14465.jpg",
-       "saldo": 19,
+       "saldo": 18,
        "nova": 1
       },
       {
@@ -774,7 +774,7 @@
        "cor": "Preta",
        "nome": "CANETA GEL MOLIN-PRETA",
        "img": "produtos/14466.jpg",
-       "saldo": 35,
+       "saldo": 34,
        "nova": 1
       }
      ],
@@ -1196,7 +1196,7 @@
      "marca": "MOLIN",
      "preco": 6.9,
      "img": "produtos/14464.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1
     },
     {
@@ -3847,7 +3847,7 @@
        "cor": "Preto",
        "nome": "REFIL PINCEL Q.BRC PILOT-PRETO",
        "img": "produtos/2626.jpg",
-       "saldo": 108
+       "saldo": 106
       },
       {
        "cod": 2627,
@@ -10251,7 +10251,7 @@
      "marca": "TEKBOND",
      "preco": 15.9,
      "img": "produtos/845.jpg",
-     "saldo": 28
+     "saldo": 27
     },
     {
      "cod": 846,
@@ -10434,7 +10434,7 @@
      "marca": "REND/LEO",
      "preco": 8.9,
      "img": "produtos/11926.jpg",
-     "saldo": 67
+     "saldo": 64
     },
     {
      "cod": 10944,
@@ -10528,7 +10528,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1763
+     "saldo": 1753
     },
     {
      "cod": 1031,
@@ -10645,7 +10645,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 396
+     "saldo": 395
     },
     {
      "cod": 1293,
@@ -10779,7 +10779,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3942
+     "saldo": 3941
     },
     {
      "cod": 4389,
@@ -11595,7 +11595,7 @@
      "marca": "MERCUR",
      "preco": 12.9,
      "img": "produtos/2618.jpg",
-     "saldo": 92
+     "saldo": 91
     }
    ]
   },
@@ -11723,7 +11723,7 @@
      "marca": "ACC",
      "preco": 13.9,
      "img": "produtos/1537.jpg",
-     "saldo": 427
+     "saldo": 421
     },
     {
      "cod": 1538,
@@ -11731,7 +11731,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/1538.jpg",
-     "saldo": 75
+     "saldo": 74
     },
     {
      "cod": 9505,
@@ -12438,14 +12438,14 @@
        "cor": "Marrom",
        "nome": "COLORSETE A4 C/50 MARROM",
        "img": "produtos/2057.jpg",
-       "saldo": 88
+       "saldo": 89
       },
       {
        "cod": 2058,
        "cor": "Preto",
        "nome": "COLORSETE A4 C/50 PRETO",
        "img": "produtos/2058.jpg",
-       "saldo": 67
+       "saldo": 68
       },
       {
        "cod": 2059,
@@ -12884,7 +12884,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 452
+     "saldo": 442
     },
     {
      "cod": 9052,
@@ -12892,7 +12892,7 @@
      "marca": "PRIMUS",
      "preco": 25.9,
      "img": "produtos/9052.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 2007,
@@ -13003,7 +13003,7 @@
      "marca": "MASTERPRIN",
      "preco": 12.9,
      "img": "produtos/2099.jpg",
-     "saldo": 175
+     "saldo": 173
     },
     {
      "cod": 2100,
@@ -17301,7 +17301,8 @@
      "marca": "CIPATEX",
      "preco": 9.9,
      "img": "produtos/2412.jpg",
-     "saldo": 140
+     "saldo": 140,
+     "un": "MT"
     },
     {
      "cod": 4432,
@@ -17457,7 +17458,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/7201.jpg",
-     "saldo": 154
+     "saldo": 153
     },
     {
      "cod": 13124,
@@ -18092,7 +18093,8 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3057.jpg",
-     "saldo": 379
+     "saldo": 379,
+     "un": "MT"
     },
     {
      "cod": 3058,
@@ -18100,7 +18102,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3058.jpg",
-     "saldo": 557
+     "saldo": 557,
+     "un": "MT"
     },
     {
      "cod": 7000,
@@ -18108,7 +18111,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/7000.jpg",
-     "saldo": 17
+     "saldo": 17,
+     "un": "MT"
     },
     {
      "cod": 4206,
@@ -18116,7 +18120,8 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/4206.jpg",
-     "saldo": 136
+     "saldo": 136,
+     "un": "MT"
     },
     {
      "cod": 3060,
@@ -18124,7 +18129,8 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3060.jpg",
-     "saldo": 459
+     "saldo": 359,
+     "un": "MT"
     },
     {
      "cod": 14800,
@@ -18133,6 +18139,7 @@
      "preco": 11.9,
      "img": "produtos/14800.jpg",
      "saldo": 19,
+     "un": "MT",
      "nova": 1
     },
     {
@@ -18141,7 +18148,8 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3062.jpg",
-     "saldo": 454
+     "saldo": 454,
+     "un": "MT"
     },
     {
      "cod": 3063,
@@ -18149,7 +18157,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3063.jpg",
-     "saldo": 319
+     "saldo": 319,
+     "un": "MT"
     },
     {
      "cod": 3064,
@@ -18157,7 +18166,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3064.jpg",
-     "saldo": 86
+     "saldo": 86,
+     "un": "MT"
     },
     {
      "cod": 3065,
@@ -18165,7 +18175,8 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3065.jpg",
-     "saldo": 106
+     "saldo": 56,
+     "un": "MT"
     },
     {
      "cod": 6999,
@@ -18173,7 +18184,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/6999.jpg",
-     "saldo": 336
+     "saldo": 336,
+     "un": "MT"
     },
     {
      "cod": 3067,
@@ -18181,7 +18193,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3067.jpg",
-     "saldo": 528
+     "saldo": 528,
+     "un": "MT"
     },
     {
      "cod": 3069,
@@ -18189,7 +18202,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3069.jpg",
-     "saldo": 631
+     "saldo": 631,
+     "un": "MT"
     },
     {
      "cod": 3070,
@@ -18197,7 +18211,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3070.jpg",
-     "saldo": 515
+     "saldo": 515,
+     "un": "MT"
     },
     {
      "cod": 14258,
@@ -18205,7 +18220,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/14258.jpg",
-     "saldo": 19
+     "saldo": 19,
+     "un": "MT"
     },
     {
      "cod": 3071,
@@ -18213,7 +18229,8 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3071.jpg",
-     "saldo": 610
+     "saldo": 610,
+     "un": "MT"
     },
     {
      "cod": 5066,
@@ -18221,7 +18238,8 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/5066.jpg",
-     "saldo": 436
+     "saldo": 436,
+     "un": "MT"
     }
    ]
   },
@@ -21544,7 +21562,7 @@
      "marca": "SCRITY",
      "preco": 0.3,
      "img": "produtos/1042.jpg",
-     "saldo": 4384
+     "saldo": 4383
     },
     {
      "cod": 1045,
@@ -21640,7 +21658,7 @@
      "marca": "SCRITY",
      "preco": 0.15,
      "img": "produtos/1098.jpg",
-     "saldo": 819
+     "saldo": 815
     },
     {
      "cod": 1095,
@@ -24834,7 +24852,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 3773,
+     "saldo": 3748,
      "nova": 1
     },
     {
@@ -27057,7 +27075,8 @@
      "marca": "PLASTIBOX",
      "preco": 5.5,
      "img": "produtos/2131.jpg",
-     "saldo": 498
+     "saldo": 498,
+     "un": "MT"
     },
     {
      "cod": 7019,
@@ -27864,7 +27883,7 @@
      "marca": "VABENE",
      "preco": 15.9,
      "img": "produtos/1995.jpg",
-     "saldo": 97
+     "saldo": 96
     },
     {
      "cod": 1999,
@@ -28360,7 +28379,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/664.jpg",
-     "saldo": 72
+     "saldo": 70
     },
     {
      "cod": 665,
@@ -29095,7 +29114,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 880
+     "saldo": 870
     },
     {
      "cod": 2826,
@@ -29496,7 +29515,7 @@
      "marca": "CEPELMA",
      "preco": 49.9,
      "img": "produtos/244.jpg",
-     "saldo": 92
+     "saldo": 91
     },
     {
      "cod": 13858,
@@ -29504,7 +29523,7 @@
      "marca": "HIPERROLL",
      "preco": 31.9,
      "img": "produtos/13858.jpg",
-     "saldo": 109
+     "saldo": 97
     },
     {
      "cod": 13857,
@@ -29648,7 +29667,8 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 6464
+     "saldo": 6464,
+     "un": "MT"
     },
     {
      "cod": 1337,
@@ -29689,7 +29709,8 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 1155
+     "saldo": 1155,
+     "un": "MT"
     },
     {
      "cod": 5547,
@@ -29887,7 +29908,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 679
+     "saldo": 659
     },
     {
      "cod": 2900,
@@ -30433,7 +30454,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/7057.jpg",
-     "saldo": 64
+     "saldo": 63
     },
     {
      "cod": 11952,
@@ -30965,7 +30986,7 @@
        "cor": "Prata",
        "nome": "FITILHO 50MT PRATA",
        "img": "produtos/1325.jpg",
-       "saldo": 2
+       "saldo": 1
       },
       {
        "cod": 1326,
@@ -31451,7 +31472,8 @@
      "marca": "GERSELE",
      "preco": 1.5,
      "img": "produtos/9257.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "un": "MT"
     },
     {
      "cod": 262,
@@ -31721,7 +31743,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 839
+     "saldo": 829
     },
     {
      "cod": 2780,
@@ -31919,7 +31941,7 @@
      "marca": "PRIMUS",
      "preco": 31.9,
      "img": "produtos/1166.jpg",
-     "saldo": 46
+     "saldo": 22
     },
     {
      "cod": 11419,
@@ -32388,7 +32410,7 @@
      "marca": "PRIMUS",
      "preco": 15.9,
      "img": "produtos/4673.jpg",
-     "saldo": 92
+     "saldo": 82
     },
     {
      "cod": 14135,
@@ -35280,7 +35302,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7614.jpg",
-     "saldo": 11
+     "saldo": 11,
+     "un": "MT"
     },
     {
      "cod": 7633,
@@ -35288,7 +35311,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7633.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "un": "MT"
     },
     {
      "cod": 7628,
@@ -35296,7 +35320,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7628.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "un": "MT"
     },
     {
      "cod": 7623,
@@ -35304,7 +35329,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7623.jpg",
-     "saldo": 5
+     "saldo": 5,
+     "un": "MT"
     },
     {
      "cod": 7631,
@@ -35312,7 +35338,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7631.jpg",
-     "saldo": 21
+     "saldo": 21,
+     "un": "MT"
     },
     {
      "cod": 7606,
@@ -35320,7 +35347,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7606.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "un": "MT"
     },
     {
      "cod": 7620,
@@ -35328,7 +35356,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7620.jpg",
-     "saldo": 9
+     "saldo": 9,
+     "un": "MT"
     },
     {
      "cod": 7635,
@@ -35336,7 +35365,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7635.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "un": "MT"
     },
     {
      "cod": 892,
@@ -35344,7 +35374,8 @@
      "marca": "PLASTCOVER",
      "preco": 6.9,
      "img": "produtos/892.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "un": "MT"
     },
     {
      "cod": 7607,
@@ -35352,7 +35383,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7607.jpg",
-     "saldo": 14
+     "saldo": 14,
+     "un": "MT"
     },
     {
      "cod": 7630,
@@ -35360,7 +35392,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7630.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "un": "MT"
     },
     {
      "cod": 7604,
@@ -35368,7 +35401,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7604.jpg",
-     "saldo": 9
+     "saldo": 9,
+     "un": "MT"
     },
     {
      "cod": 7619,
@@ -35376,7 +35410,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7619.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "un": "MT"
     },
     {
      "cod": 7616,
@@ -35384,7 +35419,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7616.jpg",
-     "saldo": 16
+     "saldo": 16,
+     "un": "MT"
     },
     {
      "cod": 7632,
@@ -35392,7 +35428,8 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7632.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "un": "MT"
     },
     {
      "cod": 7627,
@@ -35401,6 +35438,7 @@
      "preco": 12.9,
      "img": "produtos/7627.jpg",
      "saldo": 4,
+     "un": "MT",
      "cores": [
       {
        "cod": 7627,
@@ -35432,6 +35470,7 @@
      "preco": 5.9,
      "img": "produtos/916.jpg",
      "saldo": 70,
+     "un": "MT",
      "cores": [
       {
        "cod": 916,
@@ -35490,7 +35529,8 @@
      "marca": "DAC",
      "preco": 5.9,
      "img": "produtos/918.jpg",
-     "saldo": 14
+     "saldo": 14,
+     "un": "MT"
     },
     {
      "cod": 919,
@@ -35498,7 +35538,8 @@
      "marca": "LEOTACK",
      "preco": 5.9,
      "img": "produtos/919.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "un": "MT"
     },
     {
      "cod": 920,
@@ -35506,7 +35547,8 @@
      "marca": "CONTACT",
      "preco": 10.9,
      "img": "produtos/920.jpg",
-     "saldo": 16
+     "saldo": 16,
+     "un": "MT"
     },
     {
      "cod": 922,
@@ -35514,7 +35556,8 @@
      "marca": "LEOARTE",
      "preco": 5.9,
      "img": "produtos/922.jpg",
-     "saldo": 9
+     "saldo": 9,
+     "un": "MT"
     },
     {
      "cod": 6558,
@@ -35522,7 +35565,8 @@
      "marca": "LEOTACK",
      "preco": 15.9,
      "img": "produtos/6558.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "un": "MT"
     },
     {
      "cod": 926,
@@ -35530,7 +35574,8 @@
      "marca": "LEOTACK",
      "preco": 15.9,
      "img": "produtos/926.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "un": "MT"
     },
     {
      "cod": 927,
@@ -35538,7 +35583,8 @@
      "marca": "LEOTACK",
      "preco": 15.9,
      "img": "produtos/927.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "un": "MT"
     },
     {
      "cod": 7612,
@@ -35546,7 +35592,8 @@
      "marca": "LEOTACK",
      "preco": 15.9,
      "img": "produtos/7612.jpg",
-     "saldo": 18
+     "saldo": 18,
+     "un": "MT"
     },
     {
      "cod": 7613,
@@ -35554,7 +35601,8 @@
      "marca": "LEOTACK",
      "preco": 15.9,
      "img": "produtos/7613.jpg",
-     "saldo": 11
+     "saldo": 11,
+     "un": "MT"
     },
     {
      "cod": 7622,
@@ -35562,7 +35610,8 @@
      "marca": "LEOTACK",
      "preco": 15.9,
      "img": "produtos/7622.jpg",
-     "saldo": 30
+     "saldo": 30,
+     "un": "MT"
     },
     {
      "cod": 7615,
@@ -35570,7 +35619,8 @@
      "marca": "LEOTACK",
      "preco": 15.9,
      "img": "produtos/7615.jpg",
-     "saldo": 18
+     "saldo": 18,
+     "un": "MT"
     },
     {
      "cod": 928,
@@ -35578,7 +35628,8 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/928.jpg",
-     "saldo": 20
+     "saldo": 20,
+     "un": "MT"
     },
     {
      "cod": 933,
@@ -35586,7 +35637,8 @@
      "marca": "LEOTACK",
      "preco": 3.9,
      "img": "produtos/933.jpg",
-     "saldo": 1435
+     "saldo": 1435,
+     "un": "MT"
     },
     {
      "cod": 14579,
