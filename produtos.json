@@ -223,7 +223,7 @@
      "marca": "CIS",
      "preco": 5.9,
      "img": "produtos/559.jpg",
-     "saldo": 221
+     "saldo": 219
     },
     {
      "cod": 10580,
@@ -2159,7 +2159,7 @@
      "marca": "TRIS",
      "preco": 10.9,
      "img": "produtos/12626.jpg",
-     "saldo": 143
+     "saldo": 142
     },
     {
      "cod": 14582,
@@ -2908,7 +2908,7 @@
      "marca": "MAPED",
      "preco": 2.9,
      "img": "produtos/7862.jpg",
-     "saldo": 203
+     "saldo": 200
     },
     {
      "cod": 13305,
@@ -3356,7 +3356,7 @@
      "marca": "TRIS",
      "preco": 41.9,
      "img": "produtos/12688.jpg",
-     "saldo": 22
+     "saldo": 20
     },
     {
      "cod": 14602,
@@ -3940,14 +3940,14 @@
      "marca": "PILOT",
      "preco": 6.9,
      "img": "produtos/2656.jpg",
-     "saldo": 162,
+     "saldo": 161,
      "cores": [
       {
        "cod": 2656,
        "cor": "Azul",
        "nome": "RETRO 2.0 PILOT-AZUL",
        "img": "produtos/2656.jpg",
-       "saldo": 162
+       "saldo": 161
       },
       {
        "cod": 2657,
@@ -4765,7 +4765,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14520.jpg",
-     "saldo": 176,
+     "saldo": 175,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4776,7 +4776,7 @@
      "saldo_cor": {
       "AZUL": 48,
       "LILAS": 39,
-      "ROSA": 40,
+      "ROSA": 39,
       "VERDE-ÁGUA": 49
      }
     },
@@ -4965,7 +4965,7 @@
      "marca": "TRIS",
      "preco": 1.9,
      "img": "produtos/14590.jpg",
-     "saldo": 56,
+     "saldo": 55,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4975,7 +4975,7 @@
      ],
      "saldo_cor": {
       "AZUL": 13,
-      "ROSA": 15,
+      "ROSA": 14,
       "ROXO": 13,
       "VERDE-ÁGUA": 15
      }
@@ -8479,7 +8479,7 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/415.jpg",
-     "saldo": 36
+     "saldo": 34
     },
     {
      "cod": 8385,
@@ -9301,7 +9301,7 @@
      "marca": "MAXIMA",
      "preco": 7.9,
      "img": "produtos/439.jpg",
-     "saldo": 20
+     "saldo": 21
     },
     {
      "cod": 12381,
@@ -10308,7 +10308,7 @@
      "marca": "PRITT",
      "preco": 12.9,
      "img": "produtos/815.jpg",
-     "saldo": 237
+     "saldo": 235
     },
     {
      "cod": 816,
@@ -10417,7 +10417,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14523.jpg",
-     "saldo": 234,
+     "saldo": 233,
      "nova": 1
     },
     {
@@ -10645,7 +10645,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 395
+     "saldo": 394
     },
     {
      "cod": 1293,
@@ -10723,7 +10723,7 @@
      "marca": "ADELBRAS",
      "preco": 8.9,
      "img": "produtos/1019.jpg",
-     "saldo": 109
+     "saldo": 108
     },
     {
      "cod": 1020,
@@ -11579,7 +11579,7 @@
      "marca": "JOCAR",
      "preco": 3.9,
      "img": "produtos/7549.jpg",
-     "saldo": 87
+     "saldo": 85
     },
     {
      "cod": 4212,
@@ -12371,7 +12371,7 @@
        "cor": "Transparente",
        "nome": "CELOFANE-TRANSPARENTE",
        "img": "produtos/757.jpg",
-       "saldo": 530
+       "saldo": 528
       },
       {
        "cod": 758,
@@ -12424,7 +12424,7 @@
        "cor": "Laranja",
        "nome": "COLORSETE A4 C/50 LARANJA",
        "img": "produtos/2055.jpg",
-       "saldo": 127
+       "saldo": 125
       },
       {
        "cod": 4172,
@@ -12518,14 +12518,14 @@
        "cor": "Azul Escuro",
        "nome": "COLORSETE-AZUL ESCURO",
        "img": "produtos/2039.jpg",
-       "saldo": 48
+       "saldo": 47
       },
       {
        "cod": 2041,
        "cor": "Laranja",
        "nome": "COLORSETE-LARANJA",
        "img": "produtos/2041.jpg",
-       "saldo": 140
+       "saldo": 139
       },
       {
        "cod": 4182,
@@ -12560,7 +12560,7 @@
        "cor": "Verde Bandeira",
        "nome": "COLORSETE-VERDE BANDEIRA",
        "img": "produtos/2047.jpg",
-       "saldo": 60
+       "saldo": 59
       },
       {
        "cod": 2048,
@@ -12574,7 +12574,7 @@
        "cor": "Vermelho",
        "nome": "COLORSETE-VERMELHO",
        "img": "produtos/2050.jpg",
-       "saldo": 86
+       "saldo": 85
       }
      ]
     },
@@ -12619,7 +12619,7 @@
        "cor": "Laranja",
        "nome": "CREPOM LARANJA",
        "img": "produtos/4715.jpg",
-       "saldo": 70
+       "saldo": 69
       },
       {
        "cod": 5076,
@@ -12647,7 +12647,7 @@
        "cor": "Preto",
        "nome": "CREPOM PRETO",
        "img": "produtos/4788.jpg",
-       "saldo": 130
+       "saldo": 129
       },
       {
        "cod": 7379,
@@ -12828,7 +12828,7 @@
      "marca": "MINASPEL",
      "preco": 29.9,
      "img": "produtos/6844.jpg",
-     "saldo": 189
+     "saldo": 188
     },
     {
      "cod": 8404,
@@ -12844,7 +12844,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 632
+     "saldo": 630
     },
     {
      "cod": 5082,
@@ -12868,7 +12868,7 @@
      "marca": "CHAMEX",
      "preco": 35.9,
      "img": "produtos/2015.jpg",
-     "saldo": 133
+     "saldo": 123
     },
     {
      "cod": 2016,
@@ -12876,7 +12876,7 @@
      "marca": "CHAMEX",
      "preco": 49.9,
      "img": "produtos/2016.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 2014,
@@ -12892,7 +12892,7 @@
      "marca": "PRIMUS",
      "preco": 25.9,
      "img": "produtos/9052.jpg",
-     "saldo": 5
+     "saldo": 3
     },
     {
      "cod": 2007,
@@ -12900,14 +12900,14 @@
      "marca": "CHAMEQUINH",
      "preco": 10.9,
      "img": "produtos/2007.jpg",
-     "saldo": 264,
+     "saldo": 263,
      "cores": [
       {
        "cod": 2007,
        "cor": "Amarelo",
        "nome": "PAPEL A4 COLOR. C/100-AMARELO",
        "img": "produtos/2007.jpg",
-       "saldo": 264
+       "saldo": 263
       },
       {
        "cod": 3975,
@@ -13666,7 +13666,7 @@
        "cor": "Laranja",
        "nome": "GUACHE 250ML ACRILEX-LARANJA",
        "img": "produtos/3023.jpg",
-       "saldo": 59
+       "saldo": 58
       },
       {
        "cod": 11882,
@@ -13878,7 +13878,7 @@
      "marca": "TIGRE",
      "preco": 2.5,
      "img": "produtos/6378.jpg",
-     "saldo": 160
+     "saldo": 159
     },
     {
      "cod": 10997,
@@ -16292,7 +16292,7 @@
      "marca": "ACP",
      "preco": 25.9,
      "img": "produtos/6195.jpg",
-     "saldo": 339
+     "saldo": 338
     },
     {
      "cod": 14202,
@@ -16829,14 +16829,14 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 194,
+     "saldo": 193,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 194
+       "saldo": 193
       },
       {
        "cod": 6797,
@@ -17188,7 +17188,7 @@
      "marca": "POLIBRAS",
      "preco": 25.9,
      "img": "produtos/2266.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 14453,
@@ -17618,7 +17618,7 @@
      "marca": "ACRILEX",
      "preco": 9.9,
      "img": "produtos/14637.jpg",
-     "saldo": 47,
+     "saldo": 46,
      "nova": 1,
      "controle": [
       "LILAS",
@@ -17626,7 +17626,7 @@
      ],
      "saldo_cor": {
       "LILAS": 24,
-      "ROSA": 23
+      "ROSA": 22
      }
     },
     {
@@ -17743,7 +17743,7 @@
      "marca": "MAPED",
      "preco": 7.9,
      "img": "produtos/15053.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -17962,7 +17962,7 @@
        "cor": "Laranja",
        "nome": "EVA GLITER-LARANJA",
        "img": "produtos/9160.jpg",
-       "saldo": 134
+       "saldo": 133
       },
       {
        "cod": 4830,
@@ -18107,7 +18107,7 @@
        "cor": "Laranja",
        "nome": "EVA LISO-LARANJA",
        "img": "produtos/1235.jpg",
-       "saldo": 300
+       "saldo": 299
       },
       {
        "cod": 1236,
@@ -22187,7 +22187,7 @@
      "marca": "MASTERPRIN",
      "preco": 10.9,
      "img": "produtos/13982.jpg",
-     "saldo": 179
+     "saldo": 178
     },
     {
      "cod": 13980,
@@ -22792,7 +22792,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11832.jpg",
-     "saldo": 83
+     "saldo": 82
     },
     {
      "cod": 14261,
@@ -23280,7 +23280,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/1877.jpg",
-     "saldo": 2740
+     "saldo": 2738
     },
     {
      "cod": 3538,
@@ -24510,7 +24510,7 @@
      "marca": "TILIBRA",
      "preco": 2.9,
      "img": "produtos/13627.jpg",
-     "saldo": 29
+     "saldo": 28
     },
     {
      "cod": 13629,
@@ -24550,7 +24550,7 @@
      "marca": "TILIBRA",
      "preco": 2.9,
      "img": "produtos/13638.jpg",
-     "saldo": 21
+     "saldo": 19
     },
     {
      "cod": 13628,
@@ -24558,7 +24558,7 @@
      "marca": "TILIBRA",
      "preco": 2.9,
      "img": "produtos/13628.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 11514,
@@ -24574,7 +24574,7 @@
      "marca": "VMP",
      "preco": 3.9,
      "img": "produtos/7.jpg",
-     "saldo": 289
+     "saldo": 288
     },
     {
      "cod": 13698,
@@ -24625,14 +24625,14 @@
        "cor": "Pink",
        "nome": "GLITER 3GR-PINK",
        "img": "produtos/1478.jpg",
-       "saldo": 189
+       "saldo": 188
       },
       {
        "cod": 1479,
        "cor": "Prata",
        "nome": "GLITER 3GR-PRATA",
        "img": "produtos/1479.jpg",
-       "saldo": 51
+       "saldo": 50
       },
       {
        "cod": 1480,
@@ -24653,7 +24653,7 @@
        "cor": "Verde",
        "nome": "GLITER 3GR-VERDE",
        "img": "produtos/1483.jpg",
-       "saldo": 74
+       "saldo": 73
       },
       {
        "cod": 1484,
@@ -25215,7 +25215,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 3698,
+     "saldo": 3697,
      "nova": 1
     },
     {
@@ -27360,7 +27360,7 @@
      "marca": "PITPRATOS",
      "preco": 35.9,
      "img": "produtos/2562.jpg",
-     "saldo": 18
+     "saldo": 17
     },
     {
      "cod": 2563,
@@ -28254,7 +28254,7 @@
      "marca": "ASSETE",
      "preco": 8.9,
      "img": "produtos/1999.jpg",
-     "saldo": 197
+     "saldo": 196
     },
     {
      "cod": 3864,
@@ -29391,7 +29391,7 @@
      "marca": "GRESPAN",
      "preco": 3.9,
      "img": "produtos/7177.jpg",
-     "saldo": 176
+     "saldo": 175
     },
     {
      "cod": 7171,
@@ -29407,7 +29407,7 @@
      "marca": "GRESPAN",
      "preco": 8.9,
      "img": "produtos/4057.jpg",
-     "saldo": 6
+     "saldo": 3
     },
     {
      "cod": 7173,
@@ -29804,7 +29804,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6825.jpg",
-     "saldo": 575,
+     "saldo": 574,
      "un": "KG"
     },
     {
@@ -30365,7 +30365,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 4261
+     "saldo": 4231
     },
     {
      "cod": 236,
@@ -30387,7 +30387,7 @@
      "marca": "PACKSEVEN",
      "preco": 69.9,
      "img": "produtos/269.jpg",
-     "saldo": 122
+     "saldo": 123
     },
     {
      "cod": 10990,
@@ -31342,7 +31342,7 @@
        "cor": "Pink",
        "nome": "FITILHO 50MT PINK",
        "img": "produtos/4779.jpg",
-       "saldo": 3
+       "saldo": 2
       },
       {
        "cod": 1325,
@@ -31475,14 +31475,14 @@
      "marca": "GRESPAN",
      "preco": 1.5,
      "img": "produtos/11919.jpg",
-     "saldo": 51,
+     "saldo": 50,
      "cores": [
       {
        "cod": 11919,
        "cor": "Rosa",
        "nome": "LAÇO PRONTO (GG)-ROSA",
        "img": "produtos/11919.jpg",
-       "saldo": 51
+       "saldo": 50
       },
       {
        "cod": 11918,
@@ -32803,7 +32803,7 @@
      "marca": "MAMUTH",
      "preco": 6.9,
      "img": "produtos/1494.jpg",
-     "saldo": 177
+     "saldo": 176
     },
     {
      "cod": 1495,
@@ -33961,14 +33961,14 @@
      "marca": "ACRILEX",
      "preco": 5.9,
      "img": "produtos/14628.jpg",
-     "saldo": 42,
+     "saldo": 41,
      "nova": 1,
      "controle": [
       "ROSA",
       "ROXO"
      ],
      "saldo_cor": {
-      "ROSA": 21,
+      "ROSA": 20,
       "ROXO": 21
      }
     },
@@ -35955,7 +35955,7 @@
      "marca": "LEOARTE",
      "preco": 5.9,
      "img": "produtos/922.jpg",
-     "saldo": 9,
+     "saldo": 8,
      "un": "MT"
     },
     {
