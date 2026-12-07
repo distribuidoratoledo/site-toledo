@@ -2868,7 +2868,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/11566.jpg",
-     "saldo": 260
+     "saldo": 258
     },
     {
      "cod": 11564,
@@ -3892,7 +3892,7 @@
        "cor": "Preto",
        "nome": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
        "img": "produtos/9405.jpg",
-       "saldo": 374
+       "saldo": 370
       }
      ]
     },
@@ -4470,7 +4470,7 @@
      "marca": "LEO E LEO",
      "preco": 0.7,
      "img": "produtos/275.jpg",
-     "saldo": 650
+     "saldo": 649
     },
     {
      "cod": 277,
@@ -4548,6 +4548,33 @@
       "ROSA": 5,
       "ROXO": 7
      }
+    },
+    {
+     "cod": 15289,
+     "nome": "BORRACHA DAC C/2-ENJOY",
+     "marca": "DAC",
+     "preco": 7.9,
+     "img": "produtos/15289.jpg",
+     "saldo": 20,
+     "nova": 1
+    },
+    {
+     "cod": 15291,
+     "nome": "BORRACHA DAC C/2-HELLO",
+     "marca": "DAC",
+     "preco": 7.9,
+     "img": "produtos/15291.jpg",
+     "saldo": 20,
+     "nova": 1
+    },
+    {
+     "cod": 15290,
+     "nome": "BORRACHA DAC FORMATO CANETA C/2-HELLO",
+     "marca": "DAC",
+     "preco": 10.9,
+     "img": "produtos/15290.jpg",
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 284,
@@ -4911,7 +4938,7 @@
      "marca": "MERCUR",
      "preco": 0.6,
      "img": "produtos/293.jpg",
-     "saldo": 297
+     "saldo": 296
     },
     {
      "cod": 3225,
@@ -5076,6 +5103,15 @@
      "preco": 39.9,
      "img": "produtos/13812.jpg",
      "saldo": 10
+    },
+    {
+     "cod": 15280,
+     "nome": "AGENDA 2027 DAC COST. MINNIE 168F",
+     "marca": "DAC",
+     "preco": 45.9,
+     "img": "produtos/15280.jpg",
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 7110,
@@ -6860,7 +6896,7 @@
        "cor": "Pink",
        "nome": "CADERNO 1X1 80F-NEON PINK",
        "img": "produtos/5617.jpg",
-       "saldo": 12
+       "saldo": 11
       },
       {
        "cod": 5847,
@@ -7400,12 +7436,48 @@
      ]
     },
     {
+     "cod": 15302,
+     "nome": "CADERNO ANOTACOES DAC-REBECCA BONBON PRETO 80F",
+     "marca": "DAC",
+     "preco": 69.9,
+     "img": "produtos/15302.jpg",
+     "saldo": 8,
+     "nova": 1
+    },
+    {
      "cod": 14793,
      "nome": "CADERNO ARGOLADO (M) COLEG-CEREJA AMARENA 80F",
      "marca": "MOLIN",
      "preco": 85.9,
      "img": "produtos/14793.jpg",
      "saldo": 2,
+     "nova": 1
+    },
+    {
+     "cod": 15299,
+     "nome": "CADERNO ARGOLADO (M) COLEG-DAC REBECCA BONBON ROSA 80F",
+     "marca": "DAC",
+     "preco": 69.9,
+     "img": "produtos/15299.jpg",
+     "saldo": 8,
+     "nova": 1
+    },
+    {
+     "cod": 15300,
+     "nome": "CADERNO ARGOLADO (M) COLEG-DAC REBECCA BONBON VERDE 80F",
+     "marca": "DAC",
+     "preco": 69.9,
+     "img": "produtos/15300.jpg",
+     "saldo": 8,
+     "nova": 1
+    },
+    {
+     "cod": 15301,
+     "nome": "CADERNO ARGOLADO (M) COLEG-DAC TRENDY BEE 80F",
+     "marca": "DAC",
+     "preco": 60.9,
+     "img": "produtos/15301.jpg",
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -7465,6 +7537,15 @@
      "preco": 79.9,
      "img": "produtos/12750.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15303,
+     "nome": "CADERNO ARGOLADO. (G) DAC REBECCA BONBON VERDE 80F (SMART)",
+     "marca": "DAC",
+     "preco": 79.9,
+     "img": "produtos/15303.jpg",
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 13113,
@@ -9446,6 +9527,24 @@
      "nova": 1
     },
     {
+     "cod": 15315,
+     "nome": "KIT CRIATIVO DAC-TRENDY",
+     "marca": "DAC",
+     "preco": 39.9,
+     "img": "produtos/15315.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
+     "cod": 15318,
+     "nome": "MINI CADERNO DAC 50F-ENJOY SORTIDO",
+     "marca": "DAC",
+     "preco": 9.9,
+     "img": "produtos/15318.jpg",
+     "saldo": 36,
+     "nova": 1
+    },
+    {
      "cod": 8905,
      "nome": "REFIL INTELIG. (G) LISO C/30FL",
      "marca": "C.INTELIGE",
@@ -10227,7 +10326,7 @@
      "marca": "TEKBOND",
      "preco": 14.9,
      "img": "produtos/4930.jpg",
-     "saldo": 38
+     "saldo": 37
     },
     {
      "cod": 7159,
@@ -11088,6 +11187,15 @@
      "preco": 10.9,
      "img": "produtos/4847.jpg",
      "saldo": 69
+    },
+    {
+     "cod": 15316,
+     "nome": "CONJUNTO GEOMETRICO DAC-ENJOY",
+     "marca": "DAC",
+     "preco": 19.9,
+     "img": "produtos/15316.jpg",
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 14843,
@@ -12820,7 +12928,7 @@
      "marca": "",
      "preco": 15.0,
      "img": "produtos/3580.jpg",
-     "saldo": 94
+     "saldo": 93
     },
     {
      "cod": 6844,
@@ -12884,7 +12992,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 411
+     "saldo": 410
     },
     {
      "cod": 2007,
@@ -13493,7 +13601,7 @@
      "cod": 12519,
      "nome": "AQUARELA HOMEM ARANHA C/36 CORES",
      "marca": "DACART",
-     "preco": 45.9,
+     "preco": 19.9,
      "img": "produtos/12519.jpg",
      "saldo": 5
     },
@@ -13534,7 +13642,7 @@
      "cod": 12520,
      "nome": "AQUARELA PRINCESAS C/36 CORES",
      "marca": "DACART",
-     "preco": 45.9,
+     "preco": 19.9,
      "img": "produtos/12520.jpg",
      "saldo": 5
     },
@@ -13792,14 +13900,6 @@
      "saldo": 37
     },
     {
-     "cod": 12310,
-     "nome": "MALETA PINTURA MINNIE C/72",
-     "marca": "MOLIN",
-     "preco": 59.9,
-     "img": "produtos/12310.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 12713,
      "nome": "MALETA PINTURA PRINCESAS C/50",
      "marca": "TRIS",
@@ -13937,12 +14037,48 @@
      "saldo": 29
     },
     {
-     "cod": 10737,
-     "nome": "PINTURA A DEDO PRINCESAS C/6",
+     "cod": 15319,
+     "nome": "PINTURA A DEDO MICKEY C/6 (BISNAGA)",
      "marca": "DAC",
-     "preco": 74.9,
+     "preco": 18.9,
+     "img": "produtos/15319.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
+     "cod": 15304,
+     "nome": "PINTURA A DEDO MICKEY C/6 (C/PINCEL)",
+     "marca": "DAC",
+     "preco": 24.9,
+     "img": "produtos/15304.jpg",
+     "saldo": 5,
+     "nova": 1
+    },
+    {
+     "cod": 15305,
+     "nome": "PINTURA A DEDO MINNIE C/6 (C/PINCEL)",
+     "marca": "DAC",
+     "preco": 24.9,
+     "img": "produtos/15305.jpg",
+     "saldo": 5,
+     "nova": 1
+    },
+    {
+     "cod": 10737,
+     "nome": "PINTURA A DEDO PRINCESAS C/6 (C/PINCEL)",
+     "marca": "DAC",
+     "preco": 24.9,
      "img": "produtos/10737.jpg",
      "saldo": 9
+    },
+    {
+     "cod": 15306,
+     "nome": "PINTURA A DEDO STITCH C/6 (C/PINCEL)",
+     "marca": "DAC",
+     "preco": 24.9,
+     "img": "produtos/15306.jpg",
+     "saldo": 15,
+     "nova": 1
     },
     {
      "cod": 10136,
@@ -14110,7 +14246,7 @@
      "marca": "COLORE",
      "preco": 24.9,
      "img": "produtos/3681.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 3682,
@@ -14169,6 +14305,24 @@
      "saldo": 6
     },
     {
+     "cod": 15325,
+     "nome": "TELA PINTURA 16X22 C/6 GUACHE-MICKEY",
+     "marca": "DAC",
+     "preco": 9.9,
+     "img": "produtos/15325.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
+     "cod": 15328,
+     "nome": "TELA PINTURA 16X22 C/6 GUACHE-STITCH",
+     "marca": "DAC",
+     "preco": 9.9,
+     "img": "produtos/15328.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
      "cod": 2954,
      "nome": "TELA PINTURA 20X30",
      "marca": "",
@@ -14177,10 +14331,37 @@
      "saldo": 183
     },
     {
+     "cod": 15324,
+     "nome": "TELA PINTURA 20X30 C/6 GUACHE-HOMEM ARANHA",
+     "marca": "DAC",
+     "preco": 13.9,
+     "img": "produtos/15324.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
+     "cod": 15326,
+     "nome": "TELA PINTURA 20X30 C/6 GUACHE-MICKEY",
+     "marca": "DAC",
+     "preco": 13.9,
+     "img": "produtos/15326.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
+     "cod": 15327,
+     "nome": "TELA PINTURA 20X30 C/6 GUACHE-PRINCESA",
+     "marca": "DAC",
+     "preco": 13.9,
+     "img": "produtos/15327.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
      "cod": 12550,
      "nome": "TELA PINTURA 20X30 C/6 GUACHE-STITCH",
      "marca": "DACART",
-     "preco": 36.9,
+     "preco": 13.9,
      "img": "produtos/12550.jpg",
      "saldo": 11
     },
@@ -15004,7 +15185,7 @@
      "marca": "PIMACO",
      "preco": 6.9,
      "img": "produtos/4334.jpg",
-     "saldo": 10
+     "saldo": 9
     },
     {
      "cod": 2907,
@@ -15321,14 +15502,6 @@
      "nova": 1
     },
     {
-     "cod": 9254,
-     "nome": "ENVELOPE SEGURANÇA ECOMMERCE-40X50 (CINZA)",
-     "marca": "MAXCRIL",
-     "preco": 1.6,
-     "img": "produtos/9254.jpg",
-     "saldo": 19
-    },
-    {
      "cod": 1117,
      "nome": "ESPETO PAPEL PRETO",
      "marca": "",
@@ -15426,7 +15599,7 @@
      "cod": 1820,
      "nome": "MALOTE NYLON 22X30MM HORIZONTAL-(REFORÇ)",
      "marca": "",
-     "preco": 19.9,
+     "preco": 23.9,
      "img": "produtos/1820.jpg",
      "saldo": 35
     },
@@ -15442,7 +15615,7 @@
      "cod": 6569,
      "nome": "MALOTE NYLON 32X40MM PRETO HORIZ-ACP (REFORÇ)",
      "marca": "",
-     "preco": 26.9,
+     "preco": 29.9,
      "img": "produtos/6569.jpg",
      "saldo": 29
     },
@@ -15474,7 +15647,7 @@
      "cod": 11941,
      "nome": "MALOTE PLASTICO 238X183MM-DAC",
      "marca": "DAC",
-     "preco": 12.9,
+     "preco": 15.9,
      "img": "produtos/11941.jpg",
      "saldo": 20
     },
@@ -15482,7 +15655,7 @@
      "cod": 4101,
      "nome": "MALOTE PLASTICO 310X201MM-DAC",
      "marca": "DAC",
-     "preco": 18.9,
+     "preco": 16.9,
      "img": "produtos/4101.jpg",
      "saldo": 44
     },
@@ -16038,6 +16211,15 @@
      "saldo": 5
     },
     {
+     "cod": 15257,
+     "nome": "MALETA DECORADA PATRULHA CANINA MASCULINA",
+     "marca": "DAC",
+     "preco": 39.9,
+     "img": "produtos/15257.jpg",
+     "saldo": 5,
+     "nova": 1
+    },
+    {
      "cod": 10669,
      "nome": "MALETA DECORADA PRINCESAS",
      "marca": "DAC",
@@ -16065,7 +16247,7 @@
        "cor": "Azul",
        "nome": "MALETA ESCOLAR 4CM-AZUL",
        "img": "produtos/1805.jpg",
-       "saldo": 48
+       "saldo": 47
       },
       {
        "cod": 1806,
@@ -16084,12 +16266,46 @@
      ]
     },
     {
-     "cod": 5560,
-     "nome": "MALETA ESCOLAR BREEZE PASTEL ROSA",
+     "cod": 15258,
+     "nome": "MALETA ESCOLAR BREEZE PASTEL",
      "marca": "DAC",
-     "preco": 21.9,
-     "img": "produtos/5560.jpg",
-     "saldo": 15
+     "preco": 24.9,
+     "img": "produtos/15258.jpg",
+     "saldo": 15,
+     "cores": [
+      {
+       "cod": 15258,
+       "cor": "Azul",
+       "nome": "MALETA ESCOLAR BREEZE PASTEL AZUL",
+       "img": "produtos/15258.jpg",
+       "saldo": 15,
+       "nova": 1
+      },
+      {
+       "cod": 15259,
+       "cor": "Lilas",
+       "nome": "MALETA ESCOLAR BREEZE PASTEL LILAS",
+       "img": "produtos/15259.jpg",
+       "saldo": 15,
+       "nova": 1
+      },
+      {
+       "cod": 5560,
+       "cor": "Rosa",
+       "nome": "MALETA ESCOLAR BREEZE PASTEL ROSA",
+       "img": "produtos/5560.jpg",
+       "saldo": 15
+      },
+      {
+       "cod": 15260,
+       "cor": "Verde",
+       "nome": "MALETA ESCOLAR BREEZE PASTEL VERDE",
+       "img": "produtos/15260.jpg",
+       "saldo": 15,
+       "nova": 1
+      }
+     ],
+     "nova": 1
     },
     {
      "cod": 14259,
@@ -16174,6 +16390,24 @@
      ]
     },
     {
+     "cod": 15270,
+     "nome": "PASTA AZ A4 AZUL-DAC",
+     "marca": "DAC",
+     "preco": 43.9,
+     "img": "produtos/15270.jpg",
+     "saldo": 30,
+     "nova": 1
+    },
+    {
+     "cod": 15271,
+     "nome": "PASTA AZ A4 PRETA-DAC",
+     "marca": "DAC",
+     "preco": 43.9,
+     "img": "produtos/15271.jpg",
+     "saldo": 30,
+     "nova": 1
+    },
+    {
      "cod": 11947,
      "nome": "PASTA AZ AMARELA-DAC",
      "marca": "DAC",
@@ -16255,6 +16489,90 @@
      "saldo": 5
     },
     {
+     "cod": 15262,
+     "nome": "PASTA CATALOGO CORES C/50",
+     "marca": "DAC",
+     "preco": 39.9,
+     "img": "produtos/15262.jpg",
+     "saldo": 8,
+     "cores": [
+      {
+       "cod": 15262,
+       "cor": "Amarela",
+       "nome": "PASTA CATALOGO CORES C/50 (AMARELA)",
+       "img": "produtos/15262.jpg",
+       "saldo": 8,
+       "nova": 1
+      },
+      {
+       "cod": 15263,
+       "cor": "Azul",
+       "nome": "PASTA CATALOGO CORES C/50 (AZUL)",
+       "img": "produtos/15263.jpg",
+       "saldo": 32,
+       "nova": 1
+      },
+      {
+       "cod": 15265,
+       "cor": "Laranja",
+       "nome": "PASTA CATALOGO CORES C/50 (LARANJA)",
+       "img": "produtos/15265.jpg",
+       "saldo": 40,
+       "nova": 1
+      },
+      {
+       "cod": 15264,
+       "cor": "Lilas",
+       "nome": "PASTA CATALOGO CORES C/50 (LILAS)",
+       "img": "produtos/15264.jpg",
+       "saldo": 32,
+       "nova": 1
+      },
+      {
+       "cod": 15266,
+       "cor": "Pink",
+       "nome": "PASTA CATALOGO CORES C/50 (PINK)",
+       "img": "produtos/15266.jpg",
+       "saldo": 32,
+       "nova": 1
+      },
+      {
+       "cod": 15267,
+       "cor": "Rosa",
+       "nome": "PASTA CATALOGO CORES C/50 (ROSA)",
+       "img": "produtos/15267.jpg",
+       "saldo": 32,
+       "nova": 1
+      },
+      {
+       "cod": 15268,
+       "cor": "Verde",
+       "nome": "PASTA CATALOGO CORES C/50 (VERDE)",
+       "img": "produtos/15268.jpg",
+       "saldo": 24,
+       "nova": 1
+      },
+      {
+       "cod": 15269,
+       "cor": "Vermelha",
+       "nome": "PASTA CATALOGO CORES C/50 (VERMELHA)",
+       "img": "produtos/15269.jpg",
+       "saldo": 32,
+       "nova": 1
+      }
+     ],
+     "nova": 1
+    },
+    {
+     "cod": 15261,
+     "nome": "PASTA CATALOGO EXECUTIVA C/50",
+     "marca": "DAC",
+     "preco": 89.9,
+     "img": "produtos/15261.jpg",
+     "saldo": 16,
+     "nova": 1
+    },
+    {
      "cod": 6950,
      "nome": "PASTA CATALOGO PRETA C/10",
      "marca": "",
@@ -16284,7 +16602,7 @@
      "marca": "ACP",
      "preco": 25.9,
      "img": "produtos/6195.jpg",
-     "saldo": 338
+     "saldo": 335
     },
     {
      "cod": 14202,
@@ -16368,7 +16686,7 @@
      "cod": 3831,
      "nome": "PASTA COMANDA 8X16,5CM (LUXO)",
      "marca": "",
-     "preco": 15.9,
+     "preco": 16.9,
      "img": "produtos/3831.jpg",
      "saldo": 10
     },
@@ -16749,7 +17067,7 @@
      "cod": 10716,
      "nome": "PASTA PP 1CM DAC-ENJOY TREND",
      "marca": "DAC",
-     "preco": 19.9,
+     "preco": 17.9,
      "img": "produtos/10716.jpg",
      "saldo": 50
     },
@@ -17695,6 +18013,15 @@
      ]
     },
     {
+     "cod": 15329,
+     "nome": "TESOURA S/P DAC-ENJOY",
+     "marca": "DAC",
+     "preco": 14.9,
+     "img": "produtos/15329.jpg",
+     "saldo": 20,
+     "nova": 1
+    },
+    {
      "cod": 14212,
      "nome": "TESOURA S/P FABER S.SEGURA",
      "marca": "TRIS",
@@ -18043,14 +18370,14 @@
      "marca": "LEOARTE",
      "preco": 1.5,
      "img": "produtos/1228.jpg",
-     "saldo": 213,
+     "saldo": 211,
      "cores": [
       {
        "cod": 1228,
        "cor": "Amarelo",
        "nome": "EVA LISO-AMARELO",
        "img": "produtos/1228.jpg",
-       "saldo": 213
+       "saldo": 211
       },
       {
        "cod": 1230,
@@ -18162,7 +18489,7 @@
        "cor": "Vermelho",
        "nome": "EVA LISO-VERMELHO",
        "img": "produtos/1244.jpg",
-       "saldo": 164
+       "saldo": 161
       }
      ]
     },
@@ -20356,7 +20683,7 @@
      "cod": 12521,
      "nome": "ESTOJO DAC 1F C/ELASTICO-ENJOY",
      "marca": "DAC",
-     "preco": 19.9,
+     "preco": 20.9,
      "img": "produtos/12521.jpg",
      "saldo": 12
     },
@@ -20388,8 +20715,24 @@
        "nome": "ESTOJO DAC 1F-PRETO",
        "img": "produtos/8225.jpg",
        "saldo": 48
+      },
+      {
+       "cod": 8223,
+       "cor": "Rosa",
+       "nome": "ESTOJO DAC 1F-ROSA",
+       "img": "produtos/8223.jpg",
+       "saldo": 24
       }
      ]
+    },
+    {
+     "cod": 15272,
+     "nome": "ESTOJO DAC 1F-BASIC TECIDO CORES",
+     "marca": "DAC",
+     "preco": 10.9,
+     "img": "produtos/15272.jpg",
+     "saldo": 56,
+     "nova": 1
     },
     {
      "cod": 12533,
@@ -20403,7 +20746,7 @@
      "cod": 8200,
      "nome": "ESTOJO DAC 1F-BREEZE COLLAB CORES",
      "marca": "DAC",
-     "preco": 45.9,
+     "preco": 49.9,
      "img": "produtos/8200.jpg",
      "saldo": 13
     },
@@ -20411,7 +20754,7 @@
      "cod": 8199,
      "nome": "ESTOJO DAC 1F-BUBBLE CORES NEON",
      "marca": "DAC",
-     "preco": 45.9,
+     "preco": 49.9,
      "img": "produtos/8199.jpg",
      "saldo": 13
     },
@@ -20419,7 +20762,7 @@
      "cod": 12522,
      "nome": "ESTOJO DAC 1F-CLASSIC PRETO",
      "marca": "DAC",
-     "preco": 22.9,
+     "preco": 19.9,
      "img": "produtos/12522.jpg",
      "saldo": 72
     },
@@ -20448,14 +20791,6 @@
      "saldo": 5
     },
     {
-     "cod": 8223,
-     "nome": "ESTOJO DAC 1F-ROSA",
-     "marca": "DAC",
-     "preco": 8.9,
-     "img": "produtos/8223.jpg",
-     "saldo": 24
-    },
-    {
      "cod": 12535,
      "nome": "ESTOJO DAC 1F-ROSTINHO STITCH",
      "marca": "DAC",
@@ -20467,7 +20802,7 @@
      "cod": 10641,
      "nome": "ESTOJO DAC 2F-AVENGERS",
      "marca": "DAC",
-     "preco": 65.9,
+     "preco": 39.9,
      "img": "produtos/10641.jpg",
      "saldo": 4
     },
@@ -20475,7 +20810,7 @@
      "cod": 8191,
      "nome": "ESTOJO DAC 2F",
      "marca": "DAC",
-     "preco": 28.9,
+     "preco": 26.9,
      "img": "produtos/8191.jpg",
      "saldo": 12,
      "cores": [
@@ -20503,12 +20838,30 @@
      ]
     },
     {
+     "cod": 15308,
+     "nome": "ESTOJO DAC 2F-BATMAN",
+     "marca": "DAC",
+     "preco": 39.9,
+     "img": "produtos/15308.jpg",
+     "saldo": 8,
+     "nova": 1
+    },
+    {
      "cod": 8194,
      "nome": "ESTOJO DAC 2F-CARROS",
      "marca": "DAC",
      "preco": 39.9,
      "img": "produtos/8194.jpg",
      "saldo": 8
+    },
+    {
+     "cod": 15309,
+     "nome": "ESTOJO DAC 2F-PATRULHA CANINA MASCULINA",
+     "marca": "DAC",
+     "preco": 45.9,
+     "img": "produtos/15309.jpg",
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 10719,
@@ -20519,10 +20872,50 @@
      "saldo": 1
     },
     {
+     "cod": 15310,
+     "nome": "ESTOJO DAC 3F-AVENGERS",
+     "marca": "DAC",
+     "preco": 57.9,
+     "img": "produtos/15310.jpg",
+     "saldo": 4,
+     "nova": 1
+    },
+    {
+     "cod": 8224,
+     "nome": "ESTOJO DAC 3F",
+     "marca": "DAC",
+     "preco": 29.9,
+     "img": "produtos/8224.jpg",
+     "saldo": 36,
+     "cores": [
+      {
+       "cod": 8224,
+       "cor": "Azul",
+       "nome": "ESTOJO DAC 3F-AZUL",
+       "img": "produtos/8224.jpg",
+       "saldo": 36
+      },
+      {
+       "cod": 10781,
+       "cor": "Preto",
+       "nome": "ESTOJO DAC 3F-PRETO",
+       "img": "produtos/10781.jpg",
+       "saldo": 12
+      },
+      {
+       "cod": 10738,
+       "cor": "Rosa",
+       "nome": "ESTOJO DAC 3F-ROSA",
+       "img": "produtos/10738.jpg",
+       "saldo": 12
+      }
+     ]
+    },
+    {
      "cod": 10783,
      "nome": "ESTOJO DAC 3F-AZUL/PRETO",
      "marca": "DAC",
-     "preco": 58.9,
+     "preco": 54.9,
      "img": "produtos/10783.jpg",
      "saldo": 48
     },
@@ -20546,41 +20939,52 @@
      "cod": 8207,
      "nome": "ESTOJO DAC 3F-PATRULHA CANINA MASCULINA",
      "marca": "DAC",
-     "preco": 72.9,
+     "preco": 59.9,
      "img": "produtos/8207.jpg",
      "saldo": 10
-    },
-    {
-     "cod": 10781,
-     "nome": "ESTOJO DAC 3F",
-     "marca": "DAC",
-     "preco": 34.9,
-     "img": "produtos/10781.jpg",
-     "saldo": 12,
-     "cores": [
-      {
-       "cod": 10781,
-       "cor": "Preto",
-       "nome": "ESTOJO DAC 3F-PRETO",
-       "img": "produtos/10781.jpg",
-       "saldo": 12
-      },
-      {
-       "cod": 10738,
-       "cor": "Rosa",
-       "nome": "ESTOJO DAC 3F-ROSA",
-       "img": "produtos/10738.jpg",
-       "saldo": 12
-      }
-     ]
     },
     {
      "cod": 10709,
      "nome": "ESTOJO DAC 3F-PRINCESAS",
      "marca": "DAC",
-     "preco": 72.9,
+     "preco": 57.9,
      "img": "produtos/10709.jpg",
      "saldo": 4
+    },
+    {
+     "cod": 15312,
+     "nome": "ESTOJO DAC BAU CRISTAL",
+     "marca": "DAC",
+     "preco": 39.9,
+     "img": "produtos/15312.jpg",
+     "saldo": 8,
+     "cores": [
+      {
+       "cod": 15312,
+       "cor": "Preto",
+       "nome": "ESTOJO DAC BAU CRISTAL-PRETO",
+       "img": "produtos/15312.jpg",
+       "saldo": 8,
+       "nova": 1
+      },
+      {
+       "cod": 15313,
+       "cor": "Roxo",
+       "nome": "ESTOJO DAC BAU CRISTAL-ROXO",
+       "img": "produtos/15313.jpg",
+       "saldo": 8,
+       "nova": 1
+      },
+      {
+       "cod": 15314,
+       "cor": "Verde",
+       "nome": "ESTOJO DAC BAU CRISTAL-VERDE",
+       "img": "produtos/15314.jpg",
+       "saldo": 8,
+       "nova": 1
+      }
+     ],
+     "nova": 1
     },
     {
      "cod": 12752,
@@ -20594,7 +20998,7 @@
      "cod": 8263,
      "nome": "ESTOJO DAC BOX",
      "marca": "DAC",
-     "preco": 49.9,
+     "preco": 46.9,
      "img": "produtos/8263.jpg",
      "saldo": 12,
      "cores": [
@@ -20632,9 +21036,18 @@
      "cod": 10690,
      "nome": "ESTOJO DAC BOX-BUBBLE SORTIDO",
      "marca": "DAC",
-     "preco": 59.9,
+     "preco": 56.9,
      "img": "produtos/10690.jpg",
      "saldo": 12
+    },
+    {
+     "cod": 15311,
+     "nome": "ESTOJO DAC BOX-MILKY",
+     "marca": "DAC",
+     "preco": 78.9,
+     "img": "produtos/15311.jpg",
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 12532,
@@ -22587,7 +23000,7 @@
      "marca": "TRIS",
      "preco": 5.9,
      "img": "produtos/14599.jpg",
-     "saldo": 55,
+     "saldo": 54,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -22601,7 +23014,7 @@
       "AMARELO": 8,
       "AZUL": 10,
       "VERDE": 9,
-      "LARANJA": 10,
+      "LARANJA": 9,
       "ROSA": 10,
       "ROXO": 8
      }
@@ -24222,7 +24635,7 @@
      "cod": 10645,
      "nome": "FICHARIO DAC-ALL BLACK 192F",
      "marca": "DAC",
-     "preco": 169.9,
+     "preco": 156.9,
      "img": "produtos/10645.jpg",
      "saldo": 4
     },
@@ -24230,7 +24643,7 @@
      "cod": 10656,
      "nome": "FICHARIO DAC-ALL BLACK 48F",
      "marca": "DAC",
-     "preco": 129.9,
+     "preco": 127.9,
      "img": "produtos/10656.jpg",
      "saldo": 8
     },
@@ -24238,7 +24651,7 @@
      "cod": 6271,
      "nome": "FICHARIO DAC-BUBBLE ROSA 192F",
      "marca": "DAC",
-     "preco": 99.9,
+     "preco": 167.9,
      "img": "produtos/6271.jpg",
      "saldo": 4
     },
@@ -24246,7 +24659,7 @@
      "cod": 12485,
      "nome": "FICHARIO DAC-STITCH AZUL 48F",
      "marca": "DAC",
-     "preco": 138.9,
+     "preco": 199.9,
      "img": "produtos/12485.jpg",
      "saldo": 2
     },
@@ -24254,7 +24667,7 @@
      "cod": 8179,
      "nome": "FICHARIO DAC-VISION AZUL ESCURO 48F",
      "marca": "DAC",
-     "preco": 125.9,
+     "preco": 127.9,
      "img": "produtos/8179.jpg",
      "saldo": 4
     },
@@ -24262,7 +24675,7 @@
      "cod": 8173,
      "nome": "FICHARIO ESCOLAR DAC-ALL BLACK 48F",
      "marca": "DAC",
-     "preco": 89.9,
+     "preco": 64.9,
      "img": "produtos/8173.jpg",
      "saldo": 8
     },
@@ -24270,7 +24683,7 @@
      "cod": 12490,
      "nome": "FICHARIO ESCOLAR DAC-BREEZE LILAS 48F",
      "marca": "DAC",
-     "preco": 129.9,
+     "preco": 127.9,
      "img": "produtos/12490.jpg",
      "saldo": 3
     },
@@ -24278,9 +24691,36 @@
      "cod": 8171,
      "nome": "FICHARIO ESCOLAR DAC-BREEZE ROXO 192F",
      "marca": "DAC",
-     "preco": 99.9,
+     "preco": 167.9,
      "img": "produtos/8171.jpg",
      "saldo": 4
+    },
+    {
+     "cod": 15254,
+     "nome": "FICHARIO ESCOLAR DAC-BREEZE VERDE 48F",
+     "marca": "DAC",
+     "preco": 127.9,
+     "img": "produtos/15254.jpg",
+     "saldo": 4,
+     "nova": 1
+    },
+    {
+     "cod": 15251,
+     "nome": "FICHARIO ESCOLAR DAC-COLEGIAL ALL BLACK 192F",
+     "marca": "DAC",
+     "preco": 87.9,
+     "img": "produtos/15251.jpg",
+     "saldo": 3,
+     "nova": 1
+    },
+    {
+     "cod": 15292,
+     "nome": "FICHARIO ESCOLAR DAC-COLEGIAL ALL BLACK 48F",
+     "marca": "DAC",
+     "preco": 99.9,
+     "img": "produtos/15292.jpg",
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 12477,
@@ -24299,12 +24739,84 @@
      "saldo": 1
     },
     {
+     "cod": 15293,
+     "nome": "FICHARIO ESCOLAR DAC-COLEGIAL MINNIE 48F",
+     "marca": "DAC",
+     "preco": 188.9,
+     "img": "produtos/15293.jpg",
+     "saldo": 2,
+     "nova": 1
+    },
+    {
+     "cod": 15252,
+     "nome": "FICHARIO ESCOLAR DAC-COLEGIAL REBECCA BONBON VERDE 192F",
+     "marca": "DAC",
+     "preco": 133.9,
+     "img": "produtos/15252.jpg",
+     "saldo": 3,
+     "nova": 1
+    },
+    {
      "cod": 12481,
      "nome": "FICHARIO ESCOLAR DAC-ENJOY 48F",
      "marca": "DAC",
      "preco": 112.9,
      "img": "produtos/12481.jpg",
      "saldo": 3
+    },
+    {
+     "cod": 15294,
+     "nome": "FICHARIO ESCOLAR DAC-LUME 48F",
+     "marca": "DAC",
+     "preco": 179.9,
+     "img": "produtos/15294.jpg",
+     "saldo": 2,
+     "nova": 1
+    },
+    {
+     "cod": 15295,
+     "nome": "FICHARIO ESCOLAR DAC-MILKY 48F",
+     "marca": "DAC",
+     "preco": 179.9,
+     "img": "produtos/15295.jpg",
+     "saldo": 2,
+     "nova": 1
+    },
+    {
+     "cod": 15296,
+     "nome": "FICHARIO ESCOLAR DAC-REBECCA BONBON PRETO 48F",
+     "marca": "DAC",
+     "preco": 199.9,
+     "img": "produtos/15296.jpg",
+     "saldo": 8,
+     "nova": 1
+    },
+    {
+     "cod": 15255,
+     "nome": "FICHARIO ESCOLAR DAC-REBECCA BONBON ROSA 192F",
+     "marca": "DAC",
+     "preco": 189.9,
+     "img": "produtos/15255.jpg",
+     "saldo": 8,
+     "nova": 1
+    },
+    {
+     "cod": 15297,
+     "nome": "FICHARIO ESCOLAR DAC-REBECCA BONBON ROSA 48F",
+     "marca": "DAC",
+     "preco": 199.9,
+     "img": "produtos/15297.jpg",
+     "saldo": 8,
+     "nova": 1
+    },
+    {
+     "cod": 15298,
+     "nome": "FICHARIO ESCOLAR DAC-REBECCA BONBON VERDE 48F",
+     "marca": "DAC",
+     "preco": 199.9,
+     "img": "produtos/15298.jpg",
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 12480,
@@ -24315,12 +24827,30 @@
      "saldo": 1
     },
     {
+     "cod": 15256,
+     "nome": "FICHARIO ESCOLAR DAC-STITCH 48F",
+     "marca": "DAC",
+     "preco": 114.9,
+     "img": "produtos/15256.jpg",
+     "saldo": 4,
+     "nova": 1
+    },
+    {
      "cod": 12479,
      "nome": "FICHARIO ESCOLAR DAC-STITCH ROXO 48F",
      "marca": "DAC",
      "preco": 138.9,
      "img": "produtos/12479.jpg",
      "saldo": 5
+    },
+    {
+     "cod": 15253,
+     "nome": "FICHARIO ESCOLAR DAC-TRENDY LADYBUGS 192F",
+     "marca": "DAC",
+     "preco": 167.9,
+     "img": "produtos/15253.jpg",
+     "saldo": 4,
+     "nova": 1
     },
     {
      "cod": 1573,
@@ -26229,7 +26759,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 201
+     "saldo": 251
     },
     {
      "cod": 2491,
@@ -26245,7 +26775,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 179
+     "saldo": 229
     },
     {
      "cod": 2489,
@@ -27008,7 +27538,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/1356.jpg",
-     "saldo": 6
+     "saldo": 4
     },
     {
      "cod": 3902,
@@ -28443,7 +28973,7 @@
      "marca": "DECOPLAST",
      "preco": 72.9,
      "img": "produtos/1450.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 1452,
@@ -29769,7 +30299,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 36,
+     "saldo": 6,
      "un": "KG"
     },
     {
@@ -29778,7 +30308,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 196,
+     "saldo": 166,
      "un": "KG"
     },
     {
@@ -29787,7 +30317,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6825.jpg",
-     "saldo": 573,
+     "saldo": 557,
      "un": "KG"
     },
     {
@@ -29804,7 +30334,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 128
+     "saldo": 123
     }
    ]
   },
@@ -30013,7 +30543,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 6454,
+     "saldo": 6154,
      "un": "MT"
     },
     {
@@ -31318,7 +31848,7 @@
        "cor": "Ouro / Dourado",
        "nome": "FITILHO 50MT OURO/DOURADO",
        "img": "produtos/4778.jpg",
-       "saldo": 3
+       "saldo": 2
       },
       {
        "cod": 4779,
@@ -31326,13 +31856,6 @@
        "nome": "FITILHO 50MT PINK",
        "img": "produtos/4779.jpg",
        "saldo": 2
-      },
-      {
-       "cod": 1325,
-       "cor": "Prata",
-       "nome": "FITILHO 50MT PRATA",
-       "img": "produtos/1325.jpg",
-       "saldo": 1
       },
       {
        "cod": 1326,
@@ -33011,7 +33534,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/8295.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 1801,
@@ -33089,7 +33612,7 @@
      "marca": "",
      "preco": 28.9,
      "img": "produtos/11852.jpg",
-     "saldo": 12
+     "saldo": 11
     },
     {
      "cod": 7015,
@@ -35239,7 +35762,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/11981.jpg",
-     "saldo": 719
+     "saldo": 718
     },
     {
      "cod": 13364,
