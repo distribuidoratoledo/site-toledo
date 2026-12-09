@@ -125,7 +125,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 140
+       "saldo": 139
       }
      ]
     },
@@ -135,7 +135,7 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/7292.jpg",
-     "saldo": 96
+     "saldo": 95
     },
     {
      "cod": 555,
@@ -460,7 +460,7 @@
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO-PRETA",
        "img": "produtos/565.jpg",
-       "saldo": 152
+       "saldo": 151
       },
       {
        "cod": 566,
@@ -1785,7 +1785,7 @@
      "cod": 6775,
      "nome": "CANETINHA C/12-COMPACTOR",
      "marca": "COMPACTOR",
-     "preco": 12.9,
+     "preco": 13.9,
      "img": "produtos/6775.jpg",
      "saldo": 45
     },
@@ -1845,7 +1845,7 @@
      "marca": "MAPED",
      "preco": 45.9,
      "img": "produtos/11568.jpg",
-     "saldo": 24
+     "saldo": 23
     },
     {
      "cod": 5239,
@@ -2010,7 +2010,7 @@
      "cod": 1646,
      "nome": "LAPIS 12CORES-FABER",
      "marca": "FABER",
-     "preco": 18.9,
+     "preco": 20.9,
      "img": "produtos/1646.jpg",
      "saldo": 359
     },
@@ -3017,7 +3017,7 @@
      "cod": 13152,
      "nome": "LAPIS ESCREVER TILIBRA BERRY C/BORRACHA",
      "marca": "TILIBRA",
-     "preco": 2.0,
+     "preco": 2.9,
      "img": "produtos/13152.jpg",
      "saldo": 3
     },
@@ -3056,7 +3056,7 @@
      "cod": 13161,
      "nome": "LAPIS ESCREVER TILIBRA PLAYER C/BORRACHA",
      "marca": "TILIBRA",
-     "preco": 2.0,
+     "preco": 2.9,
      "img": "produtos/13161.jpg",
      "saldo": 8
     },
@@ -3234,7 +3234,7 @@
      "cod": 4759,
      "nome": "CANETINHA C/12-FABER VAI E VEM",
      "marca": "FABER",
-     "preco": 49.9,
+     "preco": 50.9,
      "img": "produtos/4759.jpg",
      "saldo": 9
     },
@@ -3338,7 +3338,7 @@
      "cod": 6467,
      "nome": "JOGO PINCEL COMPACTOR C/12",
      "marca": "COMPACTOR",
-     "preco": 29.9,
+     "preco": 30.9,
      "img": "produtos/6467.jpg",
      "saldo": 338
     },
@@ -3782,13 +3782,6 @@
        "saldo": 97
       },
       {
-       "cod": 2353,
-       "cor": "Verde",
-       "nome": "PINCEL Q.BRC RECAR.PILOT-VERDE (WBMA-VBM-M)",
-       "img": "produtos/2353.jpg",
-       "saldo": 18
-      },
-      {
        "cod": 2354,
        "cor": "Vermelho",
        "nome": "PINCEL Q.BRC RECAR.PILOT-VERMELHO (WBMA-VBM-M)",
@@ -3803,6 +3796,14 @@
        "saldo": 69
       }
      ]
+    },
+    {
+     "cod": 2353,
+     "nome": "PINCEL Q.BRC RECAR.PILOT-VERDE (WBMA-VBM-M)",
+     "marca": "PILOT",
+     "preco": 22.9,
+     "img": "produtos/2353.jpg",
+     "saldo": 18
     },
     {
      "cod": 2360,
@@ -4121,7 +4122,7 @@
      "cod": 14222,
      "nome": "LAPISEIRA 0.7-CIS TECNO AZUL",
      "marca": "CIS",
-     "preco": 12.9,
+     "preco": 13.9,
      "img": "produtos/14222.jpg",
      "saldo": 18,
      "nova": 1
@@ -4138,7 +4139,7 @@
      "cod": 14438,
      "nome": "LAPISEIRA 0.7-CIS TECNO AZUL CLARO METAL.",
      "marca": "CIS",
-     "preco": 12.9,
+     "preco": 13.9,
      "img": "produtos/14438.jpg",
      "saldo": 7,
      "nova": 1
@@ -5102,7 +5103,7 @@
      "marca": "TILIBRA",
      "preco": 39.9,
      "img": "produtos/13812.jpg",
-     "saldo": 10
+     "saldo": 9
     },
     {
      "cod": 15280,
@@ -5175,7 +5176,7 @@
      "marca": "TILIBRA",
      "preco": 53.9,
      "img": "produtos/7930.jpg",
-     "saldo": 29
+     "saldo": 27
     },
     {
      "cod": 7929,
@@ -9775,7 +9776,7 @@
      "cod": 787,
      "nome": "CLIPS (PEQ) 3/0 C/50",
      "marca": "",
-     "preco": 2.9,
+     "preco": 3.9,
      "img": "produtos/787.jpg",
      "saldo": 28
     },
@@ -10413,7 +10414,7 @@
      "cod": 816,
      "nome": "COLA LIQUIDA 35GR-PRITT",
      "marca": "PRITT",
-     "preco": 6.9,
+     "preco": 7.9,
      "img": "produtos/816.jpg",
      "saldo": 277
     },
@@ -10430,7 +10431,7 @@
      "cod": 7903,
      "nome": "COLA LIQUIDA 40GR-MERCUR",
      "marca": "MERCUR",
-     "preco": 2.9,
+     "preco": 3.9,
      "img": "produtos/7903.jpg",
      "saldo": 228
     },
@@ -10635,7 +10636,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 3077
+     "saldo": 3076
     },
     {
      "cod": 14619,
@@ -10892,7 +10893,7 @@
      "cod": 1317,
      "nome": "FITA ZEBRADA 70X200MT",
      "marca": "PLASTCOR",
-     "preco": 18.9,
+     "preco": 19.9,
      "img": "produtos/1317.jpg",
      "saldo": 10
     },
@@ -11245,7 +11246,7 @@
      "marca": "BRW",
      "preco": 6.9,
      "img": "produtos/5768.jpg",
-     "saldo": 14
+     "saldo": 13
     },
     {
      "cod": 6566,
@@ -12030,7 +12031,7 @@
      "marca": "GRIFFE",
      "preco": 3.0,
      "img": "produtos/1981.jpg",
-     "saldo": 55
+     "saldo": 53
     },
     {
      "cod": 4320,
@@ -12287,7 +12288,7 @@
      "marca": "CIS",
      "preco": 0.8,
      "img": "produtos/673.jpg",
-     "saldo": 557
+     "saldo": 554
     },
     {
      "cod": 674,
@@ -13255,7 +13256,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2137.jpg",
-     "saldo": 1791
+     "saldo": 1790
     },
     {
      "cod": 2139,
@@ -13303,7 +13304,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2144.jpg",
-     "saldo": 595
+     "saldo": 594
     },
     {
      "cod": 2145,
@@ -13720,13 +13721,6 @@
        "saldo": 43
       },
       {
-       "cod": 12685,
-       "cor": "Amarelo Pessego",
-       "nome": "GUACHE 250ML ACRILEX-AMARELO PESSEGO",
-       "img": "produtos/12685.jpg",
-       "saldo": 48
-      },
-      {
        "cod": 5764,
        "cor": "Azul",
        "nome": "GUACHE 250ML ACRILEX-AZUL",
@@ -13825,6 +13819,14 @@
        "saldo": 72
       }
      ]
+    },
+    {
+     "cod": 12685,
+     "nome": "GUACHE 250ML ACRILEX-AMARELO PESSEGO",
+     "marca": "ACRILEX",
+     "preco": 11.9,
+     "img": "produtos/12685.jpg",
+     "saldo": 48
     },
     {
      "cod": 5763,
@@ -14300,7 +14302,7 @@
      "cod": 3056,
      "nome": "SPRAY VIOLETA 400ML",
      "marca": "CHEMICOLOR",
-     "preco": 24.9,
+     "preco": 27.9,
      "img": "produtos/3056.jpg",
      "saldo": 6
     },
@@ -15454,7 +15456,7 @@
      "cod": 14489,
      "nome": "ENVELOPE ECOMMERCE-26X36 BRC.",
      "marca": "MAXCRIL",
-     "preco": 1.2,
+     "preco": 1.3,
      "img": "produtos/14489.jpg",
      "saldo": 298,
      "nova": 1
@@ -15477,29 +15479,20 @@
     },
     {
      "cod": 14490,
-     "nome": "ENVELOPE SEGURANCA ECOMMERCE-32X40",
+     "nome": "ENVELOPE SEGURANÇA ECOMMERCE-32X40 (BRANCO)",
      "marca": "MAXCRIL",
-     "preco": 1.5,
+     "preco": 1.55,
      "img": "produtos/14490.jpg",
      "saldo": 277,
-     "cores": [
-      {
-       "cod": 14490,
-       "cor": "Branco",
-       "nome": "ENVELOPE SEGURANÇA ECOMMERCE-32X40 (BRANCO)",
-       "img": "produtos/14490.jpg",
-       "saldo": 277,
-       "nova": 1
-      },
-      {
-       "cod": 9253,
-       "cor": "Cinza",
-       "nome": "ENVELOPE SEGURANÇA ECOMMERCE-32X40 (CINZA)",
-       "img": "produtos/9253.jpg",
-       "saldo": 186
-      }
-     ],
      "nova": 1
+    },
+    {
+     "cod": 9253,
+     "nome": "ENVELOPE SEGURANÇA ECOMMERCE-32X40 (CINZA)",
+     "marca": "MAXCRIL",
+     "preco": 1.5,
+     "img": "produtos/9253.jpg",
+     "saldo": 186
     },
     {
      "cod": 1117,
@@ -15742,7 +15735,7 @@
      "cod": 14688,
      "nome": "PASTA MALOTE DECORADA A4-MOLIN LOVE CHERRY",
      "marca": "MOLIN",
-     "preco": 10.9,
+     "preco": 11.9,
      "img": "produtos/14688.jpg",
      "saldo": 3,
      "nova": 1
@@ -16838,7 +16831,7 @@
      "cod": 14898,
      "nome": "PASTA L A3 CRISTAL",
      "marca": "",
-     "preco": 10.9,
+     "preco": 11.9,
      "img": "produtos/14898.jpg",
      "saldo": 48,
      "nova": 1
@@ -17713,7 +17706,7 @@
      "cod": 2740,
      "nome": "SACO ADESIVADO 10X25 C/100",
      "marca": "CROMUS",
-     "preco": 29.9,
+     "preco": 30.9,
      "img": "produtos/2740.jpg",
      "saldo": 4
     },
@@ -18391,7 +18384,7 @@
        "cor": "Azul Escuro",
        "nome": "EVA LISO-AZUL ESCURO",
        "img": "produtos/1231.jpg",
-       "saldo": 107
+       "saldo": 77
       },
       {
        "cod": 6669,
@@ -23652,7 +23645,7 @@
      "cod": 7695,
      "nome": "GIZAO CERA ACRILEX C/12 (TWIST RETRATIL)",
      "marca": "ACRILEX",
-     "preco": 26.9,
+     "preco": 28.9,
      "img": "produtos/7695.jpg",
      "saldo": 73
     },
@@ -25853,7 +25846,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 1254,
+     "saldo": 1244,
      "nova": 1
     },
     {
@@ -26187,7 +26180,7 @@
      "cod": 14233,
      "nome": "TAMPA LISA 700/770ML (C/F) C/30-CRISTALCOPO",
      "marca": "CRISTALCOP",
-     "preco": 5.9,
+     "preco": 6.9,
      "img": "produtos/14233.jpg",
      "saldo": 12
     },
@@ -26851,7 +26844,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/1867.jpg",
-     "saldo": 33
+     "saldo": 32
     },
     {
      "cod": 2937,
@@ -26859,7 +26852,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 335
+     "saldo": 334
     },
     {
      "cod": 4146,
@@ -26875,7 +26868,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 326
+     "saldo": 325
     },
     {
      "cod": 3887,
@@ -27001,7 +26994,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 953
+     "saldo": 947
     },
     {
      "cod": 880,
@@ -27572,7 +27565,7 @@
      "cod": 5774,
      "nome": "FORMA GA18 C/10",
      "marca": "GALVANOTEK",
-     "preco": 12.9,
+     "preco": 13.9,
      "img": "produtos/5774.jpg",
      "saldo": 79
     },
@@ -27596,7 +27589,7 @@
      "cod": 1418,
      "nome": "FORMA GF8 C/10",
      "marca": "GALVANOTEK",
-     "preco": 4.5,
+     "preco": 4.9,
      "img": "produtos/1418.jpg",
      "saldo": 18
     },
@@ -27612,7 +27605,7 @@
      "cod": 4493,
      "nome": "FORMA GO912 C/10",
      "marca": "GALVANOTEK",
-     "preco": 5.5,
+     "preco": 5.9,
      "img": "produtos/4493.jpg",
      "saldo": 2
     },
@@ -27847,7 +27840,7 @@
      "cod": 7082,
      "nome": "FORMA S905 C/10-GALVANOTEK",
      "marca": "SANPACK",
-     "preco": 3.4,
+     "preco": 3.9,
      "img": "produtos/7082.jpg",
      "saldo": 99
     },
@@ -27920,7 +27913,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 782
+     "saldo": 780
     },
     {
      "cod": 2552,
@@ -28342,7 +28335,7 @@
      "cod": 1551,
      "nome": "GUARDANAPO 14X14 C/1800-BRASIPEL",
      "marca": "BRASIPEL",
-     "preco": 13.9,
+     "preco": 14.9,
      "img": "produtos/1551.jpg",
      "saldo": 11
     },
@@ -28360,7 +28353,7 @@
      "marca": "BRASIPEL",
      "preco": 2.9,
      "img": "produtos/3951.jpg",
-     "saldo": 150
+     "saldo": 149
     },
     {
      "cod": 14268,
@@ -28509,7 +28502,7 @@
      "cod": 4394,
      "nome": "BANDEJA LAMINADA N12 (46X62)",
      "marca": "PITPRATOS",
-     "preco": 13.9,
+     "preco": 14.9,
      "img": "produtos/4394.jpg",
      "saldo": 60
     },
@@ -30626,7 +30619,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/254.jpg",
-     "saldo": 417,
+     "saldo": 413,
      "un": "KG"
     },
     {
@@ -30870,7 +30863,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 2006
+     "saldo": 1996
     },
     {
      "cod": 2896,
@@ -30902,7 +30895,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 627
+     "saldo": 617
     },
     {
      "cod": 2900,
@@ -31280,7 +31273,7 @@
      "marca": "IEC",
      "preco": 3.9,
      "img": "produtos/2783.jpg",
-     "saldo": 161
+     "saldo": 141
     },
     {
      "cod": 2784,
@@ -32306,7 +32299,7 @@
      "marca": "FESTCOLOR",
      "preco": 3.9,
      "img": "produtos/9475.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 9479,
@@ -32378,7 +32371,7 @@
      "marca": "FESTCOLOR",
      "preco": 3.9,
      "img": "produtos/9486.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 9490,
@@ -32988,7 +32981,7 @@
      "marca": "READY",
      "preco": 2.0,
      "img": "produtos/6851.jpg",
-     "saldo": 114
+     "saldo": 94
     },
     {
      "cod": 3939,
@@ -33503,7 +33496,7 @@
      "marca": "RESMA",
      "preco": 0.7,
      "img": "produtos/6983.jpg",
-     "saldo": 7457
+     "saldo": 7057
     },
     {
      "cod": 2668,
@@ -33563,7 +33556,7 @@
      "cod": 1786,
      "nome": "LUVA LATEX-G C/100 COM PO",
      "marca": "",
-     "preco": 27.9,
+     "preco": 28.9,
      "img": "produtos/1786.jpg",
      "saldo": 9
     },
@@ -33611,7 +33604,7 @@
      "cod": 4396,
      "nome": "LUVA LIMP (M) AMAR-(PAR)",
      "marca": "",
-     "preco": 3.5,
+     "preco": 3.9,
      "img": "produtos/4396.jpg",
      "saldo": 2
     },
@@ -33769,7 +33762,7 @@
      "cod": 15179,
      "nome": "PAPEL HIG.12X20MT-NEVE (FOLHA DUPLA)",
      "marca": "NEVE",
-     "preco": 27.9,
+     "preco": 29.9,
      "img": "produtos/15179.jpg",
      "saldo": 15,
      "nova": 1
@@ -33778,7 +33771,7 @@
      "cod": 15180,
      "nome": "PAPEL HIG.12X20MT-NEVE (FOLHA TRIPLA)",
      "marca": "NEVE",
-     "preco": 38.9,
+     "preco": 40.9,
      "img": "produtos/15180.jpg",
      "saldo": 12,
      "nova": 1
@@ -33787,7 +33780,7 @@
      "cod": 2105,
      "nome": "PAPEL HIG.4X30MT-CARINHO PLUS",
      "marca": "CARINHO",
-     "preco": 6.9,
+     "preco": 7.9,
      "img": "produtos/2105.jpg",
      "saldo": 79
     },
@@ -33868,7 +33861,7 @@
      "cod": 11840,
      "nome": "PAPEL TOALHA C/2 (COZINHA) C/120FL-SNOB",
      "marca": "SNOB",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/11840.jpg",
      "saldo": 48
     },
@@ -33994,7 +33987,7 @@
      "cod": 15178,
      "nome": "SACO CHAO CRU (84X55) 18BT",
      "marca": "",
-     "preco": 15.9,
+     "preco": 16.9,
      "img": "produtos/15178.jpg",
      "saldo": 3,
      "nova": 1
