@@ -231,7 +231,7 @@
      "marca": "CIS",
      "preco": 2.9,
      "img": "produtos/10580.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 10500,
@@ -2070,7 +2070,7 @@
      "marca": "LEO E LEO",
      "preco": 5.9,
      "img": "produtos/1650.jpg",
-     "saldo": 199
+     "saldo": 189
     },
     {
      "cod": 7710,
@@ -2427,7 +2427,7 @@
      "marca": "ACRILEX",
      "preco": 0.8,
      "img": "produtos/7698.jpg",
-     "saldo": 718
+     "saldo": 708
     },
     {
      "cod": 1670,
@@ -3341,7 +3341,7 @@
      "marca": "LEO E LEO",
      "preco": 9.9,
      "img": "produtos/7526.jpg",
-     "saldo": 133
+     "saldo": 127
     },
     {
      "cod": 6467,
@@ -4677,7 +4677,7 @@
      "marca": "FABER",
      "preco": 3.9,
      "img": "produtos/283.jpg",
-     "saldo": 48
+     "saldo": 46
     },
     {
      "cod": 12771,
@@ -10157,7 +10157,7 @@
      "marca": "SCOTCH",
      "preco": 24.9,
      "img": "produtos/9043.jpg",
-     "saldo": 29
+     "saldo": 28
     },
     {
      "cod": 3965,
@@ -10329,7 +10329,7 @@
      "marca": "TEKBOND",
      "preco": 14.9,
      "img": "produtos/4930.jpg",
-     "saldo": 35
+     "saldo": 34
     },
     {
      "cod": 7159,
@@ -10638,7 +10638,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2936
+     "saldo": 2910
     },
     {
      "cod": 14619,
@@ -10646,7 +10646,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/14619.jpg",
-     "saldo": 671,
+     "saldo": 670,
      "nova": 1
     },
     {
@@ -10731,7 +10731,7 @@
      "marca": "ADELBRAS",
      "preco": 2.0,
      "img": "produtos/1291.jpg",
-     "saldo": 240
+     "saldo": 235
     },
     {
      "cod": 11652,
@@ -10857,7 +10857,7 @@
      "marca": "ADELBRAS",
      "preco": 14.9,
      "img": "produtos/11806.jpg",
-     "saldo": 21
+     "saldo": 20
     },
     {
      "cod": 11807,
@@ -12965,7 +12965,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 617
+     "saldo": 616
     },
     {
      "cod": 5082,
@@ -12981,7 +12981,7 @@
      "marca": "CHAMEQUINH",
      "preco": 7.9,
      "img": "produtos/4502.jpg",
-     "saldo": 504
+     "saldo": 502
     },
     {
      "cod": 2015,
@@ -12997,7 +12997,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 223
+     "saldo": 222
     },
     {
      "cod": 2007,
@@ -13005,35 +13005,35 @@
      "marca": "CHAMEQUINH",
      "preco": 10.9,
      "img": "produtos/2007.jpg",
-     "saldo": 257,
+     "saldo": 256,
      "cores": [
       {
        "cod": 2007,
        "cor": "Amarelo",
        "nome": "PAPEL A4 COLOR. C/100-AMARELO",
        "img": "produtos/2007.jpg",
-       "saldo": 257
+       "saldo": 256
       },
       {
        "cod": 3975,
        "cor": "Azul",
        "nome": "PAPEL A4 COLOR. C/100-AZUL",
        "img": "produtos/3975.jpg",
-       "saldo": 265
+       "saldo": 264
       },
       {
        "cod": 6314,
        "cor": "Rosa",
        "nome": "PAPEL A4 COLOR. C/100-ROSA",
        "img": "produtos/6314.jpg",
-       "saldo": 300
+       "saldo": 299
       },
       {
        "cod": 6313,
        "cor": "Verde",
        "nome": "PAPEL A4 COLOR. C/100-VERDE",
        "img": "produtos/6313.jpg",
-       "saldo": 278
+       "saldo": 277
       }
      ]
     },
@@ -13116,7 +13116,7 @@
      "marca": "MASTERPRIN",
      "preco": 29.9,
      "img": "produtos/2100.jpg",
-     "saldo": 158
+     "saldo": 157
     },
     {
      "cod": 4344,
@@ -14447,7 +14447,7 @@
        "cor": "Preto",
        "nome": "TINTA CARIMBO 42ML PILOT-PRETO",
        "img": "produtos/2978.jpg",
-       "saldo": 51
+       "saldo": 50
       },
       {
        "cod": 2979,
@@ -15488,7 +15488,7 @@
      "marca": "MAXCRIL",
      "preco": 0.6,
      "img": "produtos/9251.jpg",
-     "saldo": 86
+     "saldo": 85
     },
     {
      "cod": 9252,
@@ -15513,7 +15513,7 @@
      "marca": "MAXCRIL",
      "preco": 1.5,
      "img": "produtos/9253.jpg",
-     "saldo": 166
+     "saldo": 165
     },
     {
      "cod": 1117,
@@ -16128,7 +16128,7 @@
      "marca": "MASTERPRIN",
      "preco": 39.9,
      "img": "produtos/6627.jpg",
-     "saldo": 34
+     "saldo": 33
     }
    ]
   },
@@ -20585,6 +20585,27 @@
    "nome": "Estojo",
    "itens": [
     {
+     "cod": 15091,
+     "nome": "ESTOJO 1F PLASTICO PASTEL TREND-LILAS",
+     "marca": "LEO E LEO",
+     "preco": 9.9,
+     "img": "produtos/15091.jpg",
+     "saldo": 12,
+     "nova": 1,
+     "controle": [
+      "AMARELO",
+      "AZUL",
+      "LILAS",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "AMARELO": 2,
+      "AZUL": 4,
+      "LILAS": 2,
+      "ROSA": 4
+     }
+    },
+    {
      "cod": 14899,
      "nome": "ESTOJO BOX LUXCEL-BARBIE ESTAMPADO ROSA",
      "marca": "LUXCEL",
@@ -21174,27 +21195,6 @@
      "img": "produtos/14913.jpg",
      "saldo": 10,
      "nova": 1
-    },
-    {
-     "cod": 15091,
-     "nome": "ESTOJO LEO 1F PLASTICO PASTEL TREND-CORES",
-     "marca": "LEO E LEO",
-     "preco": 9.9,
-     "img": "produtos/15091.jpg",
-     "saldo": 12,
-     "nova": 1,
-     "controle": [
-      "AMARELO",
-      "AZUL",
-      "LILAS",
-      "ROSA"
-     ],
-     "saldo_cor": {
-      "AMARELO": 2,
-      "AZUL": 4,
-      "LILAS": 2,
-      "ROSA": 4
-     }
     },
     {
      "cod": 13445,
@@ -22835,7 +22835,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/9226.jpg",
-     "saldo": 432
+     "saldo": 427
     }
    ]
   },
@@ -23318,7 +23318,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11832.jpg",
-     "saldo": 71
+     "saldo": 70
     },
     {
      "cod": 14261,
@@ -25884,7 +25884,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 742,
+     "saldo": 727,
      "nova": 1
     },
     {
@@ -25909,7 +25909,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 939,
+     "saldo": 919,
      "nova": 1
     },
     {
@@ -25942,7 +25942,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 797,
+     "saldo": 767,
      "nova": 1
     },
     {
@@ -26179,7 +26179,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 447,
+     "saldo": 442,
      "nova": 1
     },
     {
@@ -26931,7 +26931,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 213
+     "saldo": 193
     },
     {
      "cod": 2491,
@@ -26939,7 +26939,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 395
+     "saldo": 394
     },
     {
      "cod": 3887,
@@ -26947,7 +26947,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 193
+     "saldo": 173
     },
     {
      "cod": 7352,
@@ -28274,7 +28274,7 @@
      "marca": "SAO CARLOS",
      "preco": 7.5,
      "img": "produtos/469.jpg",
-     "saldo": 24
+     "saldo": 20
     },
     {
      "cod": 7069,
@@ -28298,7 +28298,7 @@
      "marca": "SANTECK",
      "preco": 6.9,
      "img": "produtos/7071.jpg",
-     "saldo": 54
+     "saldo": 52
     },
     {
      "cod": 9057,
@@ -30911,7 +30911,7 @@
      "marca": "GERAPLAST",
      "preco": 31.9,
      "img": "produtos/2893.jpg",
-     "saldo": 56
+     "saldo": 50
     },
     {
      "cod": 2894,
@@ -30967,7 +30967,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 84
+     "saldo": 79
     },
     {
      "cod": 4314,
@@ -30991,7 +30991,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 583
+     "saldo": 578
     },
     {
      "cod": 2900,
@@ -30999,7 +30999,7 @@
      "marca": "GERAPLAST",
      "preco": 112.9,
      "img": "produtos/2900.jpg",
-     "saldo": 39
+     "saldo": 37
     },
     {
      "cod": 2901,
@@ -34229,7 +34229,7 @@
      "marca": "",
      "preco": 89.9,
      "img": "produtos/6754.jpg",
-     "saldo": 32
+     "saldo": 31
     },
     {
      "cod": 6749,
@@ -35049,14 +35049,14 @@
      "marca": "FABER",
      "preco": 6.5,
      "img": "produtos/5211.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "cores": [
       {
        "cod": 5211,
        "cor": "Azul",
        "nome": "APONTADOR FABER C/D TRADIC.GLITER-AZUL",
        "img": "produtos/5211.jpg",
-       "saldo": 22
+       "saldo": 21
       },
       {
        "cod": 5214,
