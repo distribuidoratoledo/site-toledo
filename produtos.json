@@ -3460,14 +3460,14 @@
      "marca": "JOCAR",
      "preco": 2.9,
      "img": "produtos/2338.jpg",
-     "saldo": 59,
+     "saldo": 58,
      "cores": [
       {
        "cod": 2338,
        "cor": "Azul",
        "nome": "PINCEL ATOM.GROSSO JOCAR TOP-AZUL",
        "img": "produtos/2338.jpg",
-       "saldo": 59
+       "saldo": 58
       },
       {
        "cod": 2339,
@@ -3955,7 +3955,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 205
+       "saldo": 204
       },
       {
        "cod": 2658,
@@ -5329,14 +5329,14 @@
      "marca": "LORIGRAF",
      "preco": 31.9,
      "img": "produtos/14315.jpg",
-     "saldo": 9,
+     "saldo": 8,
      "cores": [
       {
        "cod": 14315,
        "cor": "Azul Escuro",
        "nome": "AGENDA EXECUTIVA COURINO 352FLS AZUL ESCURO",
        "img": "produtos/14315.jpg",
-       "saldo": 9
+       "saldo": 8
       },
       {
        "cod": 14316,
@@ -10014,6 +10014,14 @@
      "saldo": 47
     },
     {
+     "cod": 2664,
+     "nome": "ROLETE IR 40T",
+     "marca": "",
+     "preco": 8.9,
+     "img": "produtos/2664.jpg",
+     "saldo": 40
+    },
+    {
      "cod": 2666,
      "nome": "ROLETE JOLLY",
      "marca": "INK ROLLER",
@@ -10383,7 +10391,7 @@
      "marca": "APLICOLA",
      "preco": 22.9,
      "img": "produtos/14421.jpg",
-     "saldo": 184,
+     "saldo": 172,
      "nova": 1
     },
     {
@@ -10628,7 +10636,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2982
+     "saldo": 2969
     },
     {
      "cod": 14619,
@@ -10745,7 +10753,7 @@
      "marca": "ADELBRAS",
      "preco": 7.5,
      "img": "produtos/1293.jpg",
-     "saldo": 285
+     "saldo": 283
     },
     {
      "cod": 1294,
@@ -12111,7 +12119,7 @@
      "marca": "TILIBRA",
      "preco": 4.0,
      "img": "produtos/2602.jpg",
-     "saldo": 54
+     "saldo": 44
     },
     {
      "cod": 2605,
@@ -12230,6 +12238,15 @@
    "nome": "Papel",
    "itens": [
     {
+     "cod": 15343,
+     "nome": "BLOCO CRIATIVO A3 (180G) C/32-USAPEL",
+     "marca": "USAPEL",
+     "preco": 42.9,
+     "img": "produtos/15343.jpg",
+     "saldo": 20,
+     "nova": 1
+    },
+    {
      "cod": 2132,
      "nome": "BLOCO QUADRICULADO A4 (1X1) C/50F",
      "marca": "TAMOIO",
@@ -12280,7 +12297,7 @@
      "marca": "CIS",
      "preco": 0.8,
      "img": "produtos/673.jpg",
-     "saldo": 554
+     "saldo": 549
     },
     {
      "cod": 674,
@@ -12427,7 +12444,7 @@
        "cor": "Branca",
        "nome": "CARTOLINA-BRANCA",
        "img": "produtos/2034.jpg",
-       "saldo": 143
+       "saldo": 140
       },
       {
        "cod": 2035,
@@ -13187,6 +13204,14 @@
      "saldo": 1
     },
     {
+     "cod": 3583,
+     "nome": "PAPEL PARANA N.80 100X80CM",
+     "marca": "SANTECK",
+     "preco": 13.9,
+     "img": "produtos/3583.jpg",
+     "saldo": 50
+    },
+    {
      "cod": 2133,
      "nome": "PAPEL SCRAPBOOK A4 C/10",
      "marca": "MINASPEL",
@@ -13687,7 +13712,7 @@
      "marca": "TRIS",
      "preco": 15.9,
      "img": "produtos/12633.jpg",
-     "saldo": 58
+     "saldo": 57
     },
     {
      "cod": 3020,
@@ -13956,7 +13981,7 @@
      "marca": "TIGRE",
      "preco": 2.5,
      "img": "produtos/6378.jpg",
-     "saldo": 149
+     "saldo": 148
     },
     {
      "cod": 10997,
@@ -16809,7 +16834,7 @@
      "marca": "",
      "preco": 11.9,
      "img": "produtos/14898.jpg",
-     "saldo": 48,
+     "saldo": 98,
      "nova": 1
     },
     {
@@ -16818,21 +16843,21 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/6799.jpg",
-     "saldo": 2,
+     "saldo": 32,
      "cores": [
       {
        "cod": 6799,
        "cor": "Amarela",
        "nome": "PASTA L A4 AMARELA",
        "img": "produtos/6799.jpg",
-       "saldo": 2
+       "saldo": 32
       },
       {
        "cod": 6800,
        "cor": "Vermelha",
        "nome": "PASTA L A4 VERMELHA",
        "img": "produtos/6800.jpg",
-       "saldo": 6
+       "saldo": 36
       }
      ]
     },
@@ -16842,7 +16867,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/6802.jpg",
-     "saldo": 3
+     "saldo": 33
     },
     {
      "cod": 4152,
@@ -17792,7 +17817,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/1142.jpg",
-     "saldo": 102
+     "saldo": 101
     },
     {
      "cod": 1144,
@@ -22469,7 +22494,7 @@
      "marca": "USA FOLIEN",
      "preco": 10.9,
      "img": "produtos/8715.jpg",
-     "saldo": 1
+     "saldo": 61
     },
     {
      "cod": 660,
@@ -23274,7 +23299,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11832.jpg",
-     "saldo": 76
+     "saldo": 75
     },
     {
      "cod": 14261,
@@ -23778,7 +23803,7 @@
      "marca": "TRIS",
      "preco": 8.9,
      "img": "produtos/12731.jpg",
-     "saldo": 71
+     "saldo": 67
     },
     {
      "cod": 3539,
@@ -23786,23 +23811,67 @@
      "marca": "ACRILEX",
      "preco": 9.9,
      "img": "produtos/3539.jpg",
-     "saldo": 5,
+     "saldo": 25,
      "cores": [
       {
        "cod": 3539,
        "cor": "Amarelo Limao",
        "nome": "MASSA POTE ACRILEX 150GR-AMARELO LIMAO",
        "img": "produtos/3539.jpg",
-       "saldo": 5
+       "saldo": 25
+      },
+      {
+       "cod": 4467,
+       "cor": "Azul",
+       "nome": "MASSA POTE ACRILEX 150GR-AZUL",
+       "img": "produtos/4467.jpg",
+       "saldo": 20
       },
       {
        "cod": 3545,
        "cor": "Laranja",
        "nome": "MASSA POTE ACRILEX 150GR-LARANJA",
        "img": "produtos/3545.jpg",
-       "saldo": 4
+       "saldo": 24
+      },
+      {
+       "cod": 4470,
+       "cor": "Verde",
+       "nome": "MASSA POTE ACRILEX 150GR-VERDE",
+       "img": "produtos/4470.jpg",
+       "saldo": 20
+      },
+      {
+       "cod": 3546,
+       "cor": "Vermelho",
+       "nome": "MASSA POTE ACRILEX 150GR-VERMELHO",
+       "img": "produtos/3546.jpg",
+       "saldo": 20
+      },
+      {
+       "cod": 4471,
+       "cor": "Violeta",
+       "nome": "MASSA POTE ACRILEX 150GR-VIOLETA",
+       "img": "produtos/4471.jpg",
+       "saldo": 20
       }
      ]
+    },
+    {
+     "cod": 3540,
+     "nome": "MASSA POTE ACRILEX 150GR-BRANCO NEVE",
+     "marca": "ACRILEX",
+     "preco": 9.9,
+     "img": "produtos/3540.jpg",
+     "saldo": 20
+    },
+    {
+     "cod": 3541,
+     "nome": "MASSA POTE ACRILEX 150GR-MARROM CHOCOLATE",
+     "marca": "ACRILEX",
+     "preco": 9.9,
+     "img": "produtos/3541.jpg",
+     "saldo": 10
     },
     {
      "cod": 4468,
@@ -23810,7 +23879,7 @@
      "marca": "ACRILEX",
      "preco": 9.9,
      "img": "produtos/4468.jpg",
-     "saldo": 4
+     "saldo": 24
     },
     {
      "cod": 11390,
@@ -23818,14 +23887,14 @@
      "marca": "ACRILEX",
      "preco": 18.9,
      "img": "produtos/11390.jpg",
-     "saldo": 3,
+     "saldo": 23,
      "cores": [
       {
        "cod": 11390,
        "cor": "Amarelo Limao",
        "nome": "MASSA POTE ACRILEX 500GR-AMARELO LIMAO",
        "img": "produtos/11390.jpg",
-       "saldo": 3
+       "saldo": 23
       },
       {
        "cod": 11391,
@@ -23835,32 +23904,39 @@
        "saldo": 7
       },
       {
+       "cod": 11392,
+       "cor": "Azul",
+       "nome": "MASSA POTE ACRILEX 500GR-AZUL",
+       "img": "produtos/11392.jpg",
+       "saldo": 20
+      },
+      {
        "cod": 11395,
        "cor": "Laranja",
        "nome": "MASSA POTE ACRILEX 500GR-LARANJA",
        "img": "produtos/11395.jpg",
-       "saldo": 3
+       "saldo": 23
       },
       {
        "cod": 11398,
        "cor": "Verde",
        "nome": "MASSA POTE ACRILEX 500GR-VERDE",
        "img": "produtos/11398.jpg",
-       "saldo": 1
+       "saldo": 21
       },
       {
        "cod": 11382,
        "cor": "Vermelho",
        "nome": "MASSA POTE ACRILEX 500GR-VERMELHO",
        "img": "produtos/11382.jpg",
-       "saldo": 3
+       "saldo": 23
       },
       {
        "cod": 11399,
        "cor": "Violeta",
        "nome": "MASSA POTE ACRILEX 500GR-VIOLETA",
        "img": "produtos/11399.jpg",
-       "saldo": 2
+       "saldo": 22
       }
      ]
     },
@@ -23878,7 +23954,15 @@
      "marca": "ACRILEX",
      "preco": 18.9,
      "img": "produtos/11393.jpg",
-     "saldo": 3
+     "saldo": 23
+    },
+    {
+     "cod": 11394,
+     "nome": "MASSA POTE ACRILEX 500GR-MARROM CHOCOLATE",
+     "marca": "ACRILEX",
+     "preco": 18.9,
+     "img": "produtos/11394.jpg",
+     "saldo": 6
     },
     {
      "cod": 11397,
@@ -23886,7 +23970,7 @@
      "marca": "ACRILEX",
      "preco": 18.9,
      "img": "produtos/11397.jpg",
-     "saldo": 2
+     "saldo": 22
     }
    ]
   },
@@ -26564,7 +26648,7 @@
      "marca": "ISOMAX",
      "preco": 3.9,
      "img": "produtos/768.jpg",
-     "saldo": 214
+     "saldo": 213
     },
     {
      "cod": 769,
@@ -26572,7 +26656,7 @@
      "marca": "ISOMAX",
      "preco": 5.9,
      "img": "produtos/769.jpg",
-     "saldo": 95
+     "saldo": 94
     },
     {
      "cod": 770,
@@ -26812,7 +26896,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 405
+     "saldo": 403
     },
     {
      "cod": 4146,
@@ -26828,7 +26912,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 403
+     "saldo": 401
     },
     {
      "cod": 3887,
@@ -27786,7 +27870,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 78
+     "saldo": 77
     },
     {
      "cod": 1376,
@@ -29208,7 +29292,7 @@
      "marca": "TIBA",
      "preco": 9.9,
      "img": "produtos/14685.jpg",
-     "saldo": 21,
+     "saldo": 45,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -29356,7 +29440,7 @@
     {
      "cod": 664,
      "nome": "CAPA FARDO 50X80 (0.5) C/100 (COMUM)",
-     "marca": "",
+     "marca": "GERAPLAST",
      "preco": 69.9,
      "img": "produtos/664.jpg",
      "saldo": 68
@@ -29375,7 +29459,7 @@
      "marca": "ROMA P.",
      "preco": 3.9,
      "img": "produtos/2704.jpg",
-     "saldo": 675
+     "saldo": 665
     },
     {
      "cod": 2705,
@@ -29659,7 +29743,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2732.jpg",
-     "saldo": 60,
+     "saldo": 57,
      "un": "KG"
     },
     {
@@ -29862,7 +29946,7 @@
      "marca": "KROMASA",
      "preco": 26.9,
      "img": "produtos/4948.jpg",
-     "saldo": 32
+     "saldo": 31
     },
     {
      "cod": 2806,
@@ -30343,7 +30427,7 @@
        "cor": "Vermelha",
        "nome": "SACOLA PH 30X40 C/50-VERMELHA",
        "img": "produtos/2859.jpg",
-       "saldo": 5
+       "saldo": 4
       }
      ]
     },
@@ -30479,7 +30563,7 @@
      "marca": "",
      "preco": 38.9,
      "img": "produtos/243.jpg",
-     "saldo": 87
+     "saldo": 86
     },
     {
      "cod": 244,
@@ -31445,12 +31529,36 @@
      "saldo": 53
     },
     {
+     "cod": 2831,
+     "nome": "SACOLA PRES. (P)-COLORIDA (21X15X8)",
+     "marca": "CROMUS",
+     "preco": 3.9,
+     "img": "produtos/2831.jpg",
+     "saldo": 100
+    },
+    {
      "cod": 2829,
      "nome": "SACOLA PRES. COLORIDA (G) (32X26,5X13)",
      "marca": "CROMUS",
      "preco": 5.9,
      "img": "produtos/2829.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 8079,
+     "nome": "SACOLA PRES. KRAFT (GARRAFA) 33X8X8",
+     "marca": "CROMUS",
+     "preco": 9.9,
+     "img": "produtos/8079.jpg",
+     "saldo": 50
+    },
+    {
+     "cod": 2833,
+     "nome": "SACOLA PRES. KRAFT (GARRAFA) 35X13X8",
+     "marca": "CROMUS",
+     "preco": 5.9,
+     "img": "produtos/2833.jpg",
+     "saldo": 50
     }
    ]
   },
@@ -31843,13 +31951,27 @@
      ]
     },
     {
-     "cod": 9070,
+     "cod": 9069,
      "nome": "FITA CETIM N3 15MMX10MT",
      "marca": "GITEX",
      "preco": 7.9,
-     "img": "produtos/9070.jpg",
-     "saldo": 5,
+     "img": "produtos/9069.jpg",
+     "saldo": 30,
      "cores": [
+      {
+       "cod": 9069,
+       "cor": "Branco",
+       "nome": "FITA CETIM N3 15MMX10MT-BRANCO",
+       "img": "produtos/9069.jpg",
+       "saldo": 30
+      },
+      {
+       "cod": 6006,
+       "cor": "Dourado",
+       "nome": "FITA CETIM N3 15MMX10MT-DOURADO",
+       "img": "produtos/6006.jpg",
+       "saldo": 30
+      },
       {
        "cod": 9070,
        "cor": "Laranja",
@@ -31862,7 +31984,7 @@
        "cor": "Prata",
        "nome": "FITA CETIM N3 15MMX10MT-PRATA",
        "img": "produtos/10904.jpg",
-       "saldo": 1
+       "saldo": 11
       },
       {
        "cod": 9072,
@@ -31870,6 +31992,20 @@
        "nome": "FITA CETIM N3 15MMX10MT-ROSA ESCURO/PINK",
        "img": "produtos/9072.jpg",
        "saldo": 1
+      },
+      {
+       "cod": 9786,
+       "cor": "Verde Bandeira",
+       "nome": "FITA CETIM N3 15MMX10MT-VERDE BANDEIRA",
+       "img": "produtos/9786.jpg",
+       "saldo": 30
+      },
+      {
+       "cod": 6008,
+       "cor": "Vermelho",
+       "nome": "FITA CETIM N3 15MMX10MT-VERMELHO",
+       "img": "produtos/6008.jpg",
+       "saldo": 30
       },
       {
        "cod": 9076,
@@ -32045,7 +32181,7 @@
        "cor": "Prata",
        "nome": "LAÇO PRONTO (G)-PRATA",
        "img": "produtos/11917.jpg",
-       "saldo": 82
+       "saldo": 74
       }
      ]
     },
@@ -32446,7 +32582,7 @@
      "marca": "GERSELE",
      "preco": 29.9,
      "img": "produtos/265.jpg",
-     "saldo": 31,
+     "saldo": 24,
      "un": "KG"
     },
     {
@@ -32471,7 +32607,15 @@
      "marca": "CROMUS",
      "preco": 6.9,
      "img": "produtos/13574.jpg",
-     "saldo": 2
+     "saldo": 12
+    },
+    {
+     "cod": 8096,
+     "nome": "CAIXA PRES. (G) PRATA (35X25X7,5)",
+     "marca": "CRISTINA",
+     "preco": 12.9,
+     "img": "produtos/8096.jpg",
+     "saldo": 5
     },
     {
      "cod": 11991,
@@ -32495,7 +32639,7 @@
      "marca": "CROMUS",
      "preco": 36.9,
      "img": "produtos/13584.jpg",
-     "saldo": 7
+     "saldo": 17
     },
     {
      "cod": 11992,
@@ -32607,7 +32751,7 @@
      "marca": "CROMUS",
      "preco": 23.9,
      "img": "produtos/11995.jpg",
-     "saldo": 4
+     "saldo": 24
     },
     {
      "cod": 13580,
@@ -32714,6 +32858,14 @@
      "saldo": 1
     },
     {
+     "cod": 8076,
+     "nome": "SACOLA PRES. (G)-DECORADA (32X40X12)",
+     "marca": "CRISTINA",
+     "preco": 10.9,
+     "img": "produtos/8076.jpg",
+     "saldo": 10
+    },
+    {
      "cod": 10420,
      "nome": "SACOLA PRES. (G)-MAISON ESPECIAL PRA VOCE (32X26,5X13)",
      "marca": "CROMUS",
@@ -32754,6 +32906,14 @@
      "preco": 3.9,
      "img": "produtos/10418.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 10440,
+     "nome": "SACOLA PRES. (M)-NATAL (26X19,5X9,5)",
+     "marca": "CROMUS",
+     "preco": 5.9,
+     "img": "produtos/10440.jpg",
+     "saldo": 20
     },
     {
      "cod": 5343,
@@ -32811,6 +32971,14 @@
      "preco": 5.9,
      "img": "produtos/8093.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 8077,
+     "nome": "SACOLA PRES. DOURADA (GARRAFA) 35X13X8",
+     "marca": "CRISTINA",
+     "preco": 8.9,
+     "img": "produtos/8077.jpg",
+     "saldo": 20
     }
    ]
   },
@@ -33341,7 +33509,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 220
+     "saldo": 218
     },
     {
      "cod": 2608,
