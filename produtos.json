@@ -118,7 +118,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1855
+       "saldo": 1852
       },
       {
        "cod": 554,
@@ -759,14 +759,14 @@
      "marca": "MOLIN",
      "preco": 6.9,
      "img": "produtos/14465.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "cores": [
       {
        "cod": 14465,
        "cor": "Azul",
        "nome": "CANETA GEL MOLIN-AZUL",
        "img": "produtos/14465.jpg",
-       "saldo": 16,
+       "saldo": 15,
        "nova": 1
       },
       {
@@ -774,7 +774,7 @@
        "cor": "Preta",
        "nome": "CANETA GEL MOLIN-PRETA",
        "img": "produtos/14466.jpg",
-       "saldo": 34,
+       "saldo": 33,
        "nova": 1
       }
      ],
@@ -1445,7 +1445,7 @@
        "cor": "Vermelha",
        "nome": "CANETA PILOT GRIP 0.7-VERMELHA",
        "img": "produtos/607.jpg",
-       "saldo": 42
+       "saldo": 41
       }
      ]
     },
@@ -3552,7 +3552,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.SLIM.JOCAR-PRETO",
        "img": "produtos/7533.jpg",
-       "saldo": 111
+       "saldo": 110
       },
       {
        "cod": 7532,
@@ -3957,7 +3957,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 191
+       "saldo": 190
       },
       {
        "cod": 2658,
@@ -4465,7 +4465,7 @@
      "marca": "TRIS",
      "preco": 14.9,
      "img": "produtos/12701.jpg",
-     "saldo": 40
+     "saldo": 39
     },
     {
      "cod": 275,
@@ -7612,7 +7612,7 @@
      "marca": "JANDAIA",
      "preco": 9.9,
      "img": "produtos/14097.jpg",
-     "saldo": 45
+     "saldo": 39
     },
     {
      "cod": 13538,
@@ -8771,7 +8771,7 @@
        "cor": "Preto",
        "nome": "CADERNO DESENHO CD 80F-(PRETO)",
        "img": "produtos/12431.jpg",
-       "saldo": 91
+       "saldo": 90
       },
       {
        "cod": 13763,
@@ -10841,7 +10841,7 @@
      "marca": "FOXLUX",
      "preco": 4.9,
      "img": "produtos/6521.jpg",
-     "saldo": 27
+     "saldo": 26
     },
     {
      "cod": 11717,
@@ -10881,7 +10881,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3709
+     "saldo": 3708
     },
     {
      "cod": 4389,
@@ -12315,7 +12315,7 @@
      "marca": "MINASPEL",
      "preco": 1.5,
      "img": "produtos/5083.jpg",
-     "saldo": 59
+     "saldo": 57
     },
     {
      "cod": 740,
@@ -12965,7 +12965,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 616
+     "saldo": 615
     },
     {
      "cod": 5082,
@@ -12989,7 +12989,7 @@
      "marca": "CHAMEX",
      "preco": 35.9,
      "img": "produtos/2015.jpg",
-     "saldo": 117
+     "saldo": 115
     },
     {
      "cod": 2014,
@@ -18198,7 +18198,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14587.jpg",
-     "saldo": 223,
+     "saldo": 222,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -21135,7 +21135,7 @@
        "cor": "Preto",
        "nome": "ESTOJO DAC BOX-PRETO",
        "img": "produtos/8265.jpg",
-       "saldo": 48
+       "saldo": 47
       },
       {
        "cod": 8266,
@@ -21990,7 +21990,7 @@
      "marca": "LUXCEL",
      "preco": 125.9,
      "img": "produtos/15121.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -22483,7 +22483,7 @@
      "marca": "SCRITY",
      "preco": 0.15,
      "img": "produtos/1098.jpg",
-     "saldo": 5667
+     "saldo": 5657
     },
     {
      "cod": 1095,
@@ -22850,6 +22850,14 @@
      "preco": 39.9,
      "img": "produtos/12991.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15414,
+     "nome": "BLOCO DESENHO A3 (140G) C/20-SCRITY",
+     "marca": "SCRITY",
+     "preco": 22.9,
+     "img": "produtos/15414.jpg",
+     "saldo": 12
     },
     {
      "cod": 3199,
@@ -29268,7 +29276,7 @@
      "marca": "TERMOLAR",
      "preco": 42.9,
      "img": "produtos/14678.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -29965,7 +29973,7 @@
      "marca": "KROMASA",
      "preco": 26.9,
      "img": "produtos/4948.jpg",
-     "saldo": 31
+     "saldo": 29
     },
     {
      "cod": 2806,
@@ -30173,7 +30181,7 @@
      "marca": "GRESPAN",
      "preco": 2.5,
      "img": "produtos/7486.jpg",
-     "saldo": 622
+     "saldo": 617
     },
     {
      "cod": 2823,
@@ -30750,7 +30758,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 3292,
+     "saldo": 2292,
      "un": "MT"
     },
     {
@@ -32136,7 +32144,7 @@
        "cor": "Ouro / Dourado",
        "nome": "FITILHO 50MT OURO/DOURADO",
        "img": "produtos/4778.jpg",
-       "saldo": 2
+       "saldo": 1
       },
       {
        "cod": 4779,
@@ -32870,7 +32878,7 @@
      "marca": "GERSELE",
      "preco": 0.3,
      "img": "produtos/2772.jpg",
-     "saldo": 497
+     "saldo": 434
     },
     {
      "cod": 2773,
@@ -32878,7 +32886,7 @@
      "marca": "GERSELE",
      "preco": 0.5,
      "img": "produtos/2773.jpg",
-     "saldo": 475
+     "saldo": 370
     },
     {
      "cod": 2774,
@@ -32886,7 +32894,7 @@
      "marca": "GERSELE",
      "preco": 0.7,
      "img": "produtos/2774.jpg",
-     "saldo": 249
+     "saldo": 81
     },
     {
      "cod": 2776,
@@ -32894,7 +32902,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 127
+     "saldo": 84
     },
     {
      "cod": 2779,
@@ -32902,7 +32910,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 801
+     "saldo": 741
     },
     {
      "cod": 2780,
@@ -32910,7 +32918,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 379
+     "saldo": 375
     },
     {
      "cod": 6912,
@@ -36305,14 +36313,14 @@
      "marca": "PILOT",
      "preco": 5.9,
      "img": "produtos/1829.jpg",
-     "saldo": 69,
+     "saldo": 68,
      "cores": [
       {
        "cod": 1829,
        "cor": "Amarelo",
        "nome": "MARCA TEXTO PILOT-AMARELO",
        "img": "produtos/1829.jpg",
-       "saldo": 69
+       "saldo": 68
       },
       {
        "cod": 1830,
@@ -36894,7 +36902,7 @@
        "cor": "Vermelho",
        "nome": "CONTACT LISO-VERMELHO",
        "img": "produtos/924.jpg",
-       "saldo": 88
+       "saldo": 84
       }
      ]
     },
@@ -37035,14 +37043,6 @@
      "preco": 12.5,
      "img": "produtos/667.jpg",
      "saldo": 69
-    },
-    {
-     "cod": 3728,
-     "nome": "PROTETOR AJUSTAVEL C/5 (CD BROCH)-CAPA PRONTA",
-     "marca": "MAXI PLAST",
-     "preco": 12.5,
-     "img": "produtos/3728.jpg",
-     "saldo": 1
     },
     {
      "cod": 668,
