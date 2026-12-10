@@ -21743,6 +21743,1039 @@
    ]
   },
   {
+   "id": "innova",
+   "nome": "Colégio In-Nova",
+   "listas": [
+    {
+     "original": "listas/originais/innova-pre1.pdf",
+     "id": "innova-pre1",
+     "ano": "Educação Infantil - Pré I",
+     "orcamento": 671864,
+     "itens": [
+      {
+       "descricao": "Agenda (um dia por página)",
+       "qtd": 1,
+       "cod": 6215,
+       "produto": "AGENDA 2027 TILIBRA COST. PEPPER PRETA 160F",
+       "marca": "TILIBRA",
+       "preco": 24.9,
+       "obs": "Agenda 2027 Tilibra Pepper, 160 folhas. Modelo de amostra.",
+       "foto": "listas/fotos/6215.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Estojo escolar",
+       "qtd": 1,
+       "cod": 15091,
+       "produto": "ESTOJO 1F PLASTICO PASTEL TREND-LILAS",
+       "marca": "LEO E LEO",
+       "preco": 9.9,
+       "obs": "Estojo Leo plástico 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15091.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Lápis pretos triangulares grossos (grafite 2B)",
+       "qtd": 5,
+       "cod": 6355,
+       "produto": "LAPIS ESCREVER LEO E LEO JUMBO",
+       "marca": "LEO E LEO",
+       "preco": 1.5,
+       "obs": "Lápis de escrever Leo e Leo jumbo.",
+       "foto": "listas/fotos/6355.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Borrachas",
+       "qtd": 3,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Apontadores",
+       "qtd": 2,
+       "cod": 15333,
+       "produto": "APONTADOR LEO 2F C/D JUMBO CESTINHA-CORES",
+       "marca": "LEO E LEO",
+       "preco": 1.9,
+       "obs": "Apontador Leo jumbo com depósito, 2 furos. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15333.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Pincel nº 16 ou 20",
+       "qtd": 1,
+       "cod": 10994,
+       "produto": "PINCEL CHATO 16",
+       "preco": 3.2,
+       "obs": "Pincel chato nº 16.",
+       "foto": "listas/fotos/10994.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pincel batedor",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Livros paradidáticos (tema escolhido de acordo com a faixa etária de cada turma)",
+       "qtd": 4,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pasta polionda A4 fina",
+       "qtd": 1,
+       "cod": 2171,
+       "produto": "PASTA POLIONDA 2CM VERMELHA",
+       "marca": "POLIBRAS",
+       "preco": 5.9,
+       "obs": "Pasta polionda 2 cm vermelha. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2171.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Tela para pintura (22 x 30)",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "obs": "Tela de pintura 20 x 30 cm (não temos a 22 x 30).",
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caderno de desenho grande 96 folhas (letras e números)",
+       "qtd": 1,
+       "cod": 10891,
+       "produto": "CADERNO DESENHO CARTONADO 96F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno de desenho cartonado Credeal 96 folhas.",
+       "foto": "listas/fotos/10891.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caderno de desenho grande 96 folhas (artes)",
+       "qtd": 1,
+       "cod": 10891,
+       "produto": "CADERNO DESENHO CARTONADO 96F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno de desenho cartonado Credeal 96 folhas.",
+       "foto": "listas/fotos/10891.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Brinquedo pedagógico para crianças de 5 anos (blocos lógicos, jogos de encaixe, legos, boneca/carrinhos, panelinhas)",
+       "qtd": 1,
+       "cod": 13511,
+       "produto": "BRINQUEDO PEDAG.MONTAR PINOS C/30",
+       "marca": "GGB PLAST",
+       "preco": 15.9,
+       "obs": "Brinquedo pedagógico de montar com pinos, 30 peças.",
+       "foto": "listas/fotos/13511.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caixas de giz de cera (12 cores)",
+       "qtd": 2,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caixas de lápis de cor jumbo (12 cores)",
+       "qtd": 2,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Jogos de canetão (12 cores)",
+       "qtd": 2,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 16.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Resma de papel A4",
+       "qtd": 1,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Potes de massinha hipoalergênica",
+       "qtd": 3,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex Soft com 12 cores (caixa).",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Rolos de lastex",
+       "qtd": 2,
+       "cod": 1716,
+       "produto": "LASTEX C/10M-BRANCO",
+       "marca": "COATS",
+       "preco": 4.0,
+       "obs": "Lastex 10 m branco.",
+       "foto": "listas/fotos/1716.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Glitter (cores variadas): azul",
+       "qtd": 1,
+       "cod": 1475,
+       "produto": "GLITER 3GR-AZUL ESCURO",
+       "marca": "LANTECOR",
+       "preco": 1.0,
+       "obs": "Glitter 3 g azul escuro.",
+       "foto": "listas/fotos/1475.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Glitter (cores variadas): pink",
+       "qtd": 1,
+       "cod": 1478,
+       "produto": "GLITER 3GR-PINK",
+       "marca": "LANTECOR",
+       "preco": 1.0,
+       "obs": "Glitter 3 g pink.",
+       "foto": "listas/fotos/1478.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Glitter (cores variadas): prata",
+       "qtd": 1,
+       "cod": 1479,
+       "produto": "GLITER 3GR-PRATA",
+       "marca": "CITY BRILH",
+       "preco": 1.0,
+       "obs": "Glitter 3 g prata.",
+       "foto": "listas/fotos/1479.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caneta permanente preta",
+       "qtd": 1,
+       "cod": 2344,
+       "produto": "PINCEL ATOM.1100 PILOT-PRETO",
+       "marca": "PILOT",
+       "preco": 7.9,
+       "obs": "Pincel atômico Pilot 1100 preto.",
+       "foto": "listas/fotos/2344.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caneta permanente vermelha",
+       "qtd": 1,
+       "cod": 2345,
+       "produto": "PINCEL ATOM.1100 PILOT-VERMELHO",
+       "marca": "PILOT",
+       "preco": 7.9,
+       "obs": "Pincel atômico Pilot 1100 vermelho.",
+       "foto": "listas/fotos/2345.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caneta permanente azul",
+       "qtd": 1,
+       "cod": 2343,
+       "produto": "PINCEL ATOM.1100 PILOT-AZUL",
+       "marca": "PILOT",
+       "preco": 7.9,
+       "obs": "Pincel atômico Pilot 1100 azul.",
+       "foto": "listas/fotos/2343.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Blocos Criativo A4",
+       "qtd": 2,
+       "cod": 3340,
+       "produto": "PAPEL CRIATIVE PAPER A4 C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 8.9,
+       "obs": "Papel Criative Paper Griffe A4 com 48 folhas.",
+       "foto": "listas/fotos/3340.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Blocos Criativo A3",
+       "qtd": 2,
+       "cod": 14876,
+       "produto": "PAPEL CRIATIVO A3 C/20-OFFPINHO",
+       "marca": "OFF PAPER",
+       "preco": 21.9,
+       "obs": "Papel criativo A3 com 20 folhas.",
+       "foto": "listas/fotos/14876.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Bloco criativo Canson A4 (branco)",
+       "qtd": 1,
+       "cod": 11378,
+       "produto": "BLOCO DESENHO A4 (180G) C/20-PAUTA BRC",
+       "marca": "PAUTA BRC",
+       "preco": 12.9,
+       "obs": "Bloco de desenho A4 180 g com 20 folhas.",
+       "foto": "listas/fotos/11378.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Bloco criativo Canson A3 (branco)",
+       "qtd": 1,
+       "cod": 3199,
+       "produto": "BLOCO DESENHO A3 (140G) C/20-USAPEL",
+       "marca": "USAPEL",
+       "preco": 21.9,
+       "obs": "Bloco de desenho A3 140 g Usapel com 20 folhas.",
+       "foto": "listas/fotos/3199.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Bloco de papel textura visual (estampado)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caixas de cola colorida",
+       "qtd": 4,
+       "cod": 15086,
+       "produto": "COLA COLORIDA C/6 LEO E LEO",
+       "marca": "LEO E LEO",
+       "preco": 10.9,
+       "obs": "Cola colorida Leo e Leo com 6 cores (a lista pede 2 caixas duas vezes).",
+       "foto": "listas/fotos/15086.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Avental para aula de arte",
+       "qtd": 1,
+       "cod": 15285,
+       "produto": "AVENTAL ESCOLAR PEVA BATMAN",
+       "marca": "DAC",
+       "preco": 15.9,
+       "obs": "Avental escolar PEVA. Modelo de amostra.",
+       "foto": "listas/fotos/15285.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Alfabeto móvel (EVA)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Fitas dupla face",
+       "qtd": 2,
+       "cod": 1019,
+       "produto": "FITA DUPLA FACE 12X30MT",
+       "marca": "ADELBRAS",
+       "preco": 8.9,
+       "obs": "Fita dupla face 12 mm x 30 m.",
+       "foto": "listas/fotos/1019.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Fitas crepe marrom 3M",
+       "qtd": 2,
+       "cod": 1292,
+       "produto": "FITA CREPE 18X50MT-ADELBRAS",
+       "marca": "ADELBRAS",
+       "preco": 6.9,
+       "obs": "Fita crepe 18 mm x 50 m Adelbras (não temos a marrom 3M).",
+       "foto": "listas/fotos/1292.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Rolo de linha de nylon (pescaria)",
+       "qtd": 1,
+       "cod": 1725,
+       "produto": "LINHA NYLON 20MM C/100M",
+       "marca": "DOURADO",
+       "preco": 4.9,
+       "obs": "Linha de nylon com 100 m.",
+       "foto": "listas/fotos/1725.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacote de pregadores de madeira 9 cm",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pasta papelão amarela, trilho, grampo bailarina",
+       "qtd": 4,
+       "cod": 2218,
+       "produto": "PASTA GRAMPO TRILHO-AMARELA",
+       "marca": "POLYCART",
+       "preco": 3.5,
+       "obs": "Pasta com grampo trilho amarela.",
+       "foto": "listas/fotos/2218.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Metro de plástico adesivo transparente (contact)",
+       "qtd": 1,
+       "cod": 933,
+       "produto": "CONTACT TRANSPARENTE",
+       "marca": "LEOTACK",
+       "preco": 3.9,
+       "obs": "Contact transparente, metro.",
+       "foto": "listas/fotos/933.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacote de palitos de picolé (qualquer cor)",
+       "qtd": 1,
+       "cod": 3882,
+       "produto": "PALITO PICOLE REDONDO C/100",
+       "marca": "RENATA",
+       "preco": 3.9,
+       "obs": "Palito de picolé redondo com 100.",
+       "foto": "listas/fotos/3882.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Rolo de barbante (qualquer cor)",
+       "qtd": 1,
+       "cod": 196,
+       "produto": "BARBANTE 4/12 C/250GR (100MT)",
+       "marca": "JAF TEXTIL",
+       "preco": 8.9,
+       "obs": "Barbante 4/12 com 250 g.",
+       "foto": "listas/fotos/196.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Folhas de papel crepom (qualquer cor)",
+       "qtd": 2,
+       "cod": 2081,
+       "produto": "CREPOM VERMELHO",
+       "preco": 1.9,
+       "obs": "Papel crepom. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2081.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Tubos de cola branca 90 g",
+       "qtd": 3,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Folhas de EVA (cores variadas)",
+       "qtd": 3,
+       "cod": 1228,
+       "produto": "EVA LISO-AMARELO",
+       "marca": "LEOARTE",
+       "preco": 1.5,
+       "obs": "EVA liso. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/1228.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Folhas de EVA com glitter (cores variadas)",
+       "qtd": 3,
+       "cod": 1220,
+       "produto": "EVA GLITER-OURO",
+       "preco": 3.9,
+       "obs": "EVA com glitter. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/1220.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacote de etiqueta bolinha (qualquer cor)",
+       "qtd": 1,
+       "cod": 7387,
+       "produto": "ETIQUETA BOLA M C/1000",
+       "marca": "GRESPAN",
+       "preco": 7.5,
+       "obs": "Etiqueta bola M com 1.000.",
+       "foto": "listas/fotos/7387.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacote de miçangas",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacotes de lantejoula",
+       "qtd": 2,
+       "cod": 3492,
+       "produto": "LANTEJOULA Nº6 C/2G OURO",
+       "marca": "APLICOR",
+       "preco": 1.5,
+       "obs": "Lantejoula nº 6 com 2 g. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3492.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacotes de olhos móveis",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Vidros de tinta guache 250 ml (qualquer cor)",
+       "qtd": 2,
+       "cod": 6269,
+       "produto": "GUACHE 250ML ACRILEX-AZUL CELESTE",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6269.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Resma de papel kraft A4 natural 180 g",
+       "qtd": 1,
+       "cod": 14085,
+       "produto": "PAPEL KRAFT A4 C/20 (180GR)",
+       "preco": 8.9,
+       "obs": "Papel kraft A4 180 g, pacote com 20 folhas (não temos a resma).",
+       "foto": "listas/fotos/14085.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacote de botões coloridos",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacote de areia colorida",
+       "qtd": 1,
+       "cod": 13732,
+       "produto": "AREIA COLORIDA 100G",
+       "preco": 2.0,
+       "obs": "Areia colorida 100 g.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Colas de isopor",
+       "qtd": 2,
+       "cod": 831,
+       "produto": "COLA EVA E ISOPOR 35GR-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 5.9,
+       "obs": "Cola EVA e isopor Acrilex 35 g.",
+       "foto": "listas/fotos/831.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Livro paradidático em Língua Inglesa (dica de autores: Todd Parr, Mo Willems, Giles Andreae)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "English"
+      },
+      {
+       "descricao": "Caderno de desenho brochura sem pauta (Projeto Literário)",
+       "qtd": 1,
+       "cod": 10891,
+       "produto": "CADERNO DESENHO CARTONADO 96F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno de desenho cartonado Credeal 96 folhas.",
+       "foto": "listas/fotos/10891.jpg",
+       "grupo": "English"
+      },
+      {
+       "descricao": "Envelopes kraft/pardo folha A4 (entrega de atividades bimestrais)",
+       "qtd": 4,
+       "cod": 1049,
+       "produto": "ENVELOPE KRAFT 229X324 (SKN 032)",
+       "marca": "SCRITY",
+       "preco": 0.5,
+       "obs": "Envelope kraft 229 x 324 mm.",
+       "foto": "listas/fotos/1049.jpg",
+       "grupo": "English"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Material escolar"
+      }
+     ],
+     "observacoes": [
+      "Todo o uniforme e o material de uso individual devem ser identificados.",
+      "Entrega dos materiais em 26 de janeiro, das 8h às 12h (matutino) e das 14h às 18h (vespertino), à professora."
+     ],
+     "idade": "1 ano"
+    },
+    {
+     "original": "listas/originais/innova-ano4.pdf",
+     "id": "innova-ano4",
+     "ano": "4º Ano",
+     "orcamento": 671865,
+     "itens": [
+      {
+       "descricao": "Agenda 2026, com espaço para anotações da professora",
+       "qtd": 1,
+       "cod": 6215,
+       "produto": "AGENDA 2027 TILIBRA COST. PEPPER PRETA 160F",
+       "marca": "TILIBRA",
+       "preco": 24.9,
+       "obs": "Agenda 2027 Tilibra Pepper, 160 folhas. Modelo de amostra.",
+       "foto": "listas/fotos/6215.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Estojo escolar",
+       "qtd": 1,
+       "cod": 15091,
+       "produto": "ESTOJO 1F PLASTICO PASTEL TREND-LILAS",
+       "marca": "LEO E LEO",
+       "preco": 9.9,
+       "obs": "Estojo Leo plástico 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15091.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Lápis pretos nº 2",
+       "qtd": 10,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Borrachas brancas",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Cola bastão",
+       "qtd": 1,
+       "cod": 812,
+       "produto": "COLA BASTAO 21GR-LEO E LEO",
+       "marca": "LEO E LEO",
+       "preco": 3.5,
+       "obs": "Cola bastão Leo e Leo 21 g.",
+       "foto": "listas/fotos/812.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Apontador",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Régua de 15 cm",
+       "qtd": 1,
+       "cod": 14593,
+       "produto": "REGUA 15CM REFORÇ. TRANSP.-TRIS CORES",
+       "marca": "TRIS",
+       "preco": 1.9,
+       "obs": "Régua 15 cm Tris. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14593.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Canetas marca-texto",
+       "qtd": 2,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Estojo escolar"
+      },
+      {
+       "descricao": "Cadernos espiral, capa dura, grandes, 48 folhas",
+       "qtd": 4,
+       "cod": 12411,
+       "produto": "CADERNO DESENHO CD 80F-(AZUL)",
+       "marca": "CREDEAL",
+       "preco": 14.9,
+       "obs": "Caderno capa dura 80 folhas azul (não temos o espiral grande de 48 folhas). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12411.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caderno quadriculado, capa dura, grande, 48 folhas (1 cm x 1 cm)",
+       "qtd": 1,
+       "cod": 14783,
+       "produto": "CADERNO 1X1 QUADRIC. CD 80F-ANIMATIVA",
+       "marca": "ANIMATIVA",
+       "preco": 12.9,
+       "obs": "Caderno quadriculado 1 x 1 capa dura 80 folhas (não temos o de 48 folhas).",
+       "foto": "listas/fotos/14783.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caderno de música grande, capa dura",
+       "qtd": 1,
+       "cod": 11377,
+       "produto": "CADERNO MUSICA GRD CD 64F-TAMOIO",
+       "marca": "TAMOIO",
+       "preco": 28.9,
+       "obs": "Caderno de música grande capa dura Tamoio 64 folhas.",
+       "foto": "listas/fotos/11377.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caderno de desenho grande",
+       "qtd": 1,
+       "cod": 10891,
+       "produto": "CADERNO DESENHO CARTONADO 96F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno de desenho cartonado Credeal 96 folhas.",
+       "foto": "listas/fotos/10891.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pasta polionda amarela fina com elástico",
+       "qtd": 1,
+       "cod": 6190,
+       "produto": "PASTA POLIONDA 2CM AMARELA",
+       "marca": "POLIBRAS",
+       "preco": 5.9,
+       "obs": "Pasta polionda 2 cm amarela.",
+       "foto": "listas/fotos/6190.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Dicionário Português/Inglês – Inglês/Português",
+       "qtd": 1,
+       "cod": 1000,
+       "produto": "DICIONARIO INGLES-DCL",
+       "marca": "DCL",
+       "preco": 14.9,
+       "obs": "Dicionário Inglês DCL.",
+       "foto": "listas/fotos/1000.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caixas de lápis de cor 12 cores",
+       "qtd": 2,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caixa de giz de cera",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caixas de caneta hidrográfica (12 cores)",
+       "qtd": 2,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Tubo de cola branca 90 g",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Telas para pintura (30 x 30)",
+       "qtd": 2,
+       "cod": 2955,
+       "produto": "TELA PINTURA 30X40",
+       "preco": 15.9,
+       "obs": "Tela de pintura 30 x 40 cm (não temos a 30 x 30).",
+       "foto": "listas/fotos/2955.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Tinta guache 500 ml amarelo",
+       "qtd": 2,
+       "cod": 3020,
+       "produto": "GUACHE 250ML ACRILEX-AMARELO OURO",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml amarelo ouro: 2 potes = 500 ml.",
+       "foto": "listas/fotos/3020.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pincel para pintura de tela, nº 12",
+       "qtd": 1,
+       "cod": 10997,
+       "produto": "PINCEL CHATO 12",
+       "preco": 2.8,
+       "obs": "Pincel chato nº 12.",
+       "foto": "listas/fotos/10997.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Gibis (novos)",
+       "qtd": 2,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Resma de papel A4",
+       "qtd": 1,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacote de Chamequinho amarelo",
+       "qtd": 1,
+       "cod": 2007,
+       "produto": "PAPEL A4 COLOR. C/100-AMARELO",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido amarelo com 100 folhas.",
+       "foto": "listas/fotos/2007.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Caneta permanente preta",
+       "qtd": 1,
+       "cod": 2344,
+       "produto": "PINCEL ATOM.1100 PILOT-PRETO",
+       "marca": "PILOT",
+       "preco": 7.9,
+       "obs": "Pincel atômico Pilot 1100 preto.",
+       "foto": "listas/fotos/2344.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Envelopes pardos A4",
+       "qtd": 10,
+       "cod": 1049,
+       "produto": "ENVELOPE KRAFT 229X324 (SKN 032)",
+       "marca": "SCRITY",
+       "preco": 0.5,
+       "obs": "Envelope kraft 229 x 324 mm.",
+       "foto": "listas/fotos/1049.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Creative Paper A4",
+       "qtd": 1,
+       "cod": 3340,
+       "produto": "PAPEL CRIATIVE PAPER A4 C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 8.9,
+       "obs": "Papel Criative Paper Griffe A4 com 48 folhas.",
+       "foto": "listas/fotos/3340.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Bloco Creative A4 textura visual",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Bloco Canson A3",
+       "qtd": 1,
+       "cod": 3199,
+       "produto": "BLOCO DESENHO A3 (140G) C/20-USAPEL",
+       "marca": "USAPEL",
+       "preco": 21.9,
+       "obs": "Bloco de desenho A3 140 g Usapel com 20 folhas.",
+       "foto": "listas/fotos/3199.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Bloco Eco Cores Moldura 120 g/m²",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Rolos de papel crepom amarelo",
+       "qtd": 2,
+       "cod": 2068,
+       "produto": "CREPOM AMARELO",
+       "preco": 1.9,
+       "obs": "Papel crepom amarelo.",
+       "foto": "listas/fotos/2068.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "EVA cores variadas",
+       "qtd": 2,
+       "cod": 1228,
+       "produto": "EVA LISO-AMARELO",
+       "marca": "LEOARTE",
+       "preco": 1.5,
+       "obs": "EVA liso. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/1228.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "EVA glitter, cores variadas",
+       "qtd": 2,
+       "cod": 1220,
+       "produto": "EVA GLITER-OURO",
+       "preco": 3.9,
+       "obs": "EVA com glitter. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/1220.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Transferidor de 180º (kit 180º e 360º)",
+       "qtd": 1,
+       "cod": 3087,
+       "produto": "TRANSFERIDOR 180º-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 2.9,
+       "obs": "Transferidor 180º Maxcril.",
+       "foto": "listas/fotos/3087.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Transferidor de 360º (kit 180º e 360º)",
+       "qtd": 1,
+       "cod": 3088,
+       "produto": "TRANSFERIDOR 360º-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "obs": "Transferidor 360º Maxcril.",
+       "foto": "listas/fotos/3088.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Material escolar"
+      }
+     ],
+     "observacoes": [
+      "Todo o uniforme e o material de uso individual devem ser identificados.",
+      "Entrega dos materiais em 26 de janeiro, das 8h às 12h (matutino) e das 14h às 18h (vespertino), à professora."
+     ],
+     "idade": "9 anos"
+    }
+   ]
+  },
+  {
    "id": "marista",
    "nome": "Colégio Marista Sete Lagoas",
    "listas": [
@@ -52799,5 +53832,5 @@
    ]
   }
  ],
- "atualizado": "10/12/2026 17:14"
+ "atualizado": "10/12/2026 17:35"
 }
