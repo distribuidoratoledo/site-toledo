@@ -143,21 +143,21 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 510,
+     "saldo": 505,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 510
+       "saldo": 505
       },
       {
        "cod": 556,
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 405
+       "saldo": 400
       },
       {
        "cod": 557,
@@ -1131,7 +1131,7 @@
        "cor": "Vermelha",
        "nome": "CANETA JOCAR 1.0-VERMELHA",
        "img": "produtos/9371.jpg",
-       "saldo": 455
+       "saldo": 450
       }
      ]
     },
@@ -2253,7 +2253,7 @@
      "marca": "MAPED",
      "preco": 21.9,
      "img": "produtos/1659.jpg",
-     "saldo": 198
+     "saldo": 197
     },
     {
      "cod": 12627,
@@ -3322,7 +3322,7 @@
      "cod": 7527,
      "nome": "JOGO PINCEL BIG LEO E LEO C/12",
      "marca": "LEO E LEO",
-     "preco": 12.9,
+     "preco": 16.9,
      "img": "produtos/7527.jpg",
      "saldo": 119
     },
@@ -3330,7 +3330,7 @@
      "cod": 7526,
      "nome": "JOGO PINCEL BIG LEO E LEO C/6",
      "marca": "LEO E LEO",
-     "preco": 6.9,
+     "preco": 9.9,
      "img": "produtos/7526.jpg",
      "saldo": 133
     },
@@ -5462,7 +5462,7 @@
      "marca": "PANAMERICA",
      "preco": 1.5,
      "img": "produtos/315.jpg",
-     "saldo": 33
+     "saldo": 28
     },
     {
      "cod": 13533,
@@ -10238,7 +10238,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/832.jpg",
-     "saldo": 91
+     "saldo": 90
     },
     {
      "cod": 7905,
@@ -10335,7 +10335,7 @@
      "marca": "TEKBOND",
      "preco": 12.9,
      "img": "produtos/844.jpg",
-     "saldo": 31
+     "saldo": 30
     },
     {
      "cod": 845,
@@ -10526,7 +10526,7 @@
      "marca": "REND/LEO",
      "preco": 8.9,
      "img": "produtos/11926.jpg",
-     "saldo": 61
+     "saldo": 60
     },
     {
      "cod": 10944,
@@ -12977,7 +12977,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 285
+     "saldo": 284
     },
     {
      "cod": 2007,
@@ -13064,7 +13064,7 @@
      "marca": "MASTERPRIN",
      "preco": 19.9,
      "img": "produtos/6495.jpg",
-     "saldo": 13
+     "saldo": 11
     },
     {
      "cod": 13498,
@@ -15459,7 +15459,7 @@
      "marca": "MAXCRIL",
      "preco": 1.2,
      "img": "produtos/9252.jpg",
-     "saldo": 368
+     "saldo": 328
     },
     {
      "cod": 14490,
@@ -15476,7 +15476,7 @@
      "marca": "MAXCRIL",
      "preco": 1.5,
      "img": "produtos/9253.jpg",
-     "saldo": 186
+     "saldo": 166
     },
     {
      "cod": 1117,
@@ -15942,14 +15942,6 @@
      "saldo": 86
     },
     {
-     "cod": 6242,
-     "nome": "PRANCHETA ACRILICA 1/2 OF. (PREND. PLASTICO) CRISTAL MAXCRIL",
-     "marca": "MAXCRIL",
-     "preco": 15.9,
-     "img": "produtos/6242.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 2534,
      "nome": "PRANCHETA ACRILICA OF. (PREND. METAL) PRETA",
      "marca": "MAXCRIL",
@@ -15979,7 +15971,7 @@
      "marca": "SOUZA",
      "preco": 8.9,
      "img": "produtos/7334.jpg",
-     "saldo": 15
+     "saldo": 14
     },
     {
      "cod": 6179,
@@ -15995,7 +15987,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/4265.jpg",
-     "saldo": 39
+     "saldo": 38
     },
     {
      "cod": 7644,
@@ -18278,7 +18270,7 @@
        "cor": "Prata",
        "nome": "EVA GLITER-PRATA",
        "img": "produtos/1221.jpg",
-       "saldo": 358
+       "saldo": 354
       },
       {
        "cod": 1222,
@@ -21190,7 +21182,7 @@
      "marca": "LUXCEL",
      "preco": 61.9,
      "img": "produtos/13651.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 13325,
@@ -21708,7 +21700,7 @@
      "marca": "LUXCEL",
      "preco": 132.9,
      "img": "produtos/14967.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -21718,14 +21710,6 @@
      "preco": 102.9,
      "img": "produtos/13664.jpg",
      "saldo": 2
-    },
-    {
-     "cod": 13665,
-     "nome": "LANCHEIRA LUXCEL-PATRULHA CANINA ROSA (LA42033PA-RA)",
-     "marca": "LUXCEL",
-     "preco": 102.9,
-     "img": "produtos/13665.jpg",
-     "saldo": 1
     },
     {
      "cod": 14956,
@@ -26268,7 +26252,7 @@
      "marca": "",
      "preco": 29.9,
      "img": "produtos/177.jpg",
-     "saldo": 39
+     "saldo": 38
     },
     {
      "cod": 3772,
@@ -26596,7 +26580,7 @@
      "marca": "ISOMAX",
      "preco": 6.9,
      "img": "produtos/770.jpg",
-     "saldo": 165
+     "saldo": 153
     },
     {
      "cod": 772,
@@ -26636,7 +26620,7 @@
      "marca": "ISOMAX",
      "preco": 17.9,
      "img": "produtos/776.jpg",
-     "saldo": 70
+     "saldo": 60
     },
     {
      "cod": 777,
@@ -28120,7 +28104,7 @@
      "marca": "ABN",
      "preco": 49.9,
      "img": "produtos/7023.jpg",
-     "saldo": 19
+     "saldo": 18
     },
     {
      "cod": 3730,
@@ -31458,7 +31442,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/6860.jpg",
-     "saldo": 54
+     "saldo": 53
     },
     {
      "cod": 2829,
@@ -32647,7 +32631,7 @@
      "marca": "GERSELE",
      "preco": 0.5,
      "img": "produtos/2773.jpg",
-     "saldo": 476
+     "saldo": 475
     },
     {
      "cod": 2774,
@@ -33633,7 +33617,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/8296.jpg",
-     "saldo": 14
+     "saldo": 13
     },
     {
      "cod": 10989,
@@ -36588,15 +36572,6 @@
        "saldo": 88
       }
      ]
-    },
-    {
-     "cod": 918,
-     "nome": "CONTACT LISO-BRANCO BRILHO",
-     "marca": "DAC",
-     "preco": 5.9,
-     "img": "produtos/918.jpg",
-     "saldo": 14,
-     "un": "MT"
     },
     {
      "cod": 920,
