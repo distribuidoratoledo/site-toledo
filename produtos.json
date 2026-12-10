@@ -1991,6 +1991,15 @@
      "saldo": 1
     },
     {
+     "cod": 15365,
+     "nome": "LAPIS 12CORES-BIC KIDS (TONS DE PELE)",
+     "marca": "BIC",
+     "preco": 18.9,
+     "img": "produtos/15365.jpg",
+     "saldo": 36,
+     "nova": 1
+    },
+    {
      "cod": 6287,
      "nome": "LAPIS 12CORES-CIS (JUMBO)",
      "marca": "CIS",
@@ -3893,7 +3902,7 @@
        "cor": "Preto",
        "nome": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
        "img": "produtos/9405.jpg",
-       "saldo": 357
+       "saldo": 355
       }
      ]
     },
@@ -10500,7 +10509,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1873,
+     "saldo": 1872,
      "nova": 1
     },
     {
@@ -12111,7 +12120,7 @@
      "marca": "GRIFFE",
      "preco": 3.5,
      "img": "produtos/2601.jpg",
-     "saldo": 79
+     "saldo": 59
     },
     {
      "cod": 2602,
@@ -12468,14 +12477,14 @@
      "marca": "EMBALE",
      "preco": 1.5,
      "img": "produtos/3765.jpg",
-     "saldo": 165,
+     "saldo": 157,
      "cores": [
       {
        "cod": 3765,
        "cor": "Amarelo",
        "nome": "CELOFANE-AMARELO",
        "img": "produtos/3765.jpg",
-       "saldo": 165
+       "saldo": 157
       },
       {
        "cod": 3764,
@@ -12865,6 +12874,15 @@
      ]
     },
     {
+     "cod": 15368,
+     "nome": "FANTASIA-DECORADO",
+     "marca": "V.M.P.",
+     "preco": 2.9,
+     "img": "produtos/15368.jpg",
+     "saldo": 100,
+     "nova": 1
+    },
+    {
      "cod": 2114,
      "nome": "LAMINADO",
      "marca": "CROMUS",
@@ -12978,7 +12996,7 @@
      "marca": "CHAMEQUINH",
      "preco": 7.9,
      "img": "produtos/4502.jpg",
-     "saldo": 508
+     "saldo": 507
     },
     {
      "cod": 2015,
@@ -13225,7 +13243,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2134.jpg",
-     "saldo": 335
+     "saldo": 327
     },
     {
      "cod": 12760,
@@ -13297,7 +13315,7 @@
      "marca": "VMP",
      "preco": 0.8,
      "img": "produtos/2142.jpg",
-     "saldo": 151
+     "saldo": 143
     },
     {
      "cod": 2143,
@@ -13688,6 +13706,15 @@
      "preco": 7.9,
      "img": "produtos/3018.jpg",
      "saldo": 136
+    },
+    {
+     "cod": 15367,
+     "nome": "GUACHE 15ML C/6-GIOTTO (NEON)",
+     "marca": "GIOTTO",
+     "preco": 9.9,
+     "img": "produtos/15367.jpg",
+     "saldo": 96,
+     "nova": 1
     },
     {
      "cod": 15083,
@@ -16076,7 +16103,7 @@
      "marca": "CAVIA",
      "preco": 29.9,
      "img": "produtos/2911.jpg",
-     "saldo": 23
+     "saldo": 21
     },
     {
      "cod": 7531,
@@ -16841,7 +16868,7 @@
      "cod": 6799,
      "nome": "PASTA L A4",
      "marca": "",
-     "preco": 1.5,
+     "preco": 1.9,
      "img": "produtos/6799.jpg",
      "saldo": 32,
      "cores": [
@@ -16853,6 +16880,13 @@
        "saldo": 32
       },
       {
+       "cod": 6802,
+       "cor": "Azul",
+       "nome": "PASTA L A4 AZUL",
+       "img": "produtos/6802.jpg",
+       "saldo": 33
+      },
+      {
        "cod": 6800,
        "cor": "Vermelha",
        "nome": "PASTA L A4 VERMELHA",
@@ -16860,14 +16894,6 @@
        "saldo": 36
       }
      ]
-    },
-    {
-     "cod": 6802,
-     "nome": "PASTA L A4 AZUL",
-     "marca": "",
-     "preco": 1.8,
-     "img": "produtos/6802.jpg",
-     "saldo": 33
     },
     {
      "cod": 4152,
@@ -17841,7 +17867,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/7201.jpg",
-     "saldo": 146
+     "saldo": 145
     },
     {
      "cod": 13124,
@@ -22368,7 +22394,7 @@
      "marca": "SCRITY",
      "preco": 0.3,
      "img": "produtos/1042.jpg",
-     "saldo": 4353
+     "saldo": 4103
     },
     {
      "cod": 1045,
@@ -22432,7 +22458,7 @@
      "marca": "SCRITY",
      "preco": 0.2,
      "img": "produtos/1062.jpg",
-     "saldo": 6239
+     "saldo": 5989
     },
     {
      "cod": 3386,
@@ -26648,7 +26674,7 @@
      "marca": "ISOMAX",
      "preco": 3.9,
      "img": "produtos/768.jpg",
-     "saldo": 213
+     "saldo": 138
     },
     {
      "cod": 769,
@@ -26896,7 +26922,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 403
+     "saldo": 399
     },
     {
      "cod": 4146,
@@ -26912,7 +26938,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 401
+     "saldo": 397
     },
     {
      "cod": 3887,
@@ -29689,7 +29715,7 @@
      "marca": "SP",
      "preco": 32.9,
      "img": "produtos/2727.jpg",
-     "saldo": 148,
+     "saldo": 147,
      "un": "KG"
     },
     {
@@ -30068,7 +30094,7 @@
      "marca": "",
      "preco": 2.0,
      "img": "produtos/7176.jpg",
-     "saldo": 157
+     "saldo": 127
     },
     {
      "cod": 7175,
@@ -30076,7 +30102,7 @@
      "marca": "",
      "preco": 2.2,
      "img": "produtos/7175.jpg",
-     "saldo": 56
+     "saldo": 26
     },
     {
      "cod": 7172,
@@ -30924,7 +30950,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1974
+     "saldo": 1973
     },
     {
      "cod": 2896,
@@ -30972,7 +30998,7 @@
      "marca": "GERAPLAST",
      "preco": 34.9,
      "img": "produtos/2901.jpg",
-     "saldo": 77
+     "saldo": 76
     },
     {
      "cod": 7358,
@@ -31010,7 +31036,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 934
+     "saldo": 822
     },
     {
      "cod": 6646,
@@ -31034,7 +31060,7 @@
      "marca": "PRIMUS",
      "preco": 8.5,
      "img": "produtos/6097.jpg",
-     "saldo": 132
+     "saldo": 120
     },
     {
      "cod": 3204,
@@ -31169,6 +31195,15 @@
    "nome": "Sacos de Papel e Kraft",
    "itens": [
     {
+     "cod": 15358,
+     "nome": "CAIXA PRES. RIGIDA PRETA (GARRAFA) 33X8,5X8,5",
+     "marca": "CROMUS",
+     "preco": 59.9,
+     "img": "produtos/15358.jpg",
+     "saldo": 3,
+     "nova": 1
+    },
+    {
      "cod": 7134,
      "nome": "SACO (ESPETO) TERMICO C/50",
      "marca": "CHIARA",
@@ -31214,7 +31249,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2750.jpg",
-     "saldo": 30
+     "saldo": 29
     },
     {
      "cod": 7181,
@@ -31545,6 +31580,15 @@
      "saldo": 1
     },
     {
+     "cod": 15355,
+     "nome": "SACOLA PRES. DECORADA (GARRAFA) 36X12X10",
+     "marca": "V.M.P.",
+     "preco": 7.9,
+     "img": "produtos/15355.jpg",
+     "saldo": 60,
+     "nova": 1
+    },
+    {
      "cod": 8079,
      "nome": "SACOLA PRES. KRAFT (GARRAFA) 33X8X8",
      "marca": "CROMUS",
@@ -31556,9 +31600,27 @@
      "cod": 2833,
      "nome": "SACOLA PRES. KRAFT (GARRAFA) 35X13X8",
      "marca": "CROMUS",
-     "preco": 5.9,
+     "preco": 6.9,
      "img": "produtos/2833.jpg",
      "saldo": 50
+    },
+    {
+     "cod": 15356,
+     "nome": "SACOLA PRES. KRAFT DECORADA (GARRAFA) 11X35X11",
+     "marca": "CRISTINA",
+     "preco": 5.9,
+     "img": "produtos/15356.jpg",
+     "saldo": 30,
+     "nova": 1
+    },
+    {
+     "cod": 15357,
+     "nome": "SACOLA PRES. PREMIUM PESPONTO (GARRAFA)",
+     "marca": "PACKPEL",
+     "preco": 7.9,
+     "img": "produtos/15357.jpg",
+     "saldo": 20,
+     "nova": 1
     }
    ]
   },
@@ -32022,7 +32084,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/4774.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 1321,
@@ -32072,7 +32134,7 @@
        "cor": "Preto",
        "nome": "FITILHO 50MT PRETO",
        "img": "produtos/1326.jpg",
-       "saldo": 13
+       "saldo": 10
       },
       {
        "cod": 5992,
@@ -32682,6 +32744,15 @@
      "saldo": 7
     },
     {
+     "cod": 15409,
+     "nome": "CAIXA PRES. (M) PVC CRISTAL (19X26X7,5)",
+     "marca": "CRISTINA",
+     "preco": 13.9,
+     "img": "produtos/15409.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
      "cod": 13581,
      "nome": "CAIXA PRES. (M) SORTIDA (19X26X7,5)",
      "marca": "CRISTINA",
@@ -32749,7 +32820,7 @@
      "cod": 11995,
      "nome": "CAIXA PRES. (P) SORTIDA (24X18X8)",
      "marca": "CROMUS",
-     "preco": 23.9,
+     "preco": 19.9,
      "img": "produtos/11995.jpg",
      "saldo": 24
     },
@@ -32900,6 +32971,15 @@
      "nova": 1
     },
     {
+     "cod": 15359,
+     "nome": "SACOLA PRES. (M)-KRAFT DECORADA (21X27X10)",
+     "marca": "CRISTINA",
+     "preco": 5.9,
+     "img": "produtos/15359.jpg",
+     "saldo": 20,
+     "nova": 1
+    },
+    {
      "cod": 10418,
      "nome": "SACOLA PRES. (M)-MAE TE AMO (22,5X31,5X10)",
      "marca": "SCRITY",
@@ -32914,6 +32994,15 @@
      "preco": 5.9,
      "img": "produtos/10440.jpg",
      "saldo": 20
+    },
+    {
+     "cod": 15360,
+     "nome": "SACOLA PRES. (M)-PRATA CHIC (31,5X22,5X10)",
+     "marca": "SCRITY",
+     "preco": 6.9,
+     "img": "produtos/15360.jpg",
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 5343,
@@ -32973,12 +33062,48 @@
      "saldo": 1
     },
     {
+     "cod": 15361,
+     "nome": "SACOLA PRES. (P)-VERMELHA RELEVO (23X19X10)",
+     "marca": "PACKPEL",
+     "preco": 6.9,
+     "img": "produtos/15361.jpg",
+     "saldo": 20,
+     "nova": 1
+    },
+    {
      "cod": 8077,
      "nome": "SACOLA PRES. DOURADA (GARRAFA) 35X13X8",
      "marca": "CRISTINA",
-     "preco": 8.9,
+     "preco": 6.9,
      "img": "produtos/8077.jpg",
      "saldo": 20
+    },
+    {
+     "cod": 15362,
+     "nome": "SACOLA PRES. NATAL N.10 (22X22X8,5)",
+     "marca": "URIARTE",
+     "preco": 4.9,
+     "img": "produtos/15362.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
+     "cod": 15363,
+     "nome": "SACOLA PRES. NATAL N.12 (42,5X34X12)",
+     "marca": "URIARTE",
+     "preco": 7.9,
+     "img": "produtos/15363.jpg",
+     "saldo": 20,
+     "nova": 1
+    },
+    {
+     "cod": 15364,
+     "nome": "SACOLA PRES. NATAL PVC TRANSP. (18X8X20)",
+     "marca": "ART LILLE",
+     "preco": 7.9,
+     "img": "produtos/15364.jpg",
+     "saldo": 20,
+     "nova": 1
     }
    ]
   },
@@ -33264,7 +33389,7 @@
      "marca": "ANTARES",
      "preco": 69.9,
      "img": "produtos/6894.jpg",
-     "saldo": 6
+     "saldo": 3
     },
     {
      "cod": 6892,
@@ -33697,7 +33822,7 @@
      "marca": "",
      "preco": 27.9,
      "img": "produtos/9179.jpg",
-     "saldo": 13
+     "saldo": 12
     },
     {
      "cod": 7488,
@@ -33753,7 +33878,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/8293.jpg",
-     "saldo": 13
+     "saldo": 12
     },
     {
      "cod": 10304,
@@ -33986,7 +34111,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 515
+     "saldo": 514
     },
     {
      "cod": 11840,
