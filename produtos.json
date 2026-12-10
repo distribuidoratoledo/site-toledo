@@ -63,7 +63,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC BOLD 1.6-PRETA",
        "img": "produtos/550.jpg",
-       "saldo": 35
+       "saldo": 30
       },
       {
        "cod": 551,
@@ -10745,7 +10745,7 @@
      "marca": "ADELBRAS",
      "preco": 7.5,
      "img": "produtos/1293.jpg",
-     "saldo": 287
+     "saldo": 285
     },
     {
      "cod": 1294,
@@ -11816,7 +11816,7 @@
      "marca": "ACC",
      "preco": 13.9,
      "img": "produtos/1536.jpg",
-     "saldo": 206
+     "saldo": 205
     },
     {
      "cod": 1537,
@@ -11856,7 +11856,7 @@
      "marca": "ACC",
      "preco": 25.9,
      "img": "produtos/4361.jpg",
-     "saldo": 34
+     "saldo": 32
     },
     {
      "cod": 12117,
@@ -12382,7 +12382,7 @@
        "cor": "Verde Bandeira",
        "nome": "CARTAO-VERDE BANDEIRA",
        "img": "produtos/749.jpg",
-       "saldo": 91
+       "saldo": 90
       },
       {
        "cod": 5158,
@@ -12675,7 +12675,7 @@
        "cor": "Vermelho",
        "nome": "COLORSETE-VERMELHO",
        "img": "produtos/2050.jpg",
-       "saldo": 82
+       "saldo": 78
       }
      ]
     },
@@ -17100,14 +17100,14 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 183,
+     "saldo": 182,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 183
+       "saldo": 182
       },
       {
        "cod": 6797,
@@ -21257,7 +21257,7 @@
      "marca": "LUXCEL",
      "preco": 79.9,
      "img": "produtos/12868.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 12424,
@@ -25806,7 +25806,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 1028,
+     "saldo": 1003,
      "nova": 1
     },
     {
@@ -26692,7 +26692,7 @@
      "marca": "COPOPLAST",
      "preco": 49.9,
      "img": "produtos/3924.jpg",
-     "saldo": 43
+     "saldo": 42
     },
     {
      "cod": 3947,
@@ -29391,7 +29391,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/2706.jpg",
-     "saldo": 850
+     "saldo": 840
     },
     {
      "cod": 6862,
@@ -29578,7 +29578,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2725.jpg",
-     "saldo": 44,
+     "saldo": 33,
      "un": "KG"
     },
     {
@@ -30808,7 +30808,7 @@
      "marca": "GERAPLAST",
      "preco": 11.9,
      "img": "produtos/2903.jpg",
-     "saldo": 198
+     "saldo": 197
     },
     {
      "cod": 2904,
@@ -30840,7 +30840,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1985
+     "saldo": 1974
     },
     {
      "cod": 2896,
@@ -30872,7 +30872,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 591
+     "saldo": 590
     },
     {
      "cod": 2900,
@@ -30896,7 +30896,7 @@
      "marca": "GERAPLAST",
      "preco": 58.9,
      "img": "produtos/7358.jpg",
-     "saldo": 174
+     "saldo": 173
     },
     {
      "cod": 2902,
@@ -30904,7 +30904,7 @@
      "marca": "GERAPLAST",
      "preco": 46.9,
      "img": "produtos/2902.jpg",
-     "saldo": 20
+     "saldo": 19
     }
    ]
   },
@@ -30958,7 +30958,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 274
+     "saldo": 214
     },
     {
      "cod": 235,
@@ -31816,15 +31816,31 @@
      "marca": "PROGRESSO",
      "preco": 4.9,
      "img": "produtos/9062.jpg",
-     "saldo": 2
+     "saldo": 3
     },
     {
      "cod": 14132,
-     "nome": "FITA CETIM N2 10MMX10MT-PRATA",
+     "nome": "FITA CETIM N2 10MMX10MT",
      "marca": "PROGRESSO",
      "preco": 5.9,
      "img": "produtos/14132.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "cores": [
+      {
+       "cod": 14132,
+       "cor": "Prata",
+       "nome": "FITA CETIM N2 10MMX10MT-PRATA",
+       "img": "produtos/14132.jpg",
+       "saldo": 1
+      },
+      {
+       "cod": 13754,
+       "cor": "Vermelho",
+       "nome": "FITA CETIM N2 10MMX10MT-VERMELHO",
+       "img": "produtos/13754.jpg",
+       "saldo": 1
+      }
+     ]
     },
     {
      "cod": 9070,
@@ -33403,7 +33419,7 @@
      "marca": "MERCUR",
      "preco": 64.9,
      "img": "produtos/1498.jpg",
-     "saldo": 11
+     "saldo": 9
     },
     {
      "cod": 14029,
@@ -34888,7 +34904,7 @@
      "cod": 15336,
      "nome": "APONTADOR LEO C/D BLOCO 40 PASTEL-CORES",
      "marca": "LEO E LEO",
-     "preco": 0.8,
+     "preco": 0.9,
      "img": "produtos/15336.jpg",
      "saldo": 389,
      "nova": 1,
