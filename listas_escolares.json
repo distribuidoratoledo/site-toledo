@@ -17094,6 +17094,4474 @@
    ]
   },
   {
+   "id": "reginapacis",
+   "nome": "Colégio Franciscano Regina Pacis",
+   "listas": [
+    {
+     "original": "listas/originais/reginapacis-infantil1.pdf",
+     "id": "reginapacis-infantil1",
+     "ano": "Educação Infantil 1",
+     "orcamento": 671838,
+     "itens": [
+      {
+       "descricao": "2 pares de roupa",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Chinelo",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Fraldas",
+       "qtd": 3,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Embalagem de lenço umedecido",
+       "qtd": 1,
+       "cod": 14659,
+       "produto": "LENÇO UMEDECIDO JOE BABY",
+       "preco": 4.9,
+       "obs": "Lenço umedecido Joe Baby.",
+       "foto": "listas/fotos/14659.jpg",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Pomada para assadura",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Copo plástico com tampa bico",
+       "qtd": 1,
+       "cod": 14645,
+       "produto": "COPO INFANTIL ESCOLAR C/BICO 220ML-CORES",
+       "preco": 4.9,
+       "obs": "Copo infantil com bico 220 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14645.jpg",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Mamadeira (caso a criança faça uso)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Compressa de gelo para deixar o lanche conservado na lancheira",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Camisa usada, com manga, tamanho maior, para servir de avental em atividades de pintura",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de tinta guache bastão",
+       "qtd": 1,
+       "cod": 15413,
+       "produto": "GUACHE BASTAO C/6-CIS CRIATIC",
+       "marca": "CIS",
+       "preco": 26.9,
+       "obs": "Guache bastão Cis Criatic com 6 cores.",
+       "foto": "listas/fotos/15413.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixas de massinha de modelar, 12 cores (Soft Modeling Dough)",
+       "qtd": 2,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex Soft com 12 cores.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pincel de pintura chato nº 20",
+       "qtd": 1,
+       "cod": 10996,
+       "produto": "PINCEL CHATO 20",
+       "preco": 6.9,
+       "obs": "Pincel chato nº 20.",
+       "foto": "listas/fotos/10996.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidros de cola branca 110 g (bico azul)",
+       "qtd": 2,
+       "cod": 815,
+       "produto": "COLA LIQUIDA 110GR-PRITT",
+       "marca": "PRITT",
+       "preco": 12.9,
+       "obs": "Cola Pritt 110 g.",
+       "foto": "listas/fotos/815.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de folhas A3 50 folhas (60 kg)",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Tela para pintura 20 x 30 cm",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de folhas A4 50 folhas (60 kg)",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta plástica com elástico (tamanho A4)",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "20 folhas de papel fotográfico adesivo",
+       "qtd": 1,
+       "cod": 6495,
+       "produto": "PAPEL FOTO A4-(ADESIVO) 130GR C/20-MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 19.9,
+       "obs": "Papel foto adesivo Masterprint A4 com 20 folhas.",
+       "foto": "listas/fotos/6495.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacotes de papel A4 colorsete 50 folhas (qualquer cor)",
+       "qtd": 2,
+       "cod": 2054,
+       "produto": "COLORSETE A4 C/50 AZUL ROYAL/AZUL ESCURO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2054.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidros de anilina líquida (amarelo, azul ou vermelho)",
+       "qtd": 2,
+       "cod": 6012,
+       "produto": "ANILINA COMESTIVEL AZUL C/10ML",
+       "marca": "MIX",
+       "preco": 4.5,
+       "obs": "Anilina azul 10 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6012.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Brinquedo simples para areia (baldinho e pazinha)",
+       "qtd": 1,
+       "cod": 5457,
+       "produto": "BRINQUEDO BALDE PRAIA BQ0840S",
+       "marca": "KENEDY",
+       "preco": 16.9,
+       "obs": "Balde de praia com pazinha.",
+       "foto": "listas/fotos/5457.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa plástica polionda (20 x 33,5 x 48,5 cm), etiquetada com o nome da criança",
+       "qtd": 1,
+       "cod": 467,
+       "produto": "CAIXA ORGANIZADORA G-AZUL",
+       "preco": 59.9,
+       "obs": "Caixa organizadora grande azul (confira a medida com a vendedora).",
+       "foto": "listas/fotos/467.jpg",
+       "grupo": "Materiais do cotidiano e do cuidado"
+      },
+      {
+       "descricao": "Shampoo para cabelo e corpo",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais do cotidiano e do cuidado"
+      },
+      {
+       "descricao": "Toalha de banho simples",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais do cotidiano e do cuidado"
+      },
+      {
+       "descricao": "Lençol (para colchonete pequeno)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais do cotidiano e do cuidado"
+      },
+      {
+       "descricao": "Travesseiro (de bebê) com fronha",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais do cotidiano e do cuidado"
+      },
+      {
+       "descricao": "Caixas de lenço higiênico",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais do cotidiano e do cuidado"
+      },
+      {
+       "descricao": "Pente ou escova de cabelo",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais do cotidiano e do cuidado"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais do cotidiano e do cuidado"
+      }
+     ],
+     "observacoes": [
+      "Todo material deve ser identificado com o nome da criança.",
+      "Os materiais deverão ser entregues para a professora regente no primeiro dia de aula presencial.",
+      "No decorrer do ano letivo poderão ser pedidos livros literários e alguns materiais de Artes."
+     ],
+     "idade": "1 ano"
+    },
+    {
+     "original": "listas/originais/reginapacis-infantil2.pdf",
+     "id": "reginapacis-infantil2",
+     "ano": "Educação Infantil 2",
+     "orcamento": 671839,
+     "itens": [
+      {
+       "descricao": "2 pares de roupa",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Chinelo",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Fraldas (caso a criança faça uso)",
+       "qtd": 3,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Embalagem de lenço umedecido",
+       "qtd": 1,
+       "cod": 14659,
+       "produto": "LENÇO UMEDECIDO JOE BABY",
+       "preco": 4.9,
+       "obs": "Lenço umedecido Joe Baby.",
+       "foto": "listas/fotos/14659.jpg",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Pomada para assadura (caso a criança necessite)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Copo plástico com tampa bico",
+       "qtd": 1,
+       "cod": 14645,
+       "produto": "COPO INFANTIL ESCOLAR C/BICO 220ML-CORES",
+       "preco": 4.9,
+       "obs": "Copo infantil com bico 220 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14645.jpg",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Mamadeira (caso a criança faça uso)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Compressa de gelo para deixar o lanche conservado na lancheira",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Pasta de arquivo de plástico polionda, 4 cm de largura, com alça (cor verde)",
+       "qtd": 1,
+       "cod": 1806,
+       "produto": "MALETA ESCOLAR 4CM-VERDE",
+       "marca": "POLIBRAS",
+       "preco": 19.9,
+       "obs": "Maleta escolar 4 cm verde.",
+       "foto": "listas/fotos/1806.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta de plástico com elástico (tamanho meio ofício)",
+       "qtd": 1,
+       "cod": 7167,
+       "produto": "PASTA PP MINI 1CM-FUME",
+       "marca": "POLIBRAS",
+       "preco": 2.9,
+       "obs": "Pasta PP mini 1 cm fumê.",
+       "foto": "listas/fotos/7167.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de camisa encapada e identificada",
+       "qtd": 1,
+       "cod": 3255,
+       "produto": "CAIXA CAMISA POLIBRAS-AZUL",
+       "marca": "POLIBRAS",
+       "preco": 32.9,
+       "obs": "Caixa camisa Polibras azul (plástica). As outras cores saíram de linha.",
+       "foto": "listas/fotos/3255.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Garrafinha para água com o nome da criança",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Camisa usada, com manga, tamanho maior, para servir de avental em atividades de pintura",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixas de massinha de modelar, 12 cores (Soft Modeling Dough)",
+       "qtd": 3,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex Soft com 12 cores.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pote de lenço umedecido",
+       "qtd": 1,
+       "cod": 14659,
+       "produto": "LENÇO UMEDECIDO JOE BABY",
+       "preco": 4.9,
+       "obs": "Lenço umedecido Joe Baby.",
+       "foto": "listas/fotos/14659.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixas de lenço higiênico",
+       "qtd": 2,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidros de cola branca 110 g (bico azul)",
+       "qtd": 2,
+       "cod": 815,
+       "produto": "COLA LIQUIDA 110GR-PRITT",
+       "marca": "PRITT",
+       "preco": 12.9,
+       "obs": "Cola Pritt 110 g.",
+       "foto": "listas/fotos/815.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Durex colorido (qualquer cor)",
+       "qtd": 1,
+       "cod": 1022,
+       "produto": "DUREX COLOR.12X10M-AZUL",
+       "marca": "EUROCEL",
+       "preco": 1.5,
+       "obs": "Fita adesiva colorida 12 mm x 10 m. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/1022.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa Meu 1º giz de cera, 12 cores (colocar o nome)",
+       "qtd": 2,
+       "cod": 1474,
+       "produto": "GIZAO ACRILEX-MEU 1º GIZ C/6",
+       "marca": "ACRILEX",
+       "preco": 26.9,
+       "obs": "Gizão Acrilex Meu 1º Giz com 6 cores: 2 caixas = 12 cores.",
+       "foto": "listas/fotos/1474.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de lápis de cor jumbo triangular curto (12 cores)",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Estojo de pincel atômico ponta grossa (6 cores - colocar nome em cada)",
+       "qtd": 1,
+       "cod": 7526,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/6",
+       "marca": "LEO E LEO",
+       "preco": 9.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 6 cores.",
+       "foto": "listas/fotos/7526.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pincel para pintura nº 16 (colocar nome)",
+       "qtd": 1,
+       "cod": 10994,
+       "produto": "PINCEL CHATO 16",
+       "preco": 3.2,
+       "obs": "Pincel chato nº 16.",
+       "foto": "listas/fotos/10994.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Tela para pintura 20 x 30 cm",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Tinta para tecido 37 ml (qualquer cor)",
+       "qtd": 1,
+       "cod": 3006,
+       "produto": "TINTA TECIDO 37ML-AZUL TURQUESA",
+       "marca": "ACRILEX",
+       "preco": 6.9,
+       "obs": "Tinta para tecido Acrilex 37 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3006.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pote de tinta guache Acrilex 250 ml (qualquer cor)",
+       "qtd": 1,
+       "cod": 6269,
+       "produto": "GUACHE 250ML ACRILEX-AZUL CELESTE",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6269.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de folhas A3 60 kg (50 folhas)",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg A3 com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de folhas A4 60 kg (50 folhas)",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de folha colorsete A4 de qualquer cor",
+       "qtd": 1,
+       "cod": 2054,
+       "produto": "COLORSETE A4 C/50 AZUL ROYAL/AZUL ESCURO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2054.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de papel A4 Lumi Paper Fluorescente",
+       "qtd": 1,
+       "cod": 6667,
+       "produto": "PAPEL LUMIPAPER A4 75G C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 13.9,
+       "obs": "Papel Lumipaper A4 com 48 folhas.",
+       "foto": "listas/fotos/6667.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Brinquedo simples para areia (baldinho e pazinha)",
+       "qtd": 1,
+       "cod": 5457,
+       "produto": "BRINQUEDO BALDE PRAIA BQ0840S",
+       "marca": "KENEDY",
+       "preco": 16.9,
+       "obs": "Balde de praia com pazinha.",
+       "foto": "listas/fotos/5457.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Jogo pedagógico adequado para a idade (quebra-cabeça, bloco lógico etc.)",
+       "qtd": 1,
+       "cod": 13566,
+       "produto": "QUEBRA CABEÇA FLORESTA C/30PÇ",
+       "marca": "PAIS&FILHO",
+       "preco": 21.9,
+       "obs": "Quebra-cabeça Floresta com 30 peças.",
+       "foto": "listas/fotos/13566.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidro de anilina líquida (amarelo, azul ou vermelho)",
+       "qtd": 1,
+       "cod": 6012,
+       "produto": "ANILINA COMESTIVEL AZUL C/10ML",
+       "marca": "MIX",
+       "preco": 4.5,
+       "obs": "Anilina azul 10 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6012.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Borrifador de água pequeno simples",
+       "qtd": 1,
+       "cod": 9093,
+       "produto": "PULVERIZADOR 300ML BOLA (TRANSPARENTE)",
+       "marca": "TIBA",
+       "preco": 7.9,
+       "obs": "Pulverizador 300 ml transparente.",
+       "foto": "listas/fotos/9093.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "20 folhas de papel fotográfico adesivo",
+       "qtd": 1,
+       "cod": 6495,
+       "produto": "PAPEL FOTO A4-(ADESIVO) 130GR C/20-MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 19.9,
+       "obs": "Papel foto adesivo Masterprint A4 com 20 folhas.",
+       "foto": "listas/fotos/6495.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de cola colorida",
+       "qtd": 1,
+       "cod": 3322,
+       "produto": "COLA COLORIDA C/6 ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 15.9,
+       "obs": "Cola colorida Acrilex com 6 cores.",
+       "foto": "listas/fotos/3322.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      }
+     ],
+     "observacoes": [
+      "Todo material deve ser identificado com o nome da criança.",
+      "Os materiais deverão ser entregues para a professora regente no primeiro dia de aula presencial.",
+      "No decorrer do ano letivo poderão ser pedidos livros literários e alguns materiais de Artes."
+     ],
+     "idade": "2 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-infantil3.pdf",
+     "id": "reginapacis-infantil3",
+     "ano": "Educação Infantil 3",
+     "orcamento": 671840,
+     "itens": [
+      {
+       "descricao": "1 par de roupa",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Calcinha (meninas) ou cueca (meninos)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Chinelo",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Embalagem de lenço umedecido (caso a criança faça uso)",
+       "qtd": 1,
+       "cod": 14659,
+       "produto": "LENÇO UMEDECIDO JOE BABY",
+       "preco": 4.9,
+       "obs": "Lenço umedecido Joe Baby.",
+       "foto": "listas/fotos/14659.jpg",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Copo plástico com tampa bico",
+       "qtd": 1,
+       "cod": 14645,
+       "produto": "COPO INFANTIL ESCOLAR C/BICO 220ML-CORES",
+       "preco": 4.9,
+       "obs": "Copo infantil com bico 220 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14645.jpg",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Mamadeira (caso a criança faça uso)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Compressa de gelo para deixar o lanche conservado na lancheira",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Tesoura cromada, ponta redonda, com nome da criança",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Garrafa para água com nome da criança",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Camisa usada, com manga, tamanho maior, para servir de avental em atividades de pintura",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta catálogo preta com 100 plásticos",
+       "qtd": 1,
+       "cod": 6196,
+       "produto": "PASTA CATALOGO PRETA C/100",
+       "preco": 37.9,
+       "obs": "Pasta catálogo preta com 100 plásticos.",
+       "foto": "listas/fotos/6196.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta de arquivo de plástico polionda, 4 cm de largura, com alça (cor verde)",
+       "qtd": 1,
+       "cod": 1806,
+       "produto": "MALETA ESCOLAR 4CM-VERDE",
+       "marca": "POLIBRAS",
+       "preco": 19.9,
+       "obs": "Maleta escolar 4 cm verde.",
+       "foto": "listas/fotos/1806.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta de plástico com elástico (tamanho meio ofício)",
+       "qtd": 1,
+       "cod": 7167,
+       "produto": "PASTA PP MINI 1CM-FUME",
+       "marca": "POLIBRAS",
+       "preco": 2.9,
+       "obs": "Pasta PP mini 1 cm fumê.",
+       "foto": "listas/fotos/7167.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de camisa encapada e identificada",
+       "qtd": 1,
+       "cod": 3255,
+       "produto": "CAIXA CAMISA POLIBRAS-AZUL",
+       "marca": "POLIBRAS",
+       "preco": 32.9,
+       "obs": "Caixa camisa Polibras azul (plástica). As outras cores saíram de linha.",
+       "foto": "listas/fotos/3255.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixas de massinha de modelar, 12 cores (Soft Modeling Dough)",
+       "qtd": 2,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex Soft com 12 cores.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidros de cola branca 110 g (bico azul)",
+       "qtd": 2,
+       "cod": 815,
+       "produto": "COLA LIQUIDA 110GR-PRITT",
+       "marca": "PRITT",
+       "preco": 12.9,
+       "obs": "Cola Pritt 110 g.",
+       "foto": "listas/fotos/815.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Estojo de cola colorida (6 cores)",
+       "qtd": 1,
+       "cod": 3322,
+       "produto": "COLA COLORIDA C/6 ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 15.9,
+       "obs": "Cola colorida Acrilex com 6 cores.",
+       "foto": "listas/fotos/3322.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de lápis jumbo 12 cores (colocar nome em cada lápis)",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Estojo de pincel atômico ponta grossa (12 cores / colocar nome em cada pincel)",
+       "qtd": 1,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 16.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de giz de cera, 12 cores (colocar nome em cada)",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Canetas hidrográficas ponta porosa preta 1,0 mm (Cis Fine)",
+       "qtd": 2,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pincel de pintura chato nº 16",
+       "qtd": 1,
+       "cod": 10994,
+       "produto": "PINCEL CHATO 16",
+       "preco": 3.2,
+       "obs": "Pincel chato nº 16.",
+       "foto": "listas/fotos/10994.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Tela para pintura 20 x 30 cm",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pote de tinta guache Acrilex 250 ml (qualquer cor)",
+       "qtd": 1,
+       "cod": 6269,
+       "produto": "GUACHE 250ML ACRILEX-AZUL CELESTE",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6269.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacotes de folha colorsete cores vivas",
+       "qtd": 2,
+       "cod": 2054,
+       "produto": "COLORSETE A4 C/50 AZUL ROYAL/AZUL ESCURO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2054.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacotes A4 60 kg (50 folhas)",
+       "qtd": 3,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote papel ofício branco A4, 100 folhas",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Revista velha para recorte",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Brinquedo simples para areia (baldinho e pazinha)",
+       "qtd": 1,
+       "cod": 5457,
+       "produto": "BRINQUEDO BALDE PRAIA BQ0840S",
+       "marca": "KENEDY",
+       "preco": 16.9,
+       "obs": "Balde de praia com pazinha.",
+       "foto": "listas/fotos/5457.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Jogo pedagógico adequado para a idade (quebra-cabeça, bloco lógico etc.)",
+       "qtd": 1,
+       "cod": 13566,
+       "produto": "QUEBRA CABEÇA FLORESTA C/30PÇ",
+       "marca": "PAIS&FILHO",
+       "preco": 21.9,
+       "obs": "Quebra-cabeça Floresta com 30 peças.",
+       "foto": "listas/fotos/13566.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Lixa d'água para parede P80",
+       "qtd": 1,
+       "cod": 1769,
+       "produto": "LIXA AGUA 80",
+       "marca": "TATU",
+       "preco": 2.0,
+       "obs": "Lixa d'água nº 80.",
+       "foto": "listas/fotos/1769.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidro de anilina líquida",
+       "qtd": 1,
+       "cod": 6012,
+       "produto": "ANILINA COMESTIVEL AZUL C/10ML",
+       "marca": "MIX",
+       "preco": 4.5,
+       "obs": "Anilina azul 10 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6012.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Revista de história em quadrinhos (usada)",
+       "qtd": 1,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida.",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Tinta para tecido 37 ml (qualquer cor)",
+       "qtd": 1,
+       "cod": 3006,
+       "produto": "TINTA TECIDO 37ML-AZUL TURQUESA",
+       "marca": "ACRILEX",
+       "preco": 6.9,
+       "obs": "Tinta para tecido Acrilex 37 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3006.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      }
+     ],
+     "observacoes": [
+      "Todo material deve ser identificado com o nome da criança.",
+      "Os materiais deverão ser entregues para a professora regente no primeiro dia de aula presencial.",
+      "No decorrer do ano letivo poderão ser pedidos livros literários e alguns materiais de Artes."
+     ],
+     "idade": "3 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-infantil4.pdf",
+     "id": "reginapacis-infantil4",
+     "ano": "Educação Infantil 4",
+     "orcamento": 671841,
+     "itens": [
+      {
+       "descricao": "1 peça de roupa",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Calcinha (meninas) ou cueca (meninos)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Chinelo",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Copo plástico",
+       "qtd": 1,
+       "cod": 14638,
+       "produto": "COPO INFANTIL ESCOLAR 300ML-MICKEY",
+       "marca": "TUUT",
+       "preco": 8.9,
+       "obs": "Copo infantil 300 ml.",
+       "foto": "listas/fotos/14638.jpg",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Compressa de gelo para deixar o lanche conservado na lancheira",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Caixa de camisa em polipropileno identificada com nome da criança",
+       "qtd": 1,
+       "cod": 3255,
+       "produto": "CAIXA CAMISA POLIBRAS-AZUL",
+       "marca": "POLIBRAS",
+       "preco": 32.9,
+       "obs": "Caixa camisa Polibras azul (plástica). As outras cores saíram de linha.",
+       "foto": "listas/fotos/3255.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Tesoura cromada, ponta redonda, com identificação",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta de arquivo de plástico polionda, 4 cm, com alça (cor vermelha)",
+       "qtd": 1,
+       "cod": 1807,
+       "produto": "MALETA ESCOLAR 4CM-VERMELHA",
+       "marca": "POLIBRAS",
+       "preco": 19.9,
+       "obs": "Maleta escolar 4 cm vermelha.",
+       "foto": "listas/fotos/1807.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta catálogo preta com 100 plásticos",
+       "qtd": 1,
+       "cod": 6196,
+       "produto": "PASTA CATALOGO PRETA C/100",
+       "preco": 37.9,
+       "obs": "Pasta catálogo preta com 100 plásticos.",
+       "foto": "listas/fotos/6196.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Garrafinha com o nome da criança",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidros de cola branca 110 g (bico azul)",
+       "qtd": 1,
+       "cod": 815,
+       "produto": "COLA LIQUIDA 110GR-PRITT",
+       "marca": "PRITT",
+       "preco": 12.9,
+       "obs": "Cola Pritt 110 g.",
+       "foto": "listas/fotos/815.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixas de massinha de modelar, 12 cores (Soft Modeling Dough)",
+       "qtd": 2,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex Soft com 12 cores.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de lápis de cor jumbo, 12 cores (colocar nome em cada lápis)",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de giz de cera, 12 cores (colocar nome em cada)",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Estojo de pincel atômico, 6 cores (colocar nome em cada pincel)",
+       "qtd": 1,
+       "cod": 7526,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/6",
+       "marca": "LEO E LEO",
+       "preco": 9.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 6 cores.",
+       "foto": "listas/fotos/7526.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Canetas hidrográficas ponta porosa preta 1,0 mm (Cis Fine)",
+       "qtd": 3,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Lápis preto nº 2 (colocar nome em cada lápis)",
+       "qtd": 3,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Borracha",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Apontador com depósito",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Estojo com duas repartições para colocar lápis de cor (colocar nome)",
+       "qtd": 1,
+       "cod": 8278,
+       "produto": "ESTOJO JKF 2F-CORES (LISO)",
+       "marca": "JKF",
+       "preco": 12.9,
+       "obs": "Estojo JKF 2 zíperes. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8278.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de papel colorsete A4 50 folhas (cores sortidas)",
+       "qtd": 1,
+       "cod": 2054,
+       "produto": "COLORSETE A4 C/50 AZUL ROYAL/AZUL ESCURO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2054.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de papel A4 60 kg branco (50 folhas)",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Folhas de etiqueta, 20 etiquetas por folha (modelo 6181)",
+       "qtd": 1,
+       "cod": 7431,
+       "produto": "ETIQUETA GRESPAN 6181 C/25 (20) GC281",
+       "marca": "GRESPAN",
+       "preco": 22.9,
+       "obs": "Etiqueta Grespan 6181, pacote com 25 folhas: 1 pacote basta.",
+       "foto": "listas/fotos/7431.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pote de tinta guache Acrilex 250 ml (qualquer cor)",
+       "qtd": 1,
+       "cod": 6269,
+       "produto": "GUACHE 250ML ACRILEX-AZUL CELESTE",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6269.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pincel para pintura (chato) nº 10 (colocar o nome)",
+       "qtd": 1,
+       "cod": 6378,
+       "produto": "PINCEL CHATO 10",
+       "marca": "TIGRE",
+       "preco": 2.5,
+       "obs": "Pincel chato nº 10.",
+       "foto": "listas/fotos/6378.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Tela para pintura 20 x 30 cm",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Camisa usada, com manga, tamanho maior, para servir de avental em atividades de pintura",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Brinquedo simples para areia (baldinho e pazinha)",
+       "qtd": 1,
+       "cod": 5457,
+       "produto": "BRINQUEDO BALDE PRAIA BQ0840S",
+       "marca": "KENEDY",
+       "preco": 16.9,
+       "obs": "Balde de praia com pazinha.",
+       "foto": "listas/fotos/5457.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Jogo pedagógico adequado para a idade (quebra-cabeça, bloco lógico etc.)",
+       "qtd": 1,
+       "cod": 13566,
+       "produto": "QUEBRA CABEÇA FLORESTA C/30PÇ",
+       "marca": "PAIS&FILHO",
+       "preco": 21.9,
+       "obs": "Quebra-cabeça Floresta com 30 peças.",
+       "foto": "listas/fotos/13566.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Lixa d'água para parede P80",
+       "qtd": 1,
+       "cod": 1769,
+       "produto": "LIXA AGUA 80",
+       "marca": "TATU",
+       "preco": 2.0,
+       "obs": "Lixa d'água nº 80.",
+       "foto": "listas/fotos/1769.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Tinta para tecido 37 ml (qualquer cor)",
+       "qtd": 1,
+       "cod": 3006,
+       "produto": "TINTA TECIDO 37ML-AZUL TURQUESA",
+       "marca": "ACRILEX",
+       "preco": 6.9,
+       "obs": "Tinta para tecido Acrilex 37 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3006.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidro de anilina líquida para artes (cores primárias)",
+       "qtd": 1,
+       "cod": 6012,
+       "produto": "ANILINA COMESTIVEL AZUL C/10ML",
+       "marca": "MIX",
+       "preco": 4.5,
+       "obs": "Anilina azul 10 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6012.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      }
+     ],
+     "observacoes": [
+      "Todo material deve ser identificado com o nome da criança.",
+      "Os materiais deverão ser entregues para a professora regente no primeiro dia de aula presencial.",
+      "No decorrer do ano letivo poderão ser pedidos livros literários e alguns materiais de Artes."
+     ],
+     "idade": "4 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-infantil5.pdf",
+     "id": "reginapacis-infantil5",
+     "ano": "Educação Infantil 5",
+     "orcamento": 671842,
+     "itens": [
+      {
+       "descricao": "Calcinha (meninas) ou cueca (meninos)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Chinelo",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Mochila contendo",
+       "grupo_aviso": "Temos mochilas de costas reforçadas a partir de R$ 79,90"
+      },
+      {
+       "descricao": "Copo plástico",
+       "qtd": 1,
+       "cod": 14638,
+       "produto": "COPO INFANTIL ESCOLAR 300ML-MICKEY",
+       "marca": "TUUT",
+       "preco": 8.9,
+       "obs": "Copo infantil 300 ml.",
+       "foto": "listas/fotos/14638.jpg",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Compressa de gelo para deixar o lanche conservado na lancheira",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Merendeira contendo"
+      },
+      {
+       "descricao": "Tesoura cromada com ponta redonda, com identificação",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta de arquivo de 2 cm de largura, de plástico, sem alça (qualquer cor)",
+       "qtd": 1,
+       "cod": 6192,
+       "produto": "PASTA POLIONDA 2CM AZUL",
+       "marca": "POLIBRAS",
+       "preco": 5.9,
+       "obs": "Pasta polionda 2 cm azul. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6192.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta catálogo com 100 plásticos para o portfólio (qualquer cor)",
+       "qtd": 1,
+       "cod": 6196,
+       "produto": "PASTA CATALOGO PRETA C/100",
+       "preco": 37.9,
+       "obs": "Pasta catálogo preta com 100 plásticos.",
+       "foto": "listas/fotos/6196.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pasta de plástico com elástico (tamanho meio ofício)",
+       "qtd": 1,
+       "cod": 7167,
+       "produto": "PASTA PP MINI 1CM-FUME",
+       "marca": "POLIBRAS",
+       "preco": 2.9,
+       "obs": "Pasta PP mini 1 cm fumê.",
+       "foto": "listas/fotos/7167.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidros de cola branca 110 g (bico azul)",
+       "qtd": 2,
+       "cod": 815,
+       "produto": "COLA LIQUIDA 110GR-PRITT",
+       "marca": "PRITT",
+       "preco": 12.9,
+       "obs": "Cola Pritt 110 g.",
+       "foto": "listas/fotos/815.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de giz de cera, 12 cores (colocar nome em cada)",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixa de lápis de cor 24 cores (observar se tem a cor bege)",
+       "qtd": 1,
+       "cod": 1659,
+       "produto": "LAPIS 24CORES-MAPED",
+       "marca": "MAPED",
+       "preco": 21.9,
+       "obs": "Lápis de cor Maped 24 cores.",
+       "foto": "listas/fotos/1659.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Estojo de pincel atômico, ponta redonda, 12 unidades (colocar nome em cada pincel)",
+       "qtd": 1,
+       "cod": 7527,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/12",
+       "marca": "LEO E LEO",
+       "preco": 16.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7527.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Lápis de escrever nº 2 (colocar nome), sem enfeites na ponta",
+       "qtd": 3,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Canetas hidrográficas ponta porosa preta 1,0 mm ou 2,0 mm (Cis Fine)",
+       "qtd": 2,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caneta marcador para retroprojetor, tinta permanente, ponta média 2.0 mm, preta",
+       "qtd": 1,
+       "cod": 2657,
+       "produto": "RETRO 2.0 PILOT-PRETO",
+       "marca": "PILOT",
+       "preco": 6.9,
+       "obs": "Retroprojetor Pilot 2.0 preto.",
+       "foto": "listas/fotos/2657.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Borrachas brancas",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Apontador com depósito",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Estojo grande para os lápis de cor e demais materiais individuais (com 2 ou 3 repartições)",
+       "qtd": 1,
+       "cod": 8278,
+       "produto": "ESTOJO JKF 2F-CORES (LISO)",
+       "marca": "JKF",
+       "preco": 12.9,
+       "obs": "Estojo JKF 2 zíperes. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8278.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Estojo (com 2 repartições) para os pincéis atômicos e giz de cera",
+       "qtd": 1,
+       "cod": 8278,
+       "produto": "ESTOJO JKF 2F-CORES (LISO)",
+       "marca": "JKF",
+       "preco": 12.9,
+       "obs": "Estojo JKF 2 zíperes. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8278.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas (sem pauta), capa dura, para atividades em sala",
+       "qtd": 1,
+       "cod": 417,
+       "produto": "CADERNO CD S/P 80F TILIBRA (AZUL)",
+       "marca": "TILIBRA",
+       "preco": 11.9,
+       "obs": "Caderno capa dura sem pauta Tilibra 80 folhas (não temos o de 96 folhas).",
+       "foto": "listas/fotos/417.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Cadernos brochurão de 96 folhas (sem pauta), capa dura, para atividades em casa",
+       "qtd": 2,
+       "cod": 417,
+       "produto": "CADERNO CD S/P 80F TILIBRA (AZUL)",
+       "marca": "TILIBRA",
+       "preco": 11.9,
+       "obs": "Caderno capa dura sem pauta Tilibra 80 folhas (não temos o de 96 folhas).",
+       "foto": "listas/fotos/417.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Caixas de massinha de modelar, 12 cores (Soft Modeling Dough)",
+       "qtd": 2,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex Soft com 12 cores.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Camisa usada, com manga, tamanho maior, para servir de avental em atividades de pintura",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Tela para pintura 20 x 30 cm",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pincel para pintura (815 - 4)",
+       "qtd": 1,
+       "cod": 10371,
+       "produto": "PINCEL CHATO 04",
+       "preco": 2.2,
+       "obs": "Pincel chato nº 4 (não temos o Tigre 815).",
+       "foto": "listas/fotos/10371.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Vidro de anilina líquida para artes (cores primárias)",
+       "qtd": 1,
+       "cod": 6012,
+       "produto": "ANILINA COMESTIVEL AZUL C/10ML",
+       "marca": "MIX",
+       "preco": 4.5,
+       "obs": "Anilina azul 10 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/6012.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de colorsete A4, 50 folhas (cores primárias)",
+       "qtd": 1,
+       "cod": 2054,
+       "produto": "COLORSETE A4 C/50 AZUL ROYAL/AZUL ESCURO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2054.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de papel A4 60 kg branco (50 folhas)",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de folhas estampadas A4, dupla face (24 cores) - papel criativo",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Pacote de papel neon A4, cores sortidas (20 folhas)",
+       "qtd": 1,
+       "cod": 6667,
+       "produto": "PAPEL LUMIPAPER A4 75G C/48-GRIFFE",
+       "marca": "GRIFFE",
+       "preco": 13.9,
+       "obs": "Papel Lumipaper A4 com 48 folhas.",
+       "foto": "listas/fotos/6667.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Folhas de etiqueta com 20 etiquetas por folha, modelo 6181",
+       "qtd": 1,
+       "cod": 7431,
+       "produto": "ETIQUETA GRESPAN 6181 C/25 (20) GC281",
+       "marca": "GRESPAN",
+       "preco": 22.9,
+       "obs": "Etiqueta Grespan 6181, pacote com 25 folhas: 1 pacote basta.",
+       "foto": "listas/fotos/7431.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Revista para recorte de palavras e imagens",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Brinquedo simples de areia (balde com pazinha, com nome em cada objeto)",
+       "qtd": 1,
+       "cod": 5457,
+       "produto": "BRINQUEDO BALDE PRAIA BQ0840S",
+       "marca": "KENEDY",
+       "preco": 16.9,
+       "obs": "Balde de praia com pazinha.",
+       "foto": "listas/fotos/5457.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Jogo indicado para crianças de 5 anos (sugestões: quebra-cabeça de 60 peças; Blocos Pinos Mágicos)",
+       "qtd": 1,
+       "cod": 13511,
+       "produto": "BRINQUEDO PEDAG.MONTAR PINOS C/30",
+       "marca": "GGB PLAST",
+       "preco": 15.9,
+       "obs": "Brinquedo pedagógico de montar com pinos, 30 peças.",
+       "foto": "listas/fotos/13511.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais para uso pedagógico"
+      }
+     ],
+     "observacoes": [
+      "Todo material deve ser identificado com o nome da criança.",
+      "Os materiais deverão ser entregues para a professora regente no primeiro dia de aula presencial.",
+      "No decorrer do ano letivo poderão ser pedidos livros literários e alguns materiais de Artes."
+     ],
+     "idade": "5 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-ano1.pdf",
+     "id": "reginapacis-ano1",
+     "ano": "1º Ano",
+     "orcamento": 671827,
+     "itens": [
+      {
+       "descricao": "Pasta de arquivo de plástico polionda (4 cm) com alça, para levar caderno e tarefa de casa",
+       "qtd": 1,
+       "cod": 1805,
+       "produto": "MALETA ESCOLAR 4CM-AZUL",
+       "marca": "POLIBRAS",
+       "preco": 19.9,
+       "obs": "Maleta escolar 4 cm azul. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/1805.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pasta arquivo plástica fumê fina com elástico (colocar nome da criança)",
+       "qtd": 1,
+       "cod": 6797,
+       "produto": "PASTA PP 1CM-FUME",
+       "marca": "POLIBRAS",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm fumê.",
+       "foto": "listas/fotos/6797.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Tesoura de ponta redonda (colocar o nome da criança)",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Guardanapo de pano com o nome da criança",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Garrafinha com nome da criança (deve permanecer na merendeira)",
+       "qtd": 1,
+       "cod": 10798,
+       "produto": "GARRAFINHA ESCOLAR 700ML-SQUEEZE VERMELHO",
+       "marca": "MASTERUTIL",
+       "preco": 9.9,
+       "obs": "Garrafinha squeeze 700 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10798.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixa de giz de cera, 12 cores (colocar nome em cada)",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixa de lápis de cor (12 cores) (colocar nome em cada lápis)",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo de pincel atômico, 6 cores (colocar nome em cada pincel)",
+       "qtd": 1,
+       "cod": 7526,
+       "produto": "JOGO PINCEL BIG LEO E LEO C/6",
+       "marca": "LEO E LEO",
+       "preco": 9.9,
+       "obs": "Jogo de pincel Big Leo e Leo com 6 cores.",
+       "foto": "listas/fotos/7526.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Lápis preto nº 2 (colocar nome em cada lápis)",
+       "qtd": 3,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Borrachas brancas",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo simples para colocar os lápis (colocar nome da criança)",
+       "qtd": 1,
+       "cod": 15091,
+       "produto": "ESTOJO LEO 1F PLASTICO PASTEL TREND-CORES",
+       "marca": "LEO E LEO",
+       "preco": 9.9,
+       "obs": "Estojo Leo plástico 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15091.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Vidros de cola branca 110 g (bico azul)",
+       "qtd": 2,
+       "cod": 815,
+       "produto": "COLA LIQUIDA 110GR-PRITT",
+       "marca": "PRITT",
+       "preco": 12.9,
+       "obs": "Cola Pritt 110 g.",
+       "foto": "listas/fotos/815.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixas de massinha de modelar, 12 cores (Soft Modeling Dough)",
+       "qtd": 2,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex Soft com 12 cores.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Envelopes pardos tamanho A4",
+       "qtd": 4,
+       "cod": 1049,
+       "produto": "ENVELOPE KRAFT 229X324 (SKN 032)",
+       "marca": "SCRITY",
+       "preco": 0.5,
+       "obs": "Envelope kraft 229 x 324 mm.",
+       "foto": "listas/fotos/1049.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Revistinha da Turma da Mônicas",
+       "qtd": 2,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida (não temos Turma da Mônica).",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel A4 60 kg branco (50 folhas)",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel ofício Chamequinho colorido A4 (rosa, amarelo, azul ou verde - 50 folhas)",
+       "qtd": 1,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas (não temos o Chamequinho colorido de 50). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel ofício branco tamanho A4",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pasta catálogo com 20 plásticos para aula de Inglês - Portfólio (com identificação)",
+       "qtd": 1,
+       "cod": 6952,
+       "produto": "PASTA CATALOGO PRETA C/20",
+       "preco": 14.9,
+       "obs": "Pasta catálogo preta com 20 plásticos.",
+       "foto": "listas/fotos/6952.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Canetas/marcador (tinta permanente) para retroprojetor, cor preta, ponta grossa",
+       "qtd": 2,
+       "cod": 9405,
+       "produto": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "marca": "JOCAR",
+       "preco": 3.5,
+       "obs": "Retroprojetor Jocar ponta dupla 0,4/2,0 preto.",
+       "foto": "listas/fotos/9405.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Tela para pintura (branca / tamanho 20 x 30 cm)",
+       "qtd": 1,
+       "cod": 2954,
+       "produto": "TELA PINTURA 20X30",
+       "preco": 9.9,
+       "foto": "listas/fotos/2954.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Tinta Acrilex para tecido 37 ml (preto, amarelo, verde, azul ou vermelho)",
+       "qtd": 1,
+       "cod": 3006,
+       "produto": "TINTA TECIDO 37ML-AZUL TURQUESA",
+       "marca": "ACRILEX",
+       "preco": 6.9,
+       "obs": "Tinta para tecido Acrilex 37 ml. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3006.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Atividades de Casa)",
+       "qtd": 2,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Atividade de Aula)",
+       "qtd": 2,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão sem pauta de 80 folhas (Produção de Texto)",
+       "qtd": 1,
+       "cod": 417,
+       "produto": "CADERNO CD S/P 80F TILIBRA (AZUL)",
+       "marca": "TILIBRA",
+       "preco": 11.9,
+       "obs": "Caderno capa dura sem pauta Tilibra 80 folhas.",
+       "foto": "listas/fotos/417.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Todos os materiais deverão estar identificados com o nome completo da criança.",
+      "A entrega de todos os materiais deverá ser realizada diretamente à professora regente, no 1º dia de aula.",
+      "O livro literário será pedido no início do ano letivo. O material didático Bernoulli é vendido só pela Bookfair."
+     ],
+     "idade": "6 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-ano2.pdf",
+     "id": "reginapacis-ano2",
+     "ano": "2º Ano",
+     "orcamento": 671828,
+     "itens": [
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Língua Portuguesa)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Matemática)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Produção de Texto)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Geografia e História)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Ciências)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caixa de lápis de cor (todos com nome)",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Vidros de cola branca 110 g (bico azul)",
+       "qtd": 2,
+       "cod": 815,
+       "produto": "COLA LIQUIDA 110GR-PRITT",
+       "marca": "PRITT",
+       "preco": 12.9,
+       "obs": "Cola Pritt 110 g.",
+       "foto": "listas/fotos/815.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Tesoura de ponta redonda (com identificação)",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Régua de 30 cm (evitar as de metal e silicone)",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "obs": "Régua 30 cm reforçada Maxcril.",
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Lápis de escrever (todos com nome)",
+       "qtd": 4,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixa de material dourado com 111 peças (com identificação)",
+       "qtd": 1,
+       "cod": 1880,
+       "produto": "MATERIAL DOURADO C/111 PÇ",
+       "marca": "SMMART",
+       "preco": 16.9,
+       "obs": "Material dourado com 111 peças.",
+       "foto": "listas/fotos/1880.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Borrachas brancas",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Revistinha da Turma da Mônica",
+       "qtd": 1,
+       "cod": 14657,
+       "produto": "GIBI FABULAS- LIÇOES PARA VIDA",
+       "marca": "BICHO ESPE",
+       "preco": 1.5,
+       "obs": "Gibi Fábulas – Lições para a Vida (não temos Turma da Mônica).",
+       "foto": "listas/fotos/14657.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Envelopes pardos tamanho A4",
+       "qtd": 4,
+       "cod": 1049,
+       "produto": "ENVELOPE KRAFT 229X324 (SKN 032)",
+       "marca": "SCRITY",
+       "preco": 0.5,
+       "obs": "Envelope kraft 229 x 324 mm.",
+       "foto": "listas/fotos/1049.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pasta arquivo de plástico fina (com identificação)",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caneta marca-texto (com identificação)",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pasta catálogo com 20 plásticos para aula de Inglês - Portfólio (com identificação)",
+       "qtd": 1,
+       "cod": 6952,
+       "produto": "PASTA CATALOGO PRETA C/20",
+       "preco": 14.9,
+       "obs": "Pasta catálogo preta com 20 plásticos.",
+       "foto": "listas/fotos/6952.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pasta catálogo para Artes (com 50 plásticos)",
+       "qtd": 1,
+       "cod": 6195,
+       "produto": "PASTA CATALOGO PRETA C/50",
+       "marca": "ACP",
+       "preco": 25.9,
+       "obs": "Pasta catálogo preta com 50 plásticos.",
+       "foto": "listas/fotos/6195.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Jogo de canetinhas hidrocor de ponta fina (12 unidades), com identificação",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixa de giz de cera, 12 cores (colocar nome em cada)",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixas de massinha de modelar, 12 cores (Soft Modeling Dough)",
+       "qtd": 2,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex Soft com 12 cores.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Canetas hidrográficas ponta porosa preta 1,0 mm (Cis Fine)",
+       "qtd": 2,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de colorsete tamanho A4 (qualquer cor)",
+       "qtd": 1,
+       "cod": 2054,
+       "produto": "COLORSETE A4 C/50 AZUL ROYAL/AZUL ESCURO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2054.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel 60 kg tamanho ofício (50 folhas)",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel ofício Chamequinho colorido A4 (rosa, amarelo, azul ou verde - 50 folhas)",
+       "qtd": 1,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas (não temos o Chamequinho colorido de 50). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel ofício branco tamanho A4",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Bloco pautado 50 folhas (com margem)",
+       "qtd": 1,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande Tamoio com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de palito de picolé colorido com 100 unidades (ponta redonda)",
+       "qtd": 2,
+       "cod": 1999,
+       "produto": "PALITO PICOLE COLORIDO C/50",
+       "marca": "ASSETE",
+       "preco": 8.9,
+       "obs": "Palito de picolé colorido com 50: 2 pacotes.",
+       "foto": "listas/fotos/1999.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Minidicionário da Língua Portuguesa Silveira Bueno, Editora FTD (novo acordo ortográfico)",
+       "qtd": 1,
+       "cod": 1001,
+       "produto": "DICIONARIO PORTUGUES-SILVEIRA BUENO",
+       "marca": "SILVEIRA B",
+       "preco": 16.9,
+       "obs": "Dicionário Silveira Bueno.",
+       "foto": "listas/fotos/1001.jpg",
+       "grupo": "Materiais complementares"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Todos os materiais deverão estar identificados com o nome completo da criança.",
+      "A entrega de todos os materiais deverá ser realizada diretamente à professora regente, no 1º dia de aula.",
+      "O livro literário será pedido no início do ano letivo. O material didático Bernoulli é vendido só pela Bookfair."
+     ],
+     "idade": "7 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-ano3.pdf",
+     "id": "reginapacis-ano3",
+     "ano": "3º Ano",
+     "orcamento": 671829,
+     "itens": [
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Língua Portuguesa)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Produção de Texto)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Matemática)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Geografia e História)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Ciências)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Pacote de papel colorsete tamanho A4 (qualquer cor)",
+       "qtd": 1,
+       "cod": 2054,
+       "produto": "COLORSETE A4 C/50 AZUL ROYAL/AZUL ESCURO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 com 50 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/2054.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel 60 kg tamanho ofício",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel ofício branco tamanho A4",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Tesoura de ponta redonda (com identificação)",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Régua de 30 cm (evitar as de metal e silicone)",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "obs": "Régua 30 cm reforçada Maxcril.",
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Lápis de escrever (todos com nome)",
+       "qtd": 4,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Borrachas brancas",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Apontador simples com depósito (com identificação)",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Vidro de cola (evitar cola em bastão)",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixa de lápis de cor (todos com nome)",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo com 12 cores de canetinha hidrocor (todas com nome)",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pincel chato nº 10 (com identificação)",
+       "qtd": 1,
+       "cod": 6378,
+       "produto": "PINCEL CHATO 10",
+       "marca": "TIGRE",
+       "preco": 2.5,
+       "obs": "Pincel chato nº 10.",
+       "foto": "listas/fotos/6378.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pasta catálogo para Arte (20 folhas) (com identificação)",
+       "qtd": 1,
+       "cod": 6952,
+       "produto": "PASTA CATALOGO PRETA C/20",
+       "preco": 14.9,
+       "obs": "Pasta catálogo preta com 20 plásticos.",
+       "foto": "listas/fotos/6952.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pasta catálogo com 20 plásticos para Inglês - Portfólio (com identificação)",
+       "qtd": 1,
+       "cod": 6952,
+       "produto": "PASTA CATALOGO PRETA C/20",
+       "preco": 14.9,
+       "obs": "Pasta catálogo preta com 20 plásticos.",
+       "foto": "listas/fotos/6952.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pasta arquivo de elástico fina (com identificação)",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caneta marca-texto (com identificação)",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caneta hidrográfica preta ponta média 2,0 (com identificação)",
+       "qtd": 1,
+       "cod": 9405,
+       "produto": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "marca": "JOCAR",
+       "preco": 3.5,
+       "obs": "Caneta Jocar ponta dupla 0,4/2,0 preta.",
+       "foto": "listas/fotos/9405.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Bloco pautado 50 folhas (com margem)",
+       "qtd": 1,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande Tamoio com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de palito de picolé colorido com 100 unidades (ponta redonda)",
+       "qtd": 2,
+       "cod": 1999,
+       "produto": "PALITO PICOLE COLORIDO C/50",
+       "marca": "ASSETE",
+       "preco": 8.9,
+       "obs": "Palito de picolé colorido com 50: 2 pacotes.",
+       "foto": "listas/fotos/1999.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Minidicionário da Língua Portuguesa Silveira Bueno, Editora FTD (novo acordo ortográfico)",
+       "qtd": 1,
+       "cod": 1001,
+       "produto": "DICIONARIO PORTUGUES-SILVEIRA BUENO",
+       "marca": "SILVEIRA B",
+       "preco": 16.9,
+       "obs": "Dicionário Silveira Bueno.",
+       "foto": "listas/fotos/1001.jpg",
+       "grupo": "Materiais complementares"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Todos os materiais deverão estar identificados com o nome completo da criança.",
+      "A entrega de todos os materiais deverá ser realizada diretamente à professora regente, no 1º dia de aula.",
+      "O livro literário será pedido no início do ano letivo. O material didático Bernoulli é vendido só pela Bookfair."
+     ],
+     "idade": "8 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-ano4.pdf",
+     "id": "reginapacis-ano4",
+     "ano": "4º Ano",
+     "orcamento": 671830,
+     "itens": [
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Matemática)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Português)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Geografia)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (História)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Ciências)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Inglês)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Pasta com 50 plásticos para Artes (com identificação)",
+       "qtd": 1,
+       "cod": 6195,
+       "produto": "PASTA CATALOGO PRETA C/50",
+       "marca": "ACP",
+       "preco": 25.9,
+       "obs": "Pasta catálogo preta com 50 plásticos.",
+       "foto": "listas/fotos/6195.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel 60 kg A4 branco, 50 folhas",
+       "qtd": 1,
+       "cod": 5973,
+       "produto": "PAPEL 60KG A4 C/50",
+       "preco": 15.9,
+       "obs": "Papel 60 kg A4 com 50 folhas.",
+       "foto": "listas/fotos/5973.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel ofício branco tamanho A4",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel criativo color set A4, cores variadas, com 24 folhas",
+       "qtd": 1,
+       "cod": 4765,
+       "produto": "COLORSETE A4 C/48 CORES SORTIDAS",
+       "marca": "GRIFFE",
+       "preco": 18.9,
+       "obs": "Colorsete A4 cores sortidas com 48 folhas (não temos o de 24 folhas).",
+       "foto": "listas/fotos/4765.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo com 12 cores de canetinha hidrocor (todas com nome)",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixa de giz de cera, 12 cores (colocar nome em cada)",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Vidro de cola 110 g (evitar cola em bastão)",
+       "qtd": 1,
+       "cod": 815,
+       "produto": "COLA LIQUIDA 110GR-PRITT",
+       "marca": "PRITT",
+       "preco": 12.9,
+       "obs": "Cola Pritt 110 g.",
+       "foto": "listas/fotos/815.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Tesoura de ponta redonda (com identificação)",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Régua de 30 cm (evitar as de metal e silicone)",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "obs": "Régua 30 cm reforçada Maxcril.",
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Lápis de escrever (todos com nome)",
+       "qtd": 6,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Borracha (de preferência verde)",
+       "qtd": 1,
+       "cod": 7917,
+       "produto": "BORRACHA MERCUR CLEAN VERDE",
+       "marca": "MERCUR",
+       "preco": 3.0,
+       "obs": "Borracha Mercur Clean verde.",
+       "foto": "listas/fotos/7917.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixa de lápis de cor (todos com nome)",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Apontador simples",
+       "qtd": 1,
+       "cod": 14144,
+       "produto": "APONTADOR LEO S/D REDONDO-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.4,
+       "obs": "Apontador Leo sem depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14144.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Blocos de papel pautado frente e verso 50 folhas (com margem)",
+       "qtd": 2,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande Tamoio com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pasta de arquivo com elástico que ficará na mochila",
+       "qtd": 1,
+       "cod": 2231,
+       "produto": "PASTA PP 1CM-CRISTAL",
+       "preco": 3.5,
+       "obs": "Pasta PP 1 cm cristal.",
+       "foto": "listas/fotos/2231.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caneta marca-texto (com identificação)",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Minidicionário da Língua Portuguesa Silveira Bueno, Editora FTD (novo acordo ortográfico)",
+       "qtd": 1,
+       "cod": 1001,
+       "produto": "DICIONARIO PORTUGUES-SILVEIRA BUENO",
+       "marca": "SILVEIRA B",
+       "preco": 16.9,
+       "obs": "Dicionário Silveira Bueno.",
+       "foto": "listas/fotos/1001.jpg",
+       "grupo": "Materiais complementares"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Todos os materiais deverão estar identificados com o nome completo da criança.",
+      "A entrega de todos os materiais deverá ser realizada diretamente à professora regente, no 1º dia de aula.",
+      "O livro literário será pedido no início do ano letivo. O material didático Bernoulli é vendido só pela Bookfair."
+     ],
+     "idade": "9 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-ano5.pdf",
+     "id": "reginapacis-ano5",
+     "ano": "5º Ano",
+     "orcamento": 671831,
+     "itens": [
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Língua Portuguesa)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Matemática)",
+       "qtd": 1,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Geografia e História)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Ciências)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Inglês)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno brochurão de 80 folhas com pauta (Produção de Texto)",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno de desenho 275 x 200 mm, sem pauta, 60 folhas, para Artes (espiral)",
+       "qtd": 1,
+       "cod": 12411,
+       "produto": "CADERNO DESENHO CD 80F-(AZUL)",
+       "marca": "CREDEAL",
+       "preco": 14.9,
+       "obs": "Caderno de desenho capa dura 80 folhas azul (não temos o espiral de 60 folhas). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12411.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Apontador simples",
+       "qtd": 1,
+       "cod": 14144,
+       "produto": "APONTADOR LEO S/D REDONDO-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.4,
+       "obs": "Apontador Leo sem depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14144.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caneta hidrográfica preta (ponta grossa)",
+       "qtd": 1,
+       "cod": 9405,
+       "produto": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "marca": "JOCAR",
+       "preco": 3.5,
+       "obs": "Caneta Jocar ponta dupla 0,4/2,0 preta.",
+       "foto": "listas/fotos/9405.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caneta preta permanente (retroprojetor)",
+       "qtd": 1,
+       "cod": 9405,
+       "produto": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
+       "marca": "JOCAR",
+       "preco": 3.5,
+       "obs": "Retroprojetor Jocar ponta dupla 0,4/2,0 preto.",
+       "foto": "listas/fotos/9405.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caneta marca-texto",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Lápis de escrever (todos com nome)",
+       "qtd": 6,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Caixa de lápis de cor (todos com nome)",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Borrachas brancas",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Vidro de cola (evitar cola em bastão)",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Tesoura de ponta redonda (com identificação)",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Régua de 30 cm (evitar as de metal e silicone)",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "obs": "Régua 30 cm reforçada Maxcril.",
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Jogo de canetinha, 12 cores",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de post-it (pequeno), 5 x 3,5 cm em média",
+       "qtd": 1,
+       "cod": 6619,
+       "produto": "POST-IT 38X50 C/4X100 AMARELO",
+       "marca": "MP/JOC/NFX",
+       "preco": 8.9,
+       "obs": "Post-it 38 x 50 mm com 4 blocos de 100.",
+       "foto": "listas/fotos/6619.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Calculadora simples, sem som (com identificação)",
+       "qtd": 1,
+       "cod": 14284,
+       "produto": "CALCULADORA (M) CCD-9814",
+       "marca": "DOTAD",
+       "preco": 12.9,
+       "obs": "Calculadora média CCD-9814.",
+       "foto": "listas/fotos/14284.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Bloco de papel pautado frente e verso 50 folhas (com margem)",
+       "qtd": 1,
+       "cod": 212,
+       "produto": "BLOCO PAUTADO GRD C/50FL-TAMOIOS",
+       "marca": "TAMOIOS",
+       "preco": 15.9,
+       "obs": "Bloco pautado grande Tamoio com 50 folhas.",
+       "foto": "listas/fotos/212.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de papel ofício branco tamanho A4",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Minidicionário da Língua Portuguesa Silveira Bueno, Editora FTD (novo acordo ortográfico)",
+       "qtd": 1,
+       "cod": 1001,
+       "produto": "DICIONARIO PORTUGUES-SILVEIRA BUENO",
+       "marca": "SILVEIRA B",
+       "preco": 16.9,
+       "obs": "Dicionário Silveira Bueno.",
+       "foto": "listas/fotos/1001.jpg",
+       "grupo": "Materiais complementares"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Todos os materiais deverão estar identificados com o nome completo da criança.",
+      "A entrega de todos os materiais deverá ser realizada diretamente à professora regente, no 1º dia de aula.",
+      "Ao longo do ano, os alunos utilizam os livros físicos da biblioteca e indicações da Árvore Livros."
+     ],
+     "idade": "10 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-ano6.pdf",
+     "id": "reginapacis-ano6",
+     "ano": "6º Ano",
+     "orcamento": 671832,
+     "itens": [
+      {
+       "descricao": "Março: A turma dos tigres - O forte dos esqueletos, Thomas Brezina (Ática)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Obras literárias"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Língua Portuguesa e Matemática)",
+       "qtd": 2,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno 60 folhas (Geografia, Ciências, História e Redação)",
+       "qtd": 4,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno 48 folhas (Inglês, Ensino Religioso e Filosofia/Socioemocional)",
+       "qtd": 3,
+       "cod": 12408,
+       "produto": "CADERNO CD 48F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 7.9,
+       "obs": "Caderno capa dura Credeal 48 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12408.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Lápis",
+       "qtd": 1,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Lapiseira",
+       "qtd": 1,
+       "cod": 15076,
+       "produto": "LAPISEIRA 0.7-LEO E LEO POP CORES",
+       "marca": "LEO E LEO",
+       "preco": 1.9,
+       "obs": "Lapiseira Leo e Leo Pop 0,7. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15076.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Canetas",
+       "qtd": 1,
+       "cod": 553,
+       "produto": "CANETA BIC CRISTAL-PRETA",
+       "marca": "BIC",
+       "preco": 1.3,
+       "obs": "Caneta Bic cristal preta.",
+       "foto": "listas/fotos/553.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Canetinha hidrocor",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Borracha",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Tesoura (sem ponta)",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Cola",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Régua",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "obs": "Régua 30 cm reforçada Maxcril.",
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Apontador",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Transferidor",
+       "qtd": 1,
+       "cod": 3087,
+       "produto": "TRANSFERIDOR 180º-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 2.9,
+       "obs": "Transferidor 180º Maxcril.",
+       "foto": "listas/fotos/3087.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Marca-texto",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Os cadernos podem ser brochurão ou espiral; não são permitidos fichário, caderno inteligente ou de 10 matérias.",
+      "Todos os materiais devem ser etiquetados com o nome do aluno e o ano escolar.",
+      "Os materiais devem ser repostos ao longo do ano de acordo com a necessidade."
+     ],
+     "idade": "11 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-ano7.pdf",
+     "id": "reginapacis-ano7",
+     "ano": "7º Ano",
+     "orcamento": 671833,
+     "itens": [
+      {
+       "descricao": "Março: O menino no espelho, Fernando Sabino (Record)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Obras literárias"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Língua Portuguesa e Matemática)",
+       "qtd": 2,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno 60 folhas (Geografia, Ciências, História e Redação)",
+       "qtd": 4,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno 48 folhas (Inglês, Ensino Religioso e Filosofia/Socioemocional)",
+       "qtd": 3,
+       "cod": 12408,
+       "produto": "CADERNO CD 48F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 7.9,
+       "obs": "Caderno capa dura Credeal 48 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12408.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Lápis",
+       "qtd": 1,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Lapiseira",
+       "qtd": 1,
+       "cod": 15076,
+       "produto": "LAPISEIRA 0.7-LEO E LEO POP CORES",
+       "marca": "LEO E LEO",
+       "preco": 1.9,
+       "obs": "Lapiseira Leo e Leo Pop 0,7. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15076.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Canetas",
+       "qtd": 1,
+       "cod": 553,
+       "produto": "CANETA BIC CRISTAL-PRETA",
+       "marca": "BIC",
+       "preco": 1.3,
+       "obs": "Caneta Bic cristal preta.",
+       "foto": "listas/fotos/553.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Canetinha hidrocor",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Borracha",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Tesoura (sem ponta)",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Cola",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Régua",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "obs": "Régua 30 cm reforçada Maxcril.",
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Apontador",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Transferidor",
+       "qtd": 1,
+       "cod": 3087,
+       "produto": "TRANSFERIDOR 180º-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 2.9,
+       "obs": "Transferidor 180º Maxcril.",
+       "foto": "listas/fotos/3087.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Marca-texto",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Os cadernos podem ser brochurão ou espiral; não são permitidos fichário, caderno inteligente ou de 10 matérias.",
+      "Todos os materiais devem ser etiquetados com o nome do aluno e o ano escolar.",
+      "Os materiais devem ser repostos ao longo do ano de acordo com a necessidade."
+     ],
+     "idade": "12 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-ano8.pdf",
+     "id": "reginapacis-ano8",
+     "ano": "8º Ano",
+     "orcamento": 671834,
+     "itens": [
+      {
+       "descricao": "Março: O oitavo vilarejo, Gustavo Rosseb (Jangada)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Obras literárias"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Língua Portuguesa e Matemática)",
+       "qtd": 2,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno 60 folhas (Geografia, Ciências, História e Redação)",
+       "qtd": 4,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno 48 folhas (Inglês, Ensino Religioso e Filosofia/Socioemocional)",
+       "qtd": 3,
+       "cod": 12408,
+       "produto": "CADERNO CD 48F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 7.9,
+       "obs": "Caderno capa dura Credeal 48 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12408.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Lápis",
+       "qtd": 1,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Lapiseira",
+       "qtd": 1,
+       "cod": 15076,
+       "produto": "LAPISEIRA 0.7-LEO E LEO POP CORES",
+       "marca": "LEO E LEO",
+       "preco": 1.9,
+       "obs": "Lapiseira Leo e Leo Pop 0,7. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15076.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Canetas",
+       "qtd": 1,
+       "cod": 553,
+       "produto": "CANETA BIC CRISTAL-PRETA",
+       "marca": "BIC",
+       "preco": 1.3,
+       "obs": "Caneta Bic cristal preta.",
+       "foto": "listas/fotos/553.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Canetinha hidrocor",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Borracha",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Tesoura (sem ponta)",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Cola",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Régua",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "obs": "Régua 30 cm reforçada Maxcril.",
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Apontador",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Transferidor",
+       "qtd": 1,
+       "cod": 3087,
+       "produto": "TRANSFERIDOR 180º-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 2.9,
+       "obs": "Transferidor 180º Maxcril.",
+       "foto": "listas/fotos/3087.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Marca-texto",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Os cadernos podem ser brochurão ou espiral; não são permitidos fichário, caderno inteligente ou de 10 matérias.",
+      "Todos os materiais devem ser etiquetados com o nome do aluno e o ano escolar.",
+      "Os materiais devem ser repostos ao longo do ano de acordo com a necessidade."
+     ],
+     "idade": "13 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-ano9.pdf",
+     "id": "reginapacis-ano9",
+     "ano": "9º Ano",
+     "orcamento": 671835,
+     "itens": [
+      {
+       "descricao": "Março: A extraordinária garota chamada Estrela, Jerry Spinelli (Gutenberg)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Obras literárias"
+      },
+      {
+       "descricao": "Caderno brochurão de 96 folhas com pauta (Língua Portuguesa e 2 de Matemática)",
+       "qtd": 3,
+       "cod": 8885,
+       "produto": "CADERNO CD 96F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 11.9,
+       "obs": "Caderno capa dura Credeal 96 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8885.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno 60 folhas (Geografia, História, Biologia, Física, Química e Redação)",
+       "qtd": 6,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas (não temos 60 folhas). Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno 48 folhas (Inglês, Ensino Religioso e Filosofia/Socioemocional)",
+       "qtd": 3,
+       "cod": 12408,
+       "produto": "CADERNO CD 48F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 7.9,
+       "obs": "Caderno capa dura Credeal 48 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12408.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Lápis",
+       "qtd": 1,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Lapiseira",
+       "qtd": 1,
+       "cod": 15076,
+       "produto": "LAPISEIRA 0.7-LEO E LEO POP CORES",
+       "marca": "LEO E LEO",
+       "preco": 1.9,
+       "obs": "Lapiseira Leo e Leo Pop 0,7. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15076.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Canetas",
+       "qtd": 1,
+       "cod": 553,
+       "produto": "CANETA BIC CRISTAL-PRETA",
+       "marca": "BIC",
+       "preco": 1.3,
+       "obs": "Caneta Bic cristal preta.",
+       "foto": "listas/fotos/553.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Canetinha hidrocor",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores.",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Borracha",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Tesoura (sem ponta)",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Cola",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Régua",
+       "qtd": 1,
+       "cod": 2641,
+       "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 3.9,
+       "obs": "Régua 30 cm reforçada Maxcril.",
+       "foto": "listas/fotos/2641.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Apontador",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Transferidor",
+       "qtd": 1,
+       "cod": 3087,
+       "produto": "TRANSFERIDOR 180º-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 2.9,
+       "obs": "Transferidor 180º Maxcril.",
+       "foto": "listas/fotos/3087.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Marca-texto",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Kit individual sugerido"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Todos os materiais devem ser etiquetados com o nome do aluno e o ano escolar.",
+      "Os materiais devem ser repostos ao longo do ano de acordo com a necessidade."
+     ],
+     "idade": "14 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-em1.pdf",
+     "id": "reginapacis-em1",
+     "ano": "1ª Série - Ensino Médio",
+     "orcamento": 671836,
+     "itens": [
+      {
+       "descricao": "A vida que ninguém vê, Eliane Brum (Arquipélago)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Obras literárias"
+      },
+      {
+       "descricao": "Melhores poemas: Cecília Meireles (Global)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Obras literárias"
+      },
+      {
+       "descricao": "Cadernos pautados, 1 para cada disciplina (Biologia, Física, Química, Teologia, Filosofia, Sociologia, Geografia, História, Inglês, Língua Portuguesa, Literatura, Redação, Projeto de Vida e Matemática)",
+       "qtd": 14,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno pautado para o Itinerário Formativo escolhido pelo aluno",
+       "qtd": 1,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Estojo completo: transferidor",
+       "qtd": 1,
+       "cod": 3087,
+       "produto": "TRANSFERIDOR 180º-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 2.9,
+       "obs": "Transferidor 180º Maxcril.",
+       "foto": "listas/fotos/3087.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: lápis de escrever",
+       "qtd": 1,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: borracha",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: apontador",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: caneta esferográfica",
+       "qtd": 1,
+       "cod": 553,
+       "produto": "CANETA BIC CRISTAL-PRETA",
+       "marca": "BIC",
+       "preco": 1.3,
+       "obs": "Caneta Bic cristal preta.",
+       "foto": "listas/fotos/553.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: caneta marca-texto",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: caneta preta ponta média porosa",
+       "qtd": 1,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: cola branca",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Jaleco branco para uso no Laboratório de Ciências (manga comprida)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de folhas coloridas A4, 100 folhas",
+       "qtd": 1,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Materiais complementares"
+      },
+      {
+       "descricao": "Pacote de folhas brancas A4, 100 folhas",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais complementares"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Os materiais devem ser identificados com o nome do aluno."
+     ],
+     "idade": "15 anos"
+    },
+    {
+     "original": "listas/originais/reginapacis-em2.pdf",
+     "id": "reginapacis-em2",
+     "ano": "2ª Série - Ensino Médio",
+     "orcamento": 671837,
+     "itens": [
+      {
+       "descricao": "Dom Casmurro, Machado de Assis (Ática)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Obras literárias"
+      },
+      {
+       "descricao": "Triste fim de Policarpo Quaresma, Lima Barreto (Ática)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Obras literárias"
+      },
+      {
+       "descricao": "Cadernos pautados, 1 para cada disciplina (Língua Portuguesa, Redação, Literatura, Língua Inglesa, Matemática, Biologia, Química, Física, Geografia, História, Filosofia/Sociologia, Teologia, Projeto de Vida, Sustentabilidade)",
+       "qtd": 15,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Cadernos para os itinerários formativos escolhidos pelo aluno",
+       "qtd": 2,
+       "cod": 10906,
+       "produto": "CADERNO CD 80F CREDEAL (AZUL)",
+       "marca": "CREDEAL",
+       "preco": 9.9,
+       "obs": "Caderno capa dura Credeal 80 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/10906.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Caderno de desenho com 48 folhas, para Arte",
+       "qtd": 1,
+       "cod": 10911,
+       "produto": "CADERNO DESENHO CARTONADO 48F-CREDEAL",
+       "marca": "CREDEAL",
+       "preco": 6.9,
+       "obs": "Caderno de desenho cartonado Credeal 48 folhas.",
+       "foto": "listas/fotos/10911.jpg",
+       "grupo": "Cadernos"
+      },
+      {
+       "descricao": "Estojo completo: transferidor",
+       "qtd": 1,
+       "cod": 3087,
+       "produto": "TRANSFERIDOR 180º-MAXCRIL",
+       "marca": "MAXCRIL",
+       "preco": 2.9,
+       "obs": "Transferidor 180º Maxcril.",
+       "foto": "listas/fotos/3087.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: lápis de escrever",
+       "qtd": 1,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: borracha",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: apontador",
+       "qtd": 1,
+       "cod": 15332,
+       "produto": "APONTADOR LEO C/D MINI-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.5,
+       "obs": "Apontador Leo mini com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15332.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: caneta esferográfica",
+       "qtd": 1,
+       "cod": 553,
+       "produto": "CANETA BIC CRISTAL-PRETA",
+       "marca": "BIC",
+       "preco": 1.3,
+       "obs": "Caneta Bic cristal preta.",
+       "foto": "listas/fotos/553.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: caneta marca-texto",
+       "qtd": 1,
+       "cod": 11981,
+       "produto": "MARCA TEXTO JOCAR-AMARELO",
+       "marca": "JOCAR",
+       "preco": 2.0,
+       "obs": "Marca-texto Jocar amarelo. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/11981.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: caneta preta ponta média porosa",
+       "qtd": 1,
+       "cod": 559,
+       "produto": "CANETA CIS FINE FUTURA PRETA",
+       "marca": "CIS",
+       "preco": 5.9,
+       "obs": "Caneta Cis Fine preta.",
+       "foto": "listas/fotos/559.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: cola branca",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Estojo completo: tesoura sem ponta",
+       "qtd": 1,
+       "cod": 6634,
+       "produto": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint.",
+       "foto": "listas/fotos/6634.jpg",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Jaleco branco para uso no Laboratório de Ciências (manga comprida)",
+       "qtd": 1,
+       "status": "nao_temos",
+       "obs": "Este item não faz parte do nosso mix.",
+       "grupo": "Materiais de uso individual"
+      },
+      {
+       "descricao": "Pacote de folhas coloridas A4, 100 folhas",
+       "qtd": 1,
+       "cod": 3975,
+       "produto": "PAPEL A4 COLOR. C/100-AZUL",
+       "marca": "CHAMEQUINH",
+       "preco": 10.9,
+       "obs": "Papel A4 colorido com 100 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/3975.jpg",
+       "grupo": "Materiais complementares"
+      },
+      {
+       "descricao": "Pacote de folhas brancas A4, 100 folhas",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Materiais complementares"
+      },
+      {
+       "descricao": "Etiquetas para identificar o material com o nome da criança",
+       "qtd": 1,
+       "cod": 6324,
+       "produto": "ETIQUETA PREÇO (M)-ROLO",
+       "marca": "READY",
+       "preco": 1.5,
+       "obs": "Etiqueta adesiva em rolo.",
+       "foto": "listas/fotos/6324.jpg",
+       "grupo": "Materiais de uso individual"
+      }
+     ],
+     "observacoes": [
+      "Os materiais devem ser identificados com o nome do aluno.",
+      "Os itinerários formativos serão escolhidos pelos estudantes no início do ano letivo."
+     ],
+     "idade": "16 anos"
+    }
+   ]
+  },
+  {
    "id": "marista",
    "nome": "Colégio Marista Sete Lagoas",
    "listas": [
@@ -48150,5 +52618,5 @@
    ]
   }
  ],
- "atualizado": "10/12/2026 11:40"
+ "atualizado": "10/12/2026 17:06"
 }
