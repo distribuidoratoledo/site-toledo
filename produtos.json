@@ -6241,7 +6241,7 @@
      "marca": "TILIBRA",
      "preco": 27.9,
      "img": "produtos/12761.jpg",
-     "saldo": 35
+     "saldo": 34
     },
     {
      "cod": 15135,
@@ -6298,7 +6298,7 @@
      "marca": "SD",
      "preco": 27.9,
      "img": "produtos/13217.jpg",
-     "saldo": 26
+     "saldo": 25
     },
     {
      "cod": 14709,
@@ -9109,7 +9109,7 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14788.jpg",
-     "saldo": 38,
+     "saldo": 37,
      "nova": 1
     },
     {
@@ -10383,7 +10383,7 @@
      "marca": "APLICOLA",
      "preco": 22.9,
      "img": "produtos/14421.jpg",
-     "saldo": 188,
+     "saldo": 184,
      "nova": 1
     },
     {
@@ -10628,7 +10628,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 3009
+     "saldo": 3005
     },
     {
      "cod": 14619,
@@ -10871,7 +10871,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3845
+     "saldo": 3835
     },
     {
      "cod": 4389,
@@ -11816,7 +11816,7 @@
      "marca": "ACC",
      "preco": 13.9,
      "img": "produtos/1536.jpg",
-     "saldo": 211
+     "saldo": 210
     },
     {
      "cod": 1537,
@@ -11856,7 +11856,7 @@
      "marca": "ACC",
      "preco": 25.9,
      "img": "produtos/4361.jpg",
-     "saldo": 35
+     "saldo": 34
     },
     {
      "cod": 12117,
@@ -12977,7 +12977,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 312
+     "saldo": 301
     },
     {
      "cod": 2007,
@@ -13104,7 +13104,7 @@
      "marca": "MASTERPRIN",
      "preco": 18.9,
      "img": "produtos/4344.jpg",
-     "saldo": 27
+     "saldo": 25
     },
     {
      "cod": 2113,
@@ -18512,7 +18512,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3060.jpg",
-     "saldo": 356,
+     "saldo": 354,
      "un": "MT"
     },
     {
@@ -18612,7 +18612,7 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3071.jpg",
-     "saldo": 607,
+     "saldo": 604,
      "un": "MT"
     },
     {
@@ -22367,7 +22367,7 @@
      "marca": "SCRITY",
      "preco": 0.3,
      "img": "produtos/1042.jpg",
-     "saldo": 4373
+     "saldo": 4353
     },
     {
      "cod": 1045,
@@ -22463,7 +22463,7 @@
      "marca": "SCRITY",
      "preco": 0.15,
      "img": "produtos/1098.jpg",
-     "saldo": 687
+     "saldo": 667
     },
     {
      "cod": 1095,
@@ -25830,7 +25830,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 1031,
+     "saldo": 1028,
      "nova": 1
     },
     {
@@ -25855,7 +25855,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 800,
+     "saldo": 799,
      "nova": 1
     },
     {
@@ -26252,7 +26252,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/4618.jpg",
-     "saldo": 443
+     "saldo": 442
     },
     {
      "cod": 4617,
@@ -26724,7 +26724,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 216
+     "saldo": 215
     },
     {
      "cod": 3731,
@@ -26844,7 +26844,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 217
+     "saldo": 216
     },
     {
      "cod": 2491,
@@ -26860,7 +26860,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 197
+     "saldo": 196
     },
     {
      "cod": 7352,
@@ -26946,7 +26946,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/7659.jpg",
-     "saldo": 46
+     "saldo": 45
     },
     {
      "cod": 8361,
@@ -26978,7 +26978,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 941
+     "saldo": 939
     },
     {
      "cod": 880,
@@ -28345,7 +28345,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 188
+     "saldo": 185
     },
     {
      "cod": 3951,
@@ -29481,6 +29481,15 @@
      "un": "KG"
     },
     {
+     "cod": 2713,
+     "nome": "SACO 20X45 (0.6) TRANSPARENTE",
+     "marca": "MP",
+     "preco": 32.9,
+     "img": "produtos/2713.jpg",
+     "saldo": 1,
+     "un": "KG"
+    },
+    {
      "cod": 2714,
      "nome": "SACO 22X28 (0.6) TRANSPARENTE",
      "marca": "MP",
@@ -29693,7 +29702,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/3652.jpg",
-     "saldo": 56,
+     "saldo": 55,
      "un": "KG"
     },
     {
@@ -30094,7 +30103,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 92
+     "saldo": 72
     },
     {
      "cod": 2824,
@@ -30102,7 +30111,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 235
+     "saldo": 233
     },
     {
      "cod": 10972,
@@ -30110,7 +30119,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 785
+     "saldo": 783
     },
     {
      "cod": 2826,
@@ -30126,7 +30135,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/2827.jpg",
-     "saldo": 86
+     "saldo": 85
     },
     {
      "cod": 4362,
@@ -30594,7 +30603,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/253.jpg",
-     "saldo": 305,
+     "saldo": 302,
      "un": "KG"
     },
     {
@@ -30847,7 +30856,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1995
+     "saldo": 1985
     },
     {
      "cod": 2896,
@@ -30871,7 +30880,7 @@
      "marca": "GERAPLAST",
      "preco": 21.9,
      "img": "produtos/2897.jpg",
-     "saldo": 95
+     "saldo": 94
     },
     {
      "cod": 2898,
@@ -30879,7 +30888,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 593
+     "saldo": 591
     },
     {
      "cod": 2900,
@@ -30911,7 +30920,7 @@
      "marca": "GERAPLAST",
      "preco": 46.9,
      "img": "produtos/2902.jpg",
-     "saldo": 21
+     "saldo": 20
     }
    ]
   },
@@ -30995,7 +31004,7 @@
      "marca": "PACKSEVEN",
      "preco": 69.9,
      "img": "produtos/269.jpg",
-     "saldo": 118
+     "saldo": 117
     },
     {
      "cod": 10990,
@@ -31217,7 +31226,7 @@
      "marca": "RIO BRANCO",
      "preco": 4.5,
      "img": "produtos/2762.jpg",
-     "saldo": 209
+     "saldo": 204
     },
     {
      "cod": 2763,
@@ -31273,7 +31282,7 @@
      "marca": "IEC",
      "preco": 5.9,
      "img": "produtos/2785.jpg",
-     "saldo": 153
+     "saldo": 148
     },
     {
      "cod": 2786,
@@ -31281,7 +31290,7 @@
      "marca": "IEC",
      "preco": 6.9,
      "img": "produtos/2786.jpg",
-     "saldo": 177
+     "saldo": 180
     },
     {
      "cod": 13529,
@@ -32886,7 +32895,7 @@
      "marca": "",
      "preco": 24.9,
      "img": "produtos/1195.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 1197,
@@ -33610,14 +33619,6 @@
      "saldo": 4
     },
     {
-     "cod": 8295,
-     "nome": "LUVA NITRILICA-P C/100 PRETA SEM PO",
-     "marca": "",
-     "preco": 32.9,
-     "img": "produtos/8295.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 1801,
      "nome": "LUVA VINIFLEX-P C/100 VABENE SEM PO",
      "marca": "",
@@ -33832,7 +33833,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 521
+     "saldo": 518
     },
     {
      "cod": 11840,
@@ -34920,7 +34921,7 @@
      "marca": "LEO E LEO",
      "preco": 0.8,
      "img": "produtos/15336.jpg",
-     "saldo": 390,
+     "saldo": 389,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -34931,7 +34932,7 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AMARELO": 64,
+      "AMARELO": 63,
       "AZUL": 64,
       "ROSA": 64,
       "VERDE": 64,
@@ -35916,14 +35917,14 @@
      "marca": "MASTERPRIN",
      "preco": 2.0,
      "img": "produtos/6050.jpg",
-     "saldo": 184,
+     "saldo": 182,
      "cores": [
       {
        "cod": 6050,
        "cor": "Amarelo",
        "nome": "MARCA TEXTO MASTERPRINT-AMARELO",
        "img": "produtos/6050.jpg",
-       "saldo": 184
+       "saldo": 182
       },
       {
        "cod": 6051,
@@ -36433,7 +36434,7 @@
      "marca": "LEOTACK",
      "preco": 6.9,
      "img": "produtos/7619.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "un": "MT"
     },
     {
