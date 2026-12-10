@@ -2958,7 +2958,7 @@
       "ROSA"
      ],
      "saldo_cor": {
-      "AMARELO": 90,
+      "AMARELO": 88,
       "LARANJA": 96,
       "ROSA": 96
      }
@@ -3552,14 +3552,14 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.SLIM.JOCAR-PRETO",
        "img": "produtos/7533.jpg",
-       "saldo": 113
+       "saldo": 111
       },
       {
        "cod": 7532,
        "cor": "Vermelho",
        "nome": "PINCEL ATOM.SLIM.JOCAR-VERMELHO",
        "img": "produtos/7532.jpg",
-       "saldo": 370
+       "saldo": 368
       }
      ]
     },
@@ -4833,8 +4833,8 @@
      ],
      "saldo_cor": {
       "AZUL": 33,
-      "ROSA": 33,
-      "ROXO": 35,
+      "ROSA": 32,
+      "ROXO": 34,
       "VERDE-ÁGUA": 34
      }
     },
@@ -7778,7 +7778,7 @@
      "marca": "CREDEAL",
      "preco": 16.9,
      "img": "produtos/8245.jpg",
-     "saldo": 24
+     "saldo": 23
     },
     {
      "cod": 6295,
@@ -8035,7 +8035,7 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/12808.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 8235,
@@ -8075,7 +8075,7 @@
      "marca": "CREDEAL",
      "preco": 14.9,
      "img": "produtos/8890.jpg",
-     "saldo": 23
+     "saldo": 20
     },
     {
      "cod": 12978,
@@ -8115,7 +8115,7 @@
      "marca": "CREDEAL",
      "preco": 16.9,
      "img": "produtos/12440.jpg",
-     "saldo": 30
+     "saldo": 27
     },
     {
      "cod": 6296,
@@ -8944,7 +8944,7 @@
      "marca": "CREDEAL",
      "preco": 9.9,
      "img": "produtos/11448.jpg",
-     "saldo": 20
+     "saldo": 19
     },
     {
      "cod": 8813,
@@ -10509,7 +10509,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1872,
+     "saldo": 1871,
      "nova": 1
     },
     {
@@ -10712,7 +10712,7 @@
        "cor": "Vermelho",
        "nome": "DUREX COLOR.12X10M-VERMELHO",
        "img": "produtos/1027.jpg",
-       "saldo": 537
+       "saldo": 536
       }
      ]
     },
@@ -12152,7 +12152,7 @@
      "marca": "GRIFFE",
      "preco": 3.0,
      "img": "produtos/2603.jpg",
-     "saldo": 44
+     "saldo": 43
     },
     {
      "cod": 2604,
@@ -17146,19 +17146,27 @@
      ]
     },
     {
+     "cod": 13818,
+     "nome": "PASTA PP 1CM POLIBRAS-VERMELHA",
+     "marca": "",
+     "preco": 3.5,
+     "img": "produtos/13818.jpg",
+     "saldo": 1
+    },
+    {
      "cod": 2231,
      "nome": "PASTA PP 1CM TRANSPARENTE",
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 182,
+     "saldo": 173,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 182
+       "saldo": 173
       },
       {
        "cod": 6797,
@@ -17423,7 +17431,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/12934.jpg",
-     "saldo": 131
+     "saldo": 130
     },
     {
      "cod": 12935,
@@ -18184,7 +18192,7 @@
      "marca": "TRIS",
      "preco": 5.9,
      "img": "produtos/14596.jpg",
-     "saldo": 69,
+     "saldo": 68,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -18194,7 +18202,7 @@
      ],
      "saldo_cor": {
       "AZUL": 18,
-      "ROSA": 15,
+      "ROSA": 14,
       "ROXO": 18,
       "VERDE": 18
      }
@@ -25916,7 +25924,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 1001,
+     "saldo": 1000,
      "nova": 1
     },
     {
@@ -27224,7 +27232,7 @@
      "marca": "RIOPLASTIC",
      "preco": 9.9,
      "img": "produtos/2495.jpg",
-     "saldo": 119
+     "saldo": 118
     },
     {
      "cod": 14028,
@@ -27273,7 +27281,7 @@
      "marca": "PLASZOM",
      "preco": 11.9,
      "img": "produtos/15028.jpg",
-     "saldo": 193,
+     "saldo": 192,
      "nova": 1
     },
     {
@@ -27406,7 +27414,7 @@
      "marca": "TOTALPLAST",
      "preco": 38.9,
      "img": "produtos/11683.jpg",
-     "saldo": 39
+     "saldo": 38
     },
     {
      "cod": 11682,
@@ -28439,7 +28447,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 185
+     "saldo": 184
     },
     {
      "cod": 3951,
@@ -28518,7 +28526,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/30.jpg",
-     "saldo": 16
+     "saldo": 14
     },
     {
      "cod": 31,
@@ -28728,14 +28736,6 @@
      "preco": 229.9,
      "img": "produtos/7818.jpg",
      "saldo": 5
-    },
-    {
-     "cod": 1343,
-     "nome": "FORMA ALUM. BOLO INGLES C/100",
-     "marca": "",
-     "preco": 62.9,
-     "img": "produtos/1343.jpg",
-     "saldo": 1
     },
     {
      "cod": 1852,
@@ -29607,7 +29607,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/2718.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "un": "KG"
     },
     {
@@ -29868,7 +29868,7 @@
      "marca": "KROMASA",
      "preco": 2.9,
      "img": "produtos/2766.jpg",
-     "saldo": 629
+     "saldo": 609
     },
     {
      "cod": 2767,
@@ -30487,7 +30487,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 2069,
+     "saldo": 2065,
      "un": "KG"
     },
     {
@@ -30496,7 +30496,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 1220,
+     "saldo": 1216,
      "un": "KG"
     },
     {
@@ -30505,7 +30505,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 704,
+     "saldo": 700,
      "un": "KG"
     },
     {
@@ -30514,7 +30514,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 677,
+     "saldo": 673,
      "un": "KG"
     },
     {
@@ -30581,7 +30581,7 @@
      "marca": "CEPELMA",
      "preco": 28.9,
      "img": "produtos/242.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 243,
@@ -30589,7 +30589,7 @@
      "marca": "",
      "preco": 38.9,
      "img": "produtos/243.jpg",
-     "saldo": 86
+     "saldo": 85
     },
     {
      "cod": 244,
@@ -30854,7 +30854,7 @@
      "marca": "GERAPLAST",
      "preco": 21.9,
      "img": "produtos/2887.jpg",
-     "saldo": 93
+     "saldo": 92
     },
     {
      "cod": 2888,
@@ -31313,7 +31313,7 @@
      "marca": "CHIARA",
      "preco": 8.9,
      "img": "produtos/4285.jpg",
-     "saldo": 619
+     "saldo": 613
     },
     {
      "cod": 4936,
@@ -31321,7 +31321,7 @@
      "marca": "CHIARA",
      "preco": 9.9,
      "img": "produtos/4936.jpg",
-     "saldo": 332
+     "saldo": 327
     },
     {
      "cod": 2762,
@@ -31989,13 +31989,20 @@
      "saldo": 3
     },
     {
-     "cod": 14132,
+     "cod": 13751,
      "nome": "FITA CETIM N2 10MMX10MT",
      "marca": "PROGRESSO",
      "preco": 5.9,
-     "img": "produtos/14132.jpg",
+     "img": "produtos/13751.jpg",
      "saldo": 1,
      "cores": [
+      {
+       "cod": 13751,
+       "cor": "Azul Royal",
+       "nome": "FITA CETIM N2 10MMX10MT-AZUL ROYAL",
+       "img": "produtos/13751.jpg",
+       "saldo": 1
+      },
       {
        "cod": 14132,
        "cor": "Prata",
@@ -33806,7 +33813,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/1785.jpg",
-     "saldo": 756
+     "saldo": 746
     },
     {
      "cod": 1786,
@@ -33838,7 +33845,7 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/8292.jpg",
-     "saldo": 406
+     "saldo": 404
     },
     {
      "cod": 11792,
@@ -33950,7 +33957,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/3085.jpg",
-     "saldo": 161
+     "saldo": 159
     },
     {
      "cod": 7275,
@@ -34111,7 +34118,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 514
+     "saldo": 513
     },
     {
      "cod": 11840,
@@ -35224,7 +35231,7 @@
      "marca": "LEO E LEO",
      "preco": 1.0,
      "img": "produtos/15330.jpg",
-     "saldo": 219,
+     "saldo": 217,
      "nova": 1,
      "controle": [
       "LARANJA",
@@ -35234,11 +35241,11 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "ROXO": 49,
+      "ROXO": 48,
       "VERDE": 64,
       "LARANJA": 39,
       "PRETO": 42,
-      "ROSA": 39
+      "ROSA": 38
      }
     },
     {
