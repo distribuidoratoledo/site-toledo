@@ -822,7 +822,7 @@
      "marca": "MOLIN",
      "preco": 1.9,
      "img": "produtos/14462.jpg",
-     "saldo": 24,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -3920,6 +3920,13 @@
        "nome": "RETRO 1.0 PILOT-AZUL",
        "img": "produtos/2652.jpg",
        "saldo": 99
+      },
+      {
+       "cod": 2653,
+       "cor": "Preto",
+       "nome": "RETRO 1.0 PILOT-PRETO",
+       "img": "produtos/2653.jpg",
+       "saldo": 1
       },
       {
        "cod": 2654,
@@ -11850,7 +11857,7 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6612.jpg",
-     "saldo": 1
+     "saldo": 401
     },
     {
      "cod": 4361,
@@ -13108,7 +13115,7 @@
      "marca": "MASTERPRIN",
      "preco": 12.9,
      "img": "produtos/2099.jpg",
-     "saldo": 171
+     "saldo": 170
     },
     {
      "cod": 2100,
@@ -13397,6 +13404,22 @@
      "preco": 22.9,
      "img": "produtos/7337.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 2163,
+     "nome": "VERGE 180G C/50 BRANCO (CASCA OVO) MASTERPRINT",
+     "marca": "MASTERPRIN",
+     "preco": 19.9,
+     "img": "produtos/2163.jpg",
+     "saldo": 20
+    },
+    {
+     "cod": 7872,
+     "nome": "VERGE 180G C/50 BRANCO C/TEXT-MASTERPRINT",
+     "marca": "MASTERPRIN",
+     "preco": 19.9,
+     "img": "produtos/7872.jpg",
+     "saldo": 20
     },
     {
      "cod": 7335,
@@ -22513,7 +22536,7 @@
      "marca": "USA FOLIEN",
      "preco": 10.9,
      "img": "produtos/8715.jpg",
-     "saldo": 61
+     "saldo": 60
     },
     {
      "cod": 660,
@@ -22708,12 +22731,20 @@
      "saldo": 1
     },
     {
+     "cod": 13983,
+     "nome": "POLASEAL A3 303X426 (0.5) C/10",
+     "marca": "MASTERPRIN",
+     "preco": 12.9,
+     "img": "produtos/13983.jpg",
+     "saldo": 40
+    },
+    {
      "cod": 13982,
      "nome": "POLASEAL A4 220X307 (0.5) C/10",
      "marca": "MASTERPRIN",
      "preco": 10.9,
      "img": "produtos/13982.jpg",
-     "saldo": 172
+     "saldo": 672
     },
     {
      "cod": 13980,
@@ -22721,7 +22752,7 @@
      "marca": "PROLAM",
      "preco": 10.9,
      "img": "produtos/13980.jpg",
-     "saldo": 12
+     "saldo": 312
     },
     {
      "cod": 2422,
@@ -26363,7 +26394,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 635
+     "saldo": 634
     },
     {
      "cod": 177,
@@ -27233,7 +27264,7 @@
      "marca": "RIOPLASTIC",
      "preco": 9.9,
      "img": "produtos/2495.jpg",
-     "saldo": 118
+     "saldo": 117
     },
     {
      "cod": 14028,
@@ -28897,6 +28928,14 @@
      "saldo": 35
     },
     {
+     "cod": 4668,
+     "nome": "CANUDO SACHE 6MM PRETO C/100 (MEXEDOR)",
+     "marca": "",
+     "preco": 12.9,
+     "img": "produtos/4668.jpg",
+     "saldo": 1
+    },
+    {
      "cod": 654,
      "nome": "CANUDO SACHE 8MM C/100",
      "marca": "",
@@ -30488,7 +30527,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 2023,
+     "saldo": 1973,
      "un": "KG"
     },
     {
@@ -30497,7 +30536,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 1207,
+     "saldo": 1107,
      "un": "KG"
     },
     {
@@ -32902,7 +32941,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 84
+     "saldo": 81
     },
     {
      "cod": 2779,
@@ -33674,7 +33713,7 @@
      "marca": "REDINHA",
      "preco": 8.9,
      "img": "produtos/2609.jpg",
-     "saldo": 24
+     "saldo": 23
     },
     {
      "cod": 2610,
@@ -33910,6 +33949,14 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/10304.jpg",
+     "saldo": 3
+    },
+    {
+     "cod": 8294,
+     "nome": "LUVA NITRILICA-M C/100 PRETA SEM PO",
+     "marca": "",
+     "preco": 32.9,
+     "img": "produtos/8294.jpg",
      "saldo": 3
     },
     {
