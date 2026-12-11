@@ -155,14 +155,14 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 442,
+     "saldo": 440,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 442,
+       "saldo": 440,
        "nova": 1
       },
       {
@@ -335,6 +335,15 @@
      "preco": 29.9,
      "img": "produtos/10588.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 14667,
+     "nome": "CANETA CIS RETRO-MARKER HOP",
+     "marca": "CIS",
+     "preco": 6.9,
+     "img": "produtos/14667.jpg",
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 5300,
@@ -6077,7 +6086,7 @@
      "marca": "SD",
      "preco": 54.9,
      "img": "produtos/13102.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 8922,
@@ -6260,7 +6269,7 @@
      "marca": "CADERSIL",
      "preco": 41.9,
      "img": "produtos/12842.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 8401,
@@ -6284,7 +6293,7 @@
      "marca": "SD",
      "preco": 51.9,
      "img": "produtos/12964.jpg",
-     "saldo": 28
+     "saldo": 27
     },
     {
      "cod": 13181,
@@ -6293,14 +6302,6 @@
      "preco": 46.9,
      "img": "produtos/13181.jpg",
      "saldo": 5
-    },
-    {
-     "cod": 10894,
-     "nome": "CADERNO 10X1 160F-STAMP",
-     "marca": "CREDEAL",
-     "preco": 26.9,
-     "img": "produtos/10894.jpg",
-     "saldo": 1
     },
     {
      "cod": 14711,
@@ -6528,7 +6529,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/8247.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 12403,
@@ -6562,7 +6563,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/8253.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 14726,
@@ -6862,7 +6863,7 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/11460.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 13180,
@@ -7125,7 +7126,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/8395.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 12963,
@@ -7157,7 +7158,7 @@
      "marca": "TILIBRA",
      "preco": 29.9,
      "img": "produtos/7767.jpg",
-     "saldo": 21,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -7199,7 +7200,7 @@
      "marca": "SD",
      "preco": 39.9,
      "img": "produtos/12969.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 12777,
@@ -9610,7 +9611,7 @@
      "marca": "CADERSIL",
      "preco": 44.9,
      "img": "produtos/12889.jpg",
-     "saldo": 10
+     "saldo": 9
     },
     {
      "cod": 12857,
@@ -10559,7 +10560,7 @@
      "marca": "TEKBOND",
      "preco": 12.9,
      "img": "produtos/844.jpg",
-     "saldo": 30,
+     "saldo": 29,
      "nova": 1
     },
     {
@@ -10757,7 +10758,7 @@
      "marca": "REND/LEO",
      "preco": 8.9,
      "img": "produtos/11926.jpg",
-     "saldo": 53,
+     "saldo": 52,
      "nova": 1
     },
     {
@@ -11342,7 +11343,7 @@
      "marca": "JOCAR",
      "preco": 15.9,
      "img": "produtos/2301.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 2299,
@@ -14185,7 +14186,7 @@
        "cor": "Branca",
        "nome": "GUACHE 250ML ACRILEX-BRANCA",
        "img": "produtos/3022.jpg",
-       "saldo": 28,
+       "saldo": 27,
        "nova": 1
       },
       {
@@ -17528,14 +17529,14 @@
      "marca": "POLIBRAS",
      "preco": 7.9,
      "img": "produtos/2178.jpg",
-     "saldo": 42,
+     "saldo": 41,
      "cores": [
       {
        "cod": 2178,
        "cor": "Amarelo",
        "nome": "PASTA POLIONDA 5,5CM AMARELO",
        "img": "produtos/2178.jpg",
-       "saldo": 42
+       "saldo": 41
       },
       {
        "cod": 3871,
@@ -17556,7 +17557,7 @@
        "cor": "Vermelho",
        "nome": "PASTA POLIONDA 5,5CM VERMELHO",
        "img": "produtos/3872.jpg",
-       "saldo": 31
+       "saldo": 30
       }
      ]
     },
@@ -24145,7 +24146,7 @@
      "marca": "TODO LIVRO",
      "preco": 5.9,
      "img": "produtos/14663.jpg",
-     "saldo": 37,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -24227,7 +24228,7 @@
      "marca": "CULTURAMA",
      "preco": 4.9,
      "img": "produtos/14655.jpg",
-     "saldo": 134,
+     "saldo": 131,
      "nova": 1
     },
     {
@@ -27775,7 +27776,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 337,
+     "saldo": 334,
      "nova": 1
     },
     {
@@ -27793,7 +27794,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 350,
+     "saldo": 349,
      "nova": 1
     },
     {
@@ -27802,7 +27803,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 153,
+     "saldo": 152,
      "nova": 1
     },
     {
@@ -27811,7 +27812,7 @@
      "marca": "COPOBRAS",
      "preco": 39.9,
      "img": "produtos/2489.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -28018,7 +28019,7 @@
      "marca": "PRAFESTA",
      "preco": 6.9,
      "img": "produtos/1881.jpg",
-     "saldo": 28,
+     "saldo": 26,
      "nova": 1
     },
     {
@@ -28230,7 +28231,7 @@
      "marca": "COPOMAIS",
      "preco": 5.9,
      "img": "produtos/14410.jpg",
-     "saldo": 444,
+     "saldo": 441,
      "nova": 1
     },
     {
@@ -29276,7 +29277,7 @@
      "marca": "ABN",
      "preco": 57.9,
      "img": "produtos/6986.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -29369,7 +29370,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 667,
+     "saldo": 666,
      "nova": 1
     },
     {
@@ -29378,7 +29379,7 @@
      "marca": "BRASIPEL",
      "preco": 2.9,
      "img": "produtos/3951.jpg",
-     "saldo": 48,
+     "saldo": 50,
      "nova": 1
     },
     {
@@ -30624,7 +30625,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/2719.jpg",
-     "saldo": 97,
+     "saldo": 96,
      "un": "KG"
     },
     {
@@ -31208,7 +31209,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 178
+     "saldo": 177
     },
     {
      "cod": 10972,
@@ -31262,7 +31263,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2838.jpg",
-     "saldo": 137,
+     "saldo": 132,
      "un": "KG",
      "nova": 1
     },
@@ -31281,7 +31282,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2840.jpg",
-     "saldo": 186,
+     "saldo": 181,
      "un": "KG"
     },
     {
@@ -31546,7 +31547,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 1086,
+     "saldo": 1081,
      "un": "KG",
      "nova": 1
     },
@@ -31749,7 +31750,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/251.jpg",
-     "saldo": 331,
+     "saldo": 330,
      "un": "KG",
      "nova": 1
     },
@@ -32066,7 +32067,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 72
+     "saldo": 71
     },
     {
      "cod": 4314,
@@ -32099,7 +32100,7 @@
      "marca": "GERAPLAST",
      "preco": 112.9,
      "img": "produtos/2900.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -32108,7 +32109,7 @@
      "marca": "GERAPLAST",
      "preco": 34.9,
      "img": "produtos/2901.jpg",
-     "saldo": 71,
+     "saldo": 70,
      "nova": 1
     },
     {
@@ -32195,7 +32196,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 3488,
+     "saldo": 3428,
      "nova": 1
     },
     {
@@ -32432,7 +32433,7 @@
      "marca": "RIO BRANCO",
      "preco": 5.9,
      "img": "produtos/4935.jpg",
-     "saldo": 404
+     "saldo": 399
     },
     {
      "cod": 4285,
@@ -34277,7 +34278,7 @@
      "marca": "BOBMAX",
      "preco": 34.9,
      "img": "produtos/1156.jpg",
-     "saldo": 85
+     "saldo": 84
     },
     {
      "cod": 3410,
@@ -34792,7 +34793,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 215,
+     "saldo": 214,
      "nova": 1
     },
     {
@@ -35313,7 +35314,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 397,
+     "saldo": 391,
      "nova": 1
     },
     {
