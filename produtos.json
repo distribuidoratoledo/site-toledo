@@ -43,7 +43,7 @@
      "marca": "BIC",
      "preco": 13.9,
      "img": "produtos/548.jpg",
-     "saldo": 12,
+     "saldo": 11,
      "nova": 1
     },
     {
@@ -417,7 +417,7 @@
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO LOLLIPOP-PRETA",
        "img": "produtos/5296.jpg",
-       "saldo": 12
+       "saldo": 10
       },
       {
        "cod": 5298,
@@ -485,7 +485,7 @@
        "cor": "Rosa",
        "nome": "CANETA CIS SPIRO-ROSA",
        "img": "produtos/566.jpg",
-       "saldo": 135,
+       "saldo": 134,
        "nova": 1
       },
       {
@@ -4089,7 +4089,7 @@
      "marca": "FABER",
      "preco": 4.9,
      "img": "produtos/4463.jpg",
-     "saldo": 523,
+     "saldo": 522,
      "nova": 1
     },
     {
@@ -5227,7 +5227,7 @@
      "marca": "TILIBRA",
      "preco": 26.9,
      "img": "produtos/7110.jpg",
-     "saldo": 12
+     "saldo": 11
     },
     {
      "cod": 14280,
@@ -5571,7 +5571,7 @@
      "marca": "PANAMERICA",
      "preco": 1.5,
      "img": "produtos/315.jpg",
-     "saldo": 27
+     "saldo": 26
     },
     {
      "cod": 13533,
@@ -5588,7 +5588,7 @@
      "marca": "PANAMERICA",
      "preco": 2.5,
      "img": "produtos/6064.jpg",
-     "saldo": 41,
+     "saldo": 40,
      "nova": 1
     },
     {
@@ -9893,7 +9893,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/793.jpg",
-     "saldo": 13,
+     "saldo": 12,
      "nova": 1
     },
     {
@@ -9976,7 +9976,7 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/790.jpg",
-     "saldo": 14
+     "saldo": 11
     },
     {
      "cod": 797,
@@ -12408,7 +12408,7 @@
      "marca": "TILIBRA",
      "preco": 4.0,
      "img": "produtos/2602.jpg",
-     "saldo": 44,
+     "saldo": 40,
      "nova": 1
     },
     {
@@ -13493,7 +13493,7 @@
      "marca": "MASTERPRIN",
      "preco": 18.9,
      "img": "produtos/4344.jpg",
-     "saldo": 25,
+     "saldo": 24,
      "nova": 1
     },
     {
@@ -23087,7 +23087,7 @@
      "marca": "SCRITY",
      "preco": 0.2,
      "img": "produtos/1062.jpg",
-     "saldo": 5989,
+     "saldo": 5986,
      "nova": 1
     },
     {
@@ -23693,6 +23693,14 @@
      "preco": 21.9,
      "img": "produtos/2477.jpg",
      "saldo": 10
+    },
+    {
+     "cod": 6618,
+     "nome": "POST-IT 38X50 C/4X100 NEON",
+     "marca": "",
+     "preco": 9.9,
+     "img": "produtos/6618.jpg",
+     "saldo": 1
     },
     {
      "cod": 2478,
@@ -27137,7 +27145,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 632,
+     "saldo": 631,
      "nova": 1
     },
     {
@@ -27499,7 +27507,7 @@
      "marca": "ISOMAX",
      "preco": 10.9,
      "img": "produtos/772.jpg",
-     "saldo": 101,
+     "saldo": 85,
      "nova": 1
     },
     {
@@ -27743,7 +27751,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 340,
+     "saldo": 339,
      "nova": 1
     },
     {
@@ -27761,7 +27769,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 353,
+     "saldo": 352,
      "nova": 1
     },
     {
@@ -29879,7 +29887,7 @@
      "marca": "THEOTO",
      "preco": 5.9,
      "img": "produtos/1118.jpg",
-     "saldo": 77,
+     "saldo": 76,
      "nova": 1
     },
     {
@@ -31058,7 +31066,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/7178.jpg",
-     "saldo": 14,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -31067,7 +31075,7 @@
      "marca": "",
      "preco": 2.0,
      "img": "produtos/7176.jpg",
-     "saldo": 117,
+     "saldo": 107,
      "nova": 1
     },
     {
@@ -31167,7 +31175,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 270,
+     "saldo": 269,
      "nova": 1
     },
     {
@@ -31176,7 +31184,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 189
+     "saldo": 188
     },
     {
      "cod": 10972,
@@ -31184,7 +31192,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 697,
+     "saldo": 696,
      "nova": 1
     },
     {
@@ -31563,7 +31571,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 108,
+     "saldo": 107,
      "nova": 1
     }
    ]
@@ -31810,7 +31818,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 1976,
+     "saldo": 1876,
      "un": "MT",
      "nova": 1
     },
@@ -32547,7 +32555,7 @@
      "marca": "CIPAPEL",
      "preco": 39.9,
      "img": "produtos/3675.jpg",
-     "saldo": 95
+     "saldo": 94
     },
     {
      "cod": 2802,
@@ -32595,7 +32603,7 @@
      "marca": "CIPAPEL",
      "preco": 26.9,
      "img": "produtos/10104.jpg",
-     "saldo": 122
+     "saldo": 121
     },
     {
      "cod": 2804,
@@ -34828,7 +34836,7 @@
      "marca": "MAMUTH",
      "preco": 6.9,
      "img": "produtos/1494.jpg",
-     "saldo": 170,
+     "saldo": 169,
      "nova": 1
     },
     {
@@ -35281,7 +35289,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 406,
+     "saldo": 402,
      "nova": 1
     },
     {
