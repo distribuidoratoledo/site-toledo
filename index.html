@@ -1189,6 +1189,13 @@
 
   <!-- ===== Script da barra de categorias ===== -->
   <script>
+    /* RETIRADOS DO SITE POR UM TEMPO (Adriana, 11/12/2026: "10690 voce vai retirar temporariamente, porque uma cliente
+       colocou no carrinho com preco de black"). Para voltar a mostrar: apagar o codigo daqui. O carrinho ja' salvo no aparelho
+       do cliente descarta o item sozinho quando a pagina e' aberta de novo. */
+    var PAUSADOS = { 10690: 1 };
+    CATALOGO.forEach(function (c) { c.itens = c.itens.filter(function (p) { return !PAUSADOS[p.cod]; }); });
+    DESTAQUES = DESTAQUES.filter(function (p) { return !PAUSADOS[p.cod]; });
+
     const itens = document.querySelectorAll('#lista-cat li.sub');
     const grupos = document.querySelectorAll('#lista-cat li.grupo');
     const painel = document.getElementById('produtos-main');
