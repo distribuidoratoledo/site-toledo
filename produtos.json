@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 969,
+     "saldo": 968,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 969,
+       "saldo": 968,
        "nova": 1
       },
       {
@@ -5606,7 +5606,7 @@
      "marca": "SD",
      "preco": 13.9,
      "img": "produtos/13535.jpg",
-     "saldo": 14
+     "saldo": 13
     },
     {
      "cod": 13531,
@@ -6656,7 +6656,7 @@
      "marca": "TILIBRA",
      "preco": 25.9,
      "img": "produtos/7790.jpg",
-     "saldo": 30,
+     "saldo": 29,
      "nova": 1
     },
     {
@@ -9256,7 +9256,7 @@
      "marca": "TILIBRA",
      "preco": 19.9,
      "img": "produtos/14787.jpg",
-     "saldo": 45,
+     "saldo": 44,
      "nova": 1
     },
     {
@@ -10446,7 +10446,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/832.jpg",
-     "saldo": 88,
+     "saldo": 84,
      "nova": 1
     },
     {
@@ -13356,14 +13356,14 @@
      "marca": "CHAMEQUINH",
      "preco": 10.9,
      "img": "produtos/2007.jpg",
-     "saldo": 254,
+     "saldo": 253,
      "cores": [
       {
        "cod": 2007,
        "cor": "Amarelo",
        "nome": "PAPEL A4 COLOR. C/100-AMARELO",
        "img": "produtos/2007.jpg",
-       "saldo": 254,
+       "saldo": 253,
        "nova": 1
       },
       {
@@ -14217,7 +14217,7 @@
        "cor": "Marrom",
        "nome": "GUACHE 250ML ACRILEX-MARROM",
        "img": "produtos/3024.jpg",
-       "saldo": 46,
+       "saldo": 45,
        "nova": 1
       },
       {
@@ -14422,7 +14422,7 @@
      "marca": "TIGRE",
      "preco": 2.5,
      "img": "produtos/6378.jpg",
-     "saldo": 147,
+     "saldo": 146,
      "nova": 1
     },
     {
@@ -16484,7 +16484,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/4265.jpg",
-     "saldo": 24,
+     "saldo": 23,
      "nova": 1
     },
     {
@@ -17997,7 +17997,7 @@
      "marca": "POLIBRAS",
      "preco": 29.9,
      "img": "produtos/2264.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -18389,7 +18389,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/7201.jpg",
-     "saldo": 145,
+     "saldo": 144,
      "nova": 1
     },
     {
@@ -18796,14 +18796,14 @@
      "marca": "LEO/DUB",
      "preco": 3.9,
      "img": "produtos/6665.jpg",
-     "saldo": 230,
+     "saldo": 225,
      "cores": [
       {
        "cod": 6665,
        "cor": "Azul Celeste / Royal",
        "nome": "EVA GLITER-AZUL CELESTE/ROYAL",
        "img": "produtos/6665.jpg",
-       "saldo": 230,
+       "saldo": 225,
        "nova": 1
       },
       {
@@ -20250,7 +20250,7 @@
        "cor": "Rosa",
        "nome": "MOCHILA CARRINHO LUXCEL-STITCH ROSA",
        "img": "produtos/14939.jpg",
-       "saldo": 2,
+       "saldo": 1,
        "nova": 1
       }
      ],
@@ -22307,15 +22307,6 @@
      "nova": 1
     },
     {
-     "cod": 14847,
-     "nome": "KIT P/ LANCHEIRA-UNICORNIO",
-     "marca": "LEO E LEO",
-     "preco": 58.9,
-     "img": "produtos/14847.jpg",
-     "saldo": 1,
-     "nova": 1
-    },
-    {
      "cod": 13251,
      "nome": "LANCHEIRA LUXCEL-AVENGERS AZUL (LA42353AG-AZ)",
      "marca": "LUXCEL",
@@ -22931,7 +22922,7 @@
      "marca": "",
      "preco": 0.1,
      "img": "produtos/1065.jpg",
-     "saldo": 43706,
+     "saldo": 43704,
      "nova": 1
     },
     {
@@ -24012,7 +24003,7 @@
      "marca": "",
      "preco": 19.9,
      "img": "produtos/8808.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1
     },
     {
@@ -24038,7 +24029,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11832.jpg",
-     "saldo": 68,
+     "saldo": 67,
      "nova": 1
     },
     {
@@ -26441,7 +26432,7 @@
      "marca": "TRIS",
      "preco": 14.9,
      "img": "produtos/14574.jpg",
-     "saldo": 11,
+     "saldo": 10,
      "nova": 1
     },
     {
@@ -26483,7 +26474,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14573.jpg",
-     "saldo": 23,
+     "saldo": 22,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -26494,7 +26485,7 @@
      "saldo_cor": {
       "AMARELO": 6,
       "AZUL": 6,
-      "ROSA": 6,
+      "ROSA": 5,
       "VERMELHO": 5
      }
     },
@@ -26504,7 +26495,7 @@
      "marca": "TRIS",
      "preco": 2.9,
      "img": "produtos/14571.jpg",
-     "saldo": 55,
+     "saldo": 54,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -26515,7 +26506,7 @@
       "VERMELHO"
      ],
      "saldo_cor": {
-      "AMARELO": 8,
+      "AMARELO": 7,
       "LARANJA": 11,
       "ROXO": 11,
       "VERDE": 8,
@@ -26529,7 +26520,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14612.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -26539,7 +26530,7 @@
      ],
      "saldo_cor": {
       "AZUL": 6,
-      "PINK": 5,
+      "PINK": 4,
       "ROSA": 6,
       "ROXO": 5
      }
@@ -26716,7 +26707,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 757,
+     "saldo": 755,
      "nova": 1
     },
     {
@@ -27545,7 +27536,7 @@
      "marca": "",
      "preco": 102.9,
      "img": "produtos/6944.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -27626,7 +27617,7 @@
      "marca": "ISOMAX",
      "preco": 6.9,
      "img": "produtos/770.jpg",
-     "saldo": 333,
+     "saldo": 321,
      "nova": 1
     },
     {
@@ -27661,7 +27652,7 @@
      "marca": "ISOMAX",
      "preco": 16.9,
      "img": "produtos/775.jpg",
-     "saldo": 153,
+     "saldo": 148,
      "nova": 1
     },
     {
@@ -27758,7 +27749,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 164,
+     "saldo": 163,
      "nova": 1
     },
     {
@@ -29201,7 +29192,7 @@
      "marca": "PLASTIBOX",
      "preco": 5.5,
      "img": "produtos/2131.jpg",
-     "saldo": 498,
+     "saldo": 418,
      "un": "MT",
      "nova": 1
     },
@@ -30700,7 +30691,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2716.jpg",
-     "saldo": 90,
+     "saldo": 89,
      "un": "KG",
      "nova": 1
     },
@@ -31042,7 +31033,7 @@
      "marca": "KROMASA",
      "preco": 17.9,
      "img": "produtos/4945.jpg",
-     "saldo": 10
+     "saldo": 11
     },
     {
      "cod": 4946,
@@ -31311,7 +31302,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 655,
+     "saldo": 645,
      "nova": 1
     },
     {
@@ -31631,7 +31622,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1952,
+     "saldo": 1947,
      "un": "KG",
      "nova": 1
     },
@@ -31641,7 +31632,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 1062,
+     "saldo": 1056,
      "un": "KG",
      "nova": 1
     },
@@ -31671,7 +31662,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6825.jpg",
-     "saldo": 510,
+     "saldo": 509,
      "un": "KG",
      "nova": 1
     },
@@ -31741,7 +31732,7 @@
      "marca": "",
      "preco": 38.9,
      "img": "produtos/243.jpg",
-     "saldo": 83,
+     "saldo": 79,
      "nova": 1
     },
     {
@@ -32203,7 +32194,7 @@
      "marca": "GERAPLAST",
      "preco": 34.9,
      "img": "produtos/2901.jpg",
-     "saldo": 69,
+     "saldo": 68,
      "nova": 1
     },
     {
@@ -32245,7 +32236,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 696,
+     "saldo": 694,
      "nova": 1
     },
     {
@@ -32290,7 +32281,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 3428,
+     "saldo": 3424,
      "nova": 1
     },
     {
@@ -32313,7 +32304,7 @@
      "marca": "PACKSEVEN",
      "preco": 69.9,
      "img": "produtos/269.jpg",
-     "saldo": 113,
+     "saldo": 109,
      "nova": 1
     },
     {
@@ -32690,7 +32681,7 @@
      "marca": "CHIARA",
      "preco": 52.9,
      "img": "produtos/3676.jpg",
-     "saldo": 17
+     "saldo": 16
     },
     {
      "cod": 7013,
@@ -34098,7 +34089,7 @@
      "marca": "GERSELE",
      "preco": 0.5,
      "img": "produtos/2773.jpg",
-     "saldo": 311,
+     "saldo": 261,
      "nova": 1
     },
     {
@@ -34134,7 +34125,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 380,
+     "saldo": 378,
      "nova": 1
     },
     {
@@ -38258,7 +38249,7 @@
      "marca": "LEOTACK",
      "preco": 15.9,
      "img": "produtos/7612.jpg",
-     "saldo": 18,
+     "saldo": 14,
      "un": "MT"
     },
     {
