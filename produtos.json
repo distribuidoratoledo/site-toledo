@@ -87,14 +87,14 @@
      "marca": "BIC",
      "preco": 10.9,
      "img": "produtos/5222.jpg",
-     "saldo": 39,
+     "saldo": 33,
      "cores": [
       {
        "cod": 5222,
        "cor": "Dourada",
        "nome": "CANETA BIC CELEBRATION DOURADA",
        "img": "produtos/5222.jpg",
-       "saldo": 39
+       "saldo": 33
       },
       {
        "cod": 5223,
@@ -239,7 +239,7 @@
      "marca": "CIS",
      "preco": 5.9,
      "img": "produtos/559.jpg",
-     "saldo": 212
+     "saldo": 211
     },
     {
      "cod": 10580,
@@ -441,21 +441,21 @@
      "marca": "CIS",
      "preco": 4.5,
      "img": "produtos/561.jpg",
-     "saldo": 142,
+     "saldo": 141,
      "cores": [
       {
        "cod": 561,
        "cor": "Azul Claro",
        "nome": "CANETA CIS SPIRO-AZUL CLARO",
        "img": "produtos/561.jpg",
-       "saldo": 142
+       "saldo": 141
       },
       {
        "cod": 562,
        "cor": "Azul Escuro",
        "nome": "CANETA CIS SPIRO-AZUL ESCURO",
        "img": "produtos/562.jpg",
-       "saldo": 143,
+       "saldo": 142,
        "nova": 1
       },
       {
@@ -470,14 +470,14 @@
        "cor": "Lilas",
        "nome": "CANETA CIS SPIRO-LILAS",
        "img": "produtos/564.jpg",
-       "saldo": 70
+       "saldo": 69
       },
       {
        "cod": 565,
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO-PRETA",
        "img": "produtos/565.jpg",
-       "saldo": 144,
+       "saldo": 143,
        "nova": 1
       },
       {
@@ -485,7 +485,7 @@
        "cor": "Rosa",
        "nome": "CANETA CIS SPIRO-ROSA",
        "img": "produtos/566.jpg",
-       "saldo": 134,
+       "saldo": 133,
        "nova": 1
       },
       {
@@ -1400,7 +1400,7 @@
      "marca": "MOLIN",
      "preco": 28.9,
      "img": "produtos/12294.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 596,
@@ -4089,7 +4089,7 @@
      "marca": "FABER",
      "preco": 4.9,
      "img": "produtos/4463.jpg",
-     "saldo": 522,
+     "saldo": 521,
      "nova": 1
     },
     {
@@ -4297,7 +4297,7 @@
      "marca": "FABER",
      "preco": 12.9,
      "img": "produtos/14437.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -4896,7 +4896,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14520.jpg",
-     "saldo": 175,
+     "saldo": 174,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -5366,7 +5366,7 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/4952.jpg",
-     "saldo": 39
+     "saldo": 38
     },
     {
      "cod": 14275,
@@ -5630,7 +5630,7 @@
      "marca": "TAMOIO",
      "preco": 7.9,
      "img": "produtos/14790.jpg",
-     "saldo": 20,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -5648,7 +5648,7 @@
      "marca": "TAMOIO",
      "preco": 5.9,
      "img": "produtos/14789.jpg",
-     "saldo": 20,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -9951,7 +9951,7 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/782.jpg",
-     "saldo": 19
+     "saldo": 18
     },
     {
      "cod": 787,
@@ -10654,7 +10654,7 @@
      "marca": "NEW MAGIC",
      "preco": 2.0,
      "img": "produtos/3318.jpg",
-     "saldo": 52
+     "saldo": 50
     },
     {
      "cod": 14601,
@@ -10749,7 +10749,7 @@
      "marca": "REND/LEO",
      "preco": 8.9,
      "img": "produtos/11926.jpg",
-     "saldo": 50,
+     "saldo": 48,
      "nova": 1
     },
     {
@@ -10838,7 +10838,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 548,
+     "saldo": 546,
      "nova": 1
     },
     {
@@ -10855,7 +10855,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2830
+     "saldo": 2829
     },
     {
      "cod": 14619,
@@ -10863,7 +10863,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/14619.jpg",
-     "saldo": 665,
+     "saldo": 664,
      "nova": 1
     },
     {
@@ -10970,7 +10970,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 356,
+     "saldo": 355,
      "nova": 1
     },
     {
@@ -11107,7 +11107,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/6836.jpg",
-     "saldo": 2345,
+     "saldo": 2340,
      "nova": 1
     },
     {
@@ -11116,7 +11116,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3661,
+     "saldo": 3660,
      "nova": 1
     },
     {
@@ -11895,7 +11895,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/982.jpg",
-     "saldo": 1526,
+     "saldo": 1525,
      "nova": 1
     },
     {
@@ -12602,7 +12602,7 @@
      "marca": "MINASPEL",
      "preco": 1.5,
      "img": "produtos/5083.jpg",
-     "saldo": 50
+     "saldo": 48
     },
     {
      "cod": 740,
@@ -13203,14 +13203,14 @@
      "marca": "CROMUS",
      "preco": 1.5,
      "img": "produtos/2114.jpg",
-     "saldo": 199,
+     "saldo": 197,
      "cores": [
       {
        "cod": 2114,
        "cor": "Amarelo",
        "nome": "LAMINADO-AMARELO",
        "img": "produtos/2114.jpg",
-       "saldo": 199,
+       "saldo": 197,
        "nova": 1
       },
       {
@@ -15767,7 +15767,7 @@
      "marca": "NITRON",
      "preco": 16.9,
      "img": "produtos/10723.jpg",
-     "saldo": 66
+     "saldo": 65
     },
     {
      "cod": 6197,
@@ -21766,7 +21766,7 @@
        "cor": "Rosa",
        "nome": "ESTOJO DAC BOX-ROSA",
        "img": "produtos/8266.jpg",
-       "saldo": 12,
+       "saldo": 11,
        "nova": 1
       }
      ],
@@ -23127,7 +23127,7 @@
      "marca": "SCRITY",
      "preco": 0.15,
      "img": "produtos/1098.jpg",
-     "saldo": 5629,
+     "saldo": 5622,
      "nova": 1
     },
     {
@@ -26897,7 +26897,7 @@
      "marca": "TOTALPLAST",
      "preco": 10.9,
      "img": "produtos/3348.jpg",
-     "saldo": 36
+     "saldo": 34
     },
     {
      "cod": 7011,
@@ -27652,7 +27652,7 @@
      "marca": "",
      "preco": 31.9,
      "img": "produtos/3733.jpg",
-     "saldo": 54,
+     "saldo": 53,
      "nova": 1
     },
     {
@@ -28016,7 +28016,7 @@
      "marca": "",
      "preco": 2.9,
      "img": "produtos/880.jpg",
-     "saldo": 286,
+     "saldo": 285,
      "nova": 1
     },
     {
@@ -28315,7 +28315,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14411.jpg",
-     "saldo": 583,
+     "saldo": 580,
      "nova": 1
     },
     {
@@ -29446,7 +29446,7 @@
      "marca": "BRASIPEL",
      "preco": 2.9,
      "img": "produtos/3951.jpg",
-     "saldo": 2,
+     "saldo": 5,
      "nova": 1
     },
     {
@@ -29894,7 +29894,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/3301.jpg",
-     "saldo": 119,
+     "saldo": 118,
      "nova": 1
     },
     {
@@ -31553,7 +31553,7 @@
        "cor": "Vermelha",
        "nome": "SACOLA PH 30X40 C/50-VERMELHA",
        "img": "produtos/2859.jpg",
-       "saldo": 3
+       "saldo": 2
       }
      ]
     },
@@ -31606,7 +31606,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 955,
+     "saldo": 950,
      "un": "KG",
      "nova": 1
     },
@@ -31948,7 +31948,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 1054,
+     "saldo": 1051,
      "un": "MT",
      "nova": 1
     },
@@ -34090,7 +34090,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 714,
+     "saldo": 712,
      "nova": 1
     },
     {
@@ -34108,7 +34108,7 @@
      "marca": "GERSELE",
      "preco": 3.8,
      "img": "produtos/6912.jpg",
-     "saldo": 246,
+     "saldo": 244,
      "nova": 1
     },
     {
@@ -34414,7 +34414,7 @@
      "marca": "READY",
      "preco": 2.5,
      "img": "produtos/6468.jpg",
-     "saldo": 107,
+     "saldo": 105,
      "nova": 1
     },
     {
