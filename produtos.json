@@ -886,7 +886,7 @@
      "marca": "",
      "preco": 14.9,
      "img": "produtos/14597.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -1433,14 +1433,14 @@
      "marca": "PILOT",
      "preco": 11.9,
      "img": "produtos/603.jpg",
-     "saldo": 33,
+     "saldo": 32,
      "cores": [
       {
        "cod": 603,
        "cor": "Preta",
        "nome": "CANETA PILOT COMUM-PRETA",
        "img": "produtos/603.jpg",
-       "saldo": 33
+       "saldo": 32
       },
       {
        "cod": 604,
@@ -1691,7 +1691,7 @@
        "cor": "Preta",
        "nome": "CANETA TILIBRA 0.6 DEFINIT-PRETA",
        "img": "produtos/633.jpg",
-       "saldo": 19
+       "saldo": 18
       }
      ]
     },
@@ -3503,7 +3503,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/2334.jpg",
-     "saldo": 34
+     "saldo": 33
     },
     {
      "cod": 11978,
@@ -4038,7 +4038,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 173,
+       "saldo": 172,
        "nova": 1
       },
       {
@@ -4349,7 +4349,7 @@
      "marca": "TRIS",
      "preco": 5.9,
      "img": "produtos/14555.jpg",
-     "saldo": 37,
+     "saldo": 36,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4360,7 +4360,7 @@
      "saldo_cor": {
       "AZUL": 11,
       "CINZA": 10,
-      "PRETO": 7,
+      "PRETO": 6,
       "VERMELHO": 9
      }
     },
@@ -4429,7 +4429,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/14690.jpg",
-     "saldo": 20,
+     "saldo": 19,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4616,7 +4616,7 @@
      "marca": "TRIS",
      "preco": 8.9,
      "img": "produtos/14544.jpg",
-     "saldo": 30,
+     "saldo": 29,
      "nova": 1,
      "controle": [
       "LILAS",
@@ -4626,7 +4626,7 @@
      ],
      "saldo_cor": {
       "LILAS": 6,
-      "ROSA": 8,
+      "ROSA": 7,
       "SALMÃO": 7,
       "VERDE": 9
      }
@@ -10988,7 +10988,7 @@
      "marca": "ADELBRAS",
      "preco": 15.9,
      "img": "produtos/1294.jpg",
-     "saldo": 191,
+     "saldo": 190,
      "nova": 1
     },
     {
@@ -12493,7 +12493,7 @@
      "marca": "GRIFFE",
      "preco": 19.9,
      "img": "produtos/7756.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 3589,
@@ -13347,7 +13347,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 139,
+     "saldo": 137,
      "nova": 1
     },
     {
@@ -14592,7 +14592,7 @@
      "marca": "CONDOR",
      "preco": 4.9,
      "img": "produtos/2673.jpg",
-     "saldo": 13
+     "saldo": 12
     },
     {
      "cod": 6399,
@@ -15232,7 +15232,7 @@
      "marca": "ATLAS",
      "preco": 3.9,
      "img": "produtos/3090.jpg",
-     "saldo": 17
+     "saldo": 16
     },
     {
      "cod": 3091,
@@ -15240,7 +15240,7 @@
      "marca": "CONDOR",
      "preco": 3.9,
      "img": "produtos/3091.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 3092,
@@ -15776,7 +15776,7 @@
      "marca": "NITRON",
      "preco": 16.9,
      "img": "produtos/10723.jpg",
-     "saldo": 67
+     "saldo": 66
     },
     {
      "cod": 6197,
@@ -18423,7 +18423,7 @@
      "marca": "TRAMONTINA",
      "preco": 24.9,
      "img": "produtos/2959.jpg",
-     "saldo": 44,
+     "saldo": 43,
      "nova": 1
     },
     {
@@ -25279,7 +25279,7 @@
      "marca": "FOXLUX",
      "preco": 21.9,
      "img": "produtos/3999.jpg",
-     "saldo": 6,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -26511,7 +26511,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14612.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -26521,7 +26521,7 @@
      ],
      "saldo_cor": {
       "AZUL": 6,
-      "PINK": 4,
+      "PINK": 3,
       "ROSA": 6,
       "ROXO": 5
      }
@@ -26672,7 +26672,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 719,
+     "saldo": 717,
      "nova": 1
     },
     {
@@ -26689,7 +26689,7 @@
      "marca": "COPOBRAS",
      "preco": 6.9,
      "img": "produtos/943.jpg",
-     "saldo": 162,
+     "saldo": 158,
      "nova": 1
     },
     {
@@ -26981,7 +26981,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 432,
+     "saldo": 430,
      "nova": 1
     },
     {
@@ -27740,7 +27740,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 163,
+     "saldo": 162,
      "nova": 1
     },
     {
@@ -27861,7 +27861,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 311,
+     "saldo": 309,
      "nova": 1
     },
     {
@@ -27879,7 +27879,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 334,
+     "saldo": 332,
      "nova": 1
     },
     {
@@ -28195,7 +28195,7 @@
      "marca": "RIOPLASTIC",
      "preco": 9.9,
      "img": "produtos/2495.jpg",
-     "saldo": 117,
+     "saldo": 111,
      "nova": 1
     },
     {
@@ -29929,7 +29929,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/4668.jpg",
-     "saldo": 116,
+     "saldo": 115,
      "nova": 1
     },
     {
@@ -29963,7 +29963,7 @@
      "marca": "INOVEN",
      "preco": 4.9,
      "img": "produtos/11674.jpg",
-     "saldo": 61
+     "saldo": 60
     },
     {
      "cod": 1113,
@@ -29980,7 +29980,7 @@
      "marca": "NATURAL",
      "preco": 27.9,
      "img": "produtos/7108.jpg",
-     "saldo": 20
+     "saldo": 19
     },
     {
      "cod": 1118,
@@ -31293,7 +31293,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 645,
+     "saldo": 644,
      "nova": 1
     },
     {
@@ -31919,7 +31919,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 1670,
+     "saldo": 1656,
      "un": "MT",
      "nova": 1
     },
@@ -32272,7 +32272,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 3364,
+     "saldo": 3334,
      "nova": 1
     },
     {
@@ -32712,7 +32712,7 @@
      "marca": "CIPAPEL",
      "preco": 39.9,
      "img": "produtos/2804.jpg",
-     "saldo": 124
+     "saldo": 123
     },
     {
      "cod": 2805,
@@ -34098,7 +34098,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 52,
+     "saldo": 37,
      "nova": 1
     },
     {
@@ -34107,7 +34107,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 737,
+     "saldo": 722,
      "nova": 1
     },
     {
@@ -34125,7 +34125,7 @@
      "marca": "GERSELE",
      "preco": 3.8,
      "img": "produtos/6912.jpg",
-     "saldo": 247,
+     "saldo": 246,
      "nova": 1
     },
     {
@@ -35136,7 +35136,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/8293.jpg",
-     "saldo": 60,
+     "saldo": 58,
      "nova": 1
     },
     {
@@ -35381,7 +35381,7 @@
      "marca": "INTERFORTY",
      "preco": 19.9,
      "img": "produtos/2151.jpg",
-     "saldo": 664,
+     "saldo": 663,
      "nova": 1
     },
     {
@@ -37070,7 +37070,7 @@
      "marca": "TRIS",
      "preco": 11.9,
      "img": "produtos/14554.jpg",
-     "saldo": 27,
+     "saldo": 26,
      "nova": 1,
      "controle": [
       "PINK",
@@ -37078,7 +37078,7 @@
       "ROXO"
      ],
      "saldo_cor": {
-      "PINK": 15,
+      "PINK": 14,
       "ROSA": 6,
       "ROXO": 6
      }
