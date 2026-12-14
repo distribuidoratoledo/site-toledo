@@ -25,7 +25,7 @@
        "cor": "Preta",
        "nome": "CANETA APAGAVEL PILOT-PRETA",
        "img": "produtos/546.jpg",
-       "saldo": 1
+       "saldo": 3
       },
       {
        "cod": 547,
@@ -455,7 +455,7 @@
        "cor": "Azul Escuro",
        "nome": "CANETA CIS SPIRO-AZUL ESCURO",
        "img": "produtos/562.jpg",
-       "saldo": 137,
+       "saldo": 136,
        "nova": 1
       },
       {
@@ -477,7 +477,7 @@
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO-PRETA",
        "img": "produtos/565.jpg",
-       "saldo": 139,
+       "saldo": 138,
        "nova": 1
       },
       {
@@ -3549,7 +3549,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.GROSSO JOCAR TOP-PRETO",
        "img": "produtos/2339.jpg",
-       "saldo": 202
+       "saldo": 201
       },
       {
        "cod": 9972,
@@ -5676,18 +5676,18 @@
      "saldo": 3
     },
     {
-     "cod": 5968,
-     "nome": "CADERNO 10X1 160F-AIR ATTACK",
+     "cod": 15434,
+     "nome": "CADERNO 10X1 160F-AIR ATTACK (BLACK)",
      "marca": "SD",
      "preco": 34.9,
-     "img": "produtos/5968.jpg",
+     "img": "produtos/15434.jpg",
      "saldo": 8
     },
     {
      "cod": 8892,
      "nome": "CADERNO 10X1 160F-ARCO IRIS",
      "marca": "CREDEAL",
-     "preco": 28.9,
+     "preco": 36.9,
      "img": "produtos/8892.jpg",
      "saldo": 16,
      "nova": 1
@@ -5897,7 +5897,7 @@
      "cod": 12393,
      "nome": "CADERNO 10X1 160F-CRUZEIRO",
      "marca": "CREDEAL",
-     "preco": 39.9,
+     "preco": 49.9,
      "img": "produtos/12393.jpg",
      "saldo": 8,
      "nova": 1
@@ -6106,7 +6106,7 @@
      "cod": 12401,
      "nome": "CADERNO 10X1 160F-MANTRAS",
      "marca": "CREDEAL",
-     "preco": 23.9,
+     "preco": 29.9,
      "img": "produtos/12401.jpg",
      "saldo": 24,
      "nova": 1
@@ -6194,20 +6194,21 @@
      "nova": 1
     },
     {
-     "cod": 5623,
+     "cod": 15430,
+     "nome": "CADERNO 10X1 160F-NEON AZUL (BLACK)",
+     "marca": "TILIBRA",
+     "preco": 54.9,
+     "img": "produtos/15430.jpg",
+     "saldo": 10
+    },
+    {
+     "cod": 5624,
      "nome": "CADERNO 10X1 160F NEON",
      "marca": "TILIBRA",
      "preco": 54.9,
-     "img": "produtos/5623.jpg",
-     "saldo": 10,
+     "img": "produtos/5624.jpg",
+     "saldo": 13,
      "cores": [
-      {
-       "cod": 5623,
-       "cor": "Azul",
-       "nome": "CADERNO 10X1 160F-NEON AZUL",
-       "img": "produtos/5623.jpg",
-       "saldo": 10
-      },
       {
        "cod": 5624,
        "cor": "Branco",
@@ -6335,11 +6336,11 @@
      "saldo": 1
     },
     {
-     "cod": 12964,
-     "nome": "CADERNO 10X1 160F-REBECCA BONBON",
+     "cod": 15431,
+     "nome": "CADERNO 10X1 160F-REBECCA BONBON (BLACK)",
      "marca": "SD",
      "preco": 51.9,
-     "img": "produtos/12964.jpg",
+     "img": "produtos/15431.jpg",
      "saldo": 27
     },
     {
@@ -6451,11 +6452,11 @@
      "saldo": 8
     },
     {
-     "cod": 5911,
-     "nome": "CADERNO 10X1 200F-KBOM FEMININO",
+     "cod": 15429,
+     "nome": "CADERNO 10X1 200F-KBOM FEMININO (BLACK)",
      "marca": "SAO DOMING",
      "preco": 27.9,
-     "img": "produtos/5911.jpg",
+     "img": "produtos/15429.jpg",
      "saldo": 4
     },
     {
@@ -6722,11 +6723,11 @@
      "nova": 1
     },
     {
-     "cod": 5610,
-     "nome": "CADERNO 1X1 80F-CAPRICHO CONNECT",
+     "cod": 15435,
+     "nome": "CADERNO 1X1 80F-CAPRICHO CONNECT (BLACK)",
      "marca": "TILIBRA",
      "preco": 29.9,
-     "img": "produtos/5610.jpg",
+     "img": "produtos/15435.jpg",
      "saldo": 7
     },
     {
@@ -7465,11 +7466,11 @@
      "saldo": 8
     },
     {
-     "cod": 12836,
-     "nome": "CADERNO 1X1 96F-BLISS RELIGIOSO",
+     "cod": 15433,
+     "nome": "CADERNO 1X1 96F-BLISS RELIGIOSO (BLACK)",
      "marca": "CADERSIL",
      "preco": 24.9,
-     "img": "produtos/12836.jpg",
+     "img": "produtos/15433.jpg",
      "saldo": 6
     },
     {
@@ -8362,6 +8363,15 @@
      "preco": 32.9,
      "img": "produtos/12796.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15348,
+     "nome": "CADERNO CD 80F-CRUZEIRO",
+     "marca": "CREDEAL",
+     "preco": 24.9,
+     "img": "produtos/15348.jpg",
+     "saldo": 45,
+     "nova": 1
     },
     {
      "cod": 12418,
@@ -10131,7 +10141,7 @@
      "cod": 12445,
      "nome": "CADERNO PEQ. CD ESPIRAL 200F-ESSENCIALE PRETO",
      "marca": "CREDEAL",
-     "preco": 12.9,
+     "preco": 15.9,
      "img": "produtos/12445.jpg",
      "saldo": 183,
      "nova": 1
@@ -11473,7 +11483,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2762
+     "saldo": 2759
     },
     {
      "cod": 14619,
@@ -11734,7 +11744,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3639,
+     "saldo": 3638,
      "nova": 1
     },
     {
@@ -11743,7 +11753,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/4389.jpg",
-     "saldo": 620
+     "saldo": 619
     },
     {
      "cod": 9512,
@@ -13443,7 +13453,7 @@
        "cor": "Azul Royal / Azul Escuro",
        "nome": "COLORSETE A4 C/50 AZUL ROYAL/AZUL ESCURO",
        "img": "produtos/2054.jpg",
-       "saldo": 164,
+       "saldo": 163,
        "nova": 1
       },
       {
@@ -18998,7 +19008,7 @@
      "marca": "MASTERPRIN",
      "preco": 11.9,
      "img": "produtos/6633.jpg",
-     "saldo": 73
+     "saldo": 72
     },
     {
      "cod": 2959,
@@ -28326,7 +28336,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 153,
+     "saldo": 151,
      "nova": 1
     },
     {
@@ -28447,7 +28457,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 290,
+     "saldo": 287,
      "nova": 1
     },
     {
@@ -28465,7 +28475,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 319,
+     "saldo": 316,
      "nova": 1
     },
     {
