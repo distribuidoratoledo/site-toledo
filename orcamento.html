@@ -51,7 +51,8 @@
     .res .preco { font-weight:700; color:var(--vermelho); white-space:nowrap; }
     .baixo { color:#a26b00; font-weight:600; }
     .mini { display:flex; flex-direction:column; font-size:.7rem; margin:0; }
-    .mini input { width:64px; text-align:center; padding:.35rem; }
+    .mini input { width:74px; text-align:center; padding:.35rem; }
+    .mini input::-webkit-inner-spin-button, .mini input::-webkit-outer-spin-button { opacity:1; }
     .zero { color:var(--vermelho); font-weight:600; }
     table { width:100%; border-collapse:collapse; font-size:.88rem; }
     th { background:var(--azul); color:#fff; text-align:left; padding:.45rem .4rem; font-weight:600; font-size:.8rem; border-bottom:3px solid var(--vermelho); }
@@ -251,8 +252,8 @@
         return '<div class="res">' + foto(p) + '<div><div class="nome">' + esc(titulo(p.nome)) + '</div><div class="info">Cód. ' + p.cod +
           (p.marca ? ' · ' + esc(titulo(p.marca)) : '') + (p.un ? ' · ' + esc(p.un) : '') + ' · ' + txtSaldo(p) + '</div></div>' +
           '<div class="preco">' + rs(p.preco) + '</div>' +
-          '<label class="mini">Qtd<input data-rq="' + p.cod + '" value="1" inputmode="decimal"></label>' +
-          '<label class="mini">Desc. %<input data-rd="' + p.cod + '" placeholder="0" inputmode="decimal"></label>' +
+          '<label class="mini">Qtd<input type="number" min="1" step="1" data-rq="' + p.cod + '" value="1"></label>' +
+          '<label class="mini">Desc. %<input type="number" min="0" max="100" step="1" data-rd="' + p.cod + '" value="0"></label>' +
           '<button class="b-azul" data-add="' + p.cod + '">Incluir</button></div>';
       }).join('');
     }
@@ -272,7 +273,7 @@
       var b = ev.target.closest('[data-add]'); if (!b) return;
       var cod = b.getAttribute('data-add'), q = document.querySelector('[data-rq="' + cod + '"]'), d = document.querySelector('[data-rd="' + cod + '"]');
       incluir(POR_COD[+cod], q ? num(q.value) : 1, d ? num(d.value) : 0);
-      if (q) q.value = 1; if (d) d.value = '';
+      if (q) q.value = 1; if (d) d.value = 0;
       $('busca').focus();
     });
 
