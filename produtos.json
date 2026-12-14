@@ -2458,9 +2458,9 @@
       "ROSA"
      ],
      "saldo_cor": {
-      "AZUL": 9,
+      "AZUL": 8,
       "PRETO": 10,
-      "ROSA": 7
+      "ROSA": 6
      }
     },
     {
@@ -4336,7 +4336,7 @@
      ],
      "saldo_cor": {
       "AMARELO": 16,
-      "AZUL ESC": 16,
+      "AZUL ESC": 15,
       "CINZA": 16,
       "LILAS": 14,
       "ROSA": 16,
@@ -5760,11 +5760,11 @@
      "nova": 1
     },
     {
-     "cod": 5970,
-     "nome": "CADERNO 10X1 160F-BOM D+ FEMININO",
+     "cod": 15469,
+     "nome": "CADERNO 10X1 160F-BOM D+ FEMININO (BLACK)",
      "marca": "SD",
      "preco": 19.9,
-     "img": "produtos/5970.jpg",
+     "img": "produtos/15469.jpg",
      "saldo": 2
     },
     {
@@ -5918,6 +5918,14 @@
      "preco": 23.9,
      "img": "produtos/12402.jpg",
      "saldo": 4
+    },
+    {
+     "cod": 12762,
+     "nome": "CADERNO 10X1 160F-DO IT!",
+     "marca": "TILIBRA",
+     "preco": 28.9,
+     "img": "produtos/12762.jpg",
+     "saldo": 1
     },
     {
      "cod": 15441,
@@ -6128,11 +6136,11 @@
      "saldo": 30
     },
     {
-     "cod": 13102,
-     "nome": "CADERNO 10X1 160F-MORANGUINHO",
+     "cod": 15470,
+     "nome": "CADERNO 10X1 160F-MORANGUINHO (BLACK)",
      "marca": "SD",
      "preco": 54.9,
-     "img": "produtos/13102.jpg",
+     "img": "produtos/15470.jpg",
      "saldo": 10
     },
     {
@@ -6677,8 +6685,16 @@
      "marca": "CREDEAL",
      "preco": 26.9,
      "img": "produtos/8253.jpg",
-     "saldo": 102,
+     "saldo": 96,
      "nova": 1
+    },
+    {
+     "cod": 15477,
+     "nome": "CADERNO 1X1 80F-BOTANICAL (BLACK)",
+     "marca": "CREDEAL",
+     "preco": 21.9,
+     "img": "produtos/15477.jpg",
+     "saldo": 6
     },
     {
      "cod": 14726,
@@ -6751,11 +6767,11 @@
      "nova": 1
     },
     {
-     "cod": 12861,
-     "nome": "CADERNO 1X1 80F-COLEG. DOUBLE ART",
+     "cod": 15468,
+     "nome": "CADERNO 1X1 80F-COLEG. DOUBLE ART (BLACK)",
      "marca": "CADERSIL",
      "preco": 27.9,
-     "img": "produtos/12861.jpg",
+     "img": "produtos/15468.jpg",
      "saldo": 3
     },
     {
@@ -7178,37 +7194,20 @@
      "nova": 1
     },
     {
-     "cod": 5615,
-     "nome": "CADERNO 1X1 80F NEON",
-     "marca": "TILIBRA",
-     "preco": 34.9,
-     "img": "produtos/5615.jpg",
-     "saldo": 9,
-     "cores": [
-      {
-       "cod": 5615,
-       "cor": "Azul",
-       "nome": "CADERNO 1X1 80F-NEON AZUL",
-       "img": "produtos/5615.jpg",
-       "saldo": 9
-      },
-      {
-       "cod": 5847,
-       "cor": "Preto",
-       "nome": "CADERNO 1X1 80F-NEON PRETO",
-       "img": "produtos/5847.jpg",
-       "saldo": 24
-      }
-     ]
-    },
-    {
-     "cod": 15443,
+     "cod": 15473,
      "nome": "CADERNO 1X1 80F (BLACK) NEON",
      "marca": "TILIBRA",
      "preco": 34.9,
-     "img": "produtos/15443.jpg",
-     "saldo": 18,
+     "img": "produtos/15473.jpg",
+     "saldo": 9,
      "cores": [
+      {
+       "cod": 15473,
+       "cor": "Azul",
+       "nome": "CADERNO 1X1 80F-NEON AZUL (BLACK)",
+       "img": "produtos/15473.jpg",
+       "saldo": 9
+      },
       {
        "cod": 15443,
        "cor": "Branco",
@@ -7229,6 +7228,13 @@
        "nome": "CADERNO 1X1 80F-NEON PINK (BLACK)",
        "img": "produtos/15445.jpg",
        "saldo": 11
+      },
+      {
+       "cod": 15474,
+       "cor": "Preto",
+       "nome": "CADERNO 1X1 80F-NEON PRETO (BLACK)",
+       "img": "produtos/15474.jpg",
+       "saldo": 24
       },
       {
        "cod": 15444,
@@ -7264,11 +7270,11 @@
      "saldo": 6
     },
     {
-     "cod": 12905,
-     "nome": "CADERNO 1X1 80F-OUTSIDER",
+     "cod": 15471,
+     "nome": "CADERNO 1X1 80F-OUTSIDER (BLACK)",
      "marca": "CADERSIL",
      "preco": 26.9,
-     "img": "produtos/12905.jpg",
+     "img": "produtos/15471.jpg",
      "saldo": 5
     },
     {
@@ -7305,19 +7311,19 @@
      "saldo": 4
     },
     {
-     "cod": 5612,
-     "nome": "CADERNO 1X1 80F-PLAYSTATION CONNECT",
+     "cod": 15475,
+     "nome": "CADERNO 1X1 80F-PLAYSTATION CONNECT (BLACK)",
      "marca": "TILIBRA",
      "preco": 39.9,
-     "img": "produtos/5612.jpg",
+     "img": "produtos/15475.jpg",
      "saldo": 4
     },
     {
-     "cod": 5613,
-     "nome": "CADERNO 1X1 80F-POOH CONNECT",
+     "cod": 15472,
+     "nome": "CADERNO 1X1 80F-POOH CONNECT (BLACK)",
      "marca": "TILIBRA",
      "preco": 39.9,
-     "img": "produtos/5613.jpg",
+     "img": "produtos/15472.jpg",
      "saldo": 4
     },
     {
@@ -7329,11 +7335,11 @@
      "saldo": 8
     },
     {
-     "cod": 8395,
-     "nome": "CADERNO 1X1 80F-PURPURINA",
+     "cod": 15476,
+     "nome": "CADERNO 1X1 80F-PURPURINA (BLACK)",
      "marca": "CREDEAL",
      "preco": 21.9,
-     "img": "produtos/8395.jpg",
+     "img": "produtos/15476.jpg",
      "saldo": 3
     },
     {
@@ -7789,7 +7795,7 @@
        "cor": "Verde",
        "nome": "CADERNO ALIBOM. CART. 60F-VERDE",
        "img": "produtos/368.jpg",
-       "saldo": 23
+       "saldo": 15
       },
       {
        "cod": 369,
@@ -10733,7 +10739,8 @@
      "marca": "MOURE JAR",
      "preco": 24.9,
      "img": "produtos/508.jpg",
-     "saldo": 8
+     "saldo": 20,
+     "nova": 1
     },
     {
      "cod": 509,
@@ -10789,7 +10796,8 @@
      "marca": "MOURE JAR",
      "preco": 25.9,
      "img": "produtos/3283.jpg",
-     "saldo": 1
+     "saldo": 25,
+     "nova": 1
     },
     {
      "cod": 6914,
@@ -11487,7 +11495,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2759
+     "saldo": 2733
     },
     {
      "cod": 14619,
@@ -11602,7 +11610,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 342,
+     "saldo": 336,
      "nova": 1
     },
     {
@@ -11611,7 +11619,7 @@
      "marca": "ADELBRAS",
      "preco": 7.5,
      "img": "produtos/1293.jpg",
-     "saldo": 280,
+     "saldo": 279,
      "nova": 1
     },
     {
@@ -11739,7 +11747,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/6836.jpg",
-     "saldo": 2306,
+     "saldo": 2304,
      "nova": 1
     },
     {
@@ -11748,7 +11756,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3638,
+     "saldo": 3618,
      "nova": 1
     },
     {
@@ -12313,7 +12321,7 @@
      "saldo_cor": {
       "AZUL": 10,
       "CRISTAL": 10,
-      "ROSA": 8
+      "ROSA": 7
      }
     },
     {
@@ -12723,7 +12731,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/1538.jpg",
-     "saldo": 68
+     "saldo": 67
     },
     {
      "cod": 9505,
@@ -13341,14 +13349,14 @@
      "marca": "GRIFFE",
      "preco": 1.5,
      "img": "produtos/2032.jpg",
-     "saldo": 189,
+     "saldo": 187,
      "cores": [
       {
        "cod": 2032,
        "cor": "Amarela",
        "nome": "CARTOLINA-AMARELA",
        "img": "produtos/2032.jpg",
-       "saldo": 189
+       "saldo": 187
       },
       {
        "cod": 2033,
@@ -13369,14 +13377,14 @@
        "cor": "Rosa",
        "nome": "CARTOLINA-ROSA",
        "img": "produtos/2035.jpg",
-       "saldo": 66
+       "saldo": 64
       },
       {
        "cod": 2036,
        "cor": "Verde",
        "nome": "CARTOLINA-VERDE",
        "img": "produtos/2036.jpg",
-       "saldo": 180
+       "saldo": 176
       }
      ]
     },
@@ -13835,14 +13843,14 @@
      "marca": "CROMUS",
      "preco": 1.5,
      "img": "produtos/2114.jpg",
-     "saldo": 197,
+     "saldo": 397,
      "cores": [
       {
        "cod": 2114,
        "cor": "Amarelo",
        "nome": "LAMINADO-AMARELO",
        "img": "produtos/2114.jpg",
-       "saldo": 197,
+       "saldo": 397,
        "nova": 1
       },
       {
@@ -13879,7 +13887,8 @@
        "cor": "Vermelho",
        "nome": "LAMINADO-VERMELHO",
        "img": "produtos/2119.jpg",
-       "saldo": 61
+       "saldo": 261,
+       "nova": 1
       }
      ],
      "nova": 1
@@ -14065,7 +14074,7 @@
      "marca": "MASTERPRIN",
      "preco": 19.9,
      "img": "produtos/6495.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 13498,
@@ -14099,7 +14108,7 @@
      "marca": "MASTERPRIN",
      "preco": 29.9,
      "img": "produtos/2100.jpg",
-     "saldo": 150,
+     "saldo": 149,
      "nova": 1
     },
     {
@@ -14602,6 +14611,15 @@
      "preco": 66.9,
      "img": "produtos/4377.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 2611,
+     "nome": "REFIL APAGADOR QUADRO BRC PILOT C/3",
+     "marca": "PILOT",
+     "preco": 28.9,
+     "img": "produtos/2611.jpg",
+     "saldo": 6,
+     "nova": 1
     }
    ]
   },
@@ -16005,7 +16023,7 @@
      "marca": "TILIBRA",
      "preco": 5.9,
      "img": "produtos/3411.jpg",
-     "saldo": 141
+     "saldo": 140
     },
     {
      "cod": 11490,
@@ -16264,7 +16282,7 @@
      "marca": "PIMACO",
      "preco": 6.9,
      "img": "produtos/4334.jpg",
-     "saldo": 7,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -16289,7 +16307,8 @@
      "marca": "PIMACO",
      "preco": 6.9,
      "img": "produtos/13926.jpg",
-     "saldo": 1
+     "saldo": 11,
+     "nova": 1
     },
     {
      "cod": 13712,
@@ -16323,7 +16342,7 @@
      "marca": "PIM/REFL",
      "preco": 6.9,
      "img": "produtos/14668.jpg",
-     "saldo": 6,
+     "saldo": 26,
      "nova": 1
     }
    ]
@@ -17826,7 +17845,7 @@
        "cor": "Lilas",
        "nome": "PASTA ENVELOPE A4-LILAS NEON",
        "img": "produtos/10025.jpg",
-       "saldo": 7
+       "saldo": 5
       },
       {
        "cod": 10022,
@@ -18208,7 +18227,7 @@
      "marca": "PLASCONY",
      "preco": 4.9,
      "img": "produtos/6065.jpg",
-     "saldo": 76,
+     "saldo": 75,
      "nova": 1
     },
     {
@@ -18786,7 +18805,7 @@
      "marca": "",
      "preco": 25.9,
      "img": "produtos/4918.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -19333,7 +19352,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14587.jpg",
-     "saldo": 221,
+     "saldo": 220,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -19342,7 +19361,7 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 76,
+      "AZUL": 75,
       "ROSA": 72,
       "ROXO": 34,
       "VERDE": 39
@@ -19574,6 +19593,14 @@
        "nome": "EVA LISO-BEGE",
        "img": "produtos/1232.jpg",
        "saldo": 84
+      },
+      {
+       "cod": 1233,
+       "cor": "Branco",
+       "nome": "EVA LISO-BRANCO",
+       "img": "produtos/1233.jpg",
+       "saldo": 200,
+       "nova": 1
       },
       {
        "cod": 1235,
@@ -21004,7 +21031,7 @@
      "marca": "LUXCEL",
      "preco": 264.9,
      "img": "produtos/14942.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -22004,7 +22031,7 @@
      "marca": "XERYUS",
      "preco": 79.9,
      "img": "produtos/13303.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 12521,
@@ -23254,7 +23281,7 @@
      "marca": "LUXCEL",
      "preco": 94.9,
      "img": "produtos/14954.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -23685,7 +23712,7 @@
      "marca": "SCRITY",
      "preco": 1.3,
      "img": "produtos/1060.jpg",
-     "saldo": 34,
+     "saldo": 334,
      "nova": 1
     },
     {
@@ -23802,12 +23829,30 @@
      "saldo": 4
     },
     {
+     "cod": 1131,
+     "nome": "ESPIRAL 09MM P/50F C/100",
+     "marca": "",
+     "preco": 47.9,
+     "img": "produtos/1131.jpg",
+     "saldo": 6,
+     "nova": 1
+    },
+    {
      "cod": 15106,
      "nome": "ESPIRAL 12MM P/70F C/10",
      "marca": "",
      "preco": 5.9,
      "img": "produtos/15106.jpg",
      "saldo": 4
+    },
+    {
+     "cod": 1119,
+     "nome": "ESPIRAL 12MM P/70F C/100",
+     "marca": "",
+     "preco": 31.9,
+     "img": "produtos/1119.jpg",
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 15107,
@@ -23840,6 +23885,15 @@
      "preco": 10.9,
      "img": "produtos/15108.jpg",
      "saldo": 16
+    },
+    {
+     "cod": 4925,
+     "nome": "ESPIRAL 20MM P/120F C/70",
+     "marca": "",
+     "preco": 44.9,
+     "img": "produtos/4925.jpg",
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 1123,
@@ -25482,7 +25536,7 @@
      "marca": "COLUNA",
      "preco": 19.9,
      "img": "produtos/9441.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -25560,7 +25614,7 @@
      "marca": "PAIS&FILHO",
      "preco": 29.9,
      "img": "produtos/3585.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -26103,6 +26157,15 @@
      "preco": 1.0,
      "img": "produtos/2451.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 5193,
+     "nome": "PORTA QUADRO HORIZONTAL GRD (230X335MM)",
+     "marca": "ACP",
+     "preco": 9.9,
+     "img": "produtos/5193.jpg",
+     "saldo": 50,
+     "nova": 1
     },
     {
      "cod": 2577,
@@ -27272,7 +27335,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 557,
+     "saldo": 556,
      "nova": 1
     },
     {
@@ -27298,7 +27361,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 681,
+     "saldo": 656,
      "nova": 1
     },
     {
@@ -27333,7 +27396,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 759,
+     "saldo": 739,
      "nova": 1
     },
     {
@@ -27581,7 +27644,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 431,
+     "saldo": 430,
      "nova": 1
     },
     {
@@ -28331,7 +28394,7 @@
      "marca": "COPOPLAST",
      "preco": 49.9,
      "img": "produtos/3924.jpg",
-     "saldo": 40,
+     "saldo": 39,
      "nova": 1
     },
     {
@@ -28452,7 +28515,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/1867.jpg",
-     "saldo": 51,
+     "saldo": 49,
      "nova": 1
     },
     {
@@ -28461,7 +28524,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 287,
+     "saldo": 280,
      "nova": 1
     },
     {
@@ -28479,7 +28542,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 316,
+     "saldo": 309,
      "nova": 1
     },
     {
@@ -28599,7 +28662,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/8361.jpg",
-     "saldo": 1207,
+     "saldo": 1204,
      "nova": 1
     },
     {
@@ -29953,7 +30016,7 @@
      "marca": "ABN",
      "preco": 57.9,
      "img": "produtos/6986.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1
     },
     {
@@ -29962,7 +30025,7 @@
      "marca": "ABN",
      "preco": 66.9,
      "img": "produtos/481.jpg",
-     "saldo": 29,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -29971,7 +30034,7 @@
      "marca": "ABN",
      "preco": 87.9,
      "img": "produtos/6987.jpg",
-     "saldo": 22,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -30261,7 +30324,7 @@
      "marca": "MARMITINHA",
      "preco": 49.9,
      "img": "produtos/1341.jpg",
-     "saldo": 23,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -31056,7 +31119,7 @@
      "marca": "BANDEIRANT",
      "preco": 13.9,
      "img": "produtos/14696.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -31147,7 +31210,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2707.jpg",
-     "saldo": 59,
+     "saldo": 58,
      "un": "KG",
      "nova": 1
     },
@@ -31631,7 +31694,7 @@
      "marca": "KROMASA",
      "preco": 1.7,
      "img": "produtos/2807.jpg",
-     "saldo": 435
+     "saldo": 425
     },
     {
      "cod": 2808,
@@ -31905,7 +31968,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2838.jpg",
-     "saldo": 127,
+     "saldo": 117,
      "un": "KG",
      "nova": 1
     },
@@ -32289,7 +32352,7 @@
      "marca": "",
      "preco": 38.9,
      "img": "produtos/243.jpg",
-     "saldo": 76,
+     "saldo": 71,
      "nova": 1
     },
     {
@@ -32497,15 +32560,6 @@
      "preco": 42.9,
      "img": "produtos/1338.jpg",
      "saldo": 36
-    },
-    {
-     "cod": 1339,
-     "nome": "FOLHA BLOCADA 35X45 C/1000 (BOBINA)",
-     "marca": "HIPERROLL",
-     "preco": 69.9,
-     "img": "produtos/1339.jpg",
-     "saldo": 4,
-     "nova": 1
     },
     {
      "cod": 2084,
@@ -32830,7 +32884,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 3239,
+     "saldo": 3179,
      "nova": 1
     },
     {
@@ -33083,7 +33137,7 @@
      "marca": "CHIARA",
      "preco": 9.9,
      "img": "produtos/4936.jpg",
-     "saldo": 324
+     "saldo": 319
     },
     {
      "cod": 2762,
@@ -33109,7 +33163,7 @@
      "marca": "FORT-PACK",
      "preco": 13.9,
      "img": "produtos/4937.jpg",
-     "saldo": 28,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -34613,7 +34667,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 658,
+     "saldo": 656,
      "nova": 1
     },
     {
@@ -34818,7 +34872,7 @@
      "marca": "URIARTE",
      "preco": 7.9,
      "img": "produtos/15363.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -35566,7 +35620,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/1785.jpg",
-     "saldo": 659,
+     "saldo": 656,
      "nova": 1
     },
     {
@@ -35575,7 +35629,7 @@
      "marca": "",
      "preco": 28.9,
      "img": "produtos/1786.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -35721,7 +35775,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/1874.jpg",
-     "saldo": 298,
+     "saldo": 297,
      "nova": 1
     },
     {
@@ -35730,7 +35784,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/3085.jpg",
-     "saldo": 135,
+     "saldo": 133,
      "nova": 1
     },
     {
@@ -36998,7 +37052,7 @@
      "marca": "LEO E LEO",
      "preco": 0.9,
      "img": "produtos/15336.jpg",
-     "saldo": 388,
+     "saldo": 387,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -37010,7 +37064,7 @@
      ],
      "saldo_cor": {
       "AMARELO": 63,
-      "AZUL": 64,
+      "AZUL": 63,
       "ROSA": 63,
       "VERDE": 64,
       "LARANJA": 70,
@@ -37921,7 +37975,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/11981.jpg",
-     "saldo": 665,
+     "saldo": 664,
      "nova": 1
     },
     {
@@ -38209,7 +38263,7 @@
      "marca": "TRIS",
      "preco": 8.9,
      "img": "produtos/14562.jpg",
-     "saldo": 40,
+     "saldo": 39,
      "nova": 1,
      "controle": [
       "AM/AZUL",
@@ -38221,7 +38275,7 @@
       "AM/AZUL": 10,
       "LA/ROXO": 8,
       "RS/CIANO": 11,
-      "VD/ROSA": 11
+      "VD/ROSA": 10
      }
     },
     {
@@ -38704,12 +38758,32 @@
      ]
     },
     {
+     "cod": 919,
+     "nome": "CONTACT LISO-BRANCO FOSCO",
+     "marca": "LEOTACK",
+     "preco": 5.9,
+     "img": "produtos/919.jpg",
+     "saldo": 30,
+     "un": "MT",
+     "nova": 1
+    },
+    {
      "cod": 920,
      "nome": "CONTACT LISO-LARANJA",
      "marca": "CONTACT",
      "preco": 10.9,
      "img": "produtos/920.jpg",
      "saldo": 16,
+     "un": "MT",
+     "nova": 1
+    },
+    {
+     "cod": 922,
+     "nome": "CONTACT LISO-PRETO FOSCO",
+     "marca": "LEOARTE",
+     "preco": 5.9,
+     "img": "produtos/922.jpg",
+     "saldo": 30,
      "un": "MT",
      "nova": 1
     },
@@ -38832,7 +38906,7 @@
      "marca": "MAXI P.",
      "preco": 12.5,
      "img": "produtos/667.jpg",
-     "saldo": 69
+     "saldo": 67
     },
     {
      "cod": 3728,
