@@ -28,7 +28,15 @@
     main { max-width:1200px; margin:0 auto; padding:1rem; display:grid; gap:1rem; }
     .card { background:#fff; border:1px solid var(--borda); border-radius:10px; padding:1rem; }
     .card h2 { font-size:1rem; margin-bottom:.6rem; }
-    .dados { display:grid; grid-template-columns:2fr 1fr 1fr .8fr; gap:.6rem; }
+    .dados { display:grid; grid-template-columns:2fr 1.1fr 1.1fr 1fr .7fr; gap:.6rem; }
+    /* LISTA PARA ORÇAR (14/12/2026) */
+    #solta { border:2px dashed #9fb0c9; border-radius:10px; padding:1.1rem; text-align:center; color:var(--suave); background:#f8fafd; cursor:pointer; }
+    #solta.em-cima { border-color:var(--vermelho); background:#fff5f6; color:var(--vermelho); }
+    #solta b { color:var(--azul); font-size:1rem; display:block; margin-bottom:.2rem; }
+    .previas { display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.5rem; } .previas span { font-size:.78rem; background:#eef2f8; color:var(--azul); padding:.2rem .5rem; border-radius:6px; }
+    .st-lendo { background:#e8f0fe; color:#1a4fa0; } .st-sk { background:#efe7ff; color:#5b2ea6; } .st-erro { background:#fde8eb; color:#b3122e; }
+    .num-orc { font-weight:800; color:var(--vermelho); }
+    .duas { display:grid; grid-template-columns:1fr 1fr; gap:1rem; } @media (max-width:820px){ .duas { grid-template-columns:1fr; } }
     label { font-size:.78rem; color:var(--suave); font-weight:600; display:block; margin-bottom:.15rem; }
     input, select, textarea { width:100%; padding:.5rem .6rem; border:1px solid var(--borda); border-radius:7px; font:inherit; font-size:.92rem; color:var(--texto); background:#fff; }
     input:focus, select:focus, textarea:focus { outline:2px solid #9fb6dc; border-color:#9fb6dc; }
@@ -113,9 +121,23 @@
       <div class="dados">
         <div><label for="f-cliente">Cliente</label><input id="f-cliente" placeholder="Nome da cliente"></div>
         <div><label for="f-zap">WhatsApp da cliente</label><input id="f-zap" inputmode="tel" placeholder="(31) 9 9999-9999"></div>
-        <div><label for="f-vend">Vendedora</label><input id="f-vend" placeholder="Seu nome"></div>
+        <div><label for="f-doc">CPF/CNPJ (para o Sankhya)</label><input id="f-doc" inputmode="numeric" placeholder="Só se for virar venda"></div>
+        <div><label for="f-vend">Vendedora</label><input id="f-vend" placeholder="Seu nome" list="vendedoras"><datalist id="vendedoras"><option>Taynara</option><option>Bruna</option><option>Jucilene</option><option>Larissa</option><option>Fran</option></datalist></div>
         <div><label for="f-valid">Validade (dias)</label><input id="f-valid" type="number" min="1" value="7"></div>
       </div>
+      <div class="dica" id="orc-num"></div>
+    </section>
+
+    <!-- LISTA PARA ORÇAR (Adriana, 14/12/2026: "quero um caixa arraste pra cá, vamos enviar listas e imagens aleatórias e você vai
+         receber a imagem e fazer o orçamento automaticamente, como treinamos nas listas escolares, respeite as marcas pedidas e se
+         não tiver marca use o mais em conta"). A lista vai para a pasta "Orçamentos do Site" no Drive; a rotina do Claude na máquina
+         da loja lê, monta e devolve como orçamento numerado "Em digitação", que aparece em "Listas enviadas". -->
+    <section class="card">
+      <h2>Enviar lista para orçar</h2>
+      <div id="solta" tabindex="0"><b>Arraste aqui a foto ou o PDF da lista</b>ou clique para escolher · também dá para colar (Ctrl+V) um print<input type="file" id="f-lista" accept="image/*,application/pdf" multiple hidden></div>
+      <div class="previas" id="previas"></div>
+      <div class="linha-busca" style="margin-top:.5rem"><input id="f-lista-obs" placeholder="Recado para quem vai montar (opcional): ex. marca Faber, só o que tiver em estoque…"><button class="b-verm" id="b-lista">Enviar lista</button></div>
+      <div class="dica">Vai com o cliente, WhatsApp e vendedora preenchidos acima. Marca pedida na lista é respeitada; sem marca, vai o mais em conta. O orçamento volta em alguns minutos, em "Listas enviadas", lá embaixo.</div>
     </section>
 
     <section class="card">
@@ -170,10 +192,16 @@
         <button class="b-verde" id="b-zap">Enviar no WhatsApp</button>
         <button class="b-claro" id="b-salvar">Concluir orçamento</button>
         <button class="b-claro" id="b-novo">Novo orçamento</button>
+        <button class="b-azul" id="b-sankhya" style="margin-left:auto">⬆ Subir para o Sankhya</button>
       </div>
       <p class="dica">No celular, "Enviar no WhatsApp" abre o compartilhamento com o PDF anexado. No computador, o PDF é baixado e o WhatsApp abre na conversa da cliente com o resumo: é só anexar o PDF baixado.</p>
-      <h2 style="margin-top:1rem">Orçamentos deste aparelho</h2>
-      <div class="salvos" id="salvos"></div>
+      <div class="duas" style="margin-top:1rem">
+        <div><h2>Todos os orçamentos <button class="b-claro" id="b-atualizar" style="font-size:.75rem;padding:.2rem .5rem">Atualizar</button></h2>
+          <input id="f-filtro" placeholder="Procurar por número, cliente ou vendedora" style="margin-top:.3rem">
+          <div class="salvos" id="todos"><div class="dica">Carregando…</div></div></div>
+        <div><h2>Listas enviadas</h2><div class="salvos" id="listas"></div>
+          <h2 style="margin-top:.8rem">Neste aparelho</h2><div class="salvos" id="salvos"></div></div>
+      </div>
     </section>
   </main>
 
@@ -350,7 +378,7 @@
     });
 
     /* --- campos do cabeçalho --- */
-    var CAMPOS = { 'f-cliente': 'cliente', 'f-zap': 'zap', 'f-vend': 'vend', 'f-valid': 'valid', 'f-obs': 'obs', 'f-desc': 'desc', 'f-desc-tipo': 'descTipo' };
+    var CAMPOS = { 'f-cliente': 'cliente', 'f-doc': 'doc', 'f-zap': 'zap', 'f-vend': 'vend', 'f-valid': 'valid', 'f-obs': 'obs', 'f-desc': 'desc', 'f-desc-tipo': 'descTipo' };
     Object.keys(CAMPOS).forEach(function (id) {
       $(id).addEventListener('input', function () {
         orc[CAMPOS[id]] = this.value;
@@ -370,8 +398,170 @@
       if (orc.itens.length || String(orc.cliente || '').trim()) { orc.salvo_em = agora(); s.unshift(JSON.parse(JSON.stringify(orc))); }
       gravar(CH_SALVOS, s.slice(0, 200)); pintarSalvos();
     }
-    function salvarAtual() { orc.status = 'digitacao'; gravar(CH_ATUAL, orc); guardarNaLista(); }
-    function concluir() { orc.status = 'concluido'; gravar(CH_ATUAL, orc); guardarNaLista(); }
+    function salvarAtual() { orc.status = 'digitacao'; gravar(CH_ATUAL, orc); guardarNaLista(); nuvem(); }
+    function concluir(doc) { orc.status = 'concluido'; gravar(CH_ATUAL, orc); guardarNaLista(); nuvem(true, doc); }
+
+    /* --- PASTA "ORÇAMENTOS DO SITE" NO DRIVE (Adriana, 14/12/2026: "faça a pasta pra podermos acessar os orçamentos depois";
+       "está gerando número?"). Cada orçamento ganha número ORC-000001 no primeiro salvamento; o PDF vai para a pasta. --- */
+    var ORC_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwm_NEgQdBD94H1qvg3JQ_QDe2CzwoYGnw3hAHqQTOF6iU_nHUIYLUFmdNp2SHB8DzkYw/exec', ORC_CHAVE = 'toledo-orc-equipe-2027', TODOS = [], LISTAS = [];
+    function api(dados) {
+      return fetch(ORC_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+        body: JSON.stringify(Object.assign({ chave: ORC_CHAVE }, dados)) }).then(function (r) { return r.json(); });
+    }
+    function apiGet(p) {
+      var q = Object.keys(p).map(function (k) { return k + '=' + encodeURIComponent(p[k]); }).join('&');
+      return fetch(ORC_ENDPOINT + '?chave=' + ORC_CHAVE + '&' + q).then(function (r) { return r.json(); });
+    }
+    function copia() { var o = JSON.parse(JSON.stringify(orc)); delete o.salvo_em; o.itens.forEach(function (it) { delete it._total; delete it._bruto; }); return o; }
+    function pintarNum() {
+      var t = orc.numero ? 'Orçamento <span class="num-orc">' + esc(orc.numero) + '</span> · guardado na pasta Orçamentos do Site' : (ORC_ENDPOINT ? 'O número sai ao incluir o primeiro produto.' : '');
+      if (orc.nunota) t += ' · <b>no Sankhya: pedido ' + esc(orc.nunota) + '</b>';
+      else if (orc.situacao === 'subir') t += ' · <b>subindo para o Sankhya…</b>';
+      $('orc-num').innerHTML = t;
+    }
+    var tNuvem = null, salvando = null;
+    function nuvem(ja, doc) {
+      if (!ORC_ENDPOINT || !orc.itens.length) return Promise.resolve();
+      clearTimeout(tNuvem);
+      if (!ja) { tNuvem = setTimeout(function () { nuvem(true); }, 4000); return Promise.resolve(); }
+      var id = orc.id;
+      salvando = (salvando || Promise.resolve()).then(function () {
+        return api({ acao: 'salvar', orc: copia() }).then(function (r) {
+          if (r.ok && orc.id === id) { orc.numero = r.numero; gravar(CH_ATUAL, orc); guardarNaLista(); pintarNum(); }
+          if (r.ok && doc) return enviarPdf(doc, r.numero);
+        }).catch(function () {});
+      });
+      return salvando;
+    }
+    function enviarPdf(doc, numero) {
+      var b64 = doc.output('datauristring').split(',')[1];
+      return api({ acao: 'pdf', numero: numero, nome: orc.cliente || '', base64: b64 }).then(function () { carregarTodos(); });
+    }
+    function rotulo(sit, nunota) {
+      if (nunota || sit === 'no_sankhya') return '<span class="st st-sk">No Sankhya' + (nunota ? ' ' + esc(nunota) : '') + '</span>';
+      if (sit === 'subir') return '<span class="st st-lendo">Subindo…</span>';
+      if (sit === 'erro_sankhya') return '<span class="st st-erro">Erro no Sankhya</span>';
+      if (sit === 'concluido') return '<span class="st st-ok">Concluído</span>';
+      return '<span class="st st-dig">Em digitação</span>';
+    }
+    function dataBr(v) { var d = new Date(v); return isNaN(d) ? '' : ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2) + ' ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
+    function pintarTodos() {
+      var f = semAcento($('f-filtro').value);
+      var L = TODOS.filter(function (o) { return !f || semAcento(o.numero + ' ' + o.cliente + ' ' + o.vend).indexOf(f) >= 0; });
+      $('todos').innerHTML = L.length ? L.slice(0, 150).map(function (o) {
+        return '<div class="salvo"><span>' + rotulo(o.situacao, o.nunota) + ' <b>' + esc(o.numero) + '</b> ' + esc(o.cliente || 'Sem cliente') + ' · ' + rs(o.total) +
+          ' · ' + esc(o.vend || '') + ' · ' + dataBr(o.atualizado) + (o.erro ? '<div class="dica" style="color:var(--vermelho)">' + esc(o.erro) + '</div>' : '') + '</span>' +
+          '<span style="white-space:nowrap">' + (o.pdf ? '<a class="b-claro" style="padding:.3rem .5rem;border-radius:6px;font-size:.8rem;text-decoration:none" href="' + esc(o.pdf) + '" target="_blank">PDF</a> ' : '') +
+          '<button class="b-claro" data-num="' + esc(o.numero) + '">Abrir</button></span></div>';
+      }).join('') : '<div class="dica">' + (ORC_ENDPOINT ? 'Nenhum orçamento.' : 'A pasta do Drive ainda não foi ligada.') + '</div>';
+    }
+    function pintarListas() {
+      $('listas').innerHTML = LISTAS.length ? LISTAS.slice(0, 20).map(function (l) {
+        var st = l.situacao === 'pronta' ? '<span class="st st-ok">Pronta</span>' : l.situacao === 'erro' ? '<span class="st st-erro">Não deu</span>' :
+                 l.situacao === 'lendo' ? '<span class="st st-lendo">Montando…</span>' : '<span class="st st-dig">Na fila</span>';
+        return '<div class="salvo"><span>' + st + ' <b>' + esc(l.id) + '</b> ' + esc(l.cliente || '') + ' · ' + esc(l.vend || '') + ' · ' + dataBr(l.quando) +
+          (l.erro ? '<div class="dica" style="color:var(--vermelho)">' + esc(l.erro) + '</div>' : '') + '</span>' +
+          (l.orcamento ? '<button class="b-verm" data-num="' + esc(l.orcamento) + '">Abrir ' + esc(l.orcamento) + '</button>' : '') + '</div>';
+      }).join('') : '<div class="dica">Nenhuma lista enviada.</div>';
+    }
+    var tTodos = null;
+    function carregarTodos() {
+      if (!ORC_ENDPOINT) { pintarTodos(); pintarListas(); return; }
+      apiGet({ acao: 'listar' }).then(function (r) {
+        if (!r.ok) return;
+        TODOS = r.orcamentos; LISTAS = r.listas; pintarTodos(); pintarListas();
+        var meu = TODOS.filter(function (o) { return o.numero === orc.numero; })[0];
+        if (meu) { orc.situacao = meu.situacao; orc.nunota = meu.nunota; pintarNum(); }
+        var espera = LISTAS.some(function (l) { return l.situacao === 'nova' || l.situacao === 'lendo'; }) || TODOS.some(function (o) { return o.situacao === 'subir'; });
+        clearTimeout(tTodos); tTodos = setTimeout(carregarTodos, espera ? 30000 : 120000);
+      }).catch(function () { $('todos').innerHTML = '<div class="dica">Sem conexão com a pasta. Tente Atualizar.</div>'; });
+    }
+    function abrirNumero(n) {
+      avisar('Abrindo ' + n + '…');
+      apiGet({ acao: 'abrir', numero: n }).then(function (r) {
+        if (!r.ok) { avisar('Não encontrei ' + n + '.'); return; }
+        orc = r.orc; if (!orc.id) orc.id = Date.now().toString(36);
+        orc.itens.forEach(function (it) { var p = POR_COD[it.cod]; if (p) { it.preco = p.preco; it.foto = p.foto; } });
+        gravar(CH_ATUAL, orc); pintarCampos(); pintarItens(); pintarNum(); guardarNaLista(); window.scrollTo(0, 0);
+        avisar(n + ' aberto, com os preços de hoje.');
+      });
+    }
+    $('todos').addEventListener('click', function (ev) { var n = ev.target.getAttribute('data-num'); if (n) abrirNumero(n); });
+    $('listas').addEventListener('click', function (ev) { var n = ev.target.getAttribute('data-num'); if (n) abrirNumero(n); });
+    $('b-atualizar').addEventListener('click', carregarTodos);
+    $('f-filtro').addEventListener('input', pintarTodos);
+
+    /* --- SUBIR PARA O SANKHYA (Adriana, 14/12/2026: "um botão subir para o sankhya, para caso depois o orçamento vir a virar venda").
+       Vira pedido de venda pendente TOP 1000; cliente pelo CPF/CNPJ, sem cadastro no 9999 (decisão dela, "sim"). A rotina da
+       máquina da loja (orc_fila.py sankhya) grava de 5 em 5 minutos. --- */
+    $('b-sankhya').addEventListener('click', function () {
+      if (!pronto()) return;
+      if (!ORC_ENDPOINT) { avisar('A pasta do Drive ainda não foi ligada.'); return; }
+      if (orc.nunota) { avisar('Este orçamento já está no Sankhya: pedido ' + orc.nunota + '.'); return; }
+      var d = String(orc.doc || '').replace(/\D/g, '');
+      var msg = 'Subir para o Sankhya como PEDIDO DE VENDA (TOP 1000)?\n\nCliente: ' + (orc.cliente || '-') + '\n' +
+        (d ? 'CPF/CNPJ ' + d + ' (sem cadastro vai no 9999)' : 'Sem CPF/CNPJ: vai no parceiro 9999') + '\nTotal: ' + rs(contas().total);
+      if (!confirm(msg)) return;
+      var b = this; b.disabled = true;
+      orc.status = 'concluido';
+      api({ acao: 'subir', orc: copia() }).then(function (r) {
+        b.disabled = false;
+        if (!r.ok) { avisar('Não foi possível: ' + (r.erro || '')); return; }
+        orc.numero = r.numero; orc.situacao = r.ja ? 'no_sankhya' : 'subir'; if (r.nunota) orc.nunota = r.nunota;
+        gravar(CH_ATUAL, orc); guardarNaLista(); pintarNum(); carregarTodos();
+        avisar(r.ja ? 'Já estava no Sankhya.' : 'Enviado. Em até 5 minutos vira pedido no Sankhya.');
+      }).catch(function () { b.disabled = false; avisar('Sem conexão. Tente de novo.'); });
+    });
+
+    /* --- LISTA PARA ORÇAR: arrastar, escolher ou colar --- */
+    var ARQS = [];
+    function pintarPrevias() { $('previas').innerHTML = ARQS.map(function (a, i) { return '<span>' + esc(a.nome) + ' <a href="#" data-tira="' + i + '" style="color:var(--vermelho)">✕</a></span>'; }).join(''); }
+    function lerArquivo(f) {
+      return new Promise(function (ok) {
+        var fr = new FileReader();
+        if (f.type === 'application/pdf') { fr.onload = function () { ok({ nome: f.name, mime: f.type, base64: fr.result.split(',')[1] }); }; fr.readAsDataURL(f); return; }
+        fr.onload = function () {
+          var im = new Image();
+          im.onload = function () {
+            var k = Math.min(1, 2000 / Math.max(im.width, im.height)), c = document.createElement('canvas');
+            c.width = Math.round(im.width * k); c.height = Math.round(im.height * k);
+            c.getContext('2d').drawImage(im, 0, 0, c.width, c.height);
+            ok({ nome: f.name || 'print.jpg', mime: 'image/jpeg', base64: c.toDataURL('image/jpeg', 0.85).split(',')[1] });
+          };
+          im.onerror = function () { ok(null); };
+          im.src = fr.result;
+        };
+        fr.readAsDataURL(f);
+      });
+    }
+    function juntar(files) {
+      var fs = [].slice.call(files || []).filter(function (f) { return /^image\//.test(f.type) || f.type === 'application/pdf'; });
+      if (!fs.length) { avisar('Envie foto (JPG, PNG) ou PDF.'); return; }
+      Promise.all(fs.map(lerArquivo)).then(function (r) { ARQS = ARQS.concat(r.filter(Boolean)).slice(0, 10); pintarPrevias(); });
+    }
+    var solta = $('solta');
+    solta.addEventListener('click', function () { $('f-lista').click(); });
+    $('f-lista').addEventListener('change', function () { juntar(this.files); this.value = ''; });
+    ['dragenter', 'dragover'].forEach(function (t) { solta.addEventListener(t, function (e) { e.preventDefault(); solta.classList.add('em-cima'); }); });
+    ['dragleave', 'drop'].forEach(function (t) { solta.addEventListener(t, function (e) { e.preventDefault(); solta.classList.remove('em-cima'); }); });
+    solta.addEventListener('drop', function (e) { juntar(e.dataTransfer.files); });
+    document.addEventListener('paste', function (e) {
+      var fs = [].slice.call((e.clipboardData || {}).files || []);
+      if (fs.length) { e.preventDefault(); juntar(fs); }
+    });
+    $('previas').addEventListener('click', function (e) { var i = e.target.getAttribute('data-tira'); if (i != null) { e.preventDefault(); ARQS.splice(+i, 1); pintarPrevias(); } });
+    $('b-lista').addEventListener('click', function () {
+      if (!ORC_ENDPOINT) { avisar('A pasta do Drive ainda não foi ligada.'); return; }
+      if (!ARQS.length) { avisar('Arraste a foto ou o PDF da lista primeiro.'); return; }
+      if (!String(orc.vend || '').trim()) { avisar('Preencha a vendedora.'); $('f-vend').focus(); return; }
+      var b = this; b.disabled = true; b.textContent = 'Enviando…';
+      api({ acao: 'lista', vend: orc.vend, cliente: orc.cliente || '', zap: orc.zap || '', obs: $('f-lista-obs').value, arquivos: ARQS }).then(function (r) {
+        b.disabled = false; b.textContent = 'Enviar lista';
+        if (!r.ok) { avisar('Não foi possível enviar: ' + (r.erro || '')); return; }
+        ARQS = []; pintarPrevias(); $('f-lista-obs').value = '';
+        avisar('Lista ' + r.id + ' enviada. O orçamento volta em alguns minutos.'); carregarTodos();
+      }).catch(function () { b.disabled = false; b.textContent = 'Enviar lista'; avisar('Sem conexão. Tente de novo.'); });
+    });
     function pintarSalvos() {
       var s = ler(CH_SALVOS, []);
       $('salvos').innerHTML = s.length ? s.map(function (o, i) {
@@ -384,7 +574,8 @@
     }
     $('b-salvar').addEventListener('click', function () {
       if (!pronto()) return;
-      concluir(); avisar('Orçamento concluído e guardado neste aparelho.');
+      if (!ORC_ENDPOINT) { concluir(); avisar('Orçamento concluído e guardado neste aparelho.'); return; }
+      comBotao(this, function () { return gerarPdf().then(function (doc) { concluir(doc); avisar('Orçamento concluído e guardado na pasta Orçamentos do Site.'); }); });
     });
     $('salvos').addEventListener('click', function (ev) {
       var s = ler(CH_SALVOS, []), i;
@@ -392,11 +583,11 @@
       else if ((i = ev.target.getAttribute('data-apagar')) != null) { if (confirm('Apagar o orçamento de "' + (s[i].cliente || s[i].nome || '') + '"?')) { s.splice(+i, 1); gravar(CH_SALVOS, s); pintarSalvos(); } }
     });
     $('b-novo').addEventListener('click', function () {
-      orc = novoOrc(); pintarCampos(); pintarItens(); salvarAtual(); $('f-cliente').focus();
+      orc = novoOrc(); pintarCampos(); pintarItens(); salvarAtual(); pintarNum(); $('f-cliente').focus();
     });
 
     /* --- arquivo: nome, linhas --- */
-    function nomeArq(ext) { return ('Orcamento Toledo ' + (orc.nome || orc.cliente || hoje())).replace(/[^\wÀ-ÿ\- ]+/g, ' ').replace(/\s+/g, ' ').trim() + '.' + ext; }
+    function nomeArq(ext) { return ('Orcamento Toledo ' + (orc.numero ? orc.numero + ' ' : '') + (orc.nome || orc.cliente || hoje())).replace(/[^\wÀ-ÿ\- ]+/g, ' ').replace(/\s+/g, ' ').trim() + '.' + ext; }
     function pronto() {
       if (!orc.itens.length) { avisar('Inclua pelo menos um produto.'); return false; }
       return true;
@@ -474,7 +665,7 @@
       y += 5;
       var HE = 20;
       doc.setFillColor(242, 245, 250); doc.setDrawColor(221, 227, 236); doc.setLineWidth(0.25); doc.roundedRect(M, y, LW, HE, 2, 2, 'FD');
-      doc.setFont('helvetica', 'bold'); doc.setFontSize(6.8); cor(VM); doc.text('ORÇAMENTO', M + 4, y + 5, { charSpace: 0.3 });
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(6.8); cor(VM); doc.text('ORÇAMENTO' + (orc.numero ? ' ' + orc.numero : ''), M + 4, y + 5, { charSpace: 0.3 });
       doc.setFontSize(11); cor(AZ); doc.text(doc.splitTextToSize(orc.cliente || orc.nome || 'Cliente', LW - 70)[0], M + 4, y + 10.5);
       doc.setFont('helvetica', 'normal'); doc.setFontSize(8); cor(TX);
       var l2 = orc.zap ? 'WhatsApp: ' + orc.zap : '';
@@ -554,13 +745,13 @@
     });
     $('b-pdf').addEventListener('click', function () {
       if (!pronto()) return;
-      comBotao(this, function () { return gerarPdf().then(function (doc) { doc.save(nomeArq('pdf')); concluir(); }); });
+      comBotao(this, function () { return gerarPdf().then(function (doc) { doc.save(nomeArq('pdf')); concluir(doc); }); });
     });
 
     /* --- WhatsApp --- */
     function textoZap() {
       var c = contas(), L = linhas(), t = [];
-      t.push('Olá' + (orc.cliente ? ', ' + orc.cliente.split(' ')[0] : '') + '! Segue o orçamento da *Toledo Distribuidora de Papéis*.');
+      t.push('Olá' + (orc.cliente ? ', ' + orc.cliente.split(' ')[0] : '') + '! Segue o orçamento' + (orc.numero ? ' ' + orc.numero : '') + ' da *Toledo Distribuidora de Papéis*.');
       t.push('');
       L.forEach(function (l) { t.push('• ' + String(l.qtd).replace('.', ',') + ' × ' + l.nome + ' — ' + rs(l.total)); });
       if (c.dIt + c.dGer > 0.004) t.push('', 'Descontos: − ' + rs(c.dIt + c.dGer));
@@ -577,9 +768,9 @@
           var arq = new File([doc.output('blob')], nomeArq('pdf'), { type: 'application/pdf' });
           var celular = /Android|iPhone|iPad/i.test(navigator.userAgent);
           if (celular && navigator.canShare && navigator.canShare({ files: [arq] })) {
-            concluir(); return navigator.share({ files: [arq], text: textoZap() }).catch(function () {});
+            concluir(doc); return navigator.share({ files: [arq], text: textoZap() }).catch(function () {});
           }
-          doc.save(nomeArq('pdf')); concluir();
+          doc.save(nomeArq('pdf')); concluir(doc);
           window.open('https://wa.me/' + fone + '?text=' + encodeURIComponent(textoZap()), '_blank');
           if (!fone) avisar('Sem WhatsApp da cliente: escolha a conversa no WhatsApp.');
           else avisar('PDF baixado. Anexe na conversa que abriu.');
@@ -611,7 +802,7 @@
     /* --- início --- */
     var guardado = ler(CH_ATUAL, null);
     if (guardado && guardado.itens) { orc = guardado; if (!orc.vend) orc.vend = lerVend(); }
-    pintarCampos(); pintarItens(); pintarSalvos();
+    pintarCampos(); pintarItens(); pintarSalvos(); pintarNum(); carregarTodos();
     $('busca').focus();
   })();
   </script>
