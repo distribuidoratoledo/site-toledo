@@ -455,7 +455,7 @@
        "cor": "Azul Escuro",
        "nome": "CANETA CIS SPIRO-AZUL ESCURO",
        "img": "produtos/562.jpg",
-       "saldo": 138,
+       "saldo": 137,
        "nova": 1
       },
       {
@@ -477,7 +477,7 @@
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO-PRETA",
        "img": "produtos/565.jpg",
-       "saldo": 140,
+       "saldo": 139,
        "nova": 1
       },
       {
@@ -3797,14 +3797,14 @@
      "marca": "PILOT",
      "preco": 14.9,
      "img": "produtos/2346.jpg",
-     "saldo": 71,
+     "saldo": 70,
      "cores": [
       {
        "cod": 2346,
        "cor": "Azul",
        "nome": "PINCEL Q.BRC RECAR.PILOT-AZUL (WBM-7)",
        "img": "produtos/2346.jpg",
-       "saldo": 71,
+       "saldo": 70,
        "nova": 1
       },
       {
@@ -3820,7 +3820,7 @@
        "cor": "Verde",
        "nome": "PINCEL Q.BRC RECAR.PILOT-VERDE (WBM-7)",
        "img": "produtos/2348.jpg",
-       "saldo": 6
+       "saldo": 5
       },
       {
        "cod": 2349,
@@ -5325,7 +5325,7 @@
      "marca": "TILIBRA",
      "preco": 51.9,
      "img": "produtos/14277.jpg",
-     "saldo": 30
+     "saldo": 28
     },
     {
      "cod": 14279,
@@ -5756,7 +5756,7 @@
      "marca": "SD",
      "preco": 19.9,
      "img": "produtos/5970.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 13218,
@@ -5915,7 +5915,7 @@
      "marca": "CREDEAL",
      "preco": 16.9,
      "img": "produtos/10903.jpg",
-     "saldo": 80
+     "saldo": 77
     },
     {
      "cod": 8255,
@@ -5923,8 +5923,16 @@
      "marca": "CREDEAL",
      "preco": 19.9,
      "img": "produtos/8255.jpg",
-     "saldo": 100,
+     "saldo": 48,
      "nova": 1
+    },
+    {
+     "cod": 15426,
+     "nome": "CADERNO 10X1 160F-ESSENCIALE PRETO (BLACK)",
+     "marca": "CREDEAL",
+     "preco": 16.9,
+     "img": "produtos/15426.jpg",
+     "saldo": 51
     },
     {
      "cod": 12910,
@@ -6067,14 +6075,6 @@
      "preco": 53.9,
      "img": "produtos/13168.jpg",
      "saldo": 5
-    },
-    {
-     "cod": 12401,
-     "nome": "CADERNO 10X1 160F-MANTRAS",
-     "marca": "CREDEAL",
-     "preco": 23.9,
-     "img": "produtos/12401.jpg",
-     "saldo": 1
     },
     {
      "cod": 12414,
@@ -6586,8 +6586,16 @@
      "marca": "CREDEAL",
      "preco": 26.9,
      "img": "produtos/8247.jpg",
-     "saldo": 126,
+     "saldo": 120,
      "nova": 1
+    },
+    {
+     "cod": 15424,
+     "nome": "CADERNO 1X1 80F-ARCO IRIS (BLACK)",
+     "marca": "CREDEAL",
+     "preco": 21.9,
+     "img": "produtos/15424.jpg",
+     "saldo": 2
     },
     {
      "cod": 12553,
@@ -7093,7 +7101,7 @@
      "marca": "CREDEAL",
      "preco": 9.9,
      "img": "produtos/9329.jpg",
-     "saldo": 241,
+     "saldo": 240,
      "nova": 1
     },
     {
@@ -7286,7 +7294,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/8395.jpg",
-     "saldo": 6
+     "saldo": 3
     },
     {
      "cod": 12963,
@@ -7402,7 +7410,7 @@
      "marca": "TILIBRA",
      "preco": 14.9,
      "img": "produtos/7825.jpg",
-     "saldo": 90,
+     "saldo": 89,
      "nova": 1
     },
     {
@@ -11720,7 +11728,7 @@
      "marca": "JOCAR",
      "preco": 13.9,
      "img": "produtos/1518.jpg",
-     "saldo": 7
+     "saldo": 5
     },
     {
      "cod": 15344,
@@ -12656,7 +12664,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/1538.jpg",
-     "saldo": 70
+     "saldo": 68
     },
     {
      "cod": 9505,
@@ -14651,7 +14659,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/3018.jpg",
-     "saldo": 134,
+     "saldo": 132,
      "nova": 1
     },
     {
@@ -14709,7 +14717,7 @@
        "cor": "Azul",
        "nome": "GUACHE 250ML ACRILEX-AZUL",
        "img": "produtos/5764.jpg",
-       "saldo": 44,
+       "saldo": 43,
        "nova": 1
       },
       {
@@ -14717,7 +14725,7 @@
        "cor": "Azul Celeste",
        "nome": "GUACHE 250ML ACRILEX-AZUL CELESTE",
        "img": "produtos/6269.jpg",
-       "saldo": 58,
+       "saldo": 57,
        "nova": 1
       },
       {
@@ -14733,7 +14741,7 @@
        "cor": "Branca",
        "nome": "GUACHE 250ML ACRILEX-BRANCA",
        "img": "produtos/3022.jpg",
-       "saldo": 27,
+       "saldo": 26,
        "nova": 1
       },
       {
@@ -14933,7 +14941,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/10991.jpg",
-     "saldo": 131,
+     "saldo": 130,
      "nova": 1
     },
     {
@@ -16154,7 +16162,7 @@
      "marca": "LETRON",
      "preco": 59.9,
      "img": "produtos/13708.jpg",
-     "saldo": 3,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -17168,7 +17176,7 @@
      "marca": "DAC",
      "preco": 39.9,
      "img": "produtos/5557.jpg",
-     "saldo": 18,
+     "saldo": 23,
      "nova": 1
     },
     {
@@ -17440,7 +17448,7 @@
      "marca": "DAC",
      "preco": 43.9,
      "img": "produtos/15271.jpg",
-     "saldo": 30,
+     "saldo": 40,
      "nova": 1
     },
     {
@@ -18188,14 +18196,14 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 167,
+     "saldo": 147,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 167,
+       "saldo": 147,
        "nova": 1
       },
       {
@@ -26256,7 +26264,7 @@
      "marca": "DAC",
      "preco": 133.9,
      "img": "produtos/15252.jpg",
-     "saldo": 3,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -30688,21 +30696,12 @@
      "nova": 1
     },
     {
-     "cod": 14415,
-     "nome": "SACHE CATCHUP C/150X5GR-LANCHERO",
-     "marca": "LANCHERO",
-     "preco": 10.9,
-     "img": "produtos/14415.jpg",
-     "saldo": 1,
-     "nova": 1
-    },
-    {
      "cod": 2699,
      "nome": "SACHE MAIONESE C/144X6GR-MAREIA",
      "marca": "MAREIA",
      "preco": 13.9,
      "img": "produtos/2699.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -31077,7 +31076,7 @@
      "marca": "ROMA P.",
      "preco": 3.9,
      "img": "produtos/2704.jpg",
-     "saldo": 653,
+     "saldo": 641,
      "nova": 1
     },
     {
@@ -32819,7 +32818,7 @@
      "marca": "PACKSEVEN",
      "preco": 69.9,
      "img": "produtos/269.jpg",
-     "saldo": 110,
+     "saldo": 80,
      "nova": 1
     },
     {
@@ -34535,7 +34534,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 220,
+     "saldo": 216,
      "nova": 1
     },
     {
@@ -35862,7 +35861,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 368,
+     "saldo": 367,
      "nova": 1
     },
     {
