@@ -5860,6 +5860,15 @@
      "saldo": 17
     },
     {
+     "cod": 15244,
+     "nome": "CADERNO 10X1 160F-COMFY",
+     "marca": "CREDEAL",
+     "preco": 19.9,
+     "img": "produtos/15244.jpg",
+     "saldo": 24,
+     "nova": 1
+    },
+    {
      "cod": 11425,
      "nome": "CADERNO 10X1 160F-CONNECT",
      "marca": "CREDEAL",
@@ -5879,7 +5888,7 @@
      "cod": 12394,
      "nome": "CADERNO 10X1 160F-D TALES",
      "marca": "CREDEAL",
-     "preco": 15.9,
+     "preco": 19.9,
      "img": "produtos/12394.jpg",
      "saldo": 48,
      "nova": 1
@@ -5912,7 +5921,7 @@
      "cod": 8255,
      "nome": "CADERNO 10X1 160F-ESSENCIALE PRETO",
      "marca": "CREDEAL",
-     "preco": 16.9,
+     "preco": 19.9,
      "img": "produtos/8255.jpg",
      "saldo": 100,
      "nova": 1
@@ -5970,7 +5979,7 @@
      "cod": 11432,
      "nome": "CADERNO 10X1 160F-HAPPY ADVENTURE",
      "marca": "CREDEAL",
-     "preco": 15.9,
+     "preco": 19.9,
      "img": "produtos/11432.jpg",
      "saldo": 97,
      "nova": 1
@@ -6473,6 +6482,42 @@
      "saldo": 4
     },
     {
+     "cod": 15245,
+     "nome": "CADERNO 16X1 224F-COMFY",
+     "marca": "CREDEAL",
+     "preco": 26.9,
+     "img": "produtos/15245.jpg",
+     "saldo": 24,
+     "nova": 1
+    },
+    {
+     "cod": 15247,
+     "nome": "CADERNO 16X1 224F-D TALES",
+     "marca": "CREDEAL",
+     "preco": 26.9,
+     "img": "produtos/15247.jpg",
+     "saldo": 24,
+     "nova": 1
+    },
+    {
+     "cod": 15249,
+     "nome": "CADERNO 16X1 224F-ESSENCIALE PRETO",
+     "marca": "CREDEAL",
+     "preco": 26.9,
+     "img": "produtos/15249.jpg",
+     "saldo": 24,
+     "nova": 1
+    },
+    {
+     "cod": 15246,
+     "nome": "CADERNO 16X1 256F-BE MAGNETIC",
+     "marca": "CREDEAL",
+     "preco": 39.9,
+     "img": "produtos/15246.jpg",
+     "saldo": 64,
+     "nova": 1
+    },
+    {
      "cod": 7760,
      "nome": "CADERNO 16X1 256F-CHARME",
      "marca": "TILIBRA",
@@ -6487,6 +6532,15 @@
      "preco": 33.9,
      "img": "produtos/12436.jpg",
      "saldo": 6
+    },
+    {
+     "cod": 15248,
+     "nome": "CADERNO 16X1 320F-LALA PETS",
+     "marca": "CREDEAL",
+     "preco": 34.9,
+     "img": "produtos/15248.jpg",
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 12983,
@@ -6530,7 +6584,7 @@
      "cod": 8247,
      "nome": "CADERNO 1X1 80F-ARCO IRIS",
      "marca": "CREDEAL",
-     "preco": 21.9,
+     "preco": 26.9,
      "img": "produtos/8247.jpg",
      "saldo": 126,
      "nova": 1
@@ -6565,7 +6619,7 @@
      "cod": 11430,
      "nome": "CADERNO 1X1 80F-BE MAGNETIC",
      "marca": "CREDEAL",
-     "preco": 15.9,
+     "preco": 18.9,
      "img": "produtos/11430.jpg",
      "saldo": 120,
      "nova": 1
@@ -6583,7 +6637,7 @@
      "cod": 8253,
      "nome": "CADERNO 1X1 80F-BOTANICAL",
      "marca": "CREDEAL",
-     "preco": 21.9,
+     "preco": 26.9,
      "img": "produtos/8253.jpg",
      "saldo": 102,
      "nova": 1
@@ -6719,7 +6773,7 @@
      "cod": 9325,
      "nome": "CADERNO 1X1 80F-COMFY",
      "marca": "CREDEAL",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/9325.jpg",
      "saldo": 248,
      "nova": 1
@@ -6728,7 +6782,7 @@
      "cod": 11428,
      "nome": "CADERNO 1X1 80F-CONNECT",
      "marca": "CREDEAL",
-     "preco": 14.9,
+     "preco": 18.9,
      "img": "produtos/11428.jpg",
      "saldo": 48,
      "nova": 1
@@ -6746,7 +6800,7 @@
      "cod": 12392,
      "nome": "CADERNO 1X1 80F-D TALES",
      "marca": "CREDEAL",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/12392.jpg",
      "saldo": 320,
      "nova": 1
@@ -6780,7 +6834,7 @@
      "cod": 9331,
      "nome": "CADERNO 1X1 80F-ESSENCIALE (CORES)",
      "marca": "CREDEAL",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/9331.jpg",
      "saldo": 600,
      "nova": 1
@@ -6789,7 +6843,7 @@
      "cod": 8257,
      "nome": "CADERNO 1X1 80F-ESSENCIALE PRETO",
      "marca": "CREDEAL",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/8257.jpg",
      "saldo": 800,
      "nova": 1
@@ -6921,7 +6975,7 @@
      "cod": 12391,
      "nome": "CADERNO 1X1 80F-LALA PETS",
      "marca": "CREDEAL",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/12391.jpg",
      "saldo": 240,
      "nova": 1
@@ -6980,7 +7034,7 @@
      "cod": 11427,
      "nome": "CADERNO 1X1 80F-MANTRAS",
      "marca": "CREDEAL",
-     "preco": 14.9,
+     "preco": 18.9,
      "img": "produtos/11427.jpg",
      "saldo": 60,
      "nova": 1
@@ -7037,7 +7091,7 @@
      "cod": 9329,
      "nome": "CADERNO 1X1 80F-MY COLLECTION FEMININO",
      "marca": "CREDEAL",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/9329.jpg",
      "saldo": 241,
      "nova": 1
@@ -7046,7 +7100,7 @@
      "cod": 10900,
      "nome": "CADERNO 1X1 80F-MY COLLECTION MASCULINO",
      "marca": "CREDEAL",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/10900.jpg",
      "saldo": 200,
      "nova": 1
@@ -7189,7 +7243,7 @@
      "cod": 10932,
      "nome": "CADERNO 1X1 80F-PERFORMANCE",
      "marca": "CREDEAL",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/10932.jpg",
      "saldo": 400,
      "nova": 1
@@ -7423,7 +7477,7 @@
      "cod": 12386,
      "nome": "CADERNO 20X1 280F-COMFY",
      "marca": "CREDEAL",
-     "preco": 28.9,
+     "preco": 34.9,
      "img": "produtos/12386.jpg",
      "saldo": 16,
      "nova": 1
@@ -7432,7 +7486,7 @@
      "cod": 12406,
      "nome": "CADERNO 20X1 280F-ESSENCIALE CORES",
      "marca": "CREDEAL",
-     "preco": 28.9,
+     "preco": 34.9,
      "img": "produtos/12406.jpg",
      "saldo": 16,
      "nova": 1
@@ -7441,7 +7495,7 @@
      "cod": 12387,
      "nome": "CADERNO 20X1 280F-ESSENCIALE PRETO",
      "marca": "CREDEAL",
-     "preco": 28.9,
+     "preco": 34.9,
      "img": "produtos/12387.jpg",
      "saldo": 67,
      "nova": 1
@@ -7450,7 +7504,7 @@
      "cod": 12404,
      "nome": "CADERNO 20X1 280F-PERFORMANCE",
      "marca": "CREDEAL",
-     "preco": 28.9,
+     "preco": 34.9,
      "img": "produtos/12404.jpg",
      "saldo": 16,
      "nova": 1
@@ -7528,7 +7582,7 @@
      "cod": 9332,
      "nome": "CADERNO 20X1 400F-HAPPY ADVENTURE MASCULINO",
      "marca": "CREDEAL",
-     "preco": 33.9,
+     "preco": 39.9,
      "img": "produtos/9332.jpg",
      "saldo": 12,
      "nova": 1
@@ -7540,6 +7594,15 @@
      "preco": 44.9,
      "img": "produtos/5912.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15250,
+     "nome": "CADERNO 20X1 400F-LALA PETS",
+     "marca": "CREDEAL",
+     "preco": 39.9,
+     "img": "produtos/15250.jpg",
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 14713,
@@ -7563,7 +7626,7 @@
      "cod": 9335,
      "nome": "CADERNO 20X1 400F-MY COLLECTION FEMININO",
      "marca": "CREDEAL",
-     "preco": 35.9,
+     "preco": 39.9,
      "img": "produtos/9335.jpg",
      "saldo": 13,
      "nova": 1
@@ -7588,7 +7651,7 @@
      "cod": 12388,
      "nome": "CADERNO 20X1-D TALES",
      "marca": "CREDEAL",
-     "preco": 28.9,
+     "preco": 34.9,
      "img": "produtos/12388.jpg",
      "saldo": 17,
      "nova": 1
@@ -7637,7 +7700,7 @@
      "cod": 9333,
      "nome": "CADERNO 20X1-PERFORMANCE",
      "marca": "CREDEAL",
-     "preco": 31.9,
+     "preco": 39.9,
      "img": "produtos/9333.jpg",
      "saldo": 12,
      "nova": 1
@@ -7938,6 +8001,15 @@
      "saldo": 5
     },
     {
+     "cod": 15241,
+     "nome": "CADERNO CALIGRAFIA 40F-LALA PETS",
+     "marca": "CREDEAL",
+     "preco": 9.9,
+     "img": "produtos/15241.jpg",
+     "saldo": 40,
+     "nova": 1
+    },
+    {
      "cod": 11483,
      "nome": "CADERNO CALIGRAFIA 40F-SAPECA FEMININO",
      "marca": "TILIBRA",
@@ -8076,6 +8148,15 @@
      "preco": 12.9,
      "img": "produtos/14738.jpg",
      "saldo": 50,
+     "nova": 1
+    },
+    {
+     "cod": 15239,
+     "nome": "CADERNO CD 48F-SUPER CARS",
+     "marca": "CREDEAL",
+     "preco": 9.9,
+     "img": "produtos/15239.jpg",
+     "saldo": 80,
      "nova": 1
     },
     {
@@ -8234,7 +8315,7 @@
      "cod": 12418,
      "nome": "CADERNO CD 80F-CRY BABIES",
      "marca": "CREDEAL",
-     "preco": 19.9,
+     "preco": 24.9,
      "img": "produtos/12418.jpg",
      "saldo": 62,
      "nova": 1
@@ -8592,7 +8673,7 @@
      "cod": 8919,
      "nome": "CADERNO CD 80F-SUPER DINO",
      "marca": "CREDEAL",
-     "preco": 15.9,
+     "preco": 17.9,
      "img": "produtos/8919.jpg",
      "saldo": 74,
      "nova": 1
@@ -8634,7 +8715,7 @@
      "cod": 12405,
      "nome": "CADERNO CD 80F-TURMA DA LALA",
      "marca": "CREDEAL",
-     "preco": 10.9,
+     "preco": 12.9,
      "img": "produtos/12405.jpg",
      "saldo": 290,
      "nova": 1
@@ -8863,7 +8944,7 @@
      "cod": 8244,
      "nome": "CADERNO CD 96F-FOXY KIDS",
      "marca": "CREDEAL",
-     "preco": 16.9,
+     "preco": 19.9,
      "img": "produtos/8244.jpg",
      "saldo": 162,
      "nova": 1
@@ -8922,7 +9003,7 @@
      "cod": 8243,
      "nome": "CADERNO CD 96F-TECNOCARS",
      "marca": "CREDEAL",
-     "preco": 16.9,
+     "preco": 19.9,
      "img": "produtos/8243.jpg",
      "saldo": 150,
      "nova": 1
@@ -9261,6 +9342,14 @@
        "saldo": 90
       },
       {
+       "cod": 12435,
+       "cor": "Verde",
+       "nome": "CADERNO DESENHO CD 80F-(VERDE)",
+       "img": "produtos/12435.jpg",
+       "saldo": 60,
+       "nova": 1
+      },
+      {
        "cod": 13763,
        "cor": "Vermelho",
        "nome": "CADERNO DESENHO CD 80F-(VERMELHO)",
@@ -9270,11 +9359,11 @@
      ]
     },
     {
-     "cod": 12435,
-     "nome": "CADERNO DESENHO CD 80F-(VERDE)",
+     "cod": 15235,
+     "nome": "CADERNO DESENHO CD 80F-ARCO IRIS",
      "marca": "CREDEAL",
-     "preco": 9.9,
-     "img": "produtos/12435.jpg",
+     "preco": 26.9,
+     "img": "produtos/15235.jpg",
      "saldo": 60,
      "nova": 1
     },
@@ -9373,6 +9462,15 @@
      "preco": 28.9,
      "img": "produtos/5852.jpg",
      "saldo": 16,
+     "nova": 1
+    },
+    {
+     "cod": 8398,
+     "nome": "CADERNO DESENHO CD 80F-LALA PETS",
+     "marca": "CREDEAL",
+     "preco": 14.9,
+     "img": "produtos/8398.jpg",
+     "saldo": 61,
      "nova": 1
     },
     {
@@ -9625,7 +9723,7 @@
      "cod": 12443,
      "nome": "CADERNO PEQ. CD 200F ESPIRAL-HAPPY ADVENTURE",
      "marca": "CREDEAL",
-     "preco": 12.9,
+     "preco": 15.9,
      "img": "produtos/12443.jpg",
      "saldo": 91,
      "nova": 1
@@ -9690,6 +9788,15 @@
      "nova": 1
     },
     {
+     "cod": 15243,
+     "nome": "CADERNO PEQ. CD 48F-LALA PETS",
+     "marca": "CREDEAL",
+     "preco": 5.9,
+     "img": "produtos/15243.jpg",
+     "saldo": 100,
+     "nova": 1
+    },
+    {
      "cod": 12800,
      "nome": "CADERNO PEQ. CD 80F ESPIRAL-HAPPY",
      "marca": "TILIBRA",
@@ -9708,6 +9815,15 @@
      "nova": 1
     },
     {
+     "cod": 15236,
+     "nome": "CADERNO PEQ. CD 80F ESPIRAL-SUPER CARS",
+     "marca": "CREDEAL",
+     "preco": 8.9,
+     "img": "produtos/15236.jpg",
+     "saldo": 40,
+     "nova": 1
+    },
+    {
      "cod": 14908,
      "nome": "CADERNO PEQ. CD 80F ESPIRAL-ZIP COLOR (AA)",
      "marca": "TILIBRA",
@@ -9723,6 +9839,15 @@
      "preco": 11.9,
      "img": "produtos/14907.jpg",
      "saldo": 68,
+     "nova": 1
+    },
+    {
+     "cod": 15238,
+     "nome": "CADERNO PEQ. CD 80F-ARCO IRIS",
+     "marca": "CREDEAL",
+     "preco": 12.9,
+     "img": "produtos/15238.jpg",
+     "saldo": 30,
      "nova": 1
     },
     {
@@ -9754,7 +9879,7 @@
      "cod": 12457,
      "nome": "CADERNO PEQ. CD 80F-CRY BABIES",
      "marca": "CREDEAL",
-     "preco": 11.9,
+     "preco": 14.9,
      "img": "produtos/12457.jpg",
      "saldo": 30,
      "nova": 1
@@ -9787,6 +9912,15 @@
      "nova": 1
     },
     {
+     "cod": 15242,
+     "nome": "CADERNO PEQ. CD 80F-LALA PETS",
+     "marca": "CREDEAL",
+     "preco": 7.9,
+     "img": "produtos/15242.jpg",
+     "saldo": 120,
+     "nova": 1
+    },
+    {
      "cod": 11479,
      "nome": "CADERNO PEQ. CD 80F-ONE PIECE",
      "marca": "TILIBRA",
@@ -9801,6 +9935,15 @@
      "preco": 16.9,
      "img": "produtos/11473.jpg",
      "saldo": 19,
+     "nova": 1
+    },
+    {
+     "cod": 15240,
+     "nome": "CADERNO PEQ. CD 80F-SUPER CARS",
+     "marca": "CREDEAL",
+     "preco": 7.9,
+     "img": "produtos/15240.jpg",
+     "saldo": 40,
      "nova": 1
     },
     {
@@ -9892,7 +10035,7 @@
      "cod": 12442,
      "nome": "CADERNO PEQ. CD 96F ESPIRAL-HAPPY ADVENTURE",
      "marca": "CREDEAL",
-     "preco": 8.9,
+     "preco": 9.9,
      "img": "produtos/12442.jpg",
      "saldo": 180,
      "nova": 1
@@ -9924,6 +10067,15 @@
      "saldo": 16
     },
     {
+     "cod": 15237,
+     "nome": "CADERNO PEQ. CD 96F-TURMA DA LALA",
+     "marca": "CREDEAL",
+     "preco": 8.9,
+     "img": "produtos/15237.jpg",
+     "saldo": 40,
+     "nova": 1
+    },
+    {
      "cod": 12445,
      "nome": "CADERNO PEQ. CD ESPIRAL 200F-ESSENCIALE PRETO",
      "marca": "CREDEAL",
@@ -9935,7 +10087,7 @@
      "cod": 12446,
      "nome": "CADERNO PEQ. CD ESPIRAL 80F-ESSENCIALE PRETO",
      "marca": "CREDEAL",
-     "preco": 6.9,
+     "preco": 8.9,
      "img": "produtos/12446.jpg",
      "saldo": 121,
      "nova": 1
@@ -9970,7 +10122,7 @@
      "cod": 12444,
      "nome": "CADERNO PEQ. ESPIRAL 80F-MANTRAS",
      "marca": "CREDEAL",
-     "preco": 15.9,
+     "preco": 19.9,
      "img": "produtos/12444.jpg",
      "saldo": 40,
      "nova": 1
@@ -11015,7 +11167,7 @@
      "marca": "APLICOLA",
      "preco": 22.9,
      "img": "produtos/14421.jpg",
-     "saldo": 166,
+     "saldo": 164,
      "nova": 1
     },
     {
@@ -11260,7 +11412,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1692
+     "saldo": 1691
     },
     {
      "cod": 1031,
@@ -13751,7 +13903,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 126,
+     "saldo": 124,
      "nova": 1
     },
     {
@@ -24408,7 +24560,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11832.jpg",
-     "saldo": 67,
+     "saldo": 66,
      "nova": 1
     },
     {
@@ -24557,7 +24709,7 @@
      "cod": 12464,
      "nome": "LIVRO INFANTIL COLORIR- STITCH (ARTE&COR)",
      "marca": "CULTURAMA",
-     "preco": 21.9,
+     "preco": 26.9,
      "img": "produtos/12464.jpg",
      "saldo": 20,
      "nova": 1
@@ -24622,7 +24774,7 @@
      "cod": 12459,
      "nome": "LIVRO INFANTIL COLORIR-STITCH (ATIV+500 ADES)",
      "marca": "CULTURAMA",
-     "preco": 21.9,
+     "preco": 26.9,
      "img": "produtos/12459.jpg",
      "saldo": 20,
      "nova": 1
@@ -27121,7 +27273,7 @@
      "marca": "COPOBRAS",
      "preco": 11.9,
      "img": "produtos/947.jpg",
-     "saldo": 381,
+     "saldo": 379,
      "nova": 1
     },
     {
@@ -27549,7 +27701,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/4617.jpg",
-     "saldo": 57,
+     "saldo": 56,
      "nova": 1
     },
     {
@@ -27567,7 +27719,7 @@
      "marca": "",
      "preco": 29.9,
      "img": "produtos/177.jpg",
-     "saldo": 37,
+     "saldo": 38,
      "nova": 1
     },
     {
@@ -27978,7 +28130,7 @@
      "marca": "ISOMAX",
      "preco": 32.9,
      "img": "produtos/767.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -28258,7 +28410,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 293,
+     "saldo": 292,
      "nova": 1
     },
     {
@@ -29149,7 +29301,7 @@
      "marca": "ECO",
      "preco": 69.9,
      "img": "produtos/1363.jpg",
-     "saldo": 49,
+     "saldo": 48,
      "nova": 1
     },
     {
@@ -30990,7 +31142,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/3651.jpg",
-     "saldo": 273,
+     "saldo": 271,
      "un": "KG"
     },
     {
@@ -31099,7 +31251,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2722.jpg",
-     "saldo": 48,
+     "saldo": 46,
      "un": "KG"
     },
     {
@@ -31348,7 +31500,7 @@
      "marca": "KROMASA",
      "preco": 16.9,
      "img": "produtos/2768.jpg",
-     "saldo": 247
+     "saldo": 246
     },
     {
      "cod": 7308,
@@ -31665,7 +31817,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 249,
+     "saldo": 246,
      "nova": 1
     },
     {
@@ -31674,7 +31826,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 135
+     "saldo": 134
     },
     {
      "cod": 10972,
@@ -32300,7 +32452,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 1534,
+     "saldo": 1434,
      "un": "MT",
      "nova": 1
     },
@@ -32549,7 +32701,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 560
+     "saldo": 559
     },
     {
      "cod": 2900,
@@ -33145,7 +33297,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/7128.jpg",
-     "saldo": 75,
+     "saldo": 74,
      "nova": 1
     },
     {
@@ -34392,7 +34544,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 224,
+     "saldo": 222,
      "nova": 1
     },
     {
@@ -34436,7 +34588,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 680,
+     "saldo": 675,
      "nova": 1
     },
     {
@@ -38849,14 +39001,14 @@
    "cod": 8247,
    "nome": "CADERNO 1X1 80F-ARCO IRIS",
    "marca": "CREDEAL",
-   "preco": 21.9,
+   "preco": 26.9,
    "img": "produtos/8247.jpg"
   },
   {
    "cod": 8253,
    "nome": "CADERNO 1X1 80F-BOTANICAL",
    "marca": "CREDEAL",
-   "preco": 21.9,
+   "preco": 26.9,
    "img": "produtos/8253.jpg"
   },
   {
