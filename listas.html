@@ -451,11 +451,12 @@
       <a href="#contato-toledo">Contato</a>
       <!-- Regras (com a Ruptura dentro) so' no aparelho da equipe, igual ao menu da tela principal (10/11/2026) -->
       <a href="index.html#regras" id="nav-regras" style="color:var(--vermelho);font-weight:700" hidden>Regras</a>
+      <a href="orcamento.html" id="nav-orcamento" style="color:var(--vermelho);font-weight:700" hidden>Orçamento</a>
     </nav>
     <script>
       try {
         if (localStorage.getItem('toledo_listas_previa') === '1' || localStorage.getItem('toledo_regras') ||
-            /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) document.getElementById('nav-regras').hidden = false;
+            /^(localhost|127\.0\.0\.1)$/.test(location.hostname)) { document.getElementById('nav-regras').hidden = false; document.getElementById('nav-orcamento').hidden = false; }
       } catch (e) {}
     </script>
   </header>
