@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orçamento rápido | Toledo Distribuidora</title>
+  <meta name="robots" content="noindex, nofollow">
+  <!-- ORÇAMENTO RÁPIDO (Adriana, 14/12/2026): "criar um campo nome orçamento para gerar orçamentos rápido dentro do site:
+       selecionar os produtos por código de barras, código, nome, ver a imagem, com preço de venda, aplicar os descontos,
+       tudo como se fosse colocar no carrinho, mas no final gerar PDF e Excel, exportar e enviar ao zap da cliente".
+       Só equipe (mesma marca do ?previa=toledo2027). Base: orcamento/produtos.json, gerada por
+       automacoes/orcamento_site/gerar_base.py (todo produto ativo com preço da tabela 0, com ou sem saldo). -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js" defer></script>
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js" defer></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&display=swap');
+    :root { --vermelho:#e01e3c; --azul:#1a2f52; --azul-2:#243f6b; --clara:#f5f7fa; --texto:#3a4557; --suave:#6b7686; --borda:#dde3ec; --verde:#25d366; --amarelo:#fff6cc; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Segoe UI',system-ui,-apple-system,sans-serif; color:var(--texto); background:var(--clara); line-height:1.45; }
+    h1,h2 { font-family:'Montserrat','Segoe UI',sans-serif; color:var(--azul); }
+    header { background:#fff; padding:.4rem 1.2rem; display:flex; align-items:center; justify-content:space-between; box-shadow:0 1px 6px rgba(0,0,0,.08); position:sticky; top:0; z-index:20; }
+    header img { height:50px; display:block; }
+    header a { color:var(--azul); font-weight:600; text-decoration:none; font-size:.92rem; }
+    .faixa { background:var(--azul); color:#fff; padding:.7rem 1.2rem; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.4rem; }
+    .faixa h1 { color:#fff; font-size:1.2rem; }
+    .faixa small { color:#cfd9ea; }
+    main { max-width:1200px; margin:0 auto; padding:1rem; display:grid; gap:1rem; }
+    .card { background:#fff; border:1px solid var(--borda); border-radius:10px; padding:1rem; }
+    .card h2 { font-size:1rem; margin-bottom:.6rem; }
+    .dados { display:grid; grid-template-columns:2fr 1.5fr 1fr 1fr .8fr; gap:.6rem; }
+    label { font-size:.78rem; color:var(--suave); font-weight:600; display:block; margin-bottom:.15rem; }
+    input, select, textarea { width:100%; padding:.5rem .6rem; border:1px solid var(--borda); border-radius:7px; font:inherit; font-size:.92rem; color:var(--texto); background:#fff; }
+    input:focus, select:focus, textarea:focus { outline:2px solid #9fb6dc; border-color:#9fb6dc; }
+    .busca { display:flex; gap:.5rem; }
+    .busca input { font-size:1.05rem; padding:.65rem .8rem; }
+    button { font:inherit; cursor:pointer; border:0; border-radius:7px; padding:.55rem .9rem; font-weight:600; }
+    .b-azul { background:var(--azul); color:#fff; } .b-azul:hover { background:var(--azul-2); }
+    .b-verm { background:var(--vermelho); color:#fff; }
+    .b-verde { background:var(--verde); color:#fff; }
+    .b-claro { background:#eef2f8; color:var(--azul); }
+    button:disabled { opacity:.55; cursor:wait; }
+    .dica { font-size:.8rem; color:var(--suave); margin-top:.35rem; }
+    #resultados { margin-top:.6rem; display:grid; gap:.4rem; max-height:430px; overflow:auto; }
+    .res { display:grid; grid-template-columns:56px 1fr auto auto; gap:.7rem; align-items:center; border:1px solid var(--borda); border-radius:8px; padding:.4rem .6rem; }
+    .res:hover { background:#f6f9fd; }
+    .res img, .sem-foto { width:56px; height:56px; object-fit:contain; background:#fff; border-radius:6px; }
+    .sem-foto { display:flex; align-items:center; justify-content:center; font-size:.65rem; color:#aab; border:1px dashed var(--borda); }
+    .res .nome { font-weight:600; color:var(--azul); font-size:.92rem; }
+    .res .info { font-size:.78rem; color:var(--suave); }
+    .res .preco { font-weight:700; color:var(--vermelho); white-space:nowrap; }
+    .baixo { color:#a26b00; font-weight:600; }
+    .zero { color:var(--vermelho); font-weight:600; }
+    table { width:100%; border-collapse:collapse; font-size:.88rem; }
+    th { background:var(--azul); color:#fff; text-align:left; padding:.45rem .4rem; font-weight:600; font-size:.8rem; border-bottom:3px solid var(--vermelho); }
+    td { border-bottom:1px solid var(--borda); padding:.35rem .4rem; vertical-align:middle; }
+    td img { width:44px; height:44px; object-fit:contain; display:block; }
+    td.num, th.num { text-align:right; white-space:nowrap; }
+    td input { padding:.3rem .35rem; font-size:.88rem; }
+    .qtd { display:flex; align-items:center; gap:.2rem; }
+    .qtd input { width:58px; text-align:center; }
+    .qtd button { padding:.25rem .5rem; background:#eef2f8; color:var(--azul); }
+    .desc-in { width:62px; text-align:right; }
+    .tirar { background:none; color:var(--vermelho); padding:.2rem .4rem; font-size:1.05rem; }
+    .vazio { text-align:center; color:var(--suave); padding:1.2rem; }
+    .rodape-itens { display:grid; grid-template-columns:1fr 340px; gap:1rem; margin-top:1rem; align-items:start; }
+    .totais div { display:flex; justify-content:space-between; padding:.25rem 0; }
+    .totais .grande { font-size:1.25rem; font-weight:800; color:var(--vermelho); border-top:2px solid var(--borda); margin-top:.3rem; padding-top:.5rem; }
+    .desc-geral { display:flex; gap:.4rem; align-items:center; }
+    .desc-geral input { width:90px; text-align:right; } .desc-geral select { width:70px; }
+    .acoes { display:flex; flex-wrap:wrap; gap:.5rem; }
+    .salvos { display:grid; gap:.35rem; margin-top:.4rem; max-height:260px; overflow:auto; }
+    .salvo { display:flex; justify-content:space-between; align-items:center; gap:.5rem; border:1px solid var(--borda); border-radius:7px; padding:.4rem .6rem; font-size:.86rem; }
+    .salvo b { color:var(--azul); }
+    #bloqueio { max-width:520px; margin:3rem auto; text-align:center; }
+    #aviso { position:fixed; left:50%; bottom:1.2rem; transform:translateX(-50%); background:var(--azul); color:#fff; padding:.6rem 1rem; border-radius:8px; font-size:.9rem; display:none; z-index:50; box-shadow:0 4px 14px rgba(0,0,0,.2); }
+    #camera { position:fixed; inset:0; background:rgba(0,0,0,.85); display:none; align-items:center; justify-content:center; flex-direction:column; gap:.8rem; z-index:60; }
+    #camera video { max-width:92vw; max-height:70vh; border-radius:8px; }
+    @media (max-width: 820px) {
+      .dados { grid-template-columns:1fr 1fr; }
+      .rodape-itens { grid-template-columns:1fr; }
+      .col-marca, .col-foto { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="logo-toledo.png" alt="Toledo Distribuidora de Papéis"></a>
+    <a href="index.html">Voltar ao site</a>
+  </header>
+  <div class="faixa">
+    <h1>Orçamento rápido</h1>
+    <small id="base-info">Carregando produtos…</small>
+  </div>
+
+  <div id="bloqueio" class="card" hidden>
+    <h2>Área da equipe</h2>
+    <p style="margin-top:.5rem">Esta página é só para a equipe da Toledo. Abra pelo link da equipe do site.</p>
+  </div>
+
+  <main id="app" hidden>
+    <section class="card">
+      <h2>Dados do orçamento</h2>
+      <div class="dados">
+        <div><label for="f-nome">Nome do orçamento</label><input id="f-nome" placeholder="Ex.: Escritório Silva - material de dezembro"></div>
+        <div><label for="f-cliente">Cliente</label><input id="f-cliente" placeholder="Nome da cliente"></div>
+        <div><label for="f-zap">WhatsApp da cliente</label><input id="f-zap" inputmode="tel" placeholder="(31) 9 9999-9999"></div>
+        <div><label for="f-vend">Vendedora</label><input id="f-vend" placeholder="Seu nome"></div>
+        <div><label for="f-valid">Validade (dias)</label><input id="f-valid" type="number" min="1" value="7"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Incluir produto</h2>
+      <div class="busca">
+        <input id="busca" placeholder="Código de barras, código ou nome do produto" autocomplete="off">
+        <button class="b-claro" id="b-camera" title="Ler código de barras com a câmera" hidden>📷 Câmera</button>
+      </div>
+      <p class="dica">Leitor de código de barras: aponte e o produto entra direto. Código ou nome: escolha na lista abaixo (Enter inclui o primeiro).</p>
+      <div id="resultados"></div>
+    </section>
+
+    <section class="card">
+      <h2>Itens do orçamento</h2>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr>
+            <th class="col-foto">Foto</th><th>Cód.</th><th>Produto</th><th class="col-marca">Marca</th>
+            <th>Qtd</th><th class="num">Valor unit.</th><th class="num">Desc. %</th><th class="num">Total</th><th></th>
+          </tr></thead>
+          <tbody id="itens"></tbody>
+        </table>
+      </div>
+      <div class="rodape-itens">
+        <div>
+          <label for="f-obs">Observações (saem no PDF)</label>
+          <textarea id="f-obs" rows="4" placeholder="Condições de pagamento, prazo de entrega, recados para a cliente…"></textarea>
+        </div>
+        <div class="totais">
+          <div><span>Subtotal</span><span id="t-sub">R$ 0,00</span></div>
+          <div><span>Desconto nos itens</span><span id="t-desc-it">R$ 0,00</span></div>
+          <div><span>Desconto geral</span>
+            <span class="desc-geral"><input id="f-desc" type="number" min="0" step="0.01" value="0"><select id="f-desc-tipo"><option value="%">%</option><option value="R$">R$</option></select></span>
+          </div>
+          <div class="grande"><span>Total</span><span id="t-total">R$ 0,00</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Gerar e enviar</h2>
+      <div class="acoes">
+        <button class="b-verm" id="b-pdf">Baixar PDF</button>
+        <button class="b-azul" id="b-xls">Baixar Excel</button>
+        <button class="b-verde" id="b-zap">Enviar no WhatsApp</button>
+        <button class="b-claro" id="b-salvar">Salvar orçamento</button>
+        <button class="b-claro" id="b-novo">Novo orçamento</button>
+      </div>
+      <p class="dica">No celular, "Enviar no WhatsApp" abre o compartilhamento com o PDF anexado. No computador, o PDF é baixado e o WhatsApp abre na conversa da cliente com o resumo: é só anexar o PDF baixado.</p>
+      <h2 style="margin-top:1rem">Orçamentos salvos neste aparelho</h2>
+      <div class="salvos" id="salvos"></div>
+    </section>
+  </main>
+
+  <div id="camera"><video id="video" playsinline muted></video><button class="b-claro" id="b-fechar-cam">Fechar câmera</button></div>
+  <div id="aviso"></div>
+
+  <script>
+  (function () {
+    'use strict';
+    var $ = function (id) { return document.getElementById(id); };
+
+    /* --- acesso: só quem já abriu o link da equipe neste aparelho --- */
+    var EQUIPE = false;
+    try {
+      if (/[?&]previa=toledo2027(&|$)/.test(location.search)) localStorage.setItem('toledo_listas_previa', '1');
+      EQUIPE = localStorage.getItem('toledo_listas_previa') === '1' || !!localStorage.getItem('toledo_regras');
+    } catch (e) { EQUIPE = /[?&]previa=toledo2027(&|$)/.test(location.search); }
+    if (!EQUIPE) { $('bloqueio').hidden = false; $('base-info').textContent = ''; return; }
+    $('app').hidden = false;
+
+    var CH_ATUAL = 'toledo_orc_atual', CH_SALVOS = 'toledo_orc_salvos';
+    var PROD = [], POR_COD = {}, POR_EAN = {};
+    var orc = novoOrc();
+
+    function novoOrc() { return { id: Date.now().toString(36), nome: '', cliente: '', zap: '', vend: lerVend(), valid: 7, obs: '', desc: 0, descTipo: '%', itens: [] }; }
+    function lerVend() { try { return localStorage.getItem('toledo_orc_vend') || ''; } catch (e) { return ''; } }
+    function ler(ch, pad) { try { var v = JSON.parse(localStorage.getItem(ch)); return v == null ? pad : v; } catch (e) { return pad; } }
+    function gravar(ch, v) { try { localStorage.setItem(ch, JSON.stringify(v)); } catch (e) {} }
+
+    function rs(v) { return 'R$ ' + Number(v || 0).toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+    function semAcento(s) { return String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
+    function titulo(s) { return String(s || '').toLowerCase().replace(/(^|[\s\-\/(])([a-zà-ÿ])/g, function (m, a, b) { return a + b.toUpperCase(); }); }
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function num(v) { var n = parseFloat(String(v).replace(',', '.')); return isNaN(n) ? 0 : n; }
+    function avisar(t) { var a = $('aviso'); a.textContent = t; a.style.display = 'block'; clearTimeout(avisar.t); avisar.t = setTimeout(function () { a.style.display = 'none'; }, 2600); }
+    function hoje() { var d = new Date(); return ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2) + '/' + d.getFullYear(); }
+    function somaDias(n) { var d = new Date(); d.setDate(d.getDate() + n); return ('0' + d.getDate()).slice(-2) + '/' + ('0' + (d.getMonth() + 1)).slice(-2) + '/' + d.getFullYear(); }
+
+    /* --- base de produtos: [cod, nome, marca, un, preco, saldo, "eans", foto] --- */
+    fetch('orcamento/produtos.json?v=' + Date.now()).then(function (r) { return r.json(); }).then(function (d) {
+      PROD = d.itens.map(function (x) {
+        var p = { cod: x[0], nome: x[1], marca: x[2], un: x[3], preco: x[4], saldo: x[5], eans: x[6] ? x[6].split(' ') : [], foto: x[7] };
+        p.chave = semAcento(p.cod + ' ' + p.nome + ' ' + p.marca);
+        POR_COD[p.cod] = p; p.eans.forEach(function (e) { POR_EAN[e] = p; });
+        return p;
+      });
+      $('base-info').textContent = PROD.length.toLocaleString('pt-BR') + ' produtos · preços de ' + (d.gerado_em || '');
+      orc.itens.forEach(function (it) { var p = POR_COD[it.cod]; if (p) { it.preco = p.preco; } });
+      pintarItens();
+    }).catch(function () { $('base-info').textContent = 'Não foi possível carregar os produtos. Atualize a página.'; });
+
+    /* --- busca --- */
+    function exato(t) {
+      t = t.trim(); if (!t) return null;
+      if (POR_EAN[t]) return POR_EAN[t];
+      if (/^\d+$/.test(t) && t.length <= 6 && POR_COD[+t]) return POR_COD[+t];
+      return null;
+    }
+    function buscar(t) {
+      var q = semAcento(t).trim(); if (!q) return [];
+      var p = exato(t); var lista = p ? [p] : [];
+      var palavras = q.split(/\s+/);
+      for (var i = 0; i < PROD.length && lista.length < 60; i++) {
+        var x = PROD[i]; if (x === p) continue;
+        if (palavras.every(function (w) { return x.chave.indexOf(w) >= 0; }) || x.eans.some(function (e) { return e.indexOf(q) === 0 && q.length >= 4; })) lista.push(x);
+      }
+      return lista;
+    }
+    function txtSaldo(p) {
+      if (p.saldo <= 0) return '<span class="zero">Sem saldo</span>';
+      if (p.saldo <= 5) return '<span class="baixo">Estoque: ' + p.saldo + '</span>';
+      return 'Estoque: ' + p.saldo;
+    }
+    function foto(p, cls) { return p.foto ? '<img src="' + esc(p.foto) + '" alt="" loading="lazy">' : '<div class="sem-foto ' + (cls || '') + '">sem foto</div>'; }
+    function pintarBusca() {
+      var t = $('busca').value, r = buscar(t), box = $('resultados');
+      if (!t.trim()) { box.innerHTML = ''; return; }
+      if (!r.length) { box.innerHTML = '<div class="vazio">Nenhum produto encontrado.</div>'; return; }
+      box.innerHTML = r.map(function (p) {
+        return '<div class="res">' + foto(p) + '<div><div class="nome">' + esc(titulo(p.nome)) + '</div><div class="info">Cód. ' + p.cod +
+          (p.marca ? ' · ' + esc(titulo(p.marca)) : '') + (p.un ? ' · ' + esc(p.un) : '') + ' · ' + txtSaldo(p) + '</div></div>' +
+          '<div class="preco">' + rs(p.preco) + '</div><button class="b-azul" data-add="' + p.cod + '">Incluir</button></div>';
+      }).join('');
+    }
+    $('busca').addEventListener('input', pintarBusca);
+    $('busca').addEventListener('keydown', function (ev) {
+      if (ev.key !== 'Enter') return;
+      ev.preventDefault();
+      var p = exato(this.value) || buscar(this.value)[0];
+      if (p) { incluir(p); this.value = ''; pintarBusca(); }
+      else avisar('Produto não encontrado.');
+    });
+    $('resultados').addEventListener('click', function (ev) {
+      var b = ev.target.closest('[data-add]'); if (!b) return;
+      incluir(POR_COD[+b.getAttribute('data-add')]);
+      $('busca').focus();
+    });
+
+    /* --- itens --- */
+    function incluir(p) {
+      var it = orc.itens.filter(function (x) { return x.cod === p.cod; })[0];
+      if (it) it.qtd = num(it.qtd) + 1;
+      else orc.itens.push({ cod: p.cod, qtd: 1, preco: p.preco, desc: 0 });
+      pintarItens(); salvarAtual();
+      avisar(titulo(p.nome) + ' incluído' + (p.saldo <= 0 ? ' (sem saldo)' : ''));
+    }
+    function contas() {
+      var sub = 0, dIt = 0;
+      orc.itens.forEach(function (it) {
+        var b = num(it.qtd) * num(it.preco), d = b * Math.min(100, Math.max(0, num(it.desc))) / 100;
+        it._bruto = b; it._total = b - d; sub += b; dIt += d;
+      });
+      var base = sub - dIt, dg = orc.descTipo === '%' ? base * Math.min(100, Math.max(0, num(orc.desc))) / 100 : Math.min(base, Math.max(0, num(orc.desc)));
+      return { sub: sub, dIt: dIt, dGer: dg, total: Math.max(0, base - dg) };
+    }
+    function pintarItens() {
+      var tb = $('itens');
+      if (!orc.itens.length) tb.innerHTML = '<tr><td colspan="9" class="vazio">Nenhum produto ainda. Use a busca acima.</td></tr>';
+      else tb.innerHTML = orc.itens.map(function (it, i) {
+        var p = POR_COD[it.cod] || { cod: it.cod, nome: it.nome || 'Produto ' + it.cod, marca: '', saldo: 0, foto: '' };
+        return '<tr><td class="col-foto">' + (p.foto ? '<img src="' + esc(p.foto) + '" alt="">' : '') + '</td><td><b>' + it.cod + '</b></td>' +
+          '<td>' + esc(titulo(p.nome)) + '<div class="info" style="font-size:.75rem;color:var(--suave)">' + txtSaldo(p) + '</div></td>' +
+          '<td class="col-marca">' + esc(titulo(p.marca)) + '</td>' +
+          '<td><div class="qtd"><button data-menos="' + i + '">−</button><input data-qtd="' + i + '" value="' + it.qtd + '" inputmode="decimal"><button data-mais="' + i + '">+</button></div></td>' +
+          '<td class="num">' + rs(it.preco) + '</td>' +
+          '<td class="num"><input class="desc-in" data-desc="' + i + '" value="' + (num(it.desc) || '') + '" placeholder="0" inputmode="decimal"></td>' +
+          '<td class="num" data-tot="' + i + '"></td><td><button class="tirar" data-tirar="' + i + '" title="Tirar">✕</button></td></tr>';
+      }).join('');
+      pintarTotais();
+    }
+    function pintarTotais() {
+      var c = contas();
+      orc.itens.forEach(function (it, i) { var td = document.querySelector('[data-tot="' + i + '"]'); if (td) td.innerHTML = '<b>' + rs(it._total) + '</b>' + (it._total < it._bruto ? '<div style="font-size:.72rem;color:var(--suave);text-decoration:line-through">' + rs(it._bruto) + '</div>' : ''); });
+      $('t-sub').textContent = rs(c.sub); $('t-desc-it').textContent = c.dIt ? '− ' + rs(c.dIt) : rs(0);
+      $('t-total').textContent = rs(c.total);
+    }
+    $('itens').addEventListener('click', function (ev) {
+      var t = ev.target, i;
+      if ((i = t.getAttribute('data-mais')) != null) { orc.itens[i].qtd = num(orc.itens[i].qtd) + 1; pintarItens(); salvarAtual(); }
+      else if ((i = t.getAttribute('data-menos')) != null) { orc.itens[i].qtd = Math.max(1, num(orc.itens[i].qtd) - 1); pintarItens(); salvarAtual(); }
+      else if ((i = t.getAttribute('data-tirar')) != null) { orc.itens.splice(+i, 1); pintarItens(); salvarAtual(); }
+    });
+    $('itens').addEventListener('input', function (ev) {
+      var t = ev.target, i;
+      if ((i = t.getAttribute('data-qtd')) != null) orc.itens[i].qtd = t.value;
+      else if ((i = t.getAttribute('data-desc')) != null) orc.itens[i].desc = t.value;
+      else return;
+      pintarTotais(); salvarAtual();
+    });
+    $('itens').addEventListener('change', function (ev) {
+      var i = ev.target.getAttribute('data-qtd');
+      if (i != null && num(orc.itens[i].qtd) <= 0) { orc.itens[i].qtd = 1; pintarItens(); salvarAtual(); }
+    });
+
+    /* --- campos do cabeçalho --- */
+    var CAMPOS = { 'f-nome': 'nome', 'f-cliente': 'cliente', 'f-zap': 'zap', 'f-vend': 'vend', 'f-valid': 'valid', 'f-obs': 'obs', 'f-desc': 'desc', 'f-desc-tipo': 'descTipo' };
+    Object.keys(CAMPOS).forEach(function (id) {
+      $(id).addEventListener('input', function () {
+        orc[CAMPOS[id]] = this.value;
+        if (id === 'f-vend') try { localStorage.setItem('toledo_orc_vend', this.value); } catch (e) {}
+        pintarTotais(); salvarAtual();
+      });
+    });
+    function pintarCampos() { Object.keys(CAMPOS).forEach(function (id) { $(id).value = orc[CAMPOS[id]] == null ? '' : orc[CAMPOS[id]]; }); }
+
+    /* --- salvar no aparelho --- */
+    function salvarAtual() { gravar(CH_ATUAL, orc); }
+    function pintarSalvos() {
+      var s = ler(CH_SALVOS, []);
+      $('salvos').innerHTML = s.length ? s.map(function (o, i) {
+        var tot = 0; o.itens.forEach(function (it) { tot += num(it.qtd) * num(it.preco) * (1 - num(it.desc) / 100); });
+        return '<div class="salvo"><span><b>' + esc(o.nome || 'Sem nome') + '</b> · ' + esc(o.cliente || '') + ' · ' + o.itens.length + ' itens · ' + esc(o.salvo_em || '') + '</span>' +
+          '<span><button class="b-claro" data-abrir="' + i + '">Abrir</button> <button class="tirar" data-apagar="' + i + '" title="Apagar">✕</button></span></div>';
+      }).join('') : '<div class="dica">Nenhum orçamento salvo ainda.</div>';
+    }
+    $('b-salvar').addEventListener('click', function () {
+      if (!orc.nome.trim()) { avisar('Dê um nome ao orçamento antes de salvar.'); $('f-nome').focus(); return; }
+      var s = ler(CH_SALVOS, []), d = new Date();
+      orc.salvo_em = hoje() + ' ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
+      var limpo = JSON.parse(JSON.stringify(orc));
+      s = s.filter(function (o) { return o.id !== orc.id; }); s.unshift(limpo); gravar(CH_SALVOS, s.slice(0, 100));
+      pintarSalvos(); avisar('Orçamento salvo neste aparelho.');
+    });
+    $('salvos').addEventListener('click', function (ev) {
+      var s = ler(CH_SALVOS, []), i;
+      if ((i = ev.target.getAttribute('data-abrir')) != null) { orc = JSON.parse(JSON.stringify(s[i])); orc.itens.forEach(function (it) { var p = POR_COD[it.cod]; if (p) it.preco = p.preco; }); pintarCampos(); pintarItens(); salvarAtual(); window.scrollTo(0, 0); avisar('Orçamento aberto, com os preços de hoje.'); }
+      else if ((i = ev.target.getAttribute('data-apagar')) != null) { if (confirm('Apagar o orçamento "' + (s[i].nome || '') + '"?')) { s.splice(+i, 1); gravar(CH_SALVOS, s); pintarSalvos(); } }
+    });
+    $('b-novo').addEventListener('click', function () {
+      if (orc.itens.length && !confirm('Começar um orçamento novo? O atual sai da tela (salve antes, se quiser guardar).')) return;
+      orc = novoOrc(); pintarCampos(); pintarItens(); salvarAtual(); $('f-nome').focus();
+    });
+
+    /* --- arquivo: nome, linhas --- */
+    function nomeArq(ext) { return ('Orcamento Toledo ' + (orc.nome || orc.cliente || hoje())).replace(/[^\wÀ-ÿ\- ]+/g, ' ').replace(/\s+/g, ' ').trim() + '.' + ext; }
+    function pronto() {
+      if (!orc.itens.length) { avisar('Inclua pelo menos um produto.'); return false; }
+      if (!orc.nome.trim()) { avisar('Dê um nome ao orçamento.'); $('f-nome').focus(); return false; }
+      return true;
+    }
+    function linhas() {
+      contas();
+      return orc.itens.map(function (it, i) {
+        var p = POR_COD[it.cod] || { nome: 'Produto ' + it.cod, marca: '', un: '', foto: '' };
+        return { n: i + 1, cod: it.cod, nome: titulo(p.nome), marca: titulo(p.marca), un: p.un, qtd: num(it.qtd), preco: num(it.preco), desc: num(it.desc), total: it._total, foto: p.foto };
+      });
+    }
+
+    /* --- Excel --- */
+    $('b-xls').addEventListener('click', function () {
+      if (!pronto()) return;
+      if (!window.XLSX) { avisar('Excel ainda carregando, tente de novo.'); return; }
+      var c = contas(), L = linhas();
+      var aoa = [['Toledo Distribuidora de Papéis'], ['Orçamento', orc.nome], ['Cliente', orc.cliente], ['WhatsApp', orc.zap], ['Vendedora', orc.vend],
+                 ['Data', hoje()], ['Válido até', somaDias(num(orc.valid) || 7)], [],
+                 ['#', 'Código', 'Produto', 'Marca', 'Unid.', 'Qtd', 'Valor unit.', 'Desconto %', 'Total']];
+      L.forEach(function (l) { aoa.push([l.n, l.cod, l.nome, l.marca, l.un, l.qtd, l.preco, l.desc || 0, Math.round(l.total * 100) / 100]); });
+      aoa.push([], ['', '', '', '', '', '', '', 'Subtotal', Math.round(c.sub * 100) / 100], ['', '', '', '', '', '', '', 'Desconto nos itens', -Math.round(c.dIt * 100) / 100],
+               ['', '', '', '', '', '', '', 'Desconto geral', -Math.round(c.dGer * 100) / 100], ['', '', '', '', '', '', '', 'Total', Math.round(c.total * 100) / 100]);
+      if (orc.obs) aoa.push([], ['Observações', orc.obs]);
+      var ws = XLSX.utils.aoa_to_sheet(aoa);
+      ws['!cols'] = [{ wch: 5 }, { wch: 9 }, { wch: 48 }, { wch: 16 }, { wch: 6 }, { wch: 7 }, { wch: 12 }, { wch: 18 }, { wch: 12 }];
+      var wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, 'Orçamento');
+      XLSX.writeFile(wb, nomeArq('xlsx'));
+    });
+
+    /* --- PDF --- */
+    function imagemDados(src, png) {
+      return new Promise(function (ok) {
+        if (!src) { ok(null); return; }
+        var im = new Image();
+        im.onload = function () {
+          try {
+            var c = document.createElement('canvas'), g = c.getContext('2d');
+            if (!png) { var lado = 240; c.width = c.height = lado; g.fillStyle = '#fff'; g.fillRect(0, 0, lado, lado);
+              var k = Math.min(lado / im.naturalWidth, lado / im.naturalHeight), w = im.naturalWidth * k, h = im.naturalHeight * k;
+              g.drawImage(im, (lado - w) / 2, (lado - h) / 2, w, h); }
+            else { var e = Math.min(1, 700 / im.naturalWidth); c.width = Math.round(im.naturalWidth * e); c.height = Math.round(im.naturalHeight * e); g.drawImage(im, 0, 0, c.width, c.height); }
+            ok({ d: c.toDataURL(png ? 'image/png' : 'image/jpeg', 0.88), w: im.naturalWidth, h: im.naturalHeight });
+          } catch (e) { ok(null); }
+        };
+        im.onerror = function () { ok(null); };
+        im.src = src;
+      });
+    }
+    function gerarPdf() {
+      if (!window.jspdf || !window.jspdf.jsPDF) return Promise.reject(new Error('PDF carregando'));
+      var L = linhas();
+      return Promise.all([imagemDados('logo-toledo.png', true)].concat(L.map(function (l) { return imagemDados(l.foto); }))).then(function (imgs) {
+        return montarPdf(imgs[0], imgs.slice(1), L);
+      });
+    }
+    function montarPdf(logo, fotos, L) {
+      var c = contas();
+      var doc = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait' });
+      var PW = 210, PH = 297, M = 10, LW = PW - 2 * M, AZ = [26, 47, 82], VM = [224, 30, 60], SU = [107, 118, 134], TX = [40, 48, 62];
+      var cor = function (k) { doc.setTextColor(k[0], k[1], k[2]); };
+      var y = M, HT = 30;
+      if (logo) { var lh = 24, lw = Math.min(90, lh * logo.w / logo.h); doc.addImage(logo.d, 'PNG', M, y + (HT - lh) / 2, lw, lh, 'logo', 'FAST'); }
+      var xd = M + LW;
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(14); cor(AZ); doc.text('Toledo Distribuidora de Papéis', xd, y + 6, { align: 'right' });
+      doc.setFont('helvetica', 'normal'); doc.setFontSize(9); cor(TX);
+      doc.text('Rua São Paulo, 67 · Boa Vista · Sete Lagoas/MG · CEP 35700-094', xd, y + 12, { align: 'right' });
+      doc.setFont('helvetica', 'bold'); cor(AZ); doc.text('WhatsApp (31) 9 8511-3106', xd, y + 17.5, { align: 'right' });
+      doc.setFont('helvetica', 'normal'); cor(TX);
+      doc.text('Telefones (31) 3771-6262 · (31) 3771-9696', xd, y + 22.5, { align: 'right' });
+      doc.text('toledo@toledodistribuidora.com.br', xd, y + 27.5, { align: 'right' });
+      y += HT + 2;
+      doc.setFillColor(AZ[0], AZ[1], AZ[2]); doc.rect(M, y, LW, 1.4, 'F');
+      doc.setFillColor(VM[0], VM[1], VM[2]); doc.rect(M, y + 1.4, LW, 0.8, 'F');
+      y += 5;
+      var HE = 20;
+      doc.setFillColor(242, 245, 250); doc.setDrawColor(221, 227, 236); doc.setLineWidth(0.25); doc.roundedRect(M, y, LW, HE, 2, 2, 'FD');
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(6.8); cor(VM); doc.text('ORÇAMENTO', M + 4, y + 5, { charSpace: 0.3 });
+      doc.setFontSize(11); cor(AZ); doc.text(doc.splitTextToSize(orc.nome, LW - 70)[0], M + 4, y + 10.5);
+      doc.setFont('helvetica', 'normal'); doc.setFontSize(8); cor(TX);
+      var l2 = [orc.cliente ? 'Cliente: ' + orc.cliente : '', orc.zap ? 'WhatsApp: ' + orc.zap : ''].filter(Boolean).join('   ·   ');
+      var l3 = ['Data: ' + hoje(), 'Válido até ' + somaDias(num(orc.valid) || 7), orc.vend ? 'Vendedora: ' + orc.vend : ''].filter(Boolean).join('   ·   ');
+      if (l2) doc.text(l2, M + 4, y + 14.6); cor(SU); doc.text(l3, M + 4, y + (l2 ? 18.2 : 14.6));
+      doc.setFontSize(7.5); doc.text('Total do orçamento', M + LW - 4, y + 6, { align: 'right' });
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(15); cor(VM); doc.text(rs(c.total), M + LW - 4, y + 13.5, { align: 'right' });
+      y += HE + 4;
+
+      var temDesc = L.some(function (l) { return l.desc > 0; });
+      var W = { n: 7, foto: 17, cod: 14, marca: 22, qtd: 11, vu: 20, ds: temDesc ? 13 : 0, tot: 22 };
+      W.item = LW - W.n - W.foto - W.cod - W.marca - W.qtd - W.vu - W.ds - W.tot;
+      var head = ['#', 'Foto', 'Cód.', 'Produto', 'Marca', 'Qtd', 'Valor unit.'].concat(temDesc ? ['Desc.'] : []).concat(['Total']);
+      var body = L.map(function (l) {
+        return [String(l.n), '', String(l.cod), l.nome, l.marca || '—', String(l.qtd).replace('.', ','), rs(l.preco)]
+          .concat(temDesc ? [l.desc ? String(l.desc).replace('.', ',') + '%' : '—'] : []).concat([rs(l.total)]);
+      });
+      var cs = { 0: { cellWidth: W.n, halign: 'center', textColor: SU }, 1: { cellWidth: W.foto }, 2: { cellWidth: W.cod, halign: 'center', fontStyle: 'bold', textColor: AZ },
+                 3: { cellWidth: W.item, fontStyle: 'bold', textColor: AZ }, 4: { cellWidth: W.marca }, 5: { cellWidth: W.qtd, halign: 'center', fontStyle: 'bold' }, 6: { cellWidth: W.vu, halign: 'right' } };
+      var kt = 7; if (temDesc) { cs[7] = { cellWidth: W.ds, halign: 'right' }; kt = 8; }
+      cs[kt] = { cellWidth: W.tot, halign: 'right', fontStyle: 'bold', textColor: AZ };
+      doc.autoTable({
+        startY: y, margin: { left: M, right: M, top: M + 4, bottom: 14 }, tableWidth: LW, head: [head], body: body, theme: 'grid',
+        styles: { font: 'helvetica', fontSize: 8, cellPadding: 1.8, valign: 'middle', lineColor: [227, 232, 239], lineWidth: 0.2, textColor: TX, overflow: 'linebreak', minCellHeight: 16 },
+        headStyles: { fillColor: AZ, textColor: 255, fontStyle: 'bold', fontSize: 8, minCellHeight: 8, lineColor: [44, 68, 112] },
+        alternateRowStyles: { fillColor: [250, 251, 253] }, columnStyles: cs,
+        didParseCell: function (d) { if (d.section === 'head') { var k = d.column.index; d.cell.styles.halign = (k <= 2 || k === 5) ? 'center' : k >= 6 ? 'right' : 'left'; } },
+        didDrawCell: function (d) {
+          var ce = d.cell;
+          if (d.section === 'head') { doc.setFillColor(VM[0], VM[1], VM[2]); doc.rect(ce.x, ce.y + ce.height - 0.8, ce.width, 0.8, 'F'); return; }
+          if (d.section === 'body' && d.column.index === 1 && fotos[d.row.index]) { var s = 13; doc.addImage(fotos[d.row.index].d, 'JPEG', ce.x + (ce.width - s) / 2, ce.y + (ce.height - s) / 2, s, s); }
+        }
+      });
+      y = doc.lastAutoTable.finalY + 5;
+      var cabe = function (h) { if (y + h > PH - 14) { doc.addPage(); y = M + 4; } };
+      var linhasT = [['Subtotal', rs(c.sub)]];
+      if (c.dIt > 0.004) linhasT.push(['Desconto nos itens', '- ' + rs(c.dIt)]);
+      if (c.dGer > 0.004) linhasT.push(['Desconto geral' + (orc.descTipo === '%' ? ' (' + String(num(orc.desc)).replace('.', ',') + '%)' : ''), '- ' + rs(c.dGer)]);
+      cabe(linhasT.length * 5 + 10);
+      doc.setFontSize(9.5);
+      linhasT.forEach(function (t) { doc.setFont('helvetica', 'normal'); cor(TX); doc.text(t[0] + ':', M + LW - 32, y + 3, { align: 'right' }); doc.text(t[1], M + LW, y + 3, { align: 'right' }); y += 5; });
+      doc.setDrawColor(221, 227, 236); doc.line(M + LW - 80, y, M + LW, y); y += 1.5;
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(12.5); cor(AZ); doc.text('Total:', M + LW - 32, y + 5, { align: 'right' });
+      cor(VM); doc.text(rs(c.total), M + LW, y + 5, { align: 'right' }); y += 11;
+      if (orc.obs && orc.obs.trim()) {
+        doc.setFont('helvetica', 'normal'); doc.setFontSize(8.8);
+        var ob = doc.splitTextToSize(orc.obs.trim(), LW - 8), ho = ob.length * 4.2 + 9;
+        cabe(ho);
+        doc.setFillColor(255, 250, 235); doc.setDrawColor(240, 222, 170); doc.roundedRect(M, y, LW, ho, 2, 2, 'FD');
+        doc.setFont('helvetica', 'bold'); cor(AZ); doc.text('Observações', M + 4, y + 5);
+        doc.setFont('helvetica', 'normal'); cor(TX); doc.text(ob, M + 4, y + 9.5); y += ho + 4;
+      }
+      cabe(10);
+      doc.setFont('helvetica', 'italic'); doc.setFontSize(7.8); cor(SU);
+      doc.text('Orçamento válido até ' + somaDias(num(orc.valid) || 7) + ', sujeito à disponibilidade de estoque. Preços em reais.', M, y + 3);
+      var np = doc.getNumberOfPages();
+      for (var i = 1; i <= np; i++) { doc.setPage(i); doc.setFont('helvetica', 'normal'); doc.setFontSize(7.5); cor(SU);
+        doc.text('Toledo Distribuidora de Papéis · toledodistribuidora.com.br', M, PH - 7); doc.text('Página ' + i + ' de ' + np, M + LW, PH - 7, { align: 'right' }); }
+      return doc;
+    }
+    function comBotao(b, fn) {
+      var r = b.textContent; b.disabled = true; b.textContent = 'Gerando…';
+      return fn().catch(function (e) { console.error(e); avisar('Não foi possível gerar o PDF. Tente de novo.'); }).then(function () { b.disabled = false; b.textContent = r; });
+    }
+    $('b-pdf').addEventListener('click', function () {
+      if (!pronto()) return;
+      comBotao(this, function () { return gerarPdf().then(function (doc) { doc.save(nomeArq('pdf')); }); });
+    });
+
+    /* --- WhatsApp --- */
+    function textoZap() {
+      var c = contas(), L = linhas(), t = [];
+      t.push('Olá' + (orc.cliente ? ', ' + orc.cliente.split(' ')[0] : '') + '! Segue o orçamento da *Toledo Distribuidora de Papéis*.');
+      t.push('', '*' + orc.nome + '*');
+      L.forEach(function (l) { t.push('• ' + String(l.qtd).replace('.', ',') + ' × ' + l.nome + ' — ' + rs(l.total)); });
+      if (c.dIt + c.dGer > 0.004) t.push('', 'Descontos: − ' + rs(c.dIt + c.dGer));
+      t.push('*Total: ' + rs(c.total) + '*', 'Válido até ' + somaDias(num(orc.valid) || 7) + '.');
+      if (orc.vend) t.push('', 'Atendimento: ' + orc.vend);
+      return t.join('\n');
+    }
+    function foneZap() { var d = String(orc.zap || '').replace(/\D/g, ''); if (d.length === 10 || d.length === 11) d = '55' + d; return d.length >= 12 ? d : ''; }
+    $('b-zap').addEventListener('click', function () {
+      if (!pronto()) return;
+      var b = this, fone = foneZap();
+      comBotao(b, function () {
+        return gerarPdf().then(function (doc) {
+          var arq = new File([doc.output('blob')], nomeArq('pdf'), { type: 'application/pdf' });
+          var celular = /Android|iPhone|iPad/i.test(navigator.userAgent);
+          if (celular && navigator.canShare && navigator.canShare({ files: [arq] })) {
+            return navigator.share({ files: [arq], text: textoZap() }).catch(function () {});
+          }
+          doc.save(nomeArq('pdf'));
+          window.open('https://wa.me/' + fone + '?text=' + encodeURIComponent(textoZap()), '_blank');
+          if (!fone) avisar('Sem WhatsApp da cliente: escolha a conversa no WhatsApp.');
+          else avisar('PDF baixado. Anexe na conversa que abriu.');
+        });
+      });
+    });
+
+    /* --- câmera (celular com leitor de código de barras do navegador) --- */
+    if ('BarcodeDetector' in window && navigator.mediaDevices) {
+      $('b-camera').hidden = false;
+      var stream = null, rodando = false;
+      var fechar = function () { rodando = false; if (stream) stream.getTracks().forEach(function (t) { t.stop(); }); stream = null; $('camera').style.display = 'none'; };
+      $('b-fechar-cam').addEventListener('click', fechar);
+      $('b-camera').addEventListener('click', function () {
+        var det = new BarcodeDetector({ formats: ['ean_13', 'ean_8', 'code_128', 'upc_a', 'upc_e'] }), v = $('video');
+        navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } }).then(function (s) {
+          stream = s; v.srcObject = s; v.play(); $('camera').style.display = 'flex'; rodando = true;
+          (function olhar() {
+            if (!rodando) return;
+            det.detect(v).then(function (r) {
+              if (r.length) { var cod = r[0].rawValue, p = exato(cod); fechar(); if (p) incluir(p); else { $('busca').value = cod; pintarBusca(); avisar('Código ' + cod + ' não encontrado.'); } }
+              else setTimeout(olhar, 250);
+            }).catch(function () { setTimeout(olhar, 400); });
+          })();
+        }).catch(function () { avisar('Não foi possível abrir a câmera.'); });
+      });
+    }
+
+    /* --- início --- */
+    var guardado = ler(CH_ATUAL, null);
+    if (guardado && guardado.itens) { orc = guardado; if (!orc.vend) orc.vend = lerVend(); }
+    pintarCampos(); pintarItens(); pintarSalvos();
+    $('busca').focus();
+  })();
+  </script>
+</body>
+</html>
