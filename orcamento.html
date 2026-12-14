@@ -70,6 +70,9 @@
     .totais div { display:flex; justify-content:space-between; padding:.25rem 0; }
     .totais .grande { font-size:1.25rem; font-weight:800; color:var(--vermelho); border-top:2px solid var(--borda); margin-top:.3rem; padding-top:.5rem; }
     .desc-geral { display:flex; gap:.4rem; align-items:center; }
+    .desc-todos { display:flex; gap:.5rem; align-items:center; justify-content:flex-end; flex-wrap:wrap; margin-top:.7rem; padding:.6rem .8rem; background:#f2f5fa; border:1px solid var(--borda); border-radius:8px; }
+    .desc-todos b { color:var(--azul); font-size:.9rem; } .desc-todos input { width:80px; text-align:center; }
+    .desc-todos input::-webkit-inner-spin-button { opacity:1; }
     .desc-geral input { width:90px; text-align:right; } .desc-geral select { width:70px; }
     .acoes { display:flex; flex-wrap:wrap; gap:.5rem; }
     .salvos { display:grid; gap:.35rem; margin-top:.4rem; max-height:260px; overflow:auto; }
@@ -135,6 +138,12 @@
           </tr></thead>
           <tbody id="itens"></tbody>
         </table>
+      </div>
+      <!-- 14/12/2026 (Adriana): "inserir no final do orçamento a opção de desconto geral na lista": o mesmo % em todos os itens de uma vez -->
+      <div class="desc-todos">
+        <b>Desconto em todos os itens</b>
+        <input id="f-desc-todos" type="number" min="0" max="100" step="1" value="0"><span>%</span>
+        <button class="b-azul" id="b-desc-todos">Aplicar na lista</button>
       </div>
       <div class="rodape-itens">
         <div>
@@ -316,6 +325,12 @@
       $('t-sub').textContent = rs(c.sub); $('t-desc-it').textContent = c.dIt ? '− ' + rs(c.dIt) : rs(0);
       $('t-total').textContent = rs(c.total);
     }
+    $('b-desc-todos').addEventListener('click', function () {
+      if (!orc.itens.length) { avisar('Inclua os produtos primeiro.'); return; }
+      var v = Math.min(100, Math.max(0, num($('f-desc-todos').value)));
+      orc.itens.forEach(function (it) { it.desc = v; });
+      pintarItens(); salvarAtual(); avisar(v ? 'Desconto de ' + String(v).replace('.', ',') + '% aplicado em todos os itens.' : 'Desconto tirado de todos os itens.');
+    });
     $('itens').addEventListener('click', function (ev) {
       var t = ev.target, i;
       if ((i = t.getAttribute('data-mais')) != null) { orc.itens[i].qtd = num(orc.itens[i].qtd) + 1; pintarItens(); salvarAtual(); }
