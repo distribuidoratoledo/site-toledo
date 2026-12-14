@@ -28,7 +28,7 @@
     main { max-width:1200px; margin:0 auto; padding:1rem; display:grid; gap:1rem; }
     .card { background:#fff; border:1px solid var(--borda); border-radius:10px; padding:1rem; }
     .card h2 { font-size:1rem; margin-bottom:.6rem; }
-    .dados { display:grid; grid-template-columns:2fr 1.5fr 1fr 1fr .8fr; gap:.6rem; }
+    .dados { display:grid; grid-template-columns:2fr 1fr 1fr .8fr; gap:.6rem; }
     label { font-size:.78rem; color:var(--suave); font-weight:600; display:block; margin-bottom:.15rem; }
     input, select, textarea { width:100%; padding:.5rem .6rem; border:1px solid var(--borda); border-radius:7px; font:inherit; font-size:.92rem; color:var(--texto); background:#fff; }
     input:focus, select:focus, textarea:focus { outline:2px solid #9fb6dc; border-color:#9fb6dc; }
@@ -102,7 +102,6 @@
     <section class="card">
       <h2>Dados do orçamento</h2>
       <div class="dados">
-        <div><label for="f-nome">Nome do orçamento</label><input id="f-nome" placeholder="Ex.: Escritório Silva - material de dezembro"></div>
         <div><label for="f-cliente">Cliente</label><input id="f-cliente" placeholder="Nome da cliente"></div>
         <div><label for="f-zap">WhatsApp da cliente</label><input id="f-zap" inputmode="tel" placeholder="(31) 9 9999-9999"></div>
         <div><label for="f-vend">Vendedora</label><input id="f-vend" placeholder="Seu nome"></div>
@@ -314,7 +313,7 @@
     });
 
     /* --- campos do cabeçalho --- */
-    var CAMPOS = { 'f-nome': 'nome', 'f-cliente': 'cliente', 'f-zap': 'zap', 'f-vend': 'vend', 'f-valid': 'valid', 'f-obs': 'obs', 'f-desc': 'desc', 'f-desc-tipo': 'descTipo' };
+    var CAMPOS = { 'f-cliente': 'cliente', 'f-zap': 'zap', 'f-vend': 'vend', 'f-valid': 'valid', 'f-obs': 'obs', 'f-desc': 'desc', 'f-desc-tipo': 'descTipo' };
     Object.keys(CAMPOS).forEach(function (id) {
       $(id).addEventListener('input', function () {
         orc[CAMPOS[id]] = this.value;
@@ -330,12 +329,11 @@
       var s = ler(CH_SALVOS, []);
       $('salvos').innerHTML = s.length ? s.map(function (o, i) {
         var tot = 0; o.itens.forEach(function (it) { tot += num(it.qtd) * num(it.preco) * (1 - num(it.desc) / 100); });
-        return '<div class="salvo"><span><b>' + esc(o.nome || 'Sem nome') + '</b> · ' + esc(o.cliente || '') + ' · ' + o.itens.length + ' itens · ' + esc(o.salvo_em || '') + '</span>' +
+        return '<div class="salvo"><span><b>' + esc(o.cliente || o.nome || 'Sem cliente') + '</b> · ' + o.itens.length + ' itens · ' + esc(o.salvo_em || '') + '</span>' +
           '<span><button class="b-claro" data-abrir="' + i + '">Abrir</button> <button class="tirar" data-apagar="' + i + '" title="Apagar">✕</button></span></div>';
       }).join('') : '<div class="dica">Nenhum orçamento salvo ainda.</div>';
     }
     $('b-salvar').addEventListener('click', function () {
-      if (!orc.nome.trim()) { avisar('Dê um nome ao orçamento antes de salvar.'); $('f-nome').focus(); return; }
       var s = ler(CH_SALVOS, []), d = new Date();
       orc.salvo_em = hoje() + ' ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
       var limpo = JSON.parse(JSON.stringify(orc));
@@ -345,18 +343,17 @@
     $('salvos').addEventListener('click', function (ev) {
       var s = ler(CH_SALVOS, []), i;
       if ((i = ev.target.getAttribute('data-abrir')) != null) { orc = JSON.parse(JSON.stringify(s[i])); orc.itens.forEach(function (it) { var p = POR_COD[it.cod]; if (p) it.preco = p.preco; }); pintarCampos(); pintarItens(); salvarAtual(); window.scrollTo(0, 0); avisar('Orçamento aberto, com os preços de hoje.'); }
-      else if ((i = ev.target.getAttribute('data-apagar')) != null) { if (confirm('Apagar o orçamento "' + (s[i].nome || '') + '"?')) { s.splice(+i, 1); gravar(CH_SALVOS, s); pintarSalvos(); } }
+      else if ((i = ev.target.getAttribute('data-apagar')) != null) { if (confirm('Apagar o orçamento de "' + (s[i].cliente || s[i].nome || '') + '"?')) { s.splice(+i, 1); gravar(CH_SALVOS, s); pintarSalvos(); } }
     });
     $('b-novo').addEventListener('click', function () {
       if (orc.itens.length && !confirm('Começar um orçamento novo? O atual sai da tela (salve antes, se quiser guardar).')) return;
-      orc = novoOrc(); pintarCampos(); pintarItens(); salvarAtual(); $('f-nome').focus();
+      orc = novoOrc(); pintarCampos(); pintarItens(); salvarAtual(); $('f-cliente').focus();
     });
 
     /* --- arquivo: nome, linhas --- */
     function nomeArq(ext) { return ('Orcamento Toledo ' + (orc.nome || orc.cliente || hoje())).replace(/[^\wÀ-ÿ\- ]+/g, ' ').replace(/\s+/g, ' ').trim() + '.' + ext; }
     function pronto() {
       if (!orc.itens.length) { avisar('Inclua pelo menos um produto.'); return false; }
-      if (!orc.nome.trim()) { avisar('Dê um nome ao orçamento.'); $('f-nome').focus(); return false; }
       return true;
     }
     function linhas() {
@@ -372,7 +369,7 @@
       if (!pronto()) return;
       if (!window.XLSX) { avisar('Excel ainda carregando, tente de novo.'); return; }
       var c = contas(), L = linhas();
-      var aoa = [['Toledo Distribuidora de Papéis'], ['Orçamento', orc.nome], ['Cliente', orc.cliente], ['WhatsApp', orc.zap], ['Vendedora', orc.vend],
+      var aoa = [['Toledo Distribuidora de Papéis'], ['Cliente', orc.cliente], ['WhatsApp', orc.zap], ['Vendedora', orc.vend],
                  ['Data', hoje()], ['Válido até', somaDias(num(orc.valid) || 7)], [],
                  ['#', 'Código', 'Produto', 'Marca', 'Unid.', 'Qtd', 'Valor unit.', 'Desconto %', 'Total']];
       L.forEach(function (l) { aoa.push([l.n, l.cod, l.nome, l.marca, l.un, l.qtd, l.preco, l.desc || 0, Math.round(l.total * 100) / 100]); });
@@ -433,9 +430,9 @@
       var HE = 20;
       doc.setFillColor(242, 245, 250); doc.setDrawColor(221, 227, 236); doc.setLineWidth(0.25); doc.roundedRect(M, y, LW, HE, 2, 2, 'FD');
       doc.setFont('helvetica', 'bold'); doc.setFontSize(6.8); cor(VM); doc.text('ORÇAMENTO', M + 4, y + 5, { charSpace: 0.3 });
-      doc.setFontSize(11); cor(AZ); doc.text(doc.splitTextToSize(orc.nome, LW - 70)[0], M + 4, y + 10.5);
+      doc.setFontSize(11); cor(AZ); doc.text(doc.splitTextToSize(orc.cliente || orc.nome || 'Cliente', LW - 70)[0], M + 4, y + 10.5);
       doc.setFont('helvetica', 'normal'); doc.setFontSize(8); cor(TX);
-      var l2 = [orc.cliente ? 'Cliente: ' + orc.cliente : '', orc.zap ? 'WhatsApp: ' + orc.zap : ''].filter(Boolean).join('   ·   ');
+      var l2 = orc.zap ? 'WhatsApp: ' + orc.zap : '';
       var l3 = ['Data: ' + hoje(), 'Válido até ' + somaDias(num(orc.valid) || 7), orc.vend ? 'Vendedora: ' + orc.vend : ''].filter(Boolean).join('   ·   ');
       if (l2) doc.text(l2, M + 4, y + 14.6); cor(SU); doc.text(l3, M + 4, y + (l2 ? 18.2 : 14.6));
       doc.setFontSize(7.5); doc.text('Total do orçamento', M + LW - 4, y + 6, { align: 'right' });
@@ -506,7 +503,7 @@
     function textoZap() {
       var c = contas(), L = linhas(), t = [];
       t.push('Olá' + (orc.cliente ? ', ' + orc.cliente.split(' ')[0] : '') + '! Segue o orçamento da *Toledo Distribuidora de Papéis*.');
-      t.push('', '*' + orc.nome + '*');
+      t.push('');
       L.forEach(function (l) { t.push('• ' + String(l.qtd).replace('.', ',') + ' × ' + l.nome + ' — ' + rs(l.total)); });
       if (c.dIt + c.dGer > 0.004) t.push('', 'Descontos: − ' + rs(c.dIt + c.dGer));
       t.push('*Total: ' + rs(c.total) + '*', 'Válido até ' + somaDias(num(orc.valid) || 7) + '.');
