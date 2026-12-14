@@ -72,6 +72,8 @@
     .salvos { display:grid; gap:.35rem; margin-top:.4rem; max-height:260px; overflow:auto; }
     .salvo { display:flex; justify-content:space-between; align-items:center; gap:.5rem; border:1px solid var(--borda); border-radius:7px; padding:.4rem .6rem; font-size:.86rem; }
     .salvo b { color:var(--azul); }
+    .st { font-size:.72rem; font-weight:700; padding:.1rem .45rem; border-radius:10px; }
+    .st-dig { background:#fff4d9; color:#8a5d00; } .st-ok { background:#e5f5ec; color:#137a43; }
     #bloqueio { max-width:520px; margin:3rem auto; text-align:center; }
     #aviso { position:fixed; left:50%; bottom:1.2rem; transform:translateX(-50%); background:var(--azul); color:#fff; padding:.6rem 1rem; border-radius:8px; font-size:.9rem; display:none; z-index:50; box-shadow:0 4px 14px rgba(0,0,0,.2); }
     #camera { position:fixed; inset:0; background:rgba(0,0,0,.85); display:none; align-items:center; justify-content:center; flex-direction:column; gap:.8rem; z-index:60; }
@@ -152,11 +154,11 @@
         <button class="b-verm" id="b-pdf">Baixar PDF</button>
         <button class="b-azul" id="b-xls">Baixar Excel</button>
         <button class="b-verde" id="b-zap">Enviar no WhatsApp</button>
-        <button class="b-claro" id="b-salvar">Salvar orçamento</button>
+        <button class="b-claro" id="b-salvar">Concluir orçamento</button>
         <button class="b-claro" id="b-novo">Novo orçamento</button>
       </div>
       <p class="dica">No celular, "Enviar no WhatsApp" abre o compartilhamento com o PDF anexado. No computador, o PDF é baixado e o WhatsApp abre na conversa da cliente com o resumo: é só anexar o PDF baixado.</p>
-      <h2 style="margin-top:1rem">Orçamentos salvos neste aparelho</h2>
+      <h2 style="margin-top:1rem">Orçamentos deste aparelho</h2>
       <div class="salvos" id="salvos"></div>
     </section>
   </main>
@@ -324,29 +326,37 @@
     function pintarCampos() { Object.keys(CAMPOS).forEach(function (id) { $(id).value = orc[CAMPOS[id]] == null ? '' : orc[CAMPOS[id]]; }); }
 
     /* --- salvar no aparelho --- */
-    function salvarAtual() { gravar(CH_ATUAL, orc); }
+    /* EM DIGITAÇÃO (Adriana, 14/12/2026: "se iniciar deixar salvo como em digitação, assim como fez no painel de contingência"):
+       a cada mudança o orçamento vai para a lista do aparelho como "Em digitação"; "Concluir" ou gerar PDF/Excel/WhatsApp marca "Concluído". */
+    function agora() { var d = new Date(); return hoje() + ' ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2); }
+    function guardarNaLista() {
+      var s = ler(CH_SALVOS, []);
+      s = s.filter(function (o) { return o.id !== orc.id; });
+      if (orc.itens.length || String(orc.cliente || '').trim()) { orc.salvo_em = agora(); s.unshift(JSON.parse(JSON.stringify(orc))); }
+      gravar(CH_SALVOS, s.slice(0, 200)); pintarSalvos();
+    }
+    function salvarAtual() { orc.status = 'digitacao'; gravar(CH_ATUAL, orc); guardarNaLista(); }
+    function concluir() { orc.status = 'concluido'; gravar(CH_ATUAL, orc); guardarNaLista(); }
     function pintarSalvos() {
       var s = ler(CH_SALVOS, []);
       $('salvos').innerHTML = s.length ? s.map(function (o, i) {
         var tot = 0; o.itens.forEach(function (it) { tot += num(it.qtd) * num(it.preco) * (1 - num(it.desc) / 100); });
-        return '<div class="salvo"><span><b>' + esc(o.cliente || o.nome || 'Sem cliente') + '</b> · ' + o.itens.length + ' itens · ' + esc(o.salvo_em || '') + '</span>' +
+        var st = o.status === 'concluido' ? '<span class="st st-ok">Concluído</span>' : '<span class="st st-dig">Em digitação</span>';
+        var aberto = o.id === orc.id ? ' <i style="color:var(--suave)">(na tela)</i>' : '';
+        return '<div class="salvo"><span>' + st + ' <b>' + esc(o.cliente || o.nome || 'Sem cliente') + '</b>' + aberto + ' · ' + o.itens.length + ' itens · ' + rs(tot) + ' · ' + esc(o.salvo_em || '') + '</span>' +
           '<span><button class="b-claro" data-abrir="' + i + '">Abrir</button> <button class="tirar" data-apagar="' + i + '" title="Apagar">✕</button></span></div>';
-      }).join('') : '<div class="dica">Nenhum orçamento salvo ainda.</div>';
+      }).join('') : '<div class="dica">Nenhum orçamento ainda.</div>';
     }
     $('b-salvar').addEventListener('click', function () {
-      var s = ler(CH_SALVOS, []), d = new Date();
-      orc.salvo_em = hoje() + ' ' + ('0' + d.getHours()).slice(-2) + ':' + ('0' + d.getMinutes()).slice(-2);
-      var limpo = JSON.parse(JSON.stringify(orc));
-      s = s.filter(function (o) { return o.id !== orc.id; }); s.unshift(limpo); gravar(CH_SALVOS, s.slice(0, 100));
-      pintarSalvos(); avisar('Orçamento salvo neste aparelho.');
+      if (!pronto()) return;
+      concluir(); avisar('Orçamento concluído e guardado neste aparelho.');
     });
     $('salvos').addEventListener('click', function (ev) {
       var s = ler(CH_SALVOS, []), i;
-      if ((i = ev.target.getAttribute('data-abrir')) != null) { orc = JSON.parse(JSON.stringify(s[i])); orc.itens.forEach(function (it) { var p = POR_COD[it.cod]; if (p) it.preco = p.preco; }); pintarCampos(); pintarItens(); salvarAtual(); window.scrollTo(0, 0); avisar('Orçamento aberto, com os preços de hoje.'); }
+      if ((i = ev.target.getAttribute('data-abrir')) != null) { orc = JSON.parse(JSON.stringify(s[i])); orc.itens.forEach(function (it) { var p = POR_COD[it.cod]; if (p) it.preco = p.preco; }); pintarCampos(); pintarItens(); gravar(CH_ATUAL, orc); pintarSalvos(); window.scrollTo(0, 0); avisar('Orçamento aberto, com os preços de hoje.'); }
       else if ((i = ev.target.getAttribute('data-apagar')) != null) { if (confirm('Apagar o orçamento de "' + (s[i].cliente || s[i].nome || '') + '"?')) { s.splice(+i, 1); gravar(CH_SALVOS, s); pintarSalvos(); } }
     });
     $('b-novo').addEventListener('click', function () {
-      if (orc.itens.length && !confirm('Começar um orçamento novo? O atual sai da tela (salve antes, se quiser guardar).')) return;
       orc = novoOrc(); pintarCampos(); pintarItens(); salvarAtual(); $('f-cliente').focus();
     });
 
@@ -379,7 +389,7 @@
       var ws = XLSX.utils.aoa_to_sheet(aoa);
       ws['!cols'] = [{ wch: 5 }, { wch: 9 }, { wch: 48 }, { wch: 16 }, { wch: 6 }, { wch: 7 }, { wch: 12 }, { wch: 18 }, { wch: 12 }];
       var wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, 'Orçamento');
-      XLSX.writeFile(wb, nomeArq('xlsx'));
+      XLSX.writeFile(wb, nomeArq('xlsx')); concluir();
     });
 
     /* --- PDF --- */
@@ -496,7 +506,7 @@
     }
     $('b-pdf').addEventListener('click', function () {
       if (!pronto()) return;
-      comBotao(this, function () { return gerarPdf().then(function (doc) { doc.save(nomeArq('pdf')); }); });
+      comBotao(this, function () { return gerarPdf().then(function (doc) { doc.save(nomeArq('pdf')); concluir(); }); });
     });
 
     /* --- WhatsApp --- */
@@ -519,9 +529,9 @@
           var arq = new File([doc.output('blob')], nomeArq('pdf'), { type: 'application/pdf' });
           var celular = /Android|iPhone|iPad/i.test(navigator.userAgent);
           if (celular && navigator.canShare && navigator.canShare({ files: [arq] })) {
-            return navigator.share({ files: [arq], text: textoZap() }).catch(function () {});
+            concluir(); return navigator.share({ files: [arq], text: textoZap() }).catch(function () {});
           }
-          doc.save(nomeArq('pdf'));
+          doc.save(nomeArq('pdf')); concluir();
           window.open('https://wa.me/' + fone + '?text=' + encodeURIComponent(textoZap()), '_blank');
           if (!fone) avisar('Sem WhatsApp da cliente: escolha a conversa no WhatsApp.');
           else avisar('PDF baixado. Anexe na conversa que abriu.');
