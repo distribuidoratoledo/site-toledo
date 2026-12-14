@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 907,
+     "saldo": 906,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 907,
+       "saldo": 906,
        "nova": 1
       },
       {
@@ -134,7 +134,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 122,
+       "saldo": 121,
        "nova": 1
       }
      ],
@@ -170,7 +170,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 392,
+       "saldo": 391,
        "nova": 1
       },
       {
@@ -1889,7 +1889,7 @@
      "marca": "BIC",
      "preco": 11.9,
      "img": "produtos/1577.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -2076,7 +2076,7 @@
      "marca": "LEO E LEO",
      "preco": 12.9,
      "img": "produtos/3496.jpg",
-     "saldo": 51,
+     "saldo": 50,
      "nova": 1
     },
     {
@@ -2390,7 +2390,7 @@
      "marca": "ACRILEX",
      "preco": 8.9,
      "img": "produtos/12740.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -2450,7 +2450,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14564.jpg",
-     "saldo": 26,
+     "saldo": 24,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -2889,7 +2889,7 @@
      "marca": "LEO E LEO",
      "preco": 0.9,
      "img": "produtos/15069.jpg",
-     "saldo": 288,
+     "saldo": 287,
      "nova": 1
     },
     {
@@ -3001,7 +3001,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/15334.jpg",
-     "saldo": 271,
+     "saldo": 270,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -3009,7 +3009,7 @@
       "ROSA"
      ],
      "saldo_cor": {
-      "AMARELO": 79,
+      "AMARELO": 78,
       "LARANJA": 96,
       "ROSA": 96
      }
@@ -3635,14 +3635,14 @@
      "marca": "COMPACTOR",
      "preco": 3.9,
      "img": "produtos/2330.jpg",
-     "saldo": 357,
+     "saldo": 356,
      "cores": [
       {
        "cod": 2330,
        "cor": "Azul",
        "nome": "PINCEL COMPACTOR-AZUL",
        "img": "produtos/2330.jpg",
-       "saldo": 357,
+       "saldo": 356,
        "nova": 1
       },
       {
@@ -3650,7 +3650,7 @@
        "cor": "Preto",
        "nome": "PINCEL COMPACTOR-PRETO",
        "img": "produtos/2331.jpg",
-       "saldo": 337,
+       "saldo": 336,
        "nova": 1
       },
       {
@@ -3666,7 +3666,7 @@
        "cor": "Vermelho",
        "nome": "PINCEL COMPACTOR-VERMELHO",
        "img": "produtos/2333.jpg",
-       "saldo": 232,
+       "saldo": 231,
        "nova": 1
       }
      ],
@@ -4089,7 +4089,7 @@
      "marca": "FABER",
      "preco": 4.9,
      "img": "produtos/4463.jpg",
-     "saldo": 516,
+     "saldo": 514,
      "nova": 1
     },
     {
@@ -4324,7 +4324,7 @@
      "marca": "LEO E LEO",
      "preco": 1.9,
      "img": "produtos/15076.jpg",
-     "saldo": 94,
+     "saldo": 93,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -4853,7 +4853,7 @@
      "marca": "MERCUR",
      "preco": 1.8,
      "img": "produtos/276.jpg",
-     "saldo": 1890,
+     "saldo": 1889,
      "nova": 1
     },
     {
@@ -5267,7 +5267,7 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/14272.jpg",
-     "saldo": 10
+     "saldo": 9
     },
     {
      "cod": 14270,
@@ -5803,19 +5803,19 @@
      "nova": 1
     },
     {
-     "cod": 12899,
-     "nome": "CADERNO 10X1 160F-CHERRY LOVERS",
+     "cod": 15479,
+     "nome": "CADERNO 10X1 160F-CHERRY LOVERS (BLACK)",
      "marca": "CADERSIL",
      "preco": 41.9,
-     "img": "produtos/12899.jpg",
+     "img": "produtos/15479.jpg",
      "saldo": 3
     },
     {
-     "cod": 8129,
-     "nome": "CADERNO 10X1 160F-CLEAN",
+     "cod": 15480,
+     "nome": "CADERNO 10X1 160F-CLEAN (BLACK)",
      "marca": "SD",
      "preco": 35.9,
-     "img": "produtos/8129.jpg",
+     "img": "produtos/15480.jpg",
      "saldo": 4
     },
     {
@@ -5918,14 +5918,6 @@
      "preco": 23.9,
      "img": "produtos/12402.jpg",
      "saldo": 4
-    },
-    {
-     "cod": 12762,
-     "nome": "CADERNO 10X1 160F-DO IT!",
-     "marca": "TILIBRA",
-     "preco": 28.9,
-     "img": "produtos/12762.jpg",
-     "saldo": 1
     },
     {
      "cod": 15441,
@@ -6444,11 +6436,11 @@
      "nova": 1
     },
     {
-     "cod": 12837,
-     "nome": "CADERNO 10X1 200F-BLISS RELIGIOSO",
+     "cod": 15478,
+     "nome": "CADERNO 10X1 200F-BLISS RELIGIOSO (BLACK)",
      "marca": "CADERSIL",
      "preco": 33.9,
-     "img": "produtos/12837.jpg",
+     "img": "produtos/15478.jpg",
      "saldo": 7
     },
     {
@@ -7727,11 +7719,11 @@
      "saldo": 1
     },
     {
-     "cod": 11298,
-     "nome": "CADERNO 20X1-LOVEPET",
+     "cod": 15481,
+     "nome": "CADERNO 20X1-LOVEPET (BLACK)",
      "marca": "PAULISTA",
      "preco": 39.9,
-     "img": "produtos/11298.jpg",
+     "img": "produtos/15481.jpg",
      "saldo": 14
     },
     {
@@ -9575,7 +9567,7 @@
      "marca": "CADERSIL",
      "preco": 19.9,
      "img": "produtos/12839.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 7831,
@@ -10794,7 +10786,7 @@
      "cod": 3283,
      "nome": "CALCULADORA (M) MJ-837B (PILHA) (12 DIG)",
      "marca": "MOURE JAR",
-     "preco": 25.9,
+     "preco": 19.9,
      "img": "produtos/3283.jpg",
      "saldo": 25,
      "nova": 1
@@ -10893,7 +10885,7 @@
      "marca": "LEO E LEO",
      "preco": 1.3,
      "img": "produtos/808.jpg",
-     "saldo": 154
+     "saldo": 153
     },
     {
      "cod": 807,
@@ -11712,7 +11704,7 @@
      "marca": "FOXLUX",
      "preco": 4.9,
      "img": "produtos/6521.jpg",
-     "saldo": 25,
+     "saldo": 24,
      "nova": 1
     },
     {
@@ -11756,7 +11748,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3618,
+     "saldo": 3617,
      "nova": 1
     },
     {
@@ -11829,7 +11821,7 @@
      "marca": "JOCAR",
      "preco": 32.9,
      "img": "produtos/1522.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 1523,
@@ -11934,7 +11926,7 @@
      "marca": "MAPED",
      "preco": 11.9,
      "img": "produtos/14244.jpg",
-     "saldo": 20,
+     "saldo": 19,
      "nova": 1
     }
    ]
@@ -12179,7 +12171,7 @@
      "marca": "MAXCRIL",
      "preco": 2.9,
      "img": "produtos/7498.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 14593,
@@ -12311,7 +12303,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14594.jpg",
-     "saldo": 28,
+     "saldo": 27,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -12739,7 +12731,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 256,
+     "saldo": 255,
      "nova": 1
     },
     {
@@ -13961,7 +13953,7 @@
      "marca": "CHAMEQUINH",
      "preco": 7.9,
      "img": "produtos/4502.jpg",
-     "saldo": 499,
+     "saldo": 498,
      "nova": 1
     },
     {
@@ -14019,7 +14011,7 @@
        "cor": "Verde",
        "nome": "PAPEL A4 COLOR. C/100-VERDE",
        "img": "produtos/6313.jpg",
-       "saldo": 275,
+       "saldo": 274,
        "nova": 1
       }
      ],
@@ -14736,7 +14728,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/3018.jpg",
-     "saldo": 132,
+     "saldo": 131,
      "nova": 1
     },
     {
@@ -17728,7 +17720,7 @@
      "marca": "ACP",
      "preco": 25.9,
      "img": "produtos/6195.jpg",
-     "saldo": 332,
+     "saldo": 331,
      "nova": 1
     },
     {
@@ -18036,7 +18028,7 @@
        "cor": "Fume",
        "nome": "PASTA L A4 FUME",
        "img": "produtos/6798.jpg",
-       "saldo": 137
+       "saldo": 136
       }
      ]
     },
@@ -18054,7 +18046,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/14451.jpg",
-     "saldo": 195,
+     "saldo": 194,
      "nova": 1
     },
     {
@@ -19082,14 +19074,14 @@
      "marca": "ACRILEX",
      "preco": 9.9,
      "img": "produtos/14637.jpg",
-     "saldo": 44,
+     "saldo": 43,
      "nova": 1,
      "controle": [
       "LILAS",
       "ROSA"
      ],
      "saldo_cor": {
-      "LILAS": 23,
+      "LILAS": 22,
       "ROSA": 21
      }
     },
@@ -19443,7 +19435,7 @@
        "cor": "Branco",
        "nome": "EVA GLITER-BRANCO",
        "img": "produtos/1217.jpg",
-       "saldo": 135
+       "saldo": 133
       },
       {
        "cod": 9160,
@@ -19473,7 +19465,7 @@
        "cor": "Ouro",
        "nome": "EVA GLITER-OURO",
        "img": "produtos/1220.jpg",
-       "saldo": 594,
+       "saldo": 593,
        "nova": 1
       },
       {
@@ -19481,7 +19473,7 @@
        "cor": "Prata",
        "nome": "EVA GLITER-PRATA",
        "img": "produtos/1221.jpg",
-       "saldo": 354,
+       "saldo": 353,
        "nova": 1
       },
       {
@@ -19521,7 +19513,7 @@
        "cor": "Vermelho",
        "nome": "EVA GLITER-VERMELHO",
        "img": "produtos/1226.jpg",
-       "saldo": 514,
+       "saldo": 513,
        "nova": 1
       }
      ],
@@ -23583,7 +23575,7 @@
      "marca": "SCRITY",
      "preco": 0.65,
      "img": "produtos/1053.jpg",
-     "saldo": 77
+     "saldo": 76
     },
     {
      "cod": 1055,
@@ -23686,7 +23678,7 @@
      "marca": "SCRITY",
      "preco": 0.6,
      "img": "produtos/1054.jpg",
-     "saldo": 5051,
+     "saldo": 5045,
      "nova": 1
     },
     {
@@ -23832,7 +23824,7 @@
      "cod": 1131,
      "nome": "ESPIRAL 09MM P/50F C/100",
      "marca": "",
-     "preco": 47.9,
+     "preco": 25.9,
      "img": "produtos/1131.jpg",
      "saldo": 6,
      "nova": 1
@@ -23849,7 +23841,7 @@
      "cod": 1119,
      "nome": "ESPIRAL 12MM P/70F C/100",
      "marca": "",
-     "preco": 31.9,
+     "preco": 38.9,
      "img": "produtos/1119.jpg",
      "saldo": 6,
      "nova": 1
@@ -23890,7 +23882,7 @@
      "cod": 4925,
      "nome": "ESPIRAL 20MM P/120F C/70",
      "marca": "",
-     "preco": 44.9,
+     "preco": 49.9,
      "img": "produtos/4925.jpg",
      "saldo": 2,
      "nova": 1
@@ -24939,7 +24931,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/14435.jpg",
-     "saldo": 47,
+     "saldo": 46,
      "nova": 1
     },
     {
@@ -25184,7 +25176,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/1877.jpg",
-     "saldo": 2713,
+     "saldo": 2711,
      "nova": 1
     },
     {
@@ -26162,7 +26154,7 @@
      "cod": 5193,
      "nome": "PORTA QUADRO HORIZONTAL GRD (230X335MM)",
      "marca": "ACP",
-     "preco": 9.9,
+     "preco": 13.9,
      "img": "produtos/5193.jpg",
      "saldo": 50,
      "nova": 1
@@ -26970,7 +26962,7 @@
      "marca": "LEO E LEO",
      "preco": 9.9,
      "img": "produtos/15089.jpg",
-     "saldo": 71,
+     "saldo": 70,
      "nova": 1
     },
     {
@@ -27005,7 +26997,7 @@
      "marca": "CIS",
      "preco": 5.9,
      "img": "produtos/4337.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1
     },
     {
@@ -28271,7 +28263,7 @@
      "marca": "ISOMAX",
      "preco": 6.9,
      "img": "produtos/770.jpg",
-     "saldo": 321,
+     "saldo": 319,
      "nova": 1
     },
     {
@@ -30118,7 +30110,7 @@
      "marca": "BRASIPEL",
      "preco": 2.9,
      "img": "produtos/3951.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "nova": 1
     },
     {
@@ -30661,7 +30653,7 @@
      "marca": "ASSETE",
      "preco": 8.9,
      "img": "produtos/1999.jpg",
-     "saldo": 190,
+     "saldo": 188,
      "nova": 1
     },
     {
@@ -30678,7 +30670,7 @@
      "marca": "RENATA",
      "preco": 3.9,
      "img": "produtos/3882.jpg",
-     "saldo": 439,
+     "saldo": 438,
      "nova": 1
     }
    ]
@@ -31905,7 +31897,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 244,
+     "saldo": 243,
      "nova": 1
     },
     {
@@ -32242,7 +32234,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1939,
+     "saldo": 1937,
      "un": "KG",
      "nova": 1
     },
@@ -32262,7 +32254,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 559,
+     "saldo": 558,
      "un": "KG",
      "nova": 1
     },
@@ -32941,7 +32933,7 @@
      "marca": "",
      "preco": 14.9,
      "img": "produtos/1270.jpg",
-     "saldo": 83,
+     "saldo": 82,
      "nova": 1
     },
     {
@@ -33376,7 +33368,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/7128.jpg",
-     "saldo": 74,
+     "saldo": 72,
      "nova": 1
     },
     {
@@ -37975,7 +37967,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/11981.jpg",
-     "saldo": 664,
+     "saldo": 663,
      "nova": 1
     },
     {
@@ -38072,7 +38064,7 @@
        "cor": "Azul",
        "nome": "MARCA TEXTO MASTERPRINT-AZUL",
        "img": "produtos/6051.jpg",
-       "saldo": 35,
+       "saldo": 34,
        "nova": 1
       },
       {
@@ -38080,7 +38072,7 @@
        "cor": "Laranja",
        "nome": "MARCA TEXTO MASTERPRINT-LARANJA",
        "img": "produtos/6052.jpg",
-       "saldo": 67
+       "saldo": 66
       },
       {
        "cod": 6053,
