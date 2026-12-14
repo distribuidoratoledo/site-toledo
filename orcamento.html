@@ -154,6 +154,7 @@
     <section class="card">
       <h2>Gerar e enviar</h2>
       <div class="acoes">
+        <button class="b-azul" id="b-ver">Ver orçamento</button>
         <button class="b-verm" id="b-pdf">Baixar PDF</button>
         <button class="b-azul" id="b-xls">Baixar Excel</button>
         <button class="b-verde" id="b-zap">Enviar no WhatsApp</button>
@@ -522,6 +523,19 @@
       var r = b.textContent; b.disabled = true; b.textContent = 'Gerando…';
       return fn().catch(function (e) { console.error(e); avisar('Não foi possível gerar o PDF. Tente de novo.'); }).then(function () { b.disabled = false; b.textContent = r; });
     }
+    /* VER (14/12/2026, "botão ver? não tem"): abre o PDF numa aba nova para conferir antes de mandar. A aba abre já no clique,
+       senão o navegador bloqueia; o PDF entra nela quando fica pronto. */
+    $('b-ver').addEventListener('click', function () {
+      if (!pronto()) return;
+      var jan = window.open('', '_blank');
+      if (jan) jan.document.write('<p style="font-family:sans-serif;padding:2rem;color:#1a2f52">Montando o orçamento…</p>');
+      comBotao(this, function () {
+        return gerarPdf().then(function (doc) {
+          var url = URL.createObjectURL(doc.output('blob'));
+          if (jan) jan.location.href = url; else window.open(url, '_blank');
+        }).catch(function (e) { if (jan) jan.close(); throw e; });
+      });
+    });
     $('b-pdf').addEventListener('click', function () {
       if (!pronto()) return;
       comBotao(this, function () { return gerarPdf().then(function (doc) { doc.save(nomeArq('pdf')); concluir(); }); });
