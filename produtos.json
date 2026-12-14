@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 962,
+     "saldo": 959,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 962,
+       "saldo": 959,
        "nova": 1
       },
       {
@@ -500,7 +500,7 @@
        "cor": "Vermelha",
        "nome": "CANETA CIS SPIRO-VERMELHA",
        "img": "produtos/568.jpg",
-       "saldo": 33
+       "saldo": 31
       }
      ]
     },
@@ -533,7 +533,7 @@
        "cor": "Preta",
        "nome": "CANETA COMPACTOR-PRETA",
        "img": "produtos/570.jpg",
-       "saldo": 704,
+       "saldo": 703,
        "nova": 1
       },
       {
@@ -1162,7 +1162,7 @@
        "cor": "Vermelha",
        "nome": "CANETA JOCAR 1.0-VERMELHA",
        "img": "produtos/9371.jpg",
-       "saldo": 449
+       "saldo": 448
       }
      ],
      "nova": 1
@@ -3001,7 +3001,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/15334.jpg",
-     "saldo": 279,
+     "saldo": 277,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -3236,14 +3236,14 @@
      "marca": "FABER",
      "preco": 2.0,
      "img": "produtos/3507.jpg",
-     "saldo": 75,
+     "saldo": 72,
      "cores": [
       {
        "cod": 3507,
        "cor": "Lilas",
        "nome": "LAPIS FABER GRIP-LILAS",
        "img": "produtos/3507.jpg",
-       "saldo": 75
+       "saldo": 72
       },
       {
        "cod": 3508,
@@ -4776,7 +4776,7 @@
      "marca": "FABER",
      "preco": 3.9,
      "img": "produtos/283.jpg",
-     "saldo": 46
+     "saldo": 45
     },
     {
      "cod": 12771,
@@ -5046,7 +5046,7 @@
      "marca": "MERCUR",
      "preco": 0.6,
      "img": "produtos/293.jpg",
-     "saldo": 296
+     "saldo": 293
     },
     {
      "cod": 3225,
@@ -6520,7 +6520,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/8247.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 12403,
@@ -6796,7 +6796,7 @@
      "marca": "TILIBRA",
      "preco": 29.9,
      "img": "produtos/7764.jpg",
-     "saldo": 32,
+     "saldo": 29,
      "nova": 1
     },
     {
@@ -7109,7 +7109,7 @@
      "marca": "CADERSIL",
      "preco": 29.9,
      "img": "produtos/12841.jpg",
-     "saldo": 11
+     "saldo": 8
     },
     {
      "cod": 8395,
@@ -7149,7 +7149,7 @@
      "marca": "TILIBRA",
      "preco": 29.9,
      "img": "produtos/7767.jpg",
-     "saldo": 18,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -10269,7 +10269,7 @@
      "marca": "ACRILEX",
      "preco": 8.9,
      "img": "produtos/7689.jpg",
-     "saldo": 52
+     "saldo": 51
     },
     {
      "cod": 14524,
@@ -10863,7 +10863,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/14619.jpg",
-     "saldo": 664,
+     "saldo": 663,
      "nova": 1
     },
     {
@@ -11125,7 +11125,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/4389.jpg",
-     "saldo": 623
+     "saldo": 622
     },
     {
      "cod": 9512,
@@ -11469,7 +11469,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/1137.jpg",
-     "saldo": 60,
+     "saldo": 59,
      "nova": 1
     },
     {
@@ -11671,7 +11671,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14594.jpg",
-     "saldo": 29,
+     "saldo": 28,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -11724,7 +11724,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/3088.jpg",
-     "saldo": 85,
+     "saldo": 84,
      "nova": 1
     },
     {
@@ -15581,7 +15581,7 @@
      "marca": "GRESPAN",
      "preco": 49.9,
      "img": "produtos/7402.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 13708,
@@ -15599,15 +15599,6 @@
      "preco": 6.9,
      "img": "produtos/13371.jpg",
      "saldo": 30,
-     "nova": 1
-    },
-    {
-     "cod": 14802,
-     "nome": "SELO CONVITE AMARELO 19MM C/200",
-     "marca": "PIMACO",
-     "preco": 6.9,
-     "img": "produtos/14802.jpg",
-     "saldo": 14,
      "nova": 1
     },
     {
@@ -17632,14 +17623,14 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 169,
+     "saldo": 168,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 169,
+       "saldo": 168,
        "nova": 1
       },
       {
@@ -22904,7 +22895,7 @@
      "marca": "",
      "preco": 0.1,
      "img": "produtos/1065.jpg",
-     "saldo": 43699,
+     "saldo": 43665,
      "nova": 1
     },
     {
@@ -23598,7 +23589,7 @@
      "marca": "TAMOIOS",
      "preco": 9.9,
      "img": "produtos/3201.jpg",
-     "saldo": 66,
+     "saldo": 65,
      "nova": 1
     },
     {
@@ -26280,7 +26271,7 @@
      "marca": "LEO E LEO",
      "preco": 10.9,
      "img": "produtos/4725.jpg",
-     "saldo": 68,
+     "saldo": 67,
      "nova": 1
     },
     {
@@ -26333,7 +26324,7 @@
      "marca": "MAPED",
      "preco": 6.9,
      "img": "produtos/15050.jpg",
-     "saldo": 30,
+     "saldo": 29,
      "nova": 1
     }
    ]
@@ -26680,7 +26671,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 746,
+     "saldo": 742,
      "nova": 1
     },
     {
@@ -27843,7 +27834,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 298,
+     "saldo": 296,
      "nova": 1
     },
     {
@@ -27861,7 +27852,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 325,
+     "saldo": 323,
      "nova": 1
     },
     {
@@ -29303,7 +29294,7 @@
      "marca": "SANTECK",
      "preco": 8.9,
      "img": "produtos/9057.jpg",
-     "saldo": 100
+     "saldo": 99
     },
     {
      "cod": 9058,
@@ -30537,7 +30528,7 @@
      "marca": "ROMA P.",
      "preco": 5.9,
      "img": "produtos/2705.jpg",
-     "saldo": 375,
+     "saldo": 374,
      "nova": 1
     },
     {
@@ -33267,15 +33258,6 @@
      "nova": 1
     },
     {
-     "cod": 4774,
-     "nome": "FITILHO 50MT AMARELO CANARIO",
-     "marca": "",
-     "preco": 3.9,
-     "img": "produtos/4774.jpg",
-     "saldo": 7,
-     "nova": 1
-    },
-    {
      "cod": 1321,
      "nome": "FITILHO 50MT",
      "marca": "EMFESTA",
@@ -33303,13 +33285,6 @@
        "nome": "FITILHO 50MT LILAS",
        "img": "produtos/1324.jpg",
        "saldo": 8
-      },
-      {
-       "cod": 4779,
-       "cor": "Pink",
-       "nome": "FITILHO 50MT PINK",
-       "img": "produtos/4779.jpg",
-       "saldo": 1
       },
       {
        "cod": 1326,
@@ -34370,7 +34345,7 @@
      "marca": "READY",
      "preco": 2.5,
      "img": "produtos/6468.jpg",
-     "saldo": 103,
+     "saldo": 102,
      "nova": 1
     },
     {
@@ -38152,7 +38127,7 @@
      "marca": "LEOTACK",
      "preco": 15.9,
      "img": "produtos/6558.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "un": "MT"
     },
     {
