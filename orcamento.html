@@ -42,7 +42,7 @@
     button:disabled { opacity:.55; cursor:wait; }
     .dica { font-size:.8rem; color:var(--suave); margin-top:.35rem; }
     #resultados { margin-top:.6rem; display:grid; gap:.4rem; max-height:430px; overflow:auto; }
-    .res { display:grid; grid-template-columns:56px 1fr auto auto; gap:.7rem; align-items:center; border:1px solid var(--borda); border-radius:8px; padding:.4rem .6rem; }
+    .res { display:grid; grid-template-columns:56px 1fr auto auto auto auto; gap:.7rem; align-items:center; border:1px solid var(--borda); border-radius:8px; padding:.4rem .6rem; }
     .res:hover { background:#f6f9fd; }
     .res img, .sem-foto { width:56px; height:56px; object-fit:contain; background:#fff; border-radius:6px; }
     .sem-foto { display:flex; align-items:center; justify-content:center; font-size:.65rem; color:#aab; border:1px dashed var(--borda); }
@@ -50,6 +50,8 @@
     .res .info { font-size:.78rem; color:var(--suave); }
     .res .preco { font-weight:700; color:var(--vermelho); white-space:nowrap; }
     .baixo { color:#a26b00; font-weight:600; }
+    .mini { display:flex; flex-direction:column; font-size:.7rem; margin:0; }
+    .mini input { width:64px; text-align:center; padding:.35rem; }
     .zero { color:var(--vermelho); font-weight:600; }
     table { width:100%; border-collapse:collapse; font-size:.88rem; }
     th { background:var(--azul); color:#fff; text-align:left; padding:.45rem .4rem; font-weight:600; font-size:.8rem; border-bottom:3px solid var(--vermelho); }
@@ -82,6 +84,7 @@
       .dados { grid-template-columns:1fr 1fr; }
       .rodape-itens { grid-template-columns:1fr; }
       .col-marca, .col-foto { display:none; }
+      .res { display:flex; flex-wrap:wrap; gap:.5rem; } .res > div:nth-child(2) { flex:1 1 60%; } .res .preco { margin-left:auto; }
     }
   </style>
 </head>
@@ -221,12 +224,17 @@
     function buscar(t) {
       var q = semAcento(t).trim(); if (!q) return [];
       var p = exato(t); var lista = p ? [p] : [];
-      var palavras = q.split(/\s+/);
-      for (var i = 0; i < PROD.length && lista.length < 60; i++) {
+      /* cada palavra buscada tem de ser o COMEÇO de uma palavra do produto ("cola" não acha "escolar");
+         o nome que começa pela busca vem primeiro (14/12/2026) */
+      var palavras = q.split(/\s+/), ini = [], meio = [];
+      for (var i = 0; i < PROD.length && ini.length < 80; i++) {
         var x = PROD[i]; if (x === p) continue;
-        if (palavras.every(function (w) { return x.chave.indexOf(w) >= 0; }) || x.eans.some(function (e) { return e.indexOf(q) === 0 && q.length >= 4; })) lista.push(x);
+        var tk = x.tokens || (x.tokens = x.chave.split(/[^a-z0-9]+/));
+        var ok = palavras.every(function (w) { return tk.some(function (t) { return t.indexOf(w) === 0; }); }) ||
+                 x.eans.some(function (e) { return e.indexOf(q) === 0 && q.length >= 4; });
+        if (ok) (semAcento(x.nome).indexOf(palavras[0]) === 0 ? ini : meio).push(x);
       }
-      return lista;
+      return lista.concat(ini, meio).slice(0, 80);
     }
     function txtSaldo(p) {
       if (p.saldo <= 0) return '<span class="zero">Sem saldo</span>';
@@ -241,7 +249,10 @@
       box.innerHTML = r.map(function (p) {
         return '<div class="res">' + foto(p) + '<div><div class="nome">' + esc(titulo(p.nome)) + '</div><div class="info">Cód. ' + p.cod +
           (p.marca ? ' · ' + esc(titulo(p.marca)) : '') + (p.un ? ' · ' + esc(p.un) : '') + ' · ' + txtSaldo(p) + '</div></div>' +
-          '<div class="preco">' + rs(p.preco) + '</div><button class="b-azul" data-add="' + p.cod + '">Incluir</button></div>';
+          '<div class="preco">' + rs(p.preco) + '</div>' +
+          '<label class="mini">Qtd<input data-rq="' + p.cod + '" value="1" inputmode="decimal"></label>' +
+          '<label class="mini">Desc. %<input data-rd="' + p.cod + '" placeholder="0" inputmode="decimal"></label>' +
+          '<button class="b-azul" data-add="' + p.cod + '">Incluir</button></div>';
       }).join('');
     }
     $('busca').addEventListener('input', pintarBusca);
@@ -252,17 +263,24 @@
       if (p) { incluir(p); this.value = ''; pintarBusca(); }
       else avisar('Produto não encontrado.');
     });
+    $('resultados').addEventListener('keydown', function (ev) {
+      if (ev.key !== 'Enter') return; var t = ev.target, cod = t.getAttribute('data-rq') || t.getAttribute('data-rd'); if (!cod) return;
+      ev.preventDefault(); document.querySelector('[data-add="' + cod + '"]').click();
+    });
     $('resultados').addEventListener('click', function (ev) {
       var b = ev.target.closest('[data-add]'); if (!b) return;
-      incluir(POR_COD[+b.getAttribute('data-add')]);
+      var cod = b.getAttribute('data-add'), q = document.querySelector('[data-rq="' + cod + '"]'), d = document.querySelector('[data-rd="' + cod + '"]');
+      incluir(POR_COD[+cod], q ? num(q.value) : 1, d ? num(d.value) : 0);
+      if (q) q.value = 1; if (d) d.value = '';
       $('busca').focus();
     });
 
     /* --- itens --- */
-    function incluir(p) {
+    function incluir(p, qtd, desc) {
+      qtd = qtd > 0 ? qtd : 1;
       var it = orc.itens.filter(function (x) { return x.cod === p.cod; })[0];
-      if (it) it.qtd = num(it.qtd) + 1;
-      else orc.itens.push({ cod: p.cod, qtd: 1, preco: p.preco, desc: 0 });
+      if (it) { it.qtd = num(it.qtd) + qtd; if (desc) it.desc = desc; }
+      else orc.itens.push({ cod: p.cod, qtd: qtd, preco: p.preco, desc: desc || 0 });
       pintarItens(); salvarAtual();
       avisar(titulo(p.nome) + ' incluído' + (p.saldo <= 0 ? ' (sem saldo)' : ''));
     }
