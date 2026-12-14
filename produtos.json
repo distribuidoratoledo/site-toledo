@@ -2128,7 +2128,7 @@
      "marca": "MAPED",
      "preco": 19.9,
      "img": "produtos/13745.jpg",
-     "saldo": 82
+     "saldo": 81
     },
     {
      "cod": 6455,
@@ -2847,7 +2847,7 @@
      "marca": "FABER",
      "preco": 1.5,
      "img": "produtos/1683.jpg",
-     "saldo": 2617,
+     "saldo": 2616,
      "nova": 1
     },
     {
@@ -2916,7 +2916,7 @@
      "marca": "LEO E LEO",
      "preco": 4.9,
      "img": "produtos/14836.jpg",
-     "saldo": 59,
+     "saldo": 58,
      "nova": 1
     },
     {
@@ -2925,7 +2925,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/11566.jpg",
-     "saldo": 237,
+     "saldo": 235,
      "nova": 1
     },
     {
@@ -3417,7 +3417,7 @@
      "marca": "COMPACTOR",
      "preco": 15.9,
      "img": "produtos/1582.jpg",
-     "saldo": 149,
+     "saldo": 148,
      "nova": 1
     },
     {
@@ -3618,7 +3618,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.SLIM.JOCAR-PRETO",
        "img": "produtos/7533.jpg",
-       "saldo": 109
+       "saldo": 108
       },
       {
        "cod": 7532,
@@ -4917,7 +4917,7 @@
      "marca": "MERCUR",
      "preco": 2.9,
      "img": "produtos/14519.jpg",
-     "saldo": 132,
+     "saldo": 131,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4929,7 +4929,7 @@
       "AZUL": 33,
       "ROSA": 32,
       "ROXO": 34,
-      "VERDE-ÁGUA": 33
+      "VERDE-ÁGUA": 32
      }
     },
     {
@@ -5301,7 +5301,7 @@
      "marca": "TILIBRA",
      "preco": 89.9,
      "img": "produtos/4955.jpg",
-     "saldo": 26
+     "saldo": 25
     },
     {
      "cod": 14274,
@@ -5406,7 +5406,7 @@
      "marca": "TILIBRA",
      "preco": 49.9,
      "img": "produtos/3118.jpg",
-     "saldo": 30
+     "saldo": 29
     },
     {
      "cod": 14313,
@@ -5697,7 +5697,8 @@
      "marca": "CREDEAL",
      "preco": 49.9,
      "img": "produtos/12554.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 12437,
@@ -5904,7 +5905,8 @@
      "marca": "CREDEAL",
      "preco": 16.9,
      "img": "produtos/8255.jpg",
-     "saldo": 52
+     "saldo": 52,
+     "nova": 1
     },
     {
      "cod": 12910,
@@ -5961,7 +5963,8 @@
      "marca": "CREDEAL",
      "preco": 15.9,
      "img": "produtos/11432.jpg",
-     "saldo": 25
+     "saldo": 25,
+     "nova": 1
     },
     {
      "cod": 7769,
@@ -6520,7 +6523,8 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/8247.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 12403,
@@ -6554,7 +6558,8 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/8253.jpg",
-     "saldo": 6
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 14726,
@@ -6689,7 +6694,8 @@
      "marca": "CREDEAL",
      "preco": 8.9,
      "img": "produtos/9325.jpg",
-     "saldo": 8
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 5895,
@@ -6943,7 +6949,8 @@
      "marca": "CREDEAL",
      "preco": 8.9,
      "img": "produtos/9329.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 13201,
@@ -7301,7 +7308,8 @@
      "marca": "CREDEAL",
      "preco": 28.9,
      "img": "produtos/12387.jpg",
-     "saldo": 3
+     "saldo": 3,
+     "nova": 1
     },
     {
      "cod": 14712,
@@ -7404,7 +7412,8 @@
      "marca": "CREDEAL",
      "preco": 35.9,
      "img": "produtos/9335.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 11291,
@@ -7428,7 +7437,8 @@
      "marca": "CREDEAL",
      "preco": 28.9,
      "img": "produtos/12388.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 5146,
@@ -7703,7 +7713,8 @@
      "marca": "CREDEAL",
      "preco": 5.9,
      "img": "produtos/9312.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 370,
@@ -7719,7 +7730,8 @@
      "marca": "CREDEAL",
      "preco": 8.9,
      "img": "produtos/9313.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 372,
@@ -7994,7 +8006,8 @@
      "marca": "CREDEAL",
      "preco": 19.9,
      "img": "produtos/12418.jpg",
-     "saldo": 2
+     "saldo": 2,
+     "nova": 1
     },
     {
      "cod": 14749,
@@ -8121,7 +8134,8 @@
      "marca": "CREDEAL",
      "preco": 12.9,
      "img": "produtos/8246.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 11284,
@@ -8341,7 +8355,8 @@
      "marca": "CREDEAL",
      "preco": 15.9,
      "img": "produtos/8919.jpg",
-     "saldo": 14
+     "saldo": 14,
+     "nova": 1
     },
     {
      "cod": 11283,
@@ -8382,7 +8397,8 @@
      "marca": "CREDEAL",
      "preco": 10.9,
      "img": "produtos/12405.jpg",
-     "saldo": 10
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 12990,
@@ -8487,7 +8503,7 @@
        "cor": "Vermelho",
        "nome": "CADERNO CD 96F TILIBRA (VERMELHO)",
        "img": "produtos/9009.jpg",
-       "saldo": 35,
+       "saldo": 27,
        "nova": 1
       }
      ],
@@ -8542,7 +8558,8 @@
      "marca": "CREDEAL",
      "preco": 16.9,
      "img": "produtos/8244.jpg",
-     "saldo": 12
+     "saldo": 12,
+     "nova": 1
     },
     {
      "cod": 3244,
@@ -8811,7 +8828,7 @@
      "marca": "CREDEAL",
      "preco": 6.9,
      "img": "produtos/10911.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 10891,
@@ -9030,7 +9047,8 @@
      "marca": "CREDEAL",
      "preco": 7.9,
      "img": "produtos/8398.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 11488,
@@ -9248,7 +9266,8 @@
      "marca": "CREDEAL",
      "preco": 5.9,
      "img": "produtos/10884.jpg",
-     "saldo": 7
+     "saldo": 7,
+     "nova": 1
     },
     {
      "cod": 14787,
@@ -9274,7 +9293,8 @@
      "marca": "CREDEAL",
      "preco": 12.9,
      "img": "produtos/12443.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 12447,
@@ -9289,37 +9309,43 @@
        "cor": "Amarelo",
        "nome": "CADERNO PEQ. CD 48F (AMARELO)",
        "img": "produtos/12447.jpg",
-       "saldo": 44
+       "saldo": 44,
+       "nova": 1
       },
       {
        "cod": 12450,
        "cor": "Azul",
        "nome": "CADERNO PEQ. CD 48F (AZUL)",
        "img": "produtos/12450.jpg",
-       "saldo": 2
+       "saldo": 2,
+       "nova": 1
       },
       {
        "cod": 12454,
        "cor": "Laranja",
        "nome": "CADERNO PEQ. CD 48F (LARANJA)",
        "img": "produtos/12454.jpg",
-       "saldo": 1
+       "saldo": 1,
+       "nova": 1
       },
       {
        "cod": 12448,
        "cor": "Verde",
        "nome": "CADERNO PEQ. CD 48F (VERDE)",
        "img": "produtos/12448.jpg",
-       "saldo": 35
+       "saldo": 35,
+       "nova": 1
       },
       {
        "cod": 12449,
        "cor": "Vermelho",
        "nome": "CADERNO PEQ. CD 48F (VERMELHO)",
        "img": "produtos/12449.jpg",
-       "saldo": 49
+       "saldo": 49,
+       "nova": 1
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 12800,
@@ -9489,7 +9515,8 @@
        "cor": "Vermelho",
        "nome": "CADERNO PEQ. CD 96F (VERMELHO)",
        "img": "produtos/9322.jpg",
-       "saldo": 24
+       "saldo": 24,
+       "nova": 1
       }
      ],
      "nova": 1
@@ -9534,7 +9561,8 @@
      "marca": "CREDEAL",
      "preco": 6.9,
      "img": "produtos/12446.jpg",
-     "saldo": 1
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 439,
@@ -9894,7 +9922,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/798.jpg",
-     "saldo": 48,
+     "saldo": 46,
      "nova": 1
     },
     {
@@ -9968,7 +9996,7 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/790.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 797,
@@ -10236,7 +10264,7 @@
      "marca": "TRIS",
      "preco": 9.9,
      "img": "produtos/14591.jpg",
-     "saldo": 45,
+     "saldo": 44,
      "nova": 1
     },
     {
@@ -10830,7 +10858,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/1028.jpg",
-     "saldo": 2852
+     "saldo": 2849
     },
     {
      "cod": 1029,
@@ -10838,7 +10866,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 546,
+     "saldo": 545,
      "nova": 1
     },
     {
@@ -10855,7 +10883,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2816
+     "saldo": 2790
     },
     {
      "cod": 14619,
@@ -11125,7 +11153,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/4389.jpg",
-     "saldo": 622
+     "saldo": 621
     },
     {
      "cod": 9512,
@@ -12099,7 +12127,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 259,
+     "saldo": 257,
      "nova": 1
     },
     {
@@ -13338,7 +13366,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 129,
+     "saldo": 127,
      "nova": 1
     },
     {
@@ -14413,7 +14441,7 @@
      "marca": "TIGRE",
      "preco": 2.5,
      "img": "produtos/6378.jpg",
-     "saldo": 143,
+     "saldo": 142,
      "nova": 1
     },
     {
@@ -14422,7 +14450,7 @@
      "marca": "",
      "preco": 2.8,
      "img": "produtos/10997.jpg",
-     "saldo": 179,
+     "saldo": 178,
      "nova": 1
     },
     {
@@ -17623,14 +17651,14 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 168,
+     "saldo": 167,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 168,
+       "saldo": 167,
        "nova": 1
       },
       {
@@ -18701,7 +18729,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14587.jpg",
-     "saldo": 222,
+     "saldo": 221,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -18710,7 +18738,7 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 77,
+      "AZUL": 76,
       "ROSA": 72,
       "ROXO": 34,
       "VERDE": 39
@@ -18942,13 +18970,6 @@
        "nome": "EVA LISO-BEGE",
        "img": "produtos/1232.jpg",
        "saldo": 84
-      },
-      {
-       "cod": 1233,
-       "cor": "Branco",
-       "nome": "EVA LISO-BRANCO",
-       "img": "produtos/1233.jpg",
-       "saldo": 7
       },
       {
        "cod": 1235,
@@ -26413,7 +26434,7 @@
      "marca": "TRIS",
      "preco": 2.9,
      "img": "produtos/14572.jpg",
-     "saldo": 68,
+     "saldo": 66,
      "nova": 1,
      "controle": [
       "AZUL CL",
@@ -26428,8 +26449,8 @@
       "AZUL ESC": 11,
       "LARANJA": 10,
       "ROXO": 12,
-      "VERDE": 11,
-      "VERMELHO": 12
+      "VERDE": 10,
+      "VERMELHO": 11
      }
     },
     {
@@ -26459,7 +26480,7 @@
      "marca": "TRIS",
      "preco": 2.9,
      "img": "produtos/14571.jpg",
-     "saldo": 54,
+     "saldo": 52,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -26472,9 +26493,9 @@
      "saldo_cor": {
       "AMARELO": 7,
       "LARANJA": 11,
-      "ROXO": 11,
+      "ROXO": 10,
       "VERDE": 8,
-      "VERDE-ÁGUA": 9,
+      "VERDE-ÁGUA": 8,
       "VERMELHO": 8
      }
     },
@@ -27713,7 +27734,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 155,
+     "saldo": 154,
      "nova": 1
     },
     {
@@ -27834,7 +27855,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 296,
+     "saldo": 295,
      "nova": 1
     },
     {
@@ -27852,7 +27873,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 323,
+     "saldo": 322,
      "nova": 1
     },
     {
@@ -27998,7 +28019,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 884,
+     "saldo": 883,
      "nova": 1
     },
     {
@@ -29428,7 +29449,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 662,
+     "saldo": 661,
      "nova": 1
     },
     {
@@ -29885,7 +29906,7 @@
      "marca": "PLASTSUL",
      "preco": 8.9,
      "img": "produtos/3932.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -29979,7 +30000,7 @@
      "marca": "VABENE",
      "preco": 15.9,
      "img": "produtos/1995.jpg",
-     "saldo": 89,
+     "saldo": 88,
      "nova": 1
     },
     {
@@ -30117,7 +30138,7 @@
      "marca": "MAREIA",
      "preco": 10.9,
      "img": "produtos/2698.jpg",
-     "saldo": 41,
+     "saldo": 40,
      "nova": 1
     },
     {
@@ -30135,7 +30156,7 @@
      "marca": "MAREIA",
      "preco": 13.9,
      "img": "produtos/2699.jpg",
-     "saldo": 20,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -30325,7 +30346,7 @@
      "marca": "TIBA",
      "preco": 6.9,
      "img": "produtos/14675.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -30334,7 +30355,7 @@
      "marca": "TIBA",
      "preco": 6.9,
      "img": "produtos/14674.jpg",
-     "saldo": 24,
+     "saldo": 23,
      "nova": 1
     },
     {
@@ -30834,7 +30855,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2733.jpg",
-     "saldo": 125,
+     "saldo": 124,
      "un": "KG"
     },
     {
@@ -31258,7 +31279,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 622,
+     "saldo": 621,
      "nova": 1
     },
     {
@@ -32125,7 +32146,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 561
+     "saldo": 560
     },
     {
      "cod": 2900,
@@ -32220,7 +32241,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 118,
+     "saldo": 115,
      "nova": 1
     },
     {
@@ -35295,7 +35316,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 371,
+     "saldo": 368,
      "nova": 1
     },
     {
@@ -36052,7 +36073,7 @@
      "marca": "ACRILEX",
      "preco": 5.9,
      "img": "produtos/14628.jpg",
-     "saldo": 41,
+     "saldo": 40,
      "nova": 1,
      "controle": [
       "ROSA",
@@ -36060,7 +36081,7 @@
      ],
      "saldo_cor": {
       "ROSA": 20,
-      "ROXO": 21
+      "ROXO": 20
      }
     },
     {
@@ -36466,7 +36487,7 @@
      "marca": "LEO E LEO",
      "preco": 3.9,
      "img": "produtos/15081.jpg",
-     "saldo": 48,
+     "saldo": 47,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -36475,7 +36496,7 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 16,
+      "AZUL": 15,
       "LARANJA": 8,
       "PRETO": 16,
       "VERDE": 8
@@ -36994,7 +37015,7 @@
      "marca": "TRIS",
      "preco": 15.9,
      "img": "produtos/14568.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1,
      "controle": [
       "BRANCO",
@@ -37004,7 +37025,7 @@
      "saldo_cor": {
       "BRANCO": 6,
       "CINZA": 8,
-      "PRETO": 8
+      "PRETO": 7
      }
     },
     {
@@ -37320,7 +37341,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/11981.jpg",
-     "saldo": 666,
+     "saldo": 665,
      "nova": 1
     },
     {
@@ -37425,7 +37446,7 @@
        "cor": "Laranja",
        "nome": "MARCA TEXTO MASTERPRINT-LARANJA",
        "img": "produtos/6052.jpg",
-       "saldo": 69
+       "saldo": 68
       },
       {
        "cod": 6053,
@@ -38232,6 +38253,14 @@
      "preco": 12.5,
      "img": "produtos/667.jpg",
      "saldo": 69
+    },
+    {
+     "cod": 3728,
+     "nome": "PROTETOR AJUSTAVEL C/5 (CD BROCH)-CAPA PRONTA",
+     "marca": "MAXI PLAST",
+     "preco": 12.5,
+     "img": "produtos/3728.jpg",
+     "saldo": 100
     },
     {
      "cod": 668,
