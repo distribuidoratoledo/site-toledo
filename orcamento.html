@@ -338,13 +338,16 @@
       else tb.innerHTML = orc.itens.map(function (it, i) {
         var p = POR_COD[it.cod] || { cod: it.cod, nome: it.nome || 'Produto ' + it.cod, marca: '', saldo: 0, foto: '' };
         return '<tr><td class="col-foto">' + (p.foto ? '<img src="' + esc(p.foto) + '" alt="">' : '') + '</td><td><b>' + it.cod + '</b></td>' +
-          '<td>' + esc(titulo(p.nome)) + '<div class="info" style="font-size:.75rem;color:var(--suave)">' + txtSaldo(p) + '</div></td>' +
+          '<td>' + esc(titulo(p.nome)) + '<div class="info" style="font-size:.75rem;color:var(--suave)">' + txtSaldo(p) + '</div>' +
+          (it.pedido || it.nota ? '<div style="font-size:.74rem;color:#8a5d00;background:#fff6dd;border-radius:5px;padding:.1rem .35rem;margin-top:.15rem">' +
+            (it.pedido ? 'Lista: ' + esc(it.pedido) : '') + (it.nota ? (it.pedido ? ' · ' : '') + '<b>' + esc(it.nota) + '</b>' : '') + '</div>' : '') + '</td>' +
           '<td class="col-marca">' + esc(titulo(p.marca)) + '</td>' +
           '<td><div class="qtd"><button data-menos="' + i + '">−</button><input data-qtd="' + i + '" value="' + it.qtd + '" inputmode="decimal"><button data-mais="' + i + '">+</button></div></td>' +
           '<td class="num">' + rs(it.preco) + '</td>' +
           '<td class="num"><input class="desc-in" data-desc="' + i + '" value="' + (num(it.desc) || '') + '" placeholder="0" inputmode="decimal"></td>' +
           '<td class="num" data-tot="' + i + '"></td><td><button class="tirar" data-tirar="' + i + '" title="Tirar">✕</button></td></tr>';
       }).join('');
+      if (orc.fora && orc.fora.length) tb.innerHTML += '<tr><td colspan="9" style="background:#fdeef0;color:#b3122e;font-size:.82rem"><b>Não temos (fica fora do orçamento):</b> ' + orc.fora.map(esc).join('; ') + ' <i style="color:var(--suave)">(aviso só na tela, não sai no PDF)</i></td></tr>';
       pintarTotais();
     }
     function pintarTotais() {
