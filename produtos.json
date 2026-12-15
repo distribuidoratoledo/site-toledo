@@ -1919,6 +1919,15 @@
      "nova": 1
     },
     {
+     "cod": 15068,
+     "nome": "KIT ESCOLAR LEO BRUNA TAVARES",
+     "marca": "LEO E LEO",
+     "preco": 39.9,
+     "img": "produtos/15068.jpg",
+     "saldo": 6,
+     "nova": 1
+    },
+    {
      "cod": 15067,
      "nome": "KIT ESCOLAR LEO HARRY POTTER (18PÇ)",
      "marca": "LEO E LEO",
@@ -1961,15 +1970,6 @@
      "preco": 39.9,
      "img": "produtos/14567.jpg",
      "saldo": 1,
-     "nova": 1
-    },
-    {
-     "cod": 15068,
-     "nome": "KIT PAPELARIA LEO BRUNA TAVARES",
-     "marca": "LEO E LEO",
-     "preco": 39.9,
-     "img": "produtos/15068.jpg",
-     "saldo": 6,
      "nova": 1
     }
    ]
@@ -4053,7 +4053,7 @@
        "cor": "Vermelho",
        "nome": "RETRO 2.0 PILOT-VERMELHO",
        "img": "produtos/2659.jpg",
-       "saldo": 70,
+       "saldo": 69,
        "nova": 1
       }
      ],
@@ -5718,11 +5718,11 @@
      "saldo": 4
     },
     {
-     "cod": 12437,
-     "nome": "CADERNO 10X1 160F-ATREVIDA",
+     "cod": 15505,
+     "nome": "CADERNO 10X1 160F-ATREVIDA (BLACK)",
      "marca": "CREDEAL",
      "preco": 38.9,
-     "img": "produtos/12437.jpg",
+     "img": "produtos/15505.jpg",
      "saldo": 10
     },
     {
@@ -5816,7 +5816,7 @@
      "marca": "CADERSIL",
      "preco": 41.9,
      "img": "produtos/15479.jpg",
-     "saldo": 3
+     "saldo": 1
     },
     {
      "cod": 15480,
@@ -5861,11 +5861,11 @@
      "saldo": 1
     },
     {
-     "cod": 12896,
-     "nome": "CADERNO 10X1 160F-COLOR + BLACK FEMININO",
+     "cod": 15504,
+     "nome": "CADERNO 10X1 160F-COLOR + BLACK FEMININO (BLACK)",
      "marca": "CADERSIL",
      "preco": 38.9,
-     "img": "produtos/12896.jpg",
+     "img": "produtos/15504.jpg",
      "saldo": 6
     },
     {
@@ -6961,11 +6961,11 @@
      "saldo": 14
     },
     {
-     "cod": 13179,
-     "nome": "CADERNO 1X1 80F-HAPPEN (DUPLEX WIRE-O)",
+     "cod": 15506,
+     "nome": "CADERNO 1X1 80F-HAPPEN (DUPLEX WIRE-O) (BLACK)",
      "marca": "SD",
      "preco": 37.9,
-     "img": "produtos/13179.jpg",
+     "img": "produtos/15506.jpg",
      "saldo": 22
     },
     {
@@ -7044,11 +7044,11 @@
      "saldo": 5
     },
     {
-     "cod": 13099,
-     "nome": "CADERNO 1X1 80F-LUMINE (DUPLEX WIRE-O)",
+     "cod": 15507,
+     "nome": "CADERNO 1X1 80F-LUMINE (DUPLEX WIRE-O) (BLACK)",
      "marca": "SD",
      "preco": 34.9,
-     "img": "produtos/13099.jpg",
+     "img": "produtos/15507.jpg",
      "saldo": 2
     },
     {
@@ -7343,11 +7343,11 @@
      "saldo": 4
     },
     {
-     "cod": 13098,
-     "nome": "CADERNO 1X1 80F-ROSA ROSE (DUPLEX WIRE-O)",
+     "cod": 15508,
+     "nome": "CADERNO 1X1 80F-ROSA ROSE (DUPLEX WIRE-O) (BLACK)",
      "marca": "SD",
      "preco": 45.9,
-     "img": "produtos/13098.jpg",
+     "img": "produtos/15508.jpg",
      "saldo": 3
     },
     {
@@ -10034,14 +10034,14 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/9320.jpg",
-     "saldo": 117,
+     "saldo": 116,
      "cores": [
       {
        "cod": 9320,
        "cor": "Amarelo",
        "nome": "CADERNO PEQ. CD 96F (AMARELO)",
        "img": "produtos/9320.jpg",
-       "saldo": 117,
+       "saldo": 116,
        "nova": 1
       },
       {
@@ -10065,7 +10065,7 @@
        "cor": "Laranja",
        "nome": "CADERNO PEQ. CD 96F (LARANJA)",
        "img": "produtos/12455.jpg",
-       "saldo": 83,
+       "saldo": 82,
        "nova": 1
       },
       {
@@ -10081,7 +10081,7 @@
        "cor": "Verde",
        "nome": "CADERNO PEQ. CD 96F (VERDE)",
        "img": "produtos/9321.jpg",
-       "saldo": 106,
+       "saldo": 105,
        "nova": 1
       },
       {
@@ -19808,7 +19808,7 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3069.jpg",
-     "saldo": 575,
+     "saldo": 565,
      "un": "MT"
     },
     {
@@ -27343,7 +27343,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 554,
+     "saldo": 553,
      "nova": 1
     },
     {
@@ -27369,7 +27369,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 597,
+     "saldo": 593,
      "nova": 1
     },
     {
@@ -27652,7 +27652,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 428,
+     "saldo": 427,
      "nova": 1
     },
     {
@@ -27678,7 +27678,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14412.jpg",
-     "saldo": 453,
+     "saldo": 452,
      "nova": 1
     },
     {
@@ -27814,7 +27814,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/4618.jpg",
-     "saldo": 416,
+     "saldo": 412,
      "nova": 1
     },
     {
@@ -28411,7 +28411,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 146,
+     "saldo": 145,
      "nova": 1
     },
     {
@@ -28532,7 +28532,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 250,
+     "saldo": 248,
      "nova": 1
     },
     {
@@ -28550,7 +28550,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 290,
+     "saldo": 288,
      "nova": 1
     },
     {
@@ -28621,7 +28621,7 @@
      "marca": "TOTAPLAST",
      "preco": 14.9,
      "img": "produtos/4734.jpg",
-     "saldo": 55,
+     "saldo": 54,
      "nova": 1
     },
     {
@@ -28630,7 +28630,7 @@
      "marca": "TOTAPLAST",
      "preco": 8.9,
      "img": "produtos/4733.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -28696,7 +28696,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 872,
+     "saldo": 869,
      "nova": 1
     },
     {
@@ -28867,7 +28867,7 @@
      "marca": "RIOPLASTIC",
      "preco": 9.9,
      "img": "produtos/2495.jpg",
-     "saldo": 108,
+     "saldo": 107,
      "nova": 1
     },
     {
@@ -28979,7 +28979,7 @@
      "marca": "COPOMAIS",
      "preco": 5.9,
      "img": "produtos/14410.jpg",
-     "saldo": 435,
+     "saldo": 434,
      "nova": 1
     },
     {
@@ -31905,7 +31905,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 213,
+     "saldo": 212,
      "nova": 1
     },
     {
@@ -31914,7 +31914,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 109
+     "saldo": 99
     },
     {
      "cod": 10972,
@@ -31922,7 +31922,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 577,
+     "saldo": 575,
      "nova": 1
     },
     {
@@ -32242,7 +32242,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1911,
+     "saldo": 1905,
      "un": "KG",
      "nova": 1
     },
@@ -32252,7 +32252,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 831,
+     "saldo": 826,
      "un": "KG",
      "nova": 1
     },
@@ -32747,7 +32747,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1939
+     "saldo": 1938
     },
     {
      "cod": 2896,
@@ -32839,7 +32839,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1407,
+     "saldo": 1402,
      "nova": 1
     },
     {
@@ -35394,7 +35394,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/192.jpg",
-     "saldo": 14
+     "saldo": 12
     },
     {
      "cod": 193,
