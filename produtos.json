@@ -5251,7 +5251,7 @@
      "marca": "TILIBRA",
      "preco": 45.9,
      "img": "produtos/7114.jpg",
-     "saldo": 18
+     "saldo": 17
     },
     {
      "cod": 6215,
@@ -5706,8 +5706,16 @@
      "marca": "CREDEAL",
      "preco": 49.9,
      "img": "produtos/12554.jpg",
-     "saldo": 20,
+     "saldo": 16,
      "nova": 1
+    },
+    {
+     "cod": 15493,
+     "nome": "CADERNO 10X1 160F-ATLETICO MG (BLACK)",
+     "marca": "CREDEAL",
+     "preco": 49.9,
+     "img": "produtos/15493.jpg",
+     "saldo": 4
     },
     {
      "cod": 12437,
@@ -5727,11 +5735,11 @@
      "nova": 1
     },
     {
-     "cod": 11438,
-     "nome": "CADERNO 10X1 160F-BE MAGNETIC",
+     "cod": 15497,
+     "nome": "CADERNO 10X1 160F-BE MAGNETIC (BLACK)",
      "marca": "CREDEAL",
      "preco": 23.9,
-     "img": "produtos/11438.jpg",
+     "img": "produtos/15497.jpg",
      "saldo": 24
     },
     {
@@ -6341,7 +6349,7 @@
      "marca": "SD",
      "preco": 51.9,
      "img": "produtos/15431.jpg",
-     "saldo": 27
+     "saldo": 26
     },
     {
      "cod": 13181,
@@ -6502,11 +6510,11 @@
      "saldo": 4
     },
     {
-     "cod": 11296,
-     "nome": "CADERNO 15X1-BLESSED",
+     "cod": 15492,
+     "nome": "CADERNO 15X1-BLESSED (BLACK)",
      "marca": "PAULISTA",
      "preco": 29.9,
-     "img": "produtos/11296.jpg",
+     "img": "produtos/15492.jpg",
      "saldo": 1
     },
     {
@@ -7110,11 +7118,11 @@
      "saldo": 35
     },
     {
-     "cod": 5928,
-     "nome": "CADERNO 1X1 80F-MULHER",
+     "cod": 15498,
+     "nome": "CADERNO 1X1 80F-MULHER (BLACK)",
      "marca": "S.DOMINGOS",
      "preco": 24.9,
-     "img": "produtos/5928.jpg",
+     "img": "produtos/15498.jpg",
      "saldo": 2
     },
     {
@@ -7527,8 +7535,16 @@
      "marca": "CREDEAL",
      "preco": 34.9,
      "img": "produtos/12387.jpg",
-     "saldo": 67,
+     "saldo": 64,
      "nova": 1
+    },
+    {
+     "cod": 15495,
+     "nome": "CADERNO 20X1 280F-ESSENCIALE PRETO (BLACK)",
+     "marca": "CREDEAL",
+     "preco": 28.9,
+     "img": "produtos/15495.jpg",
+     "saldo": 3
     },
     {
      "cod": 12404,
@@ -7695,11 +7711,11 @@
      "saldo": 1
     },
     {
-     "cod": 11310,
-     "nome": "CADERNO 20X1-LOVE",
+     "cod": 15496,
+     "nome": "CADERNO 20X1-LOVE (BLACK)",
      "marca": "PAULISTA",
      "preco": 34.9,
-     "img": "produtos/11310.jpg",
+     "img": "produtos/15496.jpg",
      "saldo": 1
     },
     {
@@ -11481,7 +11497,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1660
+     "saldo": 1657
     },
     {
      "cod": 1031,
@@ -11545,7 +11561,7 @@
        "cor": "Rosa",
        "nome": "DUREX COLOR.12X10M-ROSA",
        "img": "produtos/1025.jpg",
-       "saldo": 200
+       "saldo": 199
       },
       {
        "cod": 1026,
@@ -11750,7 +11766,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3599,
+     "saldo": 3598,
      "nova": 1
     },
     {
@@ -12305,7 +12321,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14594.jpg",
-     "saldo": 23,
+     "saldo": 22,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -12315,7 +12331,7 @@
      "saldo_cor": {
       "AZUL": 9,
       "CRISTAL": 9,
-      "ROSA": 5
+      "ROSA": 4
      }
     },
     {
@@ -12459,7 +12475,7 @@
        "cor": "Rosa",
        "nome": "CORRETIVO CANETA 8ML MERCUR (ROSA)",
        "img": "produtos/7906.jpg",
-       "saldo": 69,
+       "saldo": 68,
        "nova": 1
       }
      ],
@@ -12571,7 +12587,7 @@
      "marca": "MERCUR",
      "preco": 4.9,
      "img": "produtos/4212.jpg",
-     "saldo": 108,
+     "saldo": 107,
      "nova": 1
     },
     {
@@ -13965,7 +13981,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 67,
+     "saldo": 64,
      "nova": 1
     },
     {
@@ -19135,7 +19151,7 @@
      "marca": "ACRILEX",
      "preco": 11.9,
      "img": "produtos/12746.jpg",
-     "saldo": 141,
+     "saldo": 140,
      "nova": 1
     },
     {
@@ -19499,7 +19515,7 @@
        "cor": "Rosa Claro",
        "nome": "EVA GLITER-ROSA CLARO",
        "img": "produtos/5368.jpg",
-       "saldo": 49,
+       "saldo": 48,
        "nova": 1
       },
       {
@@ -25185,7 +25201,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/1877.jpg",
-     "saldo": 2708,
+     "saldo": 2707,
      "nova": 1
     },
     {
@@ -27353,7 +27369,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 632,
+     "saldo": 622,
      "nova": 1
     },
     {
@@ -27450,7 +27466,7 @@
      "marca": "COPOMAIS",
      "preco": 2.9,
      "img": "produtos/14403.jpg",
-     "saldo": 39,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -28760,7 +28776,7 @@
      "marca": "PRAFESTA",
      "preco": 6.9,
      "img": "produtos/1881.jpg",
-     "saldo": 21,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -29928,7 +29944,7 @@
      "marca": "SANTECK",
      "preco": 2.0,
      "img": "produtos/9056.jpg",
-     "saldo": 43
+     "saldo": 42
     },
     {
      "cod": 469,
@@ -30102,7 +30118,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 653,
+     "saldo": 651,
      "nova": 1
     },
     {
@@ -30867,7 +30883,7 @@
      "marca": "DECOPLAST",
      "preco": 92.9,
      "img": "produtos/1452.jpg",
-     "saldo": 25
+     "saldo": 24
     },
     {
      "cod": 14933,
@@ -31397,7 +31413,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/13028.jpg",
-     "saldo": 85,
+     "saldo": 81,
      "un": "KG"
     },
     {
@@ -31491,7 +31507,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2733.jpg",
-     "saldo": 124,
+     "saldo": 123,
      "un": "KG"
     },
     {
@@ -31509,7 +31525,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2735.jpg",
-     "saldo": 100,
+     "saldo": 99,
      "un": "KG",
      "nova": 1
     },
@@ -31662,7 +31678,7 @@
      "marca": "KROMASA",
      "preco": 19.9,
      "img": "produtos/4947.jpg",
-     "saldo": 145
+     "saldo": 144
     },
     {
      "cod": 4948,
@@ -32168,7 +32184,7 @@
        "cor": "Preta",
        "nome": "SACOLA PH 30X40 C/50-PRETA",
        "img": "produtos/2857.jpg",
-       "saldo": 14,
+       "saldo": 13,
        "nova": 1
       },
       {
@@ -32748,7 +32764,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 68
+     "saldo": 67
     },
     {
      "cod": 4314,
@@ -33351,7 +33367,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/7057.jpg",
-     "saldo": 89,
+     "saldo": 83,
      "nova": 1
     },
     {
@@ -34630,7 +34646,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 1194,
+     "saldo": 1184,
      "nova": 1
     },
     {
@@ -34805,7 +34821,7 @@
      "marca": "SCRITY",
      "preco": 6.9,
      "img": "produtos/15360.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -35455,7 +35471,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 185,
+     "saldo": 184,
      "nova": 1
     },
     {
@@ -35958,7 +35974,7 @@
      "marca": "INTERFORTY",
      "preco": 19.9,
      "img": "produtos/2153.jpg",
-     "saldo": 351,
+     "saldo": 341,
      "nova": 1
     },
     {
@@ -35967,7 +35983,7 @@
      "marca": "INTERFORTY",
      "preco": 16.9,
      "img": "produtos/2151.jpg",
-     "saldo": 651,
+     "saldo": 645,
      "nova": 1
     },
     {
