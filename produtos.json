@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 876,
+     "saldo": 868,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 876,
+       "saldo": 868,
        "nova": 1
       },
       {
@@ -134,7 +134,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 117,
+       "saldo": 115,
        "nova": 1
       }
      ],
@@ -533,7 +533,7 @@
        "cor": "Preta",
        "nome": "CANETA COMPACTOR-PRETA",
        "img": "produtos/570.jpg",
-       "saldo": 702,
+       "saldo": 700,
        "nova": 1
       },
       {
@@ -4420,7 +4420,7 @@
      "marca": "COMPACTOR",
      "preco": 8.9,
      "img": "produtos/1713.jpg",
-     "saldo": 67,
+     "saldo": 66,
      "nova": 1
     },
     {
@@ -6264,11 +6264,11 @@
      "saldo": 9
     },
     {
-     "cod": 13210,
-     "nome": "CADERNO 10X1 160F-NORDIC",
+     "cod": 15488,
+     "nome": "CADERNO 10X1 160F-NORDIC (BLACK)",
      "marca": "SD",
      "preco": 34.9,
-     "img": "produtos/13210.jpg",
+     "img": "produtos/15488.jpg",
      "saldo": 6
     },
     {
@@ -6978,14 +6978,6 @@
      "saldo": 2
     },
     {
-     "cod": 12845,
-     "nome": "CADERNO 1X1 80F-INFINITY METALIZADO",
-     "marca": "CADERSIL",
-     "preco": 31.9,
-     "img": "produtos/12845.jpg",
-     "saldo": 2
-    },
-    {
      "cod": 5736,
      "nome": "CADERNO 1X1 80F-JOLIE",
      "marca": "TILIBRA",
@@ -7327,14 +7319,6 @@
      "saldo": 3
     },
     {
-     "cod": 12963,
-     "nome": "CADERNO 1X1 80F-REBECCA BONBON",
-     "marca": "SD",
-     "preco": 26.9,
-     "img": "produtos/12963.jpg",
-     "saldo": 4
-    },
-    {
      "cod": 15439,
      "nome": "CADERNO 1X1 80F-REBECCA BONBON (BLACK)",
      "marca": "SD",
@@ -7399,14 +7383,6 @@
      "preco": 22.9,
      "img": "produtos/10926.jpg",
      "saldo": 2
-    },
-    {
-     "cod": 12969,
-     "nome": "CADERNO 1X1 80F-URSINHOS CARINHOSOS",
-     "marca": "SD",
-     "preco": 39.9,
-     "img": "produtos/12969.jpg",
-     "saldo": 1
     },
     {
      "cod": 15463,
@@ -12669,7 +12645,7 @@
      "marca": "ACC",
      "preco": 14.9,
      "img": "produtos/3475.jpg",
-     "saldo": 17,
+     "saldo": 16,
      "nova": 1
     },
     {
@@ -16301,7 +16277,7 @@
      "marca": "PIMACO",
      "preco": 6.9,
      "img": "produtos/4334.jpg",
-     "saldo": 17,
+     "saldo": 16,
      "nova": 1
     },
     {
@@ -18783,7 +18759,7 @@
      "marca": "PLASCONY",
      "preco": 4.9,
      "img": "produtos/14452.jpg",
-     "saldo": 576,
+     "saldo": 570,
      "nova": 1
     },
     {
@@ -19118,7 +19094,7 @@
      "marca": "ACRILEX",
      "preco": 11.9,
      "img": "produtos/14631.jpg",
-     "saldo": 48,
+     "saldo": 47,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -19126,7 +19102,7 @@
      ],
      "saldo_cor": {
       "AZUL": 24,
-      "ROSA": 24
+      "ROSA": 23
      }
     },
     {
@@ -23556,7 +23532,7 @@
      "marca": "",
      "preco": 0.1,
      "img": "produtos/1065.jpg",
-     "saldo": 42573,
+     "saldo": 42541,
      "nova": 1
     },
     {
@@ -27119,7 +27095,7 @@
      "marca": "TRIS",
      "preco": 2.9,
      "img": "produtos/14572.jpg",
-     "saldo": 66,
+     "saldo": 62,
      "nova": 1,
      "controle": [
       "AZUL CL",
@@ -27130,11 +27106,11 @@
       "VERMELHO"
      ],
      "saldo_cor": {
-      "AZUL CL": 12,
+      "AZUL CL": 11,
       "AZUL ESC": 11,
-      "LARANJA": 10,
-      "ROXO": 12,
-      "VERDE": 10,
+      "LARANJA": 9,
+      "ROXO": 11,
+      "VERDE": 9,
       "VERMELHO": 11
      }
     },
@@ -27368,7 +27344,7 @@
      "marca": "COPOBRAS",
      "preco": 6.9,
      "img": "produtos/943.jpg",
-     "saldo": 130,
+     "saldo": 128,
      "nova": 1
     },
     {
@@ -31858,7 +31834,7 @@
      "marca": "GRESPAN",
      "preco": 4.9,
      "img": "produtos/7171.jpg",
-     "saldo": 79,
+     "saldo": 74,
      "nova": 1
     },
     {
@@ -31939,7 +31915,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 587,
+     "saldo": 577,
      "nova": 1
     },
     {
@@ -31975,7 +31951,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2837.jpg",
-     "saldo": 296,
+     "saldo": 295,
      "un": "KG",
      "nova": 1
     },
@@ -32269,7 +32245,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 832,
+     "saldo": 831,
      "un": "KG",
      "nova": 1
     },
@@ -32814,7 +32790,7 @@
      "marca": "GERAPLAST",
      "preco": 34.9,
      "img": "produtos/2901.jpg",
-     "saldo": 66,
+     "saldo": 65,
      "nova": 1
     },
     {
@@ -32856,7 +32832,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1420,
+     "saldo": 1410,
      "nova": 1
     },
     {
@@ -34093,13 +34069,20 @@
      ]
     },
     {
-     "cod": 11931,
+     "cod": 11911,
      "nome": "LACO PRONTO (M)",
-     "marca": "CROMUS",
+     "marca": "GALA",
      "preco": 0.8,
-     "img": "produtos/11931.jpg",
-     "saldo": 120,
+     "img": "produtos/11911.jpg",
+     "saldo": 1,
      "cores": [
+      {
+       "cod": 11911,
+       "cor": "Branco",
+       "nome": "LAÇO PRONTO (M)-BRANCO",
+       "img": "produtos/11911.jpg",
+       "saldo": 1
+      },
       {
        "cod": 11931,
        "cor": "Prata",
