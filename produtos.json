@@ -518,14 +518,14 @@
      "marca": "COMPACTOR",
      "preco": 1.5,
      "img": "produtos/569.jpg",
-     "saldo": 806,
+     "saldo": 805,
      "cores": [
       {
        "cod": 569,
        "cor": "Azul",
        "nome": "CANETA COMPACTOR-AZUL",
        "img": "produtos/569.jpg",
-       "saldo": 806,
+       "saldo": 805,
        "nova": 1
       },
       {
@@ -1154,7 +1154,7 @@
        "cor": "Preta",
        "nome": "CANETA JOCAR 1.0-PRETA",
        "img": "produtos/9370.jpg",
-       "saldo": 1201,
+       "saldo": 1199,
        "nova": 1
       },
       {
@@ -1181,14 +1181,14 @@
      "marca": "PAPER MATE",
      "preco": 1.8,
      "img": "produtos/14673.jpg",
-     "saldo": 27,
+     "saldo": 25,
      "cores": [
       {
        "cod": 14673,
        "cor": "Azul",
        "nome": "CANETA KILOMETRICA 0.7-AZUL (FINA)",
        "img": "produtos/14673.jpg",
-       "saldo": 27
+       "saldo": 25
       },
       {
        "cod": 588,
@@ -1347,7 +1347,7 @@
      "marca": "MOLIN",
      "preco": 8.9,
      "img": "produtos/14480.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -6357,7 +6357,7 @@
      "marca": "TILIBRA",
      "preco": 29.9,
      "img": "produtos/14711.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -11612,7 +11612,7 @@
      "marca": "ADELBRAS",
      "preco": 8.9,
      "img": "produtos/11652.jpg",
-     "saldo": 37
+     "saldo": 36
     },
     {
      "cod": 1292,
@@ -11731,7 +11731,7 @@
      "marca": "FOXLUX",
      "preco": 2.9,
      "img": "produtos/11717.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 11806,
@@ -11975,7 +11975,7 @@
      "marca": "JOCAR",
      "preco": 15.9,
      "img": "produtos/2301.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 2299,
@@ -14307,7 +14307,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2141.jpg",
-     "saldo": 129
+     "saldo": 119
     },
     {
      "cod": 2142,
@@ -23984,6 +23984,14 @@
      "nova": 1
     },
     {
+     "cod": 14859,
+     "nome": "POLASEAL (UNIDADE)",
+     "marca": "",
+     "preco": 5.0,
+     "img": "produtos/14859.jpg",
+     "saldo": 1
+    },
+    {
      "cod": 13983,
      "nome": "POLASEAL A3 303X426 (0.5) C/10",
      "marca": "MASTERPRIN",
@@ -27367,7 +27375,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 459,
+     "saldo": 458,
      "nova": 1
     },
     {
@@ -28365,7 +28373,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 143,
+     "saldo": 142,
      "nova": 1
     },
     {
@@ -28477,7 +28485,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/1867.jpg",
-     "saldo": 37,
+     "saldo": 36,
      "nova": 1
     },
     {
@@ -28486,7 +28494,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 240,
+     "saldo": 238,
      "nova": 1
     },
     {
@@ -28504,7 +28512,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 282,
+     "saldo": 281,
      "nova": 1
     },
     {
@@ -28650,7 +28658,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 862,
+     "saldo": 861,
      "nova": 1
     },
     {
@@ -30753,7 +30761,7 @@
      "marca": "MAREIA",
      "preco": 10.9,
      "img": "produtos/2698.jpg",
-     "saldo": 32,
+     "saldo": 31,
      "nova": 1
     },
     {
@@ -31843,7 +31851,7 @@
      "marca": "GRESPAN",
      "preco": 2.9,
      "img": "produtos/7487.jpg",
-     "saldo": 90
+     "saldo": 86
     },
     {
      "cod": 7486,
@@ -31859,7 +31867,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 211,
+     "saldo": 201,
      "nova": 1
     },
     {
@@ -31868,7 +31876,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 94
+     "saldo": 92
     },
     {
      "cod": 10972,
@@ -31876,7 +31884,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 564,
+     "saldo": 562,
      "nova": 1
     },
     {
@@ -32206,7 +32214,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 820,
+     "saldo": 815,
      "un": "KG",
      "nova": 1
     },
@@ -32753,6 +32761,15 @@
      "img": "produtos/7358.jpg",
      "saldo": 171,
      "nova": 1
+    },
+    {
+     "cod": 2902,
+     "nome": "LIXO PRETO 50L C/100 (M) GERAPLAST",
+     "marca": "GERAPLAST",
+     "preco": 46.9,
+     "img": "produtos/2902.jpg",
+     "saldo": 1,
+     "nova": 1
     }
    ]
   },
@@ -33057,7 +33074,7 @@
      "marca": "RIO BRANCO",
      "preco": 5.9,
      "img": "produtos/4935.jpg",
-     "saldo": 394
+     "saldo": 388
     },
     {
      "cod": 4285,
@@ -33065,7 +33082,7 @@
      "marca": "CHIARA",
      "preco": 8.9,
      "img": "produtos/4285.jpg",
-     "saldo": 593
+     "saldo": 592
     },
     {
      "cod": 4936,
@@ -33252,7 +33269,7 @@
      "marca": "CIPAPEL",
      "preco": 26.9,
      "img": "produtos/10104.jpg",
-     "saldo": 119
+     "saldo": 118
     },
     {
      "cod": 2804,
@@ -33442,7 +33459,7 @@
      "marca": "IDEATEX",
      "preco": 7.9,
      "img": "produtos/103.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 104,
