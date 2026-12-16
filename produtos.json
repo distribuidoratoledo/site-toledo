@@ -1111,7 +1111,7 @@
      "marca": "COMPACTOR",
      "preco": 42.9,
      "img": "produtos/14398.jpg",
-     "saldo": 17,
+     "saldo": 16,
      "nova": 1
     },
     {
@@ -2543,7 +2543,7 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/1670.jpg",
-     "saldo": 94,
+     "saldo": 93,
      "nova": 1
     },
     {
@@ -2747,14 +2747,14 @@
      "marca": "FABER",
      "preco": 2.0,
      "img": "produtos/10272.jpg",
-     "saldo": 153,
+     "saldo": 152,
      "cores": [
       {
        "cod": 10272,
        "cor": "Cinza",
        "nome": "LAPIS ESCREVER FABER GRIP-CINZA",
        "img": "produtos/10272.jpg",
-       "saldo": 153
+       "saldo": 152
       },
       {
        "cod": 8415,
@@ -2991,7 +2991,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/11566.jpg",
-     "saldo": 213,
+     "saldo": 211,
      "nova": 1
     },
     {
@@ -3067,7 +3067,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/15334.jpg",
-     "saldo": 264,
+     "saldo": 261,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -3075,7 +3075,7 @@
       "ROSA"
      ],
      "saldo_cor": {
-      "AMARELO": 72,
+      "AMARELO": 69,
       "LARANJA": 96,
       "ROSA": 96
      }
@@ -3201,7 +3201,7 @@
      "marca": "TRIS",
      "preco": 2.0,
      "img": "produtos/14561.jpg",
-     "saldo": 23,
+     "saldo": 20,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -3212,8 +3212,8 @@
      "saldo_cor": {
       "AZUL": 7,
       "CINZA": 7,
-      "ROSA": 2,
-      "VERDE-ÁGUA": 7
+      "ROSA": 1,
+      "VERDE-ÁGUA": 5
      }
     },
     {
@@ -3967,14 +3967,14 @@
      "marca": "PILOT",
      "preco": 7.9,
      "img": "produtos/2624.jpg",
-     "saldo": 70,
+     "saldo": 69,
      "cores": [
       {
        "cod": 2624,
        "cor": "Azul",
        "nome": "REFIL PINCEL Q.BRC PILOT-AZUL",
        "img": "produtos/2624.jpg",
-       "saldo": 70,
+       "saldo": 69,
        "nova": 1
       },
       {
@@ -3989,7 +3989,7 @@
        "cor": "Preto",
        "nome": "REFIL PINCEL Q.BRC PILOT-PRETO",
        "img": "produtos/2626.jpg",
-       "saldo": 104,
+       "saldo": 103,
        "nova": 1
       },
       {
@@ -4004,7 +4004,7 @@
        "cor": "Vermelho",
        "nome": "REFIL PINCEL Q.BRC PILOT-VERMELHO",
        "img": "produtos/2628.jpg",
-       "saldo": 37
+       "saldo": 36
       },
       {
        "cod": 2629,
@@ -4022,14 +4022,14 @@
      "marca": "JOCAR",
      "preco": 3.5,
      "img": "produtos/3643.jpg",
-     "saldo": 199,
+     "saldo": 196,
      "cores": [
       {
        "cod": 3643,
        "cor": "Azul",
        "nome": "RETRO 0.4/2.0 JOCAR -AZUL (PONTA DUPLA)",
        "img": "produtos/3643.jpg",
-       "saldo": 199,
+       "saldo": 196,
        "nova": 1
       },
       {
@@ -4662,7 +4662,7 @@
      "marca": "TRIS",
      "preco": 6.9,
      "img": "produtos/14556.jpg",
-     "saldo": 38,
+     "saldo": 37,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4672,7 +4672,7 @@
      ],
      "saldo_cor": {
       "AZUL": 10,
-      "ROSA": 9,
+      "ROSA": 8,
       "ROXO": 8,
       "VERDE-ÁGUA": 11
      }
@@ -4963,7 +4963,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14520.jpg",
-     "saldo": 174,
+     "saldo": 173,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4974,7 +4974,7 @@
      "saldo_cor": {
       "AZUL": 48,
       "LILAS": 39,
-      "ROSA": 38,
+      "ROSA": 37,
       "VERDE-ÁGUA": 49
      }
     },
@@ -5026,7 +5026,7 @@
      "marca": "MERCUR",
      "preco": 3.0,
      "img": "produtos/7917.jpg",
-     "saldo": 496,
+     "saldo": 495,
      "nova": 1
     },
     {
@@ -9068,7 +9068,7 @@
        "cor": "Rosa",
        "nome": "CADERNO CD 96F TILIBRA (ROSA)",
        "img": "produtos/14761.jpg",
-       "saldo": 94,
+       "saldo": 88,
        "nova": 1
       },
       {
@@ -11376,7 +11376,7 @@
      "marca": "PRITT",
      "preco": 12.9,
      "img": "produtos/815.jpg",
-     "saldo": 225
+     "saldo": 224
     },
     {
      "cod": 816,
@@ -12455,7 +12455,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14594.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -12465,7 +12465,7 @@
      "saldo_cor": {
       "AZUL": 9,
       "CRISTAL": 9,
-      "ROSA": 4
+      "ROSA": 3
      }
     },
     {
@@ -14106,7 +14106,7 @@
      "marca": "CHAMEQUINH",
      "preco": 7.9,
      "img": "produtos/4502.jpg",
-     "saldo": 492,
+     "saldo": 491,
      "nova": 1
     },
     {
@@ -14124,7 +14124,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 1037,
+     "saldo": 1036,
      "nova": 1
     },
     {
@@ -14972,7 +14972,7 @@
        "cor": "Branca",
        "nome": "GUACHE 250ML ACRILEX-BRANCA",
        "img": "produtos/3022.jpg",
-       "saldo": 25,
+       "saldo": 24,
        "nova": 1
       },
       {
@@ -17942,7 +17942,7 @@
      "marca": "ACP",
      "preco": 25.9,
      "img": "produtos/6195.jpg",
-     "saldo": 329,
+     "saldo": 328,
      "nova": 1
     },
     {
@@ -18904,7 +18904,7 @@
      "marca": "POLIBRAS",
      "preco": 72.9,
      "img": "produtos/2271.jpg",
-     "saldo": 3
+     "saldo": 4
     },
     {
      "cod": 11008,
@@ -27657,7 +27657,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 4354,
+     "saldo": 4329,
      "nova": 1
     },
     {
@@ -27832,6 +27832,15 @@
      "preco": 10.9,
      "img": "produtos/958.jpg",
      "saldo": 253,
+     "nova": 1
+    },
+    {
+     "cod": 15408,
+     "nome": "COPO PP 200ML C/100 TOTAL",
+     "marca": "TOTALPLAST",
+     "preco": 5.9,
+     "img": "produtos/15408.jpg",
+     "saldo": 34,
      "nova": 1
     },
     {
@@ -28792,9 +28801,9 @@
      "cod": 1867,
      "nome": "PT100 COPOBRAS C/100 (FUNDO)",
      "marca": "COPOBRAS",
-     "preco": 23.9,
+     "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 25,
+     "saldo": 225,
      "nova": 1
     },
     {
@@ -28803,7 +28812,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 205,
+     "saldo": 1525,
      "nova": 1
     },
     {
@@ -28821,7 +28830,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 261,
+     "saldo": 1381,
      "nova": 1
     },
     {
@@ -31670,6 +31679,16 @@
      "un": "KG"
     },
     {
+     "cod": 15347,
+     "nome": "SACO 35X45 (0.10) TRANSPARENTE",
+     "marca": "",
+     "preco": 32.9,
+     "img": "produtos/15347.jpg",
+     "saldo": 28,
+     "un": "KG",
+     "nova": 1
+    },
+    {
      "cod": 13028,
      "nome": "SACO 35X45 (0.15) TRANSPARENTE",
      "marca": "",
@@ -31900,7 +31919,7 @@
      "marca": "KROMASA",
      "preco": 8.9,
      "img": "produtos/4942.jpg",
-     "saldo": 16
+     "saldo": 15
     },
     {
      "cod": 4943,
@@ -32176,7 +32195,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 201,
+     "saldo": 200,
      "nova": 1
     },
     {
@@ -32802,7 +32821,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "un": "MT",
      "nova": 1
     },
@@ -33025,7 +33044,7 @@
      "marca": "GERAPLAST",
      "preco": 96.9,
      "img": "produtos/4314.jpg",
-     "saldo": 114
+     "saldo": 113
     },
     {
      "cod": 2897,
@@ -33042,7 +33061,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 543
+     "saldo": 533
     },
     {
      "cod": 2900,
@@ -34122,7 +34141,7 @@
        "cor": "Laranja",
        "nome": "FITA CETIM N3 15MMX10MT-LARANJA",
        "img": "produtos/9070.jpg",
-       "saldo": 5
+       "saldo": 3
       },
       {
        "cod": 10904,
@@ -35267,7 +35286,7 @@
      "marca": "READY",
      "preco": 2.5,
      "img": "produtos/6468.jpg",
-     "saldo": 594,
+     "saldo": 569,
      "nova": 1
     },
     {
@@ -35575,6 +35594,15 @@
      "preco": 93.9,
      "img": "produtos/8993.jpg",
      "saldo": 7
+    },
+    {
+     "cod": 15528,
+     "nome": "CONTAINER 37L (55X36X31) PRETO",
+     "marca": "",
+     "preco": 82.9,
+     "img": "produtos/15528.jpg",
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 7348,
@@ -36199,7 +36227,7 @@
      "marca": "INTERFORTY",
      "preco": 21.9,
      "img": "produtos/2152.jpg",
-     "saldo": 283,
+     "saldo": 278,
      "nova": 1
     },
     {
@@ -37754,7 +37782,7 @@
      "marca": "TILIBRA",
      "preco": 12.9,
      "img": "produtos/13137.jpg",
-     "saldo": 19
+     "saldo": 18
     },
     {
      "cod": 13133,
@@ -38297,14 +38325,14 @@
      "marca": "JOCAR",
      "preco": 2.9,
      "img": "produtos/13364.jpg",
-     "saldo": 103,
+     "saldo": 102,
      "cores": [
       {
        "cod": 13364,
        "cor": "Laranja",
        "nome": "MARCA TEXTO JOCAR-LARANJA",
        "img": "produtos/13364.jpg",
-       "saldo": 103
+       "saldo": 102
       },
       {
        "cod": 11016,
@@ -38385,7 +38413,7 @@
        "cor": "Azul",
        "nome": "MARCA TEXTO MASTERPRINT-AZUL",
        "img": "produtos/6051.jpg",
-       "saldo": 30,
+       "saldo": 29,
        "nova": 1
       },
       {
@@ -38408,7 +38436,7 @@
        "cor": "Vermelho",
        "nome": "MARCA TEXTO MASTERPRINT-VERMELHO",
        "img": "produtos/6637.jpg",
-       "saldo": 66
+       "saldo": 65
       }
      ],
      "nova": 1
@@ -38514,7 +38542,7 @@
        "cor": "Violeta",
        "nome": "MARCA TEXTO PILOT-VIOLETA",
        "img": "produtos/12147.jpg",
-       "saldo": 51
+       "saldo": 50
       }
      ],
      "nova": 1
