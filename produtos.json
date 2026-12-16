@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 775,
+     "saldo": 1875,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 775,
+       "saldo": 1875,
        "nova": 1
       },
       {
@@ -126,7 +126,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1829,
+       "saldo": 1776,
        "nova": 1
       },
       {
@@ -134,7 +134,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 111,
+       "saldo": 261,
        "nova": 1
       }
      ],
@@ -564,6 +564,36 @@
      "img": "produtos/5084.jpg",
      "saldo": 65,
      "nova": 1
+    },
+    {
+     "cod": 15377,
+     "nome": "CANETA DAC 10 CORES-TRENDY",
+     "marca": "DAC",
+     "preco": 22.9,
+     "img": "produtos/15377.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
+     "cod": 15422,
+     "nome": "CANETA DAC TRENDY FLUFFY-CORES",
+     "marca": "DAC",
+     "preco": 19.9,
+     "img": "produtos/15422.jpg",
+     "saldo": 10,
+     "nova": 1,
+     "controle": [
+      "AZUL",
+      "LILAS",
+      "ROSA",
+      "VERDE"
+     ],
+     "saldo_cor": {
+      "AZUL": 3,
+      "LILAS": 2,
+      "ROSA": 3,
+      "VERDE": 2
+     }
     },
     {
      "cod": 10288,
@@ -2513,7 +2543,7 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/1670.jpg",
-     "saldo": 22,
+     "saldo": 94,
      "nova": 1
     },
     {
@@ -3011,7 +3041,7 @@
      "marca": "MAPED",
      "preco": 1.9,
      "img": "produtos/13305.jpg",
-     "saldo": 367,
+     "saldo": 366,
      "nova": 1
     },
     {
@@ -3037,7 +3067,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/15334.jpg",
-     "saldo": 265,
+     "saldo": 264,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -3045,7 +3075,7 @@
       "ROSA"
      ],
      "saldo_cor": {
-      "AMARELO": 73,
+      "AMARELO": 72,
       "LARANJA": 96,
       "ROSA": 96
      }
@@ -3702,7 +3732,7 @@
        "cor": "Vermelho",
        "nome": "PINCEL COMPACTOR-VERMELHO",
        "img": "produtos/2333.jpg",
-       "saldo": 231,
+       "saldo": 229,
        "nova": 1
       }
      ],
@@ -4007,7 +4037,7 @@
        "cor": "Preto",
        "nome": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
        "img": "produtos/9405.jpg",
-       "saldo": 336,
+       "saldo": 324,
        "nova": 1
       }
      ],
@@ -4090,7 +4120,7 @@
        "cor": "Vermelho",
        "nome": "RETRO 2.0 PILOT-VERMELHO",
        "img": "produtos/2659.jpg",
-       "saldo": 68,
+       "saldo": 66,
        "nova": 1
       }
      ],
@@ -7871,6 +7901,15 @@
      "nova": 1
     },
     {
+     "cod": 15372,
+     "nome": "CADERNO ANOTACOES DAC-REBECCA BONBON VERDE 80F",
+     "marca": "DAC",
+     "preco": 69.9,
+     "img": "produtos/15372.jpg",
+     "saldo": 4,
+     "nova": 1
+    },
+    {
      "cod": 14793,
      "nome": "CADERNO ARGOLADO (M) COLEG-CEREJA AMARENA 80F",
      "marca": "MOLIN",
@@ -7895,6 +7934,15 @@
      "preco": 69.9,
      "img": "produtos/15300.jpg",
      "saldo": 8,
+     "nova": 1
+    },
+    {
+     "cod": 15371,
+     "nome": "CADERNO ARGOLADO (M) COLEG-DAC STITCH 80F",
+     "marca": "DAC",
+     "preco": 69.9,
+     "img": "produtos/15371.jpg",
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -7965,6 +8013,15 @@
      "preco": 79.9,
      "img": "produtos/12750.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15373,
+     "nome": "CADERNO ARGOLADO. (G) DAC REBECCA BONBON ROSA 80F (SMART)",
+     "marca": "DAC",
+     "preco": 79.9,
+     "img": "produtos/15373.jpg",
+     "saldo": 8,
+     "nova": 1
     },
     {
      "cod": 15303,
@@ -10943,7 +11000,7 @@
      "marca": "LEO E LEO",
      "preco": 1.3,
      "img": "produtos/808.jpg",
-     "saldo": 153
+     "saldo": 151
     },
     {
      "cod": 807,
@@ -11250,7 +11307,7 @@
      "marca": "TEKBOND",
      "preco": 15.9,
      "img": "produtos/845.jpg",
-     "saldo": 16,
+     "saldo": 46,
      "nova": 1
     },
     {
@@ -11326,7 +11383,7 @@
      "marca": "APLICOLA",
      "preco": 1.9,
      "img": "produtos/14418.jpg",
-     "saldo": 711,
+     "saldo": 710,
      "nova": 1
     },
     {
@@ -11528,7 +11585,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 518,
+     "saldo": 508,
      "nova": 1
     },
     {
@@ -11537,7 +11594,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1597
+     "saldo": 1587
     },
     {
      "cod": 1031,
@@ -11818,6 +11875,15 @@
      "saldo": 616
     },
     {
+     "cod": 1317,
+     "nome": "FITA ZEBRADA 70X200MT",
+     "marca": "PLASTCOR",
+     "preco": 19.9,
+     "img": "produtos/1317.jpg",
+     "saldo": 12,
+     "nova": 1
+    },
+    {
      "cod": 9512,
      "nome": "RALO PIA PEQUENO-GARRA",
      "marca": "GARRA",
@@ -11986,6 +12052,15 @@
      "preco": 11.9,
      "img": "produtos/14244.jpg",
      "saldo": 19,
+     "nova": 1
+    },
+    {
+     "cod": 1528,
+     "nome": "GRAMPEADOR PAREDE THOMPSON",
+     "marca": "THOMPSON",
+     "preco": 69.9,
+     "img": "produtos/1528.jpg",
+     "saldo": 6,
      "nova": 1
     }
    ]
@@ -12345,7 +12420,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/2641.jpg",
-     "saldo": 412,
+     "saldo": 410,
      "nova": 1
     },
     {
@@ -12537,7 +12612,7 @@
      "marca": "JOCAR",
      "preco": 8.9,
      "img": "produtos/7291.jpg",
-     "saldo": 328
+     "saldo": 325
     },
     {
      "cod": 12290,
@@ -12629,7 +12704,7 @@
      "marca": "JOCAR",
      "preco": 3.9,
      "img": "produtos/7549.jpg",
-     "saldo": 81
+     "saldo": 80
     },
     {
      "cod": 4212,
@@ -12637,7 +12712,7 @@
      "marca": "MERCUR",
      "preco": 4.9,
      "img": "produtos/4212.jpg",
-     "saldo": 107,
+     "saldo": 97,
      "nova": 1
     },
     {
@@ -12808,7 +12883,7 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6612.jpg",
-     "saldo": 387,
+     "saldo": 379,
      "nova": 1
     },
     {
@@ -14040,7 +14115,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 1107,
+     "saldo": 1037,
      "nova": 1
     },
     {
@@ -14152,7 +14227,7 @@
      "marca": "OFF PAPER",
      "preco": 39.9,
      "img": "produtos/13498.jpg",
-     "saldo": 32,
+     "saldo": 29,
      "nova": 1
     },
     {
@@ -14441,7 +14516,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2150.jpg",
-     "saldo": 1079,
+     "saldo": 1077,
      "nova": 1
     },
     {
@@ -15417,7 +15492,8 @@
      "marca": "COLORE",
      "preco": 28.9,
      "img": "produtos/8786.jpg",
-     "saldo": 1
+     "saldo": 7,
+     "nova": 1
     },
     {
      "cod": 3681,
@@ -15425,7 +15501,8 @@
      "marca": "COLORE",
      "preco": 24.9,
      "img": "produtos/3681.jpg",
-     "saldo": 1
+     "saldo": 7,
+     "nova": 1
     },
     {
      "cod": 3682,
@@ -15433,7 +15510,8 @@
      "marca": "COLORE",
      "preco": 24.9,
      "img": "produtos/3682.jpg",
-     "saldo": 3
+     "saldo": 9,
+     "nova": 1
     },
     {
      "cod": 4717,
@@ -16313,6 +16391,15 @@
      "saldo": 2
     },
     {
+     "cod": 4914,
+     "nome": "ETIQUETADORA MX5500",
+     "marca": "",
+     "preco": 59.9,
+     "img": "produtos/4914.jpg",
+     "saldo": 6,
+     "nova": 1
+    },
+    {
      "cod": 13708,
      "nome": "ETIQUETADORA MX5500-LETRON",
      "marca": "LETRON",
@@ -16656,7 +16743,7 @@
      "marca": "MAXCRIL",
      "preco": 1.2,
      "img": "produtos/9252.jpg",
-     "saldo": 306,
+     "saldo": 304,
      "nova": 1
     },
     {
@@ -16674,7 +16761,7 @@
      "marca": "MAXCRIL",
      "preco": 1.5,
      "img": "produtos/9253.jpg",
-     "saldo": 93,
+     "saldo": 91,
      "nova": 1
     },
     {
@@ -17232,7 +17319,8 @@
      "marca": "YANGZI",
      "preco": 39.9,
      "img": "produtos/7644.jpg",
-     "saldo": 1
+     "saldo": 7,
+     "nova": 1
     },
     {
      "cod": 4616,
@@ -17248,7 +17336,17 @@
      "marca": "AMBIENTE",
      "preco": 25.9,
      "img": "produtos/2648.jpg",
-     "saldo": 2
+     "saldo": 8,
+     "nova": 1
+    },
+    {
+     "cod": 4065,
+     "nome": "RELOGIO PAREDE 24,5CM REDONDO PRETO",
+     "marca": "AMBIENTE",
+     "preco": 25.9,
+     "img": "produtos/4065.jpg",
+     "saldo": 6,
+     "nova": 1
     },
     {
      "cod": 12095,
@@ -17256,7 +17354,8 @@
      "marca": "PLASHOME",
      "preco": 27.9,
      "img": "produtos/12095.jpg",
-     "saldo": 1
+     "saldo": 7,
+     "nova": 1
     },
     {
      "cod": 7642,
@@ -17322,7 +17421,7 @@
      "marca": "JOCAR",
      "preco": 15.9,
      "img": "produtos/2915.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 6627,
@@ -18493,7 +18592,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/3592.jpg",
-     "saldo": 215,
+     "saldo": 214,
      "nova": 1
     },
     {
@@ -18796,7 +18895,7 @@
      "marca": "POLIBRAS",
      "preco": 72.9,
      "img": "produtos/2271.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 11008,
@@ -18853,7 +18952,7 @@
      "marca": "TIMPEL",
      "preco": 45.9,
      "img": "produtos/2276.jpg",
-     "saldo": 9,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -18903,7 +19002,7 @@
      "marca": "",
      "preco": 25.9,
      "img": "produtos/4918.jpg",
-     "saldo": 13,
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -19079,7 +19178,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/1142.jpg",
-     "saldo": 95
+     "saldo": 92
     },
     {
      "cod": 1144,
@@ -19087,7 +19186,8 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/1144.jpg",
-     "saldo": 11
+     "saldo": 35,
+     "nova": 1
     },
     {
      "cod": 7200,
@@ -19120,7 +19220,7 @@
      "marca": "JOCAR",
      "preco": 9.9,
      "img": "produtos/2958.jpg",
-     "saldo": 92,
+     "saldo": 90,
      "nova": 1
     },
     {
@@ -19373,12 +19473,28 @@
      }
     },
     {
-     "cod": 6634,
-     "nome": "TESOURA S/P NX13C/MASTERPRINT COLORS",
+     "cod": 15547,
+     "nome": "TESOURA S/P NX13C/MASTERPRINT-CORES",
      "marca": "NX13C/MAST",
      "preco": 3.9,
-     "img": "produtos/6634.jpg",
-     "saldo": 378
+     "img": "produtos/15547.jpg",
+     "saldo": 110,
+     "controle": [
+      "AMARELO",
+      "AZUL",
+      "LARANJA",
+      "ROSA",
+      "VERDE",
+      "VERMELHO"
+     ],
+     "saldo_cor": {
+      "AMARELO": 25,
+      "AZUL": 17,
+      "LARANJA": 7,
+      "ROSA": 3,
+      "VERDE": 30,
+      "VERMELHO": 28
+     }
     },
     {
      "cod": 15341,
@@ -22580,7 +22696,7 @@
      "marca": "LUXCEL",
      "preco": 29.9,
      "img": "produtos/14913.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -23733,7 +23849,7 @@
      "marca": "SCRITY",
      "preco": 0.25,
      "img": "produtos/1038.jpg",
-     "saldo": 12002
+     "saldo": 11952
     },
     {
      "cod": 1040,
@@ -23768,7 +23884,7 @@
      "marca": "SCRITY",
      "preco": 0.5,
      "img": "produtos/1049.jpg",
-     "saldo": 15661,
+     "saldo": 15411,
      "nova": 1
     },
     {
@@ -26044,7 +26160,7 @@
      "marca": "FOXLUX",
      "preco": 12.9,
      "img": "produtos/6962.jpg",
-     "saldo": 1,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -26062,6 +26178,15 @@
      "preco": 29.9,
      "img": "produtos/9770.jpg",
      "saldo": 10
+    },
+    {
+     "cod": 5978,
+     "nome": "ABRAÇADEIRA PRETA 200X2,5MM C/100",
+     "marca": "FOXLUX",
+     "preco": 12.9,
+     "img": "produtos/5978.jpg",
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 3999,
@@ -27488,7 +27613,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 560,
+     "saldo": 557,
      "nova": 1
     },
     {
@@ -27523,7 +27648,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 737,
+     "saldo": 734,
      "nova": 1
     },
     {
@@ -27951,7 +28076,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 604,
+     "saldo": 603,
      "nova": 1
     },
     {
@@ -30205,7 +30330,7 @@
      "marca": "",
      "preco": 28.9,
      "img": "produtos/6100.jpg",
-     "saldo": 7
+     "saldo": 5
     },
     {
      "cod": 5063,
@@ -32650,7 +32775,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 7,
+     "saldo": 5,
      "un": "MT",
      "nova": 1
     },
@@ -33450,7 +33575,7 @@
      "marca": "",
      "preco": 26.9,
      "img": "produtos/6102.jpg",
-     "saldo": 23,
+     "saldo": 22,
      "nova": 1
     },
     {
@@ -34988,15 +35113,6 @@
      "preco": 6.9,
      "img": "produtos/8077.jpg",
      "saldo": 20,
-     "nova": 1
-    },
-    {
-     "cod": 15362,
-     "nome": "SACOLA PRES. NATAL N.10 (22X22X8,5)",
-     "marca": "URIARTE",
-     "preco": 4.9,
-     "img": "produtos/15362.jpg",
-     "saldo": 1,
      "nova": 1
     },
     {
@@ -36751,6 +36867,15 @@
      "nova": 1
     },
     {
+     "cod": 3543,
+     "nome": "PULVERIZADOR 500ML BOLA",
+     "marca": "TIBA",
+     "preco": 9.9,
+     "img": "produtos/3543.jpg",
+     "saldo": 24,
+     "nova": 1
+    },
+    {
      "cod": 9849,
      "nome": "RODO 30CM DUPLO-GUIRADO",
      "marca": "GUIRADO",
@@ -38136,7 +38261,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/11981.jpg",
-     "saldo": 659,
+     "saldo": 657,
      "nova": 1
     },
     {
@@ -38381,7 +38506,7 @@
      "marca": "TRIS",
      "preco": 1.5,
      "img": "produtos/11735.jpg",
-     "saldo": 37,
+     "saldo": 36,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -38397,7 +38522,7 @@
       "LARANJA": 13,
       "LILAS": 3,
       "ROSA": 2,
-      "VERDE": 6
+      "VERDE": 5
      }
     },
     {
@@ -39137,6 +39262,15 @@
      "preco": 39.9,
      "img": "produtos/10775.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15370,
+     "nome": "AVENTAL ESCOLAR PATRULHA CANINA FEMININA",
+     "marca": "DAC",
+     "preco": 15.9,
+     "img": "produtos/15370.jpg",
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 15285,
