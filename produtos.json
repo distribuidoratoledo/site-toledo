@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 795,
+     "saldo": 793,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 795,
+       "saldo": 793,
        "nova": 1
       },
       {
@@ -846,7 +846,7 @@
      "marca": "MOLIN",
      "preco": 1.9,
      "img": "produtos/14462.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -1228,7 +1228,7 @@
      "marca": "MOLIN",
      "preco": 6.9,
      "img": "produtos/14464.jpg",
-     "saldo": 20,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -1428,13 +1428,21 @@
      "saldo": 1
     },
     {
-     "cod": 603,
+     "cod": 602,
      "nome": "CANETA PILOT COMUM",
      "marca": "PILOT",
      "preco": 11.9,
-     "img": "produtos/603.jpg",
-     "saldo": 32,
+     "img": "produtos/602.jpg",
+     "saldo": 12,
      "cores": [
+      {
+       "cod": 602,
+       "cor": "Azul",
+       "nome": "CANETA PILOT COMUM-AZUL",
+       "img": "produtos/602.jpg",
+       "saldo": 12,
+       "nova": 1
+      },
       {
        "cod": 603,
        "cor": "Preta",
@@ -1449,7 +1457,8 @@
        "img": "produtos/604.jpg",
        "saldo": 11
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 605,
@@ -1577,13 +1586,21 @@
      ]
     },
     {
-     "cod": 618,
+     "cod": 617,
      "nome": "CANETA PILOT S.GRIP 1.0",
      "marca": "PILOT",
      "preco": 12.9,
-     "img": "produtos/618.jpg",
+     "img": "produtos/617.jpg",
      "saldo": 12,
      "cores": [
+      {
+       "cod": 617,
+       "cor": "Azul",
+       "nome": "CANETA PILOT S.GRIP 1.0-AZUL",
+       "img": "produtos/617.jpg",
+       "saldo": 12,
+       "nova": 1
+      },
       {
        "cod": 618,
        "cor": "Preta",
@@ -1598,7 +1615,8 @@
        "img": "produtos/619.jpg",
        "saldo": 30
       }
-     ]
+     ],
+     "nova": 1
     },
     {
      "cod": 8753,
@@ -3495,7 +3513,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.1100 PILOT-PRETO",
        "img": "produtos/2344.jpg",
-       "saldo": 4,
+       "saldo": 76,
        "nova": 1
       },
       {
@@ -3885,7 +3903,8 @@
        "cor": "Vermelho",
        "nome": "PINCEL Q.BRC RECAR.PILOT-VERMELHO (WBMA-VBM-M)",
        "img": "produtos/2354.jpg",
-       "saldo": 13
+       "saldo": 14,
+       "nova": 1
       },
       {
        "cod": 2355,
@@ -4008,6 +4027,14 @@
        "nome": "RETRO 1.0 PILOT-AZUL",
        "img": "produtos/2652.jpg",
        "saldo": 95,
+       "nova": 1
+      },
+      {
+       "cod": 2653,
+       "cor": "Preto",
+       "nome": "RETRO 1.0 PILOT-PRETO",
+       "img": "produtos/2653.jpg",
+       "saldo": 60,
        "nova": 1
       },
       {
@@ -8913,7 +8940,7 @@
        "cor": "Vermelho",
        "nome": "CADERNO CD 96F CREDEAL (VERMELHO)",
        "img": "produtos/8917.jpg",
-       "saldo": 800,
+       "saldo": 797,
        "nova": 1
       }
      ],
@@ -10174,7 +10201,7 @@
      "marca": "PAUTA BRC",
      "preco": 10.9,
      "img": "produtos/12381.jpg",
-     "saldo": 13,
+     "saldo": 12,
      "nova": 1
     },
     {
@@ -10617,6 +10644,24 @@
      "preco": 4.5,
      "img": "produtos/14697.jpg",
      "saldo": 40,
+     "nova": 1
+    },
+    {
+     "cod": 791,
+     "nome": "CLIPS ACC 4/0 C/500 GR",
+     "marca": "ACC",
+     "preco": 18.9,
+     "img": "produtos/791.jpg",
+     "saldo": 24,
+     "nova": 1
+    },
+    {
+     "cod": 796,
+     "nome": "CLIPS ACC 6/0 C/500 GR",
+     "marca": "ACC",
+     "preco": 19.9,
+     "img": "produtos/796.jpg",
+     "saldo": 10,
      "nova": 1
     },
     {
@@ -11769,7 +11814,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3480,
+     "saldo": 3450,
      "nova": 1
     },
     {
@@ -11808,7 +11853,8 @@
      "marca": "JOCAR",
      "preco": 13.9,
      "img": "produtos/1518.jpg",
-     "saldo": 4
+     "saldo": 40,
+     "nova": 1
     },
     {
      "cod": 15344,
@@ -11816,7 +11862,7 @@
      "marca": "JOCAR",
      "preco": 14.9,
      "img": "produtos/15344.jpg",
-     "saldo": 87,
+     "saldo": 85,
      "nova": 1
     },
     {
@@ -11825,7 +11871,7 @@
      "marca": "JOCAR",
      "preco": 22.9,
      "img": "produtos/1519.jpg",
-     "saldo": 63,
+     "saldo": 87,
      "nova": 1
     },
     {
@@ -12499,7 +12545,7 @@
      "marca": "JOCAR",
      "preco": 8.9,
      "img": "produtos/7291.jpg",
-     "saldo": 330
+     "saldo": 328
     },
     {
      "cod": 12290,
@@ -12966,7 +13012,7 @@
      "marca": "TILIBRA",
      "preco": 3.5,
      "img": "produtos/4320.jpg",
-     "saldo": 14,
+     "saldo": 34,
      "nova": 1
     },
     {
@@ -13036,6 +13082,15 @@
      "preco": 2.9,
      "img": "produtos/1983.jpg",
      "saldo": 35,
+     "nova": 1
+    },
+    {
+     "cod": 2599,
+     "nome": "BLOCO RECIBO ALUGUEL C/C 50F-TILIBRA",
+     "marca": "TILIBRA",
+     "preco": 3.5,
+     "img": "produtos/2599.jpg",
+     "saldo": 40,
      "nova": 1
     },
     {
@@ -13238,7 +13293,7 @@
      "marca": "CIS",
      "preco": 1.0,
      "img": "produtos/674.jpg",
-     "saldo": 141,
+     "saldo": 441,
      "nova": 1
     },
     {
@@ -13993,7 +14048,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 25,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -14054,7 +14109,7 @@
      "marca": "CHAMEX",
      "preco": 11.9,
      "img": "produtos/2012.jpg",
-     "saldo": 16,
+     "saldo": 66,
      "nova": 1
     },
     {
@@ -14140,7 +14195,7 @@
      "marca": "MASTERPRIN",
      "preco": 18.9,
      "img": "produtos/4344.jpg",
-     "saldo": 24,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -14234,7 +14289,7 @@
      "marca": "SANTECK",
      "preco": 13.9,
      "img": "produtos/3583.jpg",
-     "saldo": 50,
+     "saldo": 47,
      "nova": 1
     },
     {
@@ -14504,7 +14559,7 @@
      "marca": "PILOT",
      "preco": 29.9,
      "img": "produtos/42.jpg",
-     "saldo": 2,
+     "saldo": 26,
      "nova": 1
     },
     {
@@ -17103,6 +17158,15 @@
      "saldo": 86
     },
     {
+     "cod": 2535,
+     "nome": "PRANCHETA ACRILICA OF. (PREND. METAL) CRISTAL",
+     "marca": "",
+     "preco": 27.9,
+     "img": "produtos/2535.jpg",
+     "saldo": 12,
+     "nova": 1
+    },
+    {
      "cod": 2534,
      "nome": "PRANCHETA ACRILICA OF. (PREND. METAL) PRETA",
      "marca": "MAXCRIL",
@@ -17140,6 +17204,15 @@
      "marca": "STALO",
      "preco": 6.9,
      "img": "produtos/6179.jpg",
+     "saldo": 60,
+     "nova": 1
+    },
+    {
+     "cod": 14228,
+     "nome": "PRANCHETA EUCATEX OF. (METAL) ACRIMET",
+     "marca": "ACRIMET",
+     "preco": 9.9,
+     "img": "produtos/14228.jpg",
      "saldo": 60,
      "nova": 1
     },
@@ -19005,7 +19078,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/1142.jpg",
-     "saldo": 97
+     "saldo": 96
     },
     {
      "cod": 1144,
@@ -19757,8 +19830,9 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/4206.jpg",
-     "saldo": 59,
-     "un": "MT"
+     "saldo": 159,
+     "un": "MT",
+     "nova": 1
     },
     {
      "cod": 3060,
@@ -19812,8 +19886,9 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3065.jpg",
-     "saldo": 100,
-     "un": "MT"
+     "saldo": 200,
+     "un": "MT",
+     "nova": 1
     },
     {
      "cod": 6999,
@@ -23674,7 +23749,7 @@
      "marca": "SCRITY",
      "preco": 0.3,
      "img": "produtos/1042.jpg",
-     "saldo": 9833,
+     "saldo": 9583,
      "nova": 1
     },
     {
@@ -23692,7 +23767,7 @@
      "marca": "SCRITY",
      "preco": 0.5,
      "img": "produtos/1049.jpg",
-     "saldo": 15691,
+     "saldo": 15661,
      "nova": 1
     },
     {
@@ -24142,7 +24217,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/9227.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "nova": 1
     },
     {
@@ -24393,7 +24468,7 @@
      "marca": "3M",
      "preco": 24.9,
      "img": "produtos/2478.jpg",
-     "saldo": 5,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -24994,12 +25069,30 @@
      "nova": 1
     },
     {
-     "cod": 6465,
-     "nome": "GIZ DELTA C/64 COLORIDO",
+     "cod": 1465,
+     "nome": "GIZ DELTA C/64",
      "marca": "DELTA",
      "preco": 7.9,
-     "img": "produtos/6465.jpg",
-     "saldo": 29,
+     "img": "produtos/1465.jpg",
+     "saldo": 40,
+     "cores": [
+      {
+       "cod": 1465,
+       "cor": "Branco",
+       "nome": "GIZ DELTA C/64 BRANCO",
+       "img": "produtos/1465.jpg",
+       "saldo": 40,
+       "nova": 1
+      },
+      {
+       "cod": 6465,
+       "cor": "Colorido",
+       "nome": "GIZ DELTA C/64 COLORIDO",
+       "img": "produtos/6465.jpg",
+       "saldo": 29,
+       "nova": 1
+      }
+     ],
      "nova": 1
     },
     {
@@ -27402,7 +27495,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 3750,
+     "saldo": 3722,
      "nova": 1
     },
     {
@@ -27541,7 +27634,7 @@
      "marca": "ULTRA",
      "preco": 10.9,
      "img": "produtos/6922.jpg",
-     "saldo": 469,
+     "saldo": 468,
      "nova": 1
     },
     {
@@ -27694,7 +27787,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14412.jpg",
-     "saldo": 452,
+     "saldo": 446,
      "nova": 1
     },
     {
@@ -28686,7 +28779,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/8361.jpg",
-     "saldo": 1204,
+     "saldo": 1202,
      "nova": 1
     },
     {
@@ -29012,7 +29105,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14411.jpg",
-     "saldo": 580,
+     "saldo": 574,
      "nova": 1
     },
     {
@@ -29570,7 +29663,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 63,
+     "saldo": 64,
      "nova": 1
     },
     {
@@ -29678,7 +29771,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 604,
+     "saldo": 600,
      "nova": 1
     },
     {
@@ -31620,7 +31713,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/4939.jpg",
-     "saldo": 527
+     "saldo": 526
     },
     {
      "cod": 4940,
@@ -31974,7 +32067,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2837.jpg",
-     "saldo": 276,
+     "saldo": 275,
      "un": "KG",
      "nova": 1
     },
@@ -32066,7 +32159,7 @@
        "cor": "Rosa Pink",
        "nome": "SACOLA PH 20X30 C/50-ROSA PINK",
        "img": "produtos/2852.jpg",
-       "saldo": 11,
+       "saldo": 10,
        "nova": 1
       },
       {
@@ -32258,7 +32351,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1903,
+     "saldo": 1897,
      "un": "KG",
      "nova": 1
     },
@@ -32268,7 +32361,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 813,
+     "saldo": 803,
      "un": "KG",
      "nova": 1
     },
@@ -32278,7 +32371,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 554,
+     "saldo": 549,
      "un": "KG",
      "nova": 1
     },
@@ -32288,7 +32381,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 576,
+     "saldo": 566,
      "un": "KG",
      "nova": 1
     },
@@ -32762,7 +32855,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 61
+     "saldo": 60
     },
     {
      "cod": 4314,
@@ -32891,7 +32984,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 2447,
+     "saldo": 2387,
      "nova": 1
     },
     {
@@ -34935,7 +35028,7 @@
      "marca": "PRIMUS",
      "preco": 24.9,
      "img": "produtos/1155.jpg",
-     "saldo": 83,
+     "saldo": 82,
      "nova": 1
     },
     {
@@ -35486,7 +35579,7 @@
      "marca": "REDINHA",
      "preco": 9.9,
      "img": "produtos/2610.jpg",
-     "saldo": 30,
+     "saldo": 29,
      "nova": 1
     },
     {
@@ -35770,7 +35863,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/12279.jpg",
-     "saldo": 20,
+     "saldo": 16,
      "nova": 1
     },
     {
@@ -35921,6 +36014,15 @@
      "saldo": 24
     },
     {
+     "cod": 2109,
+     "nome": "PAPEL HIG.CAI CAI C/8.000-INTERFORTY",
+     "marca": "INTERFORTY",
+     "preco": 89.9,
+     "img": "produtos/2109.jpg",
+     "saldo": 1,
+     "nova": 1
+    },
+    {
      "cod": 14357,
      "nome": "PAPEL TOALHA (COZINHA) C/2-ELEGANTE",
      "marca": "SULLEG",
@@ -35971,7 +36073,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 288,
+     "saldo": 278,
      "nova": 1
     },
     {
@@ -38204,14 +38306,14 @@
      "marca": "PILOT",
      "preco": 5.9,
      "img": "produtos/1829.jpg",
-     "saldo": 67,
+     "saldo": 66,
      "cores": [
       {
        "cod": 1829,
        "cor": "Amarelo",
        "nome": "MARCA TEXTO PILOT-AMARELO",
        "img": "produtos/1829.jpg",
-       "saldo": 67,
+       "saldo": 66,
        "nova": 1
       },
       {
@@ -38226,7 +38328,8 @@
        "cor": "Laranja",
        "nome": "MARCA TEXTO PILOT-LARANJA",
        "img": "produtos/1831.jpg",
-       "saldo": 15
+       "saldo": 75,
+       "nova": 1
       },
       {
        "cod": 1832,
