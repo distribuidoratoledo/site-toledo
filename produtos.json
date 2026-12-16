@@ -413,13 +413,6 @@
        "saldo": 18
       },
       {
-       "cod": 5296,
-       "cor": "Preta",
-       "nome": "CANETA CIS SPIRO LOLLIPOP-PRETA",
-       "img": "produtos/5296.jpg",
-       "saldo": 2
-      },
-      {
        "cod": 5298,
        "cor": "Rosa",
        "nome": "CANETA CIS SPIRO LOLLIPOP-ROSA",
@@ -562,7 +555,7 @@
      "marca": "COMPACTOR",
      "preco": 1.9,
      "img": "produtos/5084.jpg",
-     "saldo": 65,
+     "saldo": 64,
      "nova": 1
     },
     {
@@ -731,7 +724,7 @@
      "marca": "FEJOVA",
      "preco": 28.9,
      "img": "produtos/581.jpg",
-     "saldo": 5
+     "saldo": 2
     },
     {
      "cod": 14460,
@@ -1394,7 +1387,7 @@
      "marca": "MOLIN",
      "preco": 7.9,
      "img": "produtos/14481.jpg",
-     "saldo": 29,
+     "saldo": 28,
      "nova": 1
     },
     {
@@ -1963,7 +1956,7 @@
      "marca": "COMPACTOR",
      "preco": 11.9,
      "img": "produtos/14378.jpg",
-     "saldo": 29,
+     "saldo": 28,
      "nova": 1
     },
     {
@@ -14142,7 +14135,7 @@
      "marca": "CHAMEQUINH",
      "preco": 7.9,
      "img": "produtos/4502.jpg",
-     "saldo": 489,
+     "saldo": 488,
      "nova": 1
     },
     {
@@ -14160,7 +14153,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 1016,
+     "saldo": 1015,
      "nova": 1
     },
     {
@@ -14519,7 +14512,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2146.jpg",
-     "saldo": 447,
+     "saldo": 446,
      "nova": 1
     },
     {
@@ -16437,15 +16430,6 @@
      "nova": 1
     },
     {
-     "cod": 13708,
-     "nome": "ETIQUETADORA MX5500-LETRON",
-     "marca": "LETRON",
-     "preco": 59.9,
-     "img": "produtos/13708.jpg",
-     "saldo": 2,
-     "nova": 1
-    },
-    {
      "cod": 13371,
      "nome": "SELO CONVITE AMARELO 12MM C/210",
      "marca": "PIMACO",
@@ -16763,15 +16747,6 @@
      "preco": 1.3,
      "img": "produtos/14489.jpg",
      "saldo": 298,
-     "nova": 1
-    },
-    {
-     "cod": 9251,
-     "nome": "ENVELOPE SEGURANÇA ECOMMERCE-20X30 (CINZA)",
-     "marca": "MAXCRIL",
-     "preco": 0.6,
-     "img": "produtos/9251.jpg",
-     "saldo": 10,
      "nova": 1
     },
     {
@@ -18925,14 +18900,6 @@
      "preco": 162.9,
      "img": "produtos/2274.jpg",
      "saldo": 1
-    },
-    {
-     "cod": 2271,
-     "nome": "PASTA SANFON.31D.OFICIO TRANSP.",
-     "marca": "POLIBRAS",
-     "preco": 72.9,
-     "img": "produtos/2271.jpg",
-     "saldo": 4
     },
     {
      "cod": 11008,
@@ -23939,7 +23906,7 @@
      "marca": "SCRITY",
      "preco": 0.5,
      "img": "produtos/1049.jpg",
-     "saldo": 15398,
+     "saldo": 15388,
      "nova": 1
     },
     {
@@ -24381,7 +24348,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/9227.jpg",
-     "saldo": 1,
+     "saldo": 26,
      "nova": 1
     },
     {
@@ -24428,7 +24395,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/9226.jpg",
-     "saldo": 343,
+     "saldo": 643,
      "nova": 1
     }
    ]
@@ -24600,7 +24567,7 @@
      "marca": "MASTERPRIN",
      "preco": 6.9,
      "img": "produtos/6626.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 6619,
@@ -24649,7 +24616,7 @@
      "marca": "BRW",
      "preco": 8.9,
      "img": "produtos/11866.jpg",
-     "saldo": 17
+     "saldo": 16
     },
     {
      "cod": 11870,
@@ -24904,14 +24871,6 @@
      "img": "produtos/8808.jpg",
      "saldo": 20,
      "nova": 1
-    },
-    {
-     "cod": 2616,
-     "nome": "REFIL COLA QUENTE FINO (UNIDADE)",
-     "marca": "",
-     "preco": 1.5,
-     "img": "produtos/2616.jpg",
-     "saldo": 5
     },
     {
      "cod": 11833,
@@ -29849,15 +29808,6 @@
      "nova": 1
     },
     {
-     "cod": 1376,
-     "nome": "FORMA S642 C/300-ECO",
-     "marca": "",
-     "preco": 52.9,
-     "img": "produtos/1376.jpg",
-     "saldo": 1,
-     "nova": 1
-    },
-    {
      "cod": 9164,
      "nome": "FORMA S65 C/50-SANPACK",
      "marca": "SANPACK",
@@ -30307,7 +30257,7 @@
      "marca": "ABN",
      "preco": 44.9,
      "img": "produtos/6985.jpg",
-     "saldo": 4,
+     "saldo": 24,
      "nova": 1
     },
     {
@@ -30316,7 +30266,7 @@
      "marca": "ABN",
      "preco": 57.9,
      "img": "produtos/6986.jpg",
-     "saldo": 19,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -30325,7 +30275,7 @@
      "marca": "ABN",
      "preco": 66.9,
      "img": "produtos/481.jpg",
-     "saldo": 21,
+     "saldo": 41,
      "nova": 1
     },
     {
@@ -30334,7 +30284,7 @@
      "marca": "ABN",
      "preco": 87.9,
      "img": "produtos/6987.jpg",
-     "saldo": 14,
+     "saldo": 38,
      "nova": 1
     },
     {
@@ -32832,7 +32782,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 1804,
+     "saldo": 1805,
      "un": "MT",
      "nova": 1
     },
@@ -33099,15 +33049,6 @@
      "preco": 58.9,
      "img": "produtos/7358.jpg",
      "saldo": 168,
-     "nova": 1
-    },
-    {
-     "cod": 2902,
-     "nome": "LIXO PRETO 50L C/100 (M) GERAPLAST",
-     "marca": "GERAPLAST",
-     "preco": 46.9,
-     "img": "produtos/2902.jpg",
-     "saldo": 1,
      "nova": 1
     }
    ]
@@ -33677,7 +33618,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/6860.jpg",
-     "saldo": 35,
+     "saldo": 31,
      "nova": 1
     },
     {
@@ -34129,14 +34070,14 @@
      "marca": "GITEX",
      "preco": 7.9,
      "img": "produtos/9069.jpg",
-     "saldo": 28,
+     "saldo": 27,
      "cores": [
       {
        "cod": 9069,
        "cor": "Branco",
        "nome": "FITA CETIM N3 15MMX10MT-BRANCO",
        "img": "produtos/9069.jpg",
-       "saldo": 28,
+       "saldo": 27,
        "nova": 1
       },
       {
@@ -34182,7 +34123,7 @@
        "cor": "Vermelho",
        "nome": "FITA CETIM N3 15MMX10MT-VERMELHO",
        "img": "produtos/6008.jpg",
-       "saldo": 28,
+       "saldo": 27,
        "nova": 1
       },
       {
@@ -34805,7 +34746,7 @@
      "marca": "CRISTINA",
      "preco": 8.9,
      "img": "produtos/11997.jpg",
-     "saldo": 11
+     "saldo": 10
     },
     {
      "cod": 13582,
@@ -36552,7 +36493,7 @@
      "marca": "BELL PLUS",
      "preco": 49.9,
      "img": "produtos/2687.jpg",
-     "saldo": 51
+     "saldo": 50
     },
     {
      "cod": 7650,
@@ -36686,7 +36627,7 @@
      "marca": "BELL PLUS",
      "preco": 48.9,
      "img": "produtos/3072.jpg",
-     "saldo": 32,
+     "saldo": 30,
      "nova": 1
     },
     {
@@ -38458,7 +38399,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14526.jpg",
-     "saldo": 49,
+     "saldo": 47,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -38468,8 +38409,8 @@
      ],
      "saldo_cor": {
       "AZUL": 14,
-      "LILAS": 9,
-      "ROSA": 10,
+      "LILAS": 8,
+      "ROSA": 9,
       "VERDE": 15
      }
     },
