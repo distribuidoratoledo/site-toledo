@@ -540,14 +540,14 @@
     $('f-filtro').addEventListener('input', pintarTodos);
 
     /* --- SUBIR PARA O SANKHYA (Adriana, 14/12/2026: "um botão subir para o sankhya, para caso depois o orçamento vir a virar venda").
-       Vira pedido de venda pendente TOP 1000; cliente pelo CPF/CNPJ, sem cadastro no 9999 (decisão dela, "sim"). A rotina da
+       Vira ORÇAMENTO DE VENDA TOP 900 (16/12/2026: "preciso que suba como orçamento top 900"; antes era pedido TOP 1000); cliente pelo CPF/CNPJ, sem cadastro no 9999 (decisão dela, "sim"). A rotina da
        máquina da loja (orc_fila.py sankhya) grava de 5 em 5 minutos. --- */
     $('b-sankhya').addEventListener('click', function () {
       if (!pronto()) return;
       if (!ORC_ENDPOINT) { avisar('A pasta do Drive ainda não foi ligada.'); return; }
-      if (orc.nunota) { avisar('Este orçamento já está no Sankhya: pedido ' + orc.nunota + '.'); return; }
+      if (orc.nunota) { avisar('Este orçamento já está no Sankhya: orçamento ' + orc.nunota + '.'); return; }
       var d = String(orc.doc || '').replace(/\D/g, '');
-      var msg = 'Subir para o Sankhya como PEDIDO DE VENDA (TOP 1000)?\n\nCliente: ' + (orc.cliente || '-') + '\n' +
+      var msg = 'Subir para o Sankhya como ORÇAMENTO DE VENDA (TOP 900)?\n\nCliente: ' + (orc.cliente || '-') + '\n' +
         (d ? 'CPF/CNPJ ' + d + ' (sem cadastro vai no 9999)' : 'Sem CPF/CNPJ: vai no parceiro 9999') + '\nTotal: ' + rs(contas().total);
       if (!confirm(msg)) return;
       var b = this; b.disabled = true;
@@ -557,7 +557,7 @@
         if (!r.ok) { avisar('Não foi possível: ' + (r.erro || '')); return; }
         orc.numero = r.numero; orc.situacao = r.ja ? 'no_sankhya' : 'subir'; if (r.nunota) orc.nunota = r.nunota;
         gravar(CH_ATUAL, orc); guardarNaLista(); pintarNum(); carregarTodos();
-        avisar(r.ja ? 'Já estava no Sankhya.' : 'Enviado. Em até 5 minutos vira pedido no Sankhya.');
+        avisar(r.ja ? 'Já estava no Sankhya.' : 'Enviado. Em até 5 minutos vira orçamento (TOP 900) no Sankhya.');
       }).catch(function () { b.disabled = false; avisar('Sem conexão. Tente de novo.'); });
     });
 
