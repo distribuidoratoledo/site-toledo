@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 1815,
+     "saldo": 1812,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 1815,
+       "saldo": 1812,
        "nova": 1
       },
       {
@@ -134,7 +134,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 261,
+       "saldo": 258,
        "nova": 1
       }
      ],
@@ -155,14 +155,14 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 425,
+     "saldo": 424,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 425,
+       "saldo": 424,
        "nova": 1
       },
       {
@@ -518,14 +518,14 @@
      "marca": "COMPACTOR",
      "preco": 1.5,
      "img": "produtos/569.jpg",
-     "saldo": 805,
+     "saldo": 804,
      "cores": [
       {
        "cod": 569,
        "cor": "Azul",
        "nome": "CANETA COMPACTOR-AZUL",
        "img": "produtos/569.jpg",
-       "saldo": 805,
+       "saldo": 804,
        "nova": 1
       },
       {
@@ -1184,7 +1184,7 @@
        "cor": "Preta",
        "nome": "CANETA JOCAR 1.0-PRETA",
        "img": "produtos/9370.jpg",
-       "saldo": 1149,
+       "saldo": 1134,
        "nova": 1
       },
       {
@@ -2982,7 +2982,7 @@
      "marca": "LEO E LEO",
      "preco": 0.9,
      "img": "produtos/15070.jpg",
-     "saldo": 288,
+     "saldo": 287,
      "nova": 1
     },
     {
@@ -3632,14 +3632,14 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6638.jpg",
-     "saldo": 184,
+     "saldo": 183,
      "cores": [
       {
        "cod": 6638,
        "cor": "Azul",
        "nome": "PINCEL ATOM.RECAR.MASTERPRINT-AZUL",
        "img": "produtos/6638.jpg",
-       "saldo": 184
+       "saldo": 183
       },
       {
        "cod": 6639,
@@ -4701,7 +4701,7 @@
      "marca": "TRIS",
      "preco": 8.9,
      "img": "produtos/14544.jpg",
-     "saldo": 29,
+     "saldo": 28,
      "nova": 1,
      "controle": [
       "LILAS",
@@ -9361,7 +9361,7 @@
      "marca": "SD",
      "preco": 0.5,
      "img": "produtos/13111.jpg",
-     "saldo": 845
+     "saldo": 797
     },
     {
      "cod": 12970,
@@ -11524,7 +11524,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14523.jpg",
-     "saldo": 226,
+     "saldo": 225,
      "nova": 1
     },
     {
@@ -11655,7 +11655,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/14619.jpg",
-     "saldo": 632,
+     "saldo": 631,
      "nova": 1
     },
     {
@@ -11846,7 +11846,7 @@
      "marca": "ADELBRAS",
      "preco": 8.9,
      "img": "produtos/1019.jpg",
-     "saldo": 92,
+     "saldo": 91,
      "nova": 1
     },
     {
@@ -12615,7 +12615,7 @@
      "marca": "JOCAR",
      "preco": 5.9,
      "img": "produtos/979.jpg",
-     "saldo": 39
+     "saldo": 27
     },
     {
      "cod": 6716,
@@ -13423,7 +13423,7 @@
      "marca": "MINASPEL",
      "preco": 1.5,
      "img": "produtos/5083.jpg",
-     "saldo": 42
+     "saldo": 40
     },
     {
      "cod": 740,
@@ -13753,7 +13753,7 @@
        "cor": "Azul Claro",
        "nome": "COLORSETE-AZUL CLARO",
        "img": "produtos/4181.jpg",
-       "saldo": 107,
+       "saldo": 105,
        "nova": 1
       },
       {
@@ -13761,7 +13761,7 @@
        "cor": "Azul Escuro",
        "nome": "COLORSETE-AZUL ESCURO",
        "img": "produtos/2039.jpg",
-       "saldo": 42,
+       "saldo": 40,
        "nova": 1
       },
       {
@@ -14470,7 +14470,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2140.jpg",
-     "saldo": 230
+     "saldo": 229
     },
     {
      "cod": 2141,
@@ -19048,7 +19048,7 @@
      "marca": "MP",
      "preco": 42.9,
      "img": "produtos/4919.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 4920,
@@ -19089,7 +19089,7 @@
      "marca": "CIPATEX",
      "preco": 9.9,
      "img": "produtos/2412.jpg",
-     "saldo": 134,
+     "saldo": 133,
      "un": "MT",
      "nova": 1
     },
@@ -24353,7 +24353,7 @@
        "cor": "Azul",
        "nome": "ARQUIVO MORTO (DUPLO)-AZUL",
        "img": "produtos/68.jpg",
-       "saldo": 177,
+       "saldo": 77,
        "nova": 1
       },
       {
@@ -25375,7 +25375,7 @@
      "marca": "TRIS",
      "preco": 9.9,
      "img": "produtos/12631.jpg",
-     "saldo": 52
+     "saldo": 50
     },
     {
      "cod": 14434,
@@ -27246,7 +27246,7 @@
      "marca": "REFLEX",
      "preco": 2.9,
      "img": "produtos/2581.jpg",
-     "saldo": 23
+     "saldo": 22
     }
    ]
   },
@@ -27677,7 +27677,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 4279,
+     "saldo": 4278,
      "nova": 1
     },
     {
@@ -28693,7 +28693,7 @@
      "marca": "ULTRA",
      "preco": 69.9,
      "img": "produtos/4037.jpg",
-     "saldo": 7,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -28823,7 +28823,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 225,
+     "saldo": 224,
      "nova": 1
     },
     {
@@ -28850,7 +28850,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1379,
+     "saldo": 1380,
      "nova": 1
     },
     {
@@ -28996,7 +28996,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 857,
+     "saldo": 855,
      "nova": 1
     },
     {
@@ -30418,7 +30418,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 636,
+     "saldo": 642,
      "nova": 1
     },
     {
@@ -31741,7 +31741,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2729.jpg",
-     "saldo": 159,
+     "saldo": 158,
      "un": "KG"
     },
     {
@@ -33659,7 +33659,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/7057.jpg",
-     "saldo": 72,
+     "saldo": 70,
      "nova": 1
     },
     {
