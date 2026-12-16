@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 803,
+     "saldo": 802,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 803,
+       "saldo": 802,
        "nova": 1
       },
       {
@@ -126,7 +126,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1830,
+       "saldo": 1829,
        "nova": 1
       },
       {
@@ -134,7 +134,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 112,
+       "saldo": 111,
        "nova": 1
       }
      ],
@@ -146,7 +146,7 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/7292.jpg",
-     "saldo": 88,
+     "saldo": 87,
      "nova": 1
     },
     {
@@ -155,14 +155,14 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 432,
+     "saldo": 431,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 432,
+       "saldo": 431,
        "nova": 1
       },
       {
@@ -170,7 +170,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 390,
+       "saldo": 389,
        "nova": 1
       },
       {
@@ -178,7 +178,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC FINE PLUS-VERMELHA",
        "img": "produtos/557.jpg",
-       "saldo": 379,
+       "saldo": 378,
        "nova": 1
       }
      ],
@@ -2080,6 +2080,15 @@
      "nova": 1
     },
     {
+     "cod": 15064,
+     "nome": "LAPIS 12CORES-LEO (PASTEL TREND)",
+     "marca": "LEO E LEO",
+     "preco": 8.9,
+     "img": "produtos/15064.jpg",
+     "saldo": 36,
+     "nova": 1
+    },
+    {
      "cod": 15062,
      "nome": "LAPIS 12CORES-LEO (TONS DE PELE)",
      "marca": "LEO E LEO",
@@ -2872,7 +2881,7 @@
      "marca": "FABER",
      "preco": 1.8,
      "img": "produtos/1671.jpg",
-     "saldo": 100,
+     "saldo": 99,
      "nova": 1
     },
     {
@@ -2916,7 +2925,16 @@
      "marca": "LEO E LEO",
      "preco": 4.9,
      "img": "produtos/14836.jpg",
-     "saldo": 58,
+     "saldo": 57,
+     "nova": 1
+    },
+    {
+     "cod": 15070,
+     "nome": "LAPIS ESCREVER LEO E LEO-UNICORNIO C/BORRACHA",
+     "marca": "LEO E LEO",
+     "preco": 0.9,
+     "img": "produtos/15070.jpg",
+     "saldo": 288,
      "nova": 1
     },
     {
@@ -3549,7 +3567,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.GROSSO JOCAR TOP-PRETO",
        "img": "produtos/2339.jpg",
-       "saldo": 198
+       "saldo": 197
       },
       {
        "cod": 9972,
@@ -4081,7 +4099,7 @@
      "marca": "FABER",
      "preco": 4.9,
      "img": "produtos/4463.jpg",
-     "saldo": 510,
+     "saldo": 509,
      "nova": 1
     },
     {
@@ -4280,7 +4298,7 @@
      "marca": "COMPACTOR",
      "preco": 9.9,
      "img": "produtos/14376.jpg",
-     "saldo": 101,
+     "saldo": 100,
      "nova": 1
     },
     {
@@ -4675,7 +4693,7 @@
      "marca": "FABER",
      "preco": 8.9,
      "img": "produtos/284.jpg",
-     "saldo": 19
+     "saldo": 18
     },
     {
      "cod": 10389,
@@ -5598,7 +5616,7 @@
      "marca": "SD",
      "preco": 13.9,
      "img": "produtos/13535.jpg",
-     "saldo": 12
+     "saldo": 11
     },
     {
      "cod": 13531,
@@ -5917,7 +5935,7 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/15441.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 10903,
@@ -6407,7 +6425,7 @@
      "marca": "TILIBRA",
      "preco": 27.9,
      "img": "produtos/15135.jpg",
-     "saldo": 10
+     "saldo": 8
     },
     {
      "cod": 14700,
@@ -7091,7 +7109,7 @@
      "marca": "CREDEAL",
      "preco": 27.9,
      "img": "produtos/15447.jpg",
-     "saldo": 8
+     "saldo": 6
     },
     {
      "cod": 15457,
@@ -11132,7 +11150,7 @@
      "marca": "ACRILEX",
      "preco": 4.9,
      "img": "produtos/835.jpg",
-     "saldo": 66,
+     "saldo": 65,
      "nova": 1
     },
     {
@@ -11689,7 +11707,7 @@
      "marca": "ADELBRAS",
      "preco": 8.9,
      "img": "produtos/1019.jpg",
-     "saldo": 95,
+     "saldo": 94,
      "nova": 1
     },
     {
@@ -13939,7 +13957,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 605,
+     "saldo": 603,
      "nova": 1
     },
     {
@@ -13975,7 +13993,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 30,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -15518,14 +15536,14 @@
      "marca": "PILOT",
      "preco": 15.9,
      "img": "produtos/2977.jpg",
-     "saldo": 44,
+     "saldo": 43,
      "cores": [
       {
        "cod": 2977,
        "cor": "Azul",
        "nome": "TINTA CARIMBO 42ML PILOT-AZUL",
        "img": "produtos/2977.jpg",
-       "saldo": 44
+       "saldo": 43
       },
       {
        "cod": 2978,
@@ -19191,6 +19209,23 @@
      "saldo": 41
     },
     {
+     "cod": 15088,
+     "nome": "TESOURA S/P LEO-PATRULHA CANINA",
+     "marca": "LEO E LEO",
+     "preco": 8.9,
+     "img": "produtos/15088.jpg",
+     "saldo": 36,
+     "nova": 1,
+     "controle": [
+      "AZUL",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "AZUL": 18,
+      "ROSA": 18
+     }
+    },
+    {
      "cod": 13291,
      "nome": "TESOURA S/P MAPED CORES",
      "marca": "MAPED",
@@ -19432,7 +19467,7 @@
        "cor": "Azul Celeste / Royal",
        "nome": "EVA GLITER-AZUL CELESTE/ROYAL",
        "img": "produtos/6665.jpg",
-       "saldo": 217,
+       "saldo": 215,
        "nova": 1
       },
       {
@@ -27350,7 +27385,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 582,
+     "saldo": 577,
      "nova": 1
     },
     {
@@ -30099,7 +30134,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 645,
+     "saldo": 643,
      "nova": 1
     },
     {
@@ -31220,7 +31255,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/3651.jpg",
-     "saldo": 268,
+     "saldo": 267,
      "un": "KG"
     },
     {
@@ -31229,7 +31264,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2710.jpg",
-     "saldo": 106,
+     "saldo": 105,
      "un": "KG"
     },
     {
@@ -31895,7 +31930,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 90
+     "saldo": 80
     },
     {
      "cod": 10972,
@@ -32820,7 +32855,7 @@
      "marca": "PRIMUS",
      "preco": 29.9,
      "img": "produtos/6646.jpg",
-     "saldo": 37,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -33366,7 +33401,7 @@
      "marca": "CROMUS",
      "preco": 3.9,
      "img": "produtos/2831.jpg",
-     "saldo": 97,
+     "saldo": 93,
      "nova": 1
     },
     {
@@ -34910,7 +34945,7 @@
      "marca": "PRIMUS",
      "preco": 24.9,
      "img": "produtos/1155.jpg",
-     "saldo": 85,
+     "saldo": 83,
      "nova": 1
     },
     {
@@ -35502,7 +35537,7 @@
      "marca": "MAMUTH",
      "preco": 6.9,
      "img": "produtos/1494.jpg",
-     "saldo": 163,
+     "saldo": 162,
      "nova": 1
     },
     {
@@ -35821,7 +35856,7 @@
      "marca": "SLIM PAPER",
      "preco": 39.9,
      "img": "produtos/7015.jpg",
-     "saldo": 10,
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -37999,7 +38034,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/11981.jpg",
-     "saldo": 662,
+     "saldo": 661,
      "nova": 1
     },
     {
