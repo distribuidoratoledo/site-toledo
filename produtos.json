@@ -155,14 +155,14 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 417,
+     "saldo": 416,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 417,
+       "saldo": 416,
        "nova": 1
       },
       {
@@ -170,7 +170,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 387,
+       "saldo": 386,
        "nova": 1
       },
       {
@@ -13610,7 +13610,7 @@
        "cor": "Transparente",
        "nome": "CELOFANE-TRANSPARENTE",
        "img": "produtos/757.jpg",
-       "saldo": 411,
+       "saldo": 408,
        "nova": 1
       },
       {
@@ -14173,7 +14173,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 994,
+     "saldo": 993,
      "nova": 1
     },
     {
@@ -14277,7 +14277,7 @@
      "marca": "OFF PAPER",
      "preco": 39.9,
      "img": "produtos/13498.jpg",
-     "saldo": 28,
+     "saldo": 27,
      "nova": 1
     },
     {
@@ -14558,7 +14558,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2148.jpg",
-     "saldo": 528,
+     "saldo": 527,
      "nova": 1
     },
     {
@@ -14575,7 +14575,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2150.jpg",
-     "saldo": 1066,
+     "saldo": 1065,
      "nova": 1
     },
     {
@@ -19636,6 +19636,14 @@
    "slug": "tnt-e-eva",
    "nome": "TNT e EVA",
    "itens": [
+    {
+     "cod": 1209,
+     "nome": "EVA ATOALHADO-LARANJA",
+     "marca": "MAKE+",
+     "preco": 6.5,
+     "img": "produtos/1209.jpg",
+     "saldo": 2
+    },
     {
      "cod": 5360,
      "nome": "EVA DECORADO-VAQUINHA",
@@ -27417,7 +27425,7 @@
       "AMARELO": 6,
       "AZUL": 5,
       "ROSA": 4,
-      "VERMELHO": 5
+      "VERMELHO": 4
      }
     },
     {
@@ -27638,7 +27646,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 549,
+     "saldo": 499,
      "nova": 1
     },
     {
@@ -28672,7 +28680,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 135,
+     "saldo": 132,
      "nova": 1
     },
     {
@@ -32999,7 +33007,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 49
+     "saldo": 48
     },
     {
      "cod": 4314,
@@ -33119,7 +33127,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 2105,
+     "saldo": 2075,
      "nova": 1
     },
     {
@@ -36172,7 +36180,7 @@
      "marca": "INTERFORTY",
      "preco": 21.9,
      "img": "produtos/2152.jpg",
-     "saldo": 277,
+     "saldo": 267,
      "nova": 1
     },
     {
@@ -37415,7 +37423,7 @@
      "marca": "LEO E LEO",
      "preco": 3.9,
      "img": "produtos/15081.jpg",
-     "saldo": 46,
+     "saldo": 45,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -37424,7 +37432,7 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 15,
+      "AZUL": 14,
       "LARANJA": 8,
       "PRETO": 15,
       "VERDE": 8
