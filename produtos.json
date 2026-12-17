@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 2179,
+     "saldo": 2173,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 2179,
+       "saldo": 2173,
        "nova": 1
       },
       {
@@ -198,7 +198,7 @@
      "marca": "NEW PEN",
      "preco": 3.9,
      "img": "produtos/14904.jpg",
-     "saldo": 56,
+     "saldo": 57,
      "nova": 1,
      "controle": [
       "1MM",
@@ -206,7 +206,7 @@
      ],
      "saldo_cor": {
       "1MM": 7,
-      "4MM": 49
+      "4MM": 50
      }
     },
     {
@@ -741,7 +741,7 @@
      "marca": "JOCAR",
      "preco": 2.5,
      "img": "produtos/10256.jpg",
-     "saldo": 11
+     "saldo": 12
     },
     {
      "cod": 10551,
@@ -869,7 +869,7 @@
      "marca": "MOLIN",
      "preco": 1.9,
      "img": "produtos/14462.jpg",
-     "saldo": 17,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -10924,7 +10924,7 @@
      "marca": "MOURE JAR",
      "preco": 19.9,
      "img": "produtos/3283.jpg",
-     "saldo": 21,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -11950,7 +11950,7 @@
      "marca": "JOCAR",
      "preco": 13.9,
      "img": "produtos/1518.jpg",
-     "saldo": 38,
+     "saldo": 37,
      "nova": 1
     },
     {
@@ -12442,7 +12442,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/6385.jpg",
-     "saldo": 374,
+     "saldo": 375,
      "nova": 1
     },
     {
@@ -12770,7 +12770,7 @@
      "marca": "MERCUR",
      "preco": 4.9,
      "img": "produtos/4212.jpg",
-     "saldo": 95,
+     "saldo": 94,
      "nova": 1
     },
     {
@@ -12915,7 +12915,7 @@
      "marca": "ACC",
      "preco": 13.9,
      "img": "produtos/1537.jpg",
-     "saldo": 396,
+     "saldo": 395,
      "nova": 1
     },
     {
@@ -16450,6 +16450,15 @@
      "nova": 1
     },
     {
+     "cod": 13708,
+     "nome": "ETIQUETADORA MX5500-LETRON",
+     "marca": "LETRON",
+     "preco": 59.9,
+     "img": "produtos/13708.jpg",
+     "saldo": 2,
+     "nova": 1
+    },
+    {
      "cod": 13371,
      "nome": "SELO CONVITE AMARELO 12MM C/210",
      "marca": "PIMACO",
@@ -19234,7 +19243,7 @@
      "marca": "JOCAR",
      "preco": 9.9,
      "img": "produtos/2958.jpg",
-     "saldo": 90,
+     "saldo": 89,
      "nova": 1
     },
     {
@@ -21873,15 +21882,6 @@
      "nova": 1
     },
     {
-     "cod": 14998,
-     "nome": "MALA VIAGEM LUXCEL-ENALDINHO PRETO",
-     "marca": "LUXCEL",
-     "preco": 324.9,
-     "img": "produtos/14998.jpg",
-     "saldo": 1,
-     "nova": 1
-    },
-    {
      "cod": 15018,
      "nome": "NECESSAIRE BOLSA LUXCEL-UP4YOU FITNESS PRETO",
      "marca": "LUXCEL",
@@ -23805,7 +23805,7 @@
      "marca": "SCRITY",
      "preco": 0.6,
      "img": "produtos/1041.jpg",
-     "saldo": 953,
+     "saldo": 903,
      "nova": 1
     },
     {
@@ -25230,7 +25230,7 @@
        "cor": "Colorido",
        "nome": "GIZ DELTA C/64 COLORIDO",
        "img": "produtos/6465.jpg",
-       "saldo": 24,
+       "saldo": 9,
        "nova": 1
       }
      ],
@@ -27637,7 +27637,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 469,
+     "saldo": 444,
      "nova": 1
     },
     {
@@ -28783,7 +28783,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 221,
+     "saldo": 220,
      "nova": 1
     },
     {
@@ -28792,7 +28792,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1501,
+     "saldo": 1500,
      "nova": 1
     },
     {
@@ -28828,7 +28828,7 @@
      "marca": "COPOBRAS",
      "preco": 39.9,
      "img": "produtos/2489.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -28956,7 +28956,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 837,
+     "saldo": 801,
      "nova": 1
     },
     {
@@ -29188,7 +29188,7 @@
      "marca": "ULTRA",
      "preco": 11.9,
      "img": "produtos/15026.jpg",
-     "saldo": 627,
+     "saldo": 626,
      "nova": 1
     },
     {
@@ -29214,7 +29214,7 @@
      "marca": "ULTRA",
      "preco": 15.9,
      "img": "produtos/4573.jpg",
-     "saldo": 407,
+     "saldo": 406,
      "nova": 1
     },
     {
@@ -31938,7 +31938,7 @@
      "marca": "KROMASA",
      "preco": 1.7,
      "img": "produtos/2807.jpg",
-     "saldo": 414
+     "saldo": 404
     },
     {
      "cod": 2808,
@@ -32076,7 +32076,7 @@
      "marca": "GRESPAN",
      "preco": 3.9,
      "img": "produtos/7177.jpg",
-     "saldo": 175,
+     "saldo": 173,
      "nova": 1
     },
     {
@@ -32486,7 +32486,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1841,
+     "saldo": 1836,
      "un": "KG",
      "nova": 1
     },
@@ -32496,7 +32496,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 775,
+     "saldo": 770,
      "un": "KG",
      "nova": 1
     },
@@ -32516,7 +32516,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 535,
+     "saldo": 534,
      "un": "KG",
      "nova": 1
     },
@@ -34654,7 +34654,7 @@
      "marca": "GERSELE",
      "preco": 29.9,
      "img": "produtos/265.jpg",
-     "saldo": 23,
+     "saldo": 15,
      "un": "KG",
      "nova": 1
     },
@@ -34907,7 +34907,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 916,
+     "saldo": 866,
      "nova": 1
     },
     {
@@ -35810,7 +35810,7 @@
      "marca": "-",
      "preco": 23.9,
      "img": "produtos/2669.jpg",
-     "saldo": 21,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -36086,7 +36086,7 @@
      "marca": "NEVE",
      "preco": 29.9,
      "img": "produtos/15179.jpg",
-     "saldo": 12,
+     "saldo": 11,
      "nova": 1
     },
     {
@@ -36095,7 +36095,7 @@
      "marca": "NEVE",
      "preco": 40.9,
      "img": "produtos/15180.jpg",
-     "saldo": 12,
+     "saldo": 11,
      "nova": 1
     },
     {
@@ -38244,7 +38244,7 @@
        "cor": "Verde",
        "nome": "MARCA TEXTO JOCAR PASTEL MINI PICOLE-VERDE",
        "img": "produtos/10384.jpg",
-       "saldo": 14
+       "saldo": 15
       }
      ]
     },
@@ -38499,7 +38499,7 @@
      "marca": "TRIS",
      "preco": 1.5,
      "img": "produtos/11735.jpg",
-     "saldo": 30,
+     "saldo": 36,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -38510,12 +38510,12 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AMARELO": 10,
-      "AZUL": 1,
-      "LARANJA": 12,
-      "LILAS": 2,
-      "ROSA": 1,
-      "VERDE": 4
+      "AMARELO": 11,
+      "AZUL": 2,
+      "LARANJA": 13,
+      "LILAS": 3,
+      "ROSA": 2,
+      "VERDE": 5
      }
     },
     {
