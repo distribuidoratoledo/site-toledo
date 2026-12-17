@@ -2885,6 +2885,985 @@
    "nome": "Centro Educacional Primeiros Passos",
    "listas": [
     {
+     "original": "listas/originais/primeirospassos-maternal1.pdf",
+     "id": "primeirospassos-maternal1",
+     "ano": "Maternal 1",
+     "orcamento": 674867,
+     "itens": [
+      {
+       "descricao": "1 caderno pequeno para recado",
+       "qtd": 1,
+       "cod": 12449,
+       "produto": "CADERNO PEQ. CD 48F (VERMELHO)",
+       "marca": "CREDEAL",
+       "preco": 5.9,
+       "obs": "Caderno pequeno capa dura 48 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12449.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 cola branca grande",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 glitter em pó (purpurina)",
+       "qtd": 1,
+       "cod": 2581,
+       "produto": "PURPURINA PRATA C/3GR",
+       "marca": "REFLEX",
+       "preco": 2.9,
+       "obs": "Purpurina prata 3 g (a escola não diz a cor; a ouro está sem estoque).",
+       "foto": "listas/fotos/2581.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel fotográfico com 20 folhas",
+       "qtd": 1,
+       "cod": 2099,
+       "produto": "PAPEL FOTO A4-180GR C/20-MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 12.9,
+       "obs": "Papel foto Masterprint A4 180 g com 20 folhas.",
+       "foto": "listas/fotos/2099.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel fotográfico adesivo",
+       "qtd": 1,
+       "cod": 6495,
+       "produto": "PAPEL FOTO A4-(ADESIVO) 130GR C/20-MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 19.9,
+       "obs": "Papel foto adesivo Masterprint A4 com 20 folhas.",
+       "foto": "listas/fotos/6495.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 livro de história de acordo com a faixa etária (de preferência com folhas grossas)",
+       "qtd": 1,
+       "cod": 14658,
+       "produto": "LIVRO INFANTIL-HISTORIAS ENCANTADAS",
+       "marca": "TODO LIVRO",
+       "preco": 1.5,
+       "obs": "Livro infantil Histórias Encantadas (não temos livro de plástico ou de folhas grossas).",
+       "foto": "listas/fotos/14658.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "100 folhas 40 kg",
+       "qtd": 2,
+       "cod": 5986,
+       "produto": "PAPEL 40KG A4 C/50-BRANCO CHAMEQUINHO",
+       "preco": 16.9,
+       "obs": "Papel 40 kg A4 Chamequinho com 50 folhas: 2 pacotes.",
+       "foto": "listas/fotos/5986.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "300 folhas de ofício branca A4",
+       "qtd": 3,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas: 3 pacotes.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 envelopes pardos A4",
+       "qtd": 2,
+       "cod": 1049,
+       "produto": "ENVELOPE KRAFT 229X324 (SKN 032)",
+       "marca": "SCRITY",
+       "preco": 0.5,
+       "obs": "Envelope kraft 229 x 324 mm.",
+       "foto": "listas/fotos/1049.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 EVA com glitter (azul e dourado): azul",
+       "qtd": 1,
+       "cod": 4829,
+       "produto": "EVA GLITER-AZUL CLARO",
+       "marca": "LEOARTE",
+       "preco": 3.9,
+       "obs": "EVA com glitter azul claro.",
+       "foto": "listas/fotos/4829.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 EVA com glitter (azul e dourado): dourado",
+       "qtd": 1,
+       "cod": 1220,
+       "produto": "EVA GLITER-OURO",
+       "preco": 3.9,
+       "obs": "EVA com glitter ouro.",
+       "foto": "listas/fotos/1220.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "5 bastões de cola quente fina",
+       "qtd": 1,
+       "cod": 11832,
+       "produto": "REFIL COLA QUENTE FINO C/8",
+       "marca": "IBEL",
+       "preco": 9.9,
+       "obs": "Refil de cola quente fino, pacote com 8 bastões.",
+       "foto": "listas/fotos/11832.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 fita dupla face",
+       "qtd": 1,
+       "cod": 1019,
+       "produto": "FITA DUPLA FACE 12X30MT",
+       "marca": "ADELBRAS",
+       "preco": 8.9,
+       "obs": "Fita dupla face 12 mm x 30 m.",
+       "foto": "listas/fotos/1019.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caixa de lápis de colorir jumbo (sugestão Leo e Leo, Cis, Faber-Castell)",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 bolsinha para guardar os lápis",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F-ROSA",
+       "marca": "DAC",
+       "preco": 12.9,
+       "obs": "Estojo DAC 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Uso pessoal"
+      },
+      {
+       "descricao": "1 rolo de fitilho",
+       "qtd": 1,
+       "cod": 1321,
+       "produto": "FITILHO 50MT BRANCO",
+       "marca": "EMFESTA",
+       "preco": 3.9,
+       "obs": "Fitilho 50 m branco.",
+       "foto": "listas/fotos/1321.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 lastex",
+       "qtd": 1,
+       "cod": 1716,
+       "produto": "LASTEX C/10M-BRANCO",
+       "marca": "COATS",
+       "preco": 4.0,
+       "obs": "Lastex branco 10 m.",
+       "foto": "listas/fotos/1716.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 rolos de papel crepom (vermelho, amarelo e verde): vermelho",
+       "qtd": 1,
+       "cod": 2081,
+       "produto": "CREPOM VERMELHO",
+       "preco": 1.9,
+       "obs": "Crepom vermelho (a escola pede 2 rolos e cita 3 cores).",
+       "foto": "listas/fotos/2081.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 rolos de papel crepom (vermelho, amarelo e verde): amarelo",
+       "qtd": 1,
+       "cod": 2068,
+       "produto": "CREPOM AMARELO",
+       "preco": 1.9,
+       "obs": "Crepom amarelo. O verde também temos.",
+       "foto": "listas/fotos/2068.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pote de tinta guache preta",
+       "qtd": 1,
+       "cod": 3025,
+       "produto": "GUACHE 250ML ACRILEX-PRETO",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml preto.",
+       "foto": "listas/fotos/3025.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 quebra-cabeça ou jogo da memória de madeira (máximo 12 peças)",
+       "qtd": 1,
+       "cod": 10192,
+       "produto": "QUEBRA CABEÇA DINOSSAUROS C/30PÇ",
+       "marca": "PAIS&FILHO",
+       "preco": 21.9,
+       "obs": "Quebra-cabeça dinossauros com 30 peças (não temos de madeira com até 12 peças).",
+       "foto": "listas/fotos/10192.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "4 caixas de massa de modelar à base de amido com 12 unidades (sugestão Acrilex)",
+       "qtd": 4,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 brinquedo pedagógico com peças de montar (peças grandes)",
+       "qtd": 1,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças.",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 cola glitter verde ou vermelha",
+       "qtd": 1,
+       "cod": 7704,
+       "produto": "COLA GLITTER VERDE 23GR-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 4.9,
+       "obs": "Cola glitter Acrilex 23 g verde (a vermelha também temos).",
+       "foto": "listas/fotos/7704.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "3 colas coloridas (verde, amarelo ou vermelha)",
+       "qtd": 1,
+       "cod": 3321,
+       "produto": "COLA COLORIDA C/4 ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Cola colorida Acrilex, caixa com 4 cores (não vendemos avulsa).",
+       "foto": "listas/fotos/3321.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 durex largo",
+       "qtd": 1,
+       "cod": 1032,
+       "produto": "DUREX 24X50MT",
+       "preco": 2.5,
+       "obs": "Fita adesiva transparente 24 mm x 50 m.",
+       "foto": "listas/fotos/1032.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "3 fitas crepe",
+       "qtd": 3,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Material escolar"
+      }
+     ],
+     "observacoes": [
+      "Todo o material de uso individual deve ser identificado com o nome do aluno.",
+      "O material deve ser entregue na primeira semana de aula (a escola pede para não entregar no primeiro dia).",
+      "O material é usado durante o ano letivo e não é devolvido no final do ano.",
+      "Os materiais de higiene pessoal vão na mochila diariamente."
+     ],
+     "idade": "1 ano"
+    },
+    {
+     "original": "listas/originais/primeirospassos-maternal2.pdf",
+     "id": "primeirospassos-maternal2",
+     "ano": "Maternal 2",
+     "orcamento": 674868,
+     "itens": [
+      {
+       "descricao": "1 caderno pequeno para recado",
+       "qtd": 1,
+       "cod": 12449,
+       "produto": "CADERNO PEQ. CD 48F (VERMELHO)",
+       "marca": "CREDEAL",
+       "preco": 5.9,
+       "obs": "Caderno pequeno capa dura 48 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12449.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor jumbo triangular",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo triangular com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "4 caixas de massa de modelar à base de amido com 12 unidades (sugestão Acrilex)",
+       "qtd": 4,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 brinquedo pedagógico com peças grandes para 2 anos (bloco de montar)",
+       "qtd": 1,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças.",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 envelopes pardos A4",
+       "qtd": 2,
+       "cod": 1049,
+       "produto": "ENVELOPE KRAFT 229X324 (SKN 032)",
+       "marca": "SCRITY",
+       "preco": 0.5,
+       "obs": "Envelope kraft 229 x 324 mm.",
+       "foto": "listas/fotos/1049.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "400 folhas A4",
+       "qtd": 4,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas: 4 pacotes.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel 40 kg A4",
+       "qtd": 1,
+       "cod": 5986,
+       "produto": "PAPEL 40KG A4 C/50-BRANCO CHAMEQUINHO",
+       "preco": 16.9,
+       "obs": "Papel 40 kg A4 Chamequinho com 50 folhas.",
+       "foto": "listas/fotos/5986.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel 60 kg A3",
+       "qtd": 1,
+       "cod": 6844,
+       "produto": "PAPEL 60KG A3 C/50FL-GRIFFE",
+       "marca": "MINASPEL",
+       "preco": 29.9,
+       "obs": "Papel 60 kg A3 Griffe com 50 folhas.",
+       "foto": "listas/fotos/6844.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "5 bastões de cola quente fina",
+       "qtd": 1,
+       "cod": 11832,
+       "produto": "REFIL COLA QUENTE FINO C/8",
+       "marca": "IBEL",
+       "preco": 9.9,
+       "obs": "Refil de cola quente fino, pacote com 8 bastões.",
+       "foto": "listas/fotos/11832.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 metro de TNT preto",
+       "qtd": 1,
+       "cod": 3065,
+       "produto": "TNT PRETO",
+       "preco": 1.8,
+       "obs": "TNT preto, vendido por metro.",
+       "foto": "listas/fotos/3065.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 livro de história de acordo com a faixa etária, 2 anos (de preferência com folhas grossas)",
+       "qtd": 1,
+       "cod": 14658,
+       "produto": "LIVRO INFANTIL-HISTORIAS ENCANTADAS",
+       "marca": "TODO LIVRO",
+       "preco": 1.5,
+       "obs": "Livro infantil Histórias Encantadas (não temos livro de plástico ou de folhas grossas).",
+       "foto": "listas/fotos/14658.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 cola branca 90 g",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 fitas crepe",
+       "qtd": 2,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 colas glitter (dourada e vermelha): dourada",
+       "qtd": 1,
+       "cod": 835,
+       "produto": "COLA GLITTER OURO 23GR-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 4.9,
+       "obs": "Cola glitter Acrilex 23 g ouro.",
+       "foto": "listas/fotos/835.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 colas glitter (dourada e vermelha): vermelha",
+       "qtd": 1,
+       "cod": 837,
+       "produto": "COLA GLITTER VERMELHA 23GR-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 4.9,
+       "obs": "Cola glitter Acrilex 23 g vermelha.",
+       "foto": "listas/fotos/837.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 papéis crepom (verde e amarelo): verde",
+       "qtd": 1,
+       "cod": 2079,
+       "produto": "CREPOM VERDE BANDEIRA",
+       "preco": 1.9,
+       "obs": "Crepom verde bandeira.",
+       "foto": "listas/fotos/2079.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 papéis crepom (verde e amarelo): amarelo",
+       "qtd": 1,
+       "cod": 2068,
+       "produto": "CREPOM AMARELO",
+       "preco": 1.9,
+       "obs": "Crepom amarelo.",
+       "foto": "listas/fotos/2068.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 folhas de EVA com glitter (azul e branco): azul",
+       "qtd": 1,
+       "cod": 4829,
+       "produto": "EVA GLITER-AZUL CLARO",
+       "marca": "LEOARTE",
+       "preco": 3.9,
+       "obs": "EVA com glitter azul claro.",
+       "foto": "listas/fotos/4829.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 folhas de EVA com glitter (azul e branco): branco",
+       "qtd": 1,
+       "cod": 1217,
+       "produto": "EVA GLITER-BRANCO",
+       "marca": "LEO/DUB",
+       "preco": 3.9,
+       "obs": "EVA com glitter branco.",
+       "foto": "listas/fotos/1217.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 lastex",
+       "qtd": 1,
+       "cod": 1716,
+       "produto": "LASTEX C/10M-BRANCO",
+       "marca": "COATS",
+       "preco": 4.0,
+       "obs": "Lastex branco 10 m.",
+       "foto": "listas/fotos/1716.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 folhas de EVA (verde e amarelo): verde",
+       "qtd": 1,
+       "cod": 7675,
+       "produto": "EVA LISO-VERDE ESCURO",
+       "marca": "LEOARTE",
+       "preco": 1.5,
+       "obs": "EVA liso verde escuro.",
+       "foto": "listas/fotos/7675.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 folhas de EVA (verde e amarelo): amarelo",
+       "qtd": 1,
+       "cod": 1228,
+       "produto": "EVA LISO-AMARELO",
+       "marca": "LEOARTE",
+       "preco": 1.5,
+       "obs": "EVA liso amarelo.",
+       "foto": "listas/fotos/1228.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel fotográfico com 20 folhas",
+       "qtd": 1,
+       "cod": 2099,
+       "produto": "PAPEL FOTO A4-180GR C/20-MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 12.9,
+       "obs": "Papel foto Masterprint A4 180 g com 20 folhas.",
+       "foto": "listas/fotos/2099.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel fotográfico adesivo",
+       "qtd": 1,
+       "cod": 6495,
+       "produto": "PAPEL FOTO A4-(ADESIVO) 130GR C/20-MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 19.9,
+       "obs": "Papel foto adesivo Masterprint A4 com 20 folhas.",
+       "foto": "listas/fotos/6495.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de palito de picolé com 50",
+       "qtd": 1,
+       "cod": 1999,
+       "produto": "PALITO PICOLE COLORIDO C/50",
+       "marca": "ASSETE",
+       "preco": 8.9,
+       "obs": "Palito de picolé colorido com 50.",
+       "foto": "listas/fotos/1999.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 tinta guache marrom",
+       "qtd": 1,
+       "cod": 3024,
+       "produto": "GUACHE 250ML ACRILEX-MARROM",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml marrom.",
+       "foto": "listas/fotos/3024.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Pacote de papel colorset vermelho",
+       "qtd": 1,
+       "cod": 2065,
+       "produto": "COLORSETE A4 C/50 VERMELHO",
+       "marca": "GRIFFE",
+       "preco": 15.9,
+       "obs": "Colorsete A4 vermelho com 50 folhas.",
+       "foto": "listas/fotos/2065.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 garrafinha para água",
+       "qtd": 1,
+       "cod": 14685,
+       "produto": "GARRAFINHA ESCOLAR 350ML-VENEZA CORES",
+       "marca": "TIBA",
+       "preco": 9.9,
+       "obs": "Garrafinha escolar 350 ml Veneza. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14685.jpg",
+       "grupo": "Uso pessoal"
+      },
+      {
+       "descricao": "1 durex largo",
+       "qtd": 1,
+       "cod": 1032,
+       "produto": "DUREX 24X50MT",
+       "preco": 2.5,
+       "obs": "Fita adesiva transparente 24 mm x 50 m.",
+       "foto": "listas/fotos/1032.jpg",
+       "grupo": "Material escolar"
+      }
+     ],
+     "observacoes": [
+      "Todo o material de uso individual deve ser identificado com o nome do aluno.",
+      "O material deve ser entregue na primeira semana de aula (a escola pede para não entregar no primeiro dia).",
+      "O material é usado durante o ano letivo e não é devolvido no final do ano.",
+      "Os materiais de higiene pessoal vão na mochila diariamente."
+     ],
+     "idade": "2 anos"
+    },
+    {
+     "original": "listas/originais/primeirospassos-maternal3.pdf",
+     "id": "primeirospassos-maternal3",
+     "ano": "Maternal 3",
+     "orcamento": 674869,
+     "itens": [
+      {
+       "descricao": "3 cadernos de capa dura sem pauta, 96 páginas (aula, para casa e inglês)",
+       "qtd": 3,
+       "cod": 417,
+       "produto": "CADERNO CD S/P 80F TILIBRA (AZUL)",
+       "marca": "TILIBRA",
+       "preco": 11.9,
+       "obs": "Caderno capa dura sem pauta Tilibra 80 folhas, azul ou vermelho.",
+       "foto": "listas/fotos/417.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pasta de arquivo grossa, com alça",
+       "qtd": 1,
+       "cod": 1805,
+       "produto": "MALETA ESCOLAR 4CM-AZUL",
+       "marca": "POLIBRAS",
+       "preco": 19.9,
+       "obs": "Maleta escolar 4 cm. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/1805.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 tesoura com ponta arredondada",
+       "qtd": 1,
+       "cod": 15547,
+       "produto": "TESOURA S/P NX13C/MASTER. CORES",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15547.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 cola glitter",
+       "qtd": 1,
+       "cod": 837,
+       "produto": "COLA GLITTER VERMELHA 23GR-ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 4.9,
+       "obs": "Cola glitter Acrilex 23 g. Cor de amostra: temos vermelha, verde, azul, ouro e prata.",
+       "foto": "listas/fotos/837.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor jumbo triangular",
+       "qtd": 1,
+       "cod": 13745,
+       "produto": "LAPIS 12CORES-MAPED (JUMBO)",
+       "marca": "MAPED",
+       "preco": 19.9,
+       "obs": "Lápis de cor Maped jumbo triangular com 12 cores.",
+       "foto": "listas/fotos/13745.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 apontador para lápis jumbo",
+       "qtd": 1,
+       "cod": 14145,
+       "produto": "APONTADOR LEO 2F C/D JUMBO OVAL-CORES",
+       "marca": "LEO E LEO",
+       "preco": 2.5,
+       "obs": "Apontador Leo e Leo jumbo com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14145.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 lápis de escrever jumbo triangular",
+       "qtd": 1,
+       "cod": 7862,
+       "produto": "LAPIS ESCREVER MAPED JUMBO",
+       "marca": "MAPED",
+       "preco": 2.9,
+       "obs": "Lápis de escrever Maped jumbo.",
+       "foto": "listas/fotos/7862.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 borracha branca média",
+       "qtd": 1,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "4 caixas de massa de modelar à base de amido com 12 unidades (sugestão Acrilex)",
+       "qtd": 4,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 brinquedo pedagógico grande (ex.: quebra-cabeça 6 peças, jogo da memória)",
+       "qtd": 1,
+       "cod": 10192,
+       "produto": "QUEBRA CABEÇA DINOSSAUROS C/30PÇ",
+       "marca": "PAIS&FILHO",
+       "preco": 21.9,
+       "obs": "Quebra-cabeça dinossauros com 30 peças (não temos o de 6 peças).",
+       "foto": "listas/fotos/10192.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 brinquedo de peças de encaixe",
+       "qtd": 1,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças.",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 livro de história de acordo com a faixa etária (3 anos)",
+       "qtd": 1,
+       "cod": 14658,
+       "produto": "LIVRO INFANTIL-HISTORIAS ENCANTADAS",
+       "marca": "TODO LIVRO",
+       "preco": 1.5,
+       "obs": "Livro infantil Histórias Encantadas (não temos livro de plástico ou de folhas grossas).",
+       "foto": "listas/fotos/14658.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "400 folhas A4",
+       "qtd": 4,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas: 4 pacotes.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 rolo de papel crepom vermelho",
+       "qtd": 1,
+       "cod": 2081,
+       "produto": "CREPOM VERMELHO",
+       "preco": 1.9,
+       "obs": "Crepom vermelho.",
+       "foto": "listas/fotos/2081.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 EVA liso (azul ou vermelho)",
+       "qtd": 1,
+       "cod": 1244,
+       "produto": "EVA LISO-VERMELHO",
+       "marca": "LEO/DUB",
+       "preco": 1.5,
+       "obs": "EVA liso vermelho (o azul também temos).",
+       "foto": "listas/fotos/1244.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "3 envelopes pardos A4",
+       "qtd": 3,
+       "cod": 1049,
+       "produto": "ENVELOPE KRAFT 229X324 (SKN 032)",
+       "marca": "SCRITY",
+       "preco": 0.5,
+       "obs": "Envelope kraft 229 x 324 mm.",
+       "foto": "listas/fotos/1049.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 durex largo",
+       "qtd": 1,
+       "cod": 1032,
+       "produto": "DUREX 24X50MT",
+       "preco": 2.5,
+       "obs": "Fita adesiva transparente 24 mm x 50 m.",
+       "foto": "listas/fotos/1032.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caderno para recados",
+       "qtd": 1,
+       "cod": 12449,
+       "produto": "CADERNO PEQ. CD 48F (VERMELHO)",
+       "marca": "CREDEAL",
+       "preco": 5.9,
+       "obs": "Caderno pequeno capa dura 48 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12449.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pasta catálogo com 100 folhas",
+       "qtd": 1,
+       "cod": 6196,
+       "produto": "PASTA CATALOGO PRETA C/100",
+       "preco": 37.9,
+       "obs": "Pasta catálogo preta com 100 plásticos.",
+       "foto": "listas/fotos/6196.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pincel para pintura chato nº 10 ou 12",
+       "qtd": 1,
+       "cod": 6378,
+       "produto": "PINCEL CHATO 10",
+       "marca": "TIGRE",
+       "preco": 2.5,
+       "obs": "Pincel chato nº 10.",
+       "foto": "listas/fotos/6378.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caixa de caneta hidrográfica com 12 (sugestão Compactor)",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores (não temos a Compactor).",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 metros de papel kraft",
+       "qtd": 2,
+       "cod": 2112,
+       "produto": "PAPEL KRAFT 1,20MT/80G (BOBINA)",
+       "marca": "MG PAPEL",
+       "preco": 2.0,
+       "obs": "Papel kraft 1,20 m, vendido por metro.",
+       "foto": "listas/fotos/2112.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 tinta guache azul",
+       "qtd": 1,
+       "cod": 5764,
+       "produto": "GUACHE 250ML ACRILEX-AZUL",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml azul.",
+       "foto": "listas/fotos/5764.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 fita dupla face",
+       "qtd": 1,
+       "cod": 1019,
+       "produto": "FITA DUPLA FACE 12X30MT",
+       "marca": "ADELBRAS",
+       "preco": 8.9,
+       "obs": "Fita dupla face 12 mm x 30 m.",
+       "foto": "listas/fotos/1019.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caixa de giz de cera",
+       "qtd": 1,
+       "cod": 1472,
+       "produto": "GIZAO CERA ACRILEX C/12",
+       "marca": "ACRILEX",
+       "preco": 9.9,
+       "obs": "Gizão de cera Acrilex com 12 cores.",
+       "foto": "listas/fotos/1472.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "5 bastões de cola quente",
+       "qtd": 1,
+       "cod": 11832,
+       "produto": "REFIL COLA QUENTE FINO C/8",
+       "marca": "IBEL",
+       "preco": 9.9,
+       "obs": "Refil de cola quente fino, pacote com 8 bastões.",
+       "foto": "listas/fotos/11832.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 EVA com glitter (prata, vermelho, azul, amarelo ou branco)",
+       "qtd": 1,
+       "cod": 1221,
+       "produto": "EVA GLITER-PRATA",
+       "marca": "LEO/DUB",
+       "preco": 3.9,
+       "obs": "EVA com glitter prata (as outras cores também temos).",
+       "foto": "listas/fotos/1221.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel fotográfico com 20 folhas",
+       "qtd": 1,
+       "cod": 2099,
+       "produto": "PAPEL FOTO A4-180GR C/20-MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 12.9,
+       "obs": "Papel foto Masterprint A4 180 g com 20 folhas.",
+       "foto": "listas/fotos/2099.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel glitter imprimível",
+       "qtd": 1,
+       "cod": 15558,
+       "produto": "PAPEL A4-(GLITTER IMPRIMIVEL) 250GR C/10-OFF PAPER",
+       "marca": "OFF PAPER",
+       "preco": 22.9,
+       "obs": "Papel glitter imprimível A4 250 g branco Off Paper, pacote com 10 folhas.",
+       "foto": "listas/fotos/15558.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 fitas crepe",
+       "qtd": 2,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Material escolar"
+      }
+     ],
+     "observacoes": [
+      "Todo o material de uso individual deve ser identificado com o nome do aluno.",
+      "O material deve ser entregue na primeira semana de aula (a escola pede para não entregar no primeiro dia).",
+      "O material é usado durante o ano letivo e não é devolvido no final do ano.",
+      "Os materiais de higiene pessoal vão na mochila diariamente."
+     ],
+     "idade": "3 anos"
+    },
+    {
+     "original": "listas/originais/primeirospassos-periodo1.pdf",
      "id": "primeirospassos-periodo1",
      "ano": "1º Período",
      "orcamento": 674705,
@@ -3257,6 +4236,515 @@
       "Os materiais de higiene pessoal vão na mochila diariamente."
      ],
      "idade": "4 anos"
+    },
+    {
+     "original": "listas/originais/primeirospassos-periodo2.pdf",
+     "id": "primeirospassos-periodo2",
+     "ano": "2º Período",
+     "orcamento": 674870,
+     "itens": [
+      {
+       "descricao": "1 pacote de papel 40 kg A4",
+       "qtd": 1,
+       "cod": 5986,
+       "produto": "PAPEL 40KG A4 C/50-BRANCO CHAMEQUINHO",
+       "preco": 16.9,
+       "obs": "Papel 40 kg A4 Chamequinho com 50 folhas.",
+       "foto": "listas/fotos/5986.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "500 folhas de papel ofício A4 branca",
+       "qtd": 1,
+       "cod": 2014,
+       "produto": "PAPEL A4 C/500 PAPEX",
+       "marca": "PAPEX",
+       "preco": 26.9,
+       "obs": "Papel A4 Papex com 500 folhas.",
+       "foto": "listas/fotos/2014.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "3 cadernos brochurão capa dura sem pauta, 96 folhas",
+       "qtd": 3,
+       "cod": 417,
+       "produto": "CADERNO CD S/P 80F TILIBRA (AZUL)",
+       "marca": "TILIBRA",
+       "preco": 11.9,
+       "obs": "Caderno capa dura sem pauta Tilibra 80 folhas, azul ou vermelho (não temos o de 96 folhas sem pauta).",
+       "foto": "listas/fotos/417.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 cadernos brochurão com pauta, 80 folhas (Alibombom vermelho)",
+       "qtd": 2,
+       "cod": 366,
+       "produto": "CADERNO ALIBOM. CD 80F-VERMELHO",
+       "marca": "MAXIMA",
+       "preco": 15.9,
+       "obs": "Caderno Alibombom Tilibra capa dura 80 folhas vermelho.",
+       "foto": "listas/fotos/366.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "4 lápis pretos nº 2",
+       "qtd": 4,
+       "cod": 7698,
+       "produto": "LAPIS ESCREVER ACRILEX",
+       "marca": "ACRILEX",
+       "preco": 0.8,
+       "obs": "Lápis de escrever Acrilex.",
+       "foto": "listas/fotos/7698.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 borrachas brancas",
+       "qtd": 2,
+       "cod": 276,
+       "produto": "BORRACHA MERCUR 20",
+       "marca": "MERCUR",
+       "preco": 1.8,
+       "obs": "Borracha Mercur 20.",
+       "foto": "listas/fotos/276.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 apontador com reservatório",
+       "qtd": 1,
+       "cod": 15336,
+       "produto": "APONTADOR LEO C/D BLOCO 40 PASTEL-CORES",
+       "marca": "LEO E LEO",
+       "preco": 0.9,
+       "obs": "Apontador Leo com depósito. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15336.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caixa de lápis de cor",
+       "qtd": 1,
+       "cod": 13608,
+       "produto": "LAPIS 12CORES-TILIBRA",
+       "marca": "TILIBRA",
+       "preco": 8.9,
+       "obs": "Lápis de cor Tilibra 12 cores.",
+       "foto": "listas/fotos/13608.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Colas brancas 90 g",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g (a escola não diz a quantidade).",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 tesoura sem ponta",
+       "qtd": 1,
+       "cod": 15547,
+       "produto": "TESOURA S/P NX13C/MASTER. CORES",
+       "marca": "NX13C/MAST",
+       "preco": 3.9,
+       "obs": "Tesoura sem ponta Masterprint. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/15547.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 bolsinha",
+       "qtd": 1,
+       "cod": 8223,
+       "produto": "ESTOJO DAC 1F-ROSA",
+       "marca": "DAC",
+       "preco": 12.9,
+       "obs": "Estojo DAC 1 zíper. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/8223.jpg",
+       "grupo": "Uso pessoal"
+      },
+      {
+       "descricao": "4 caixas de massa de modelar",
+       "qtd": 4,
+       "cod": 1877,
+       "produto": "MASSA MODELAR ACRILEX C/12 (SOFT)",
+       "marca": "ACRILEX",
+       "preco": 7.9,
+       "obs": "Massa de modelar Acrilex soft com 12.",
+       "foto": "listas/fotos/1877.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 bastões finos de cola quente",
+       "qtd": 1,
+       "cod": 11832,
+       "produto": "REFIL COLA QUENTE FINO C/8",
+       "marca": "IBEL",
+       "preco": 9.9,
+       "obs": "Refil de cola quente fino, pacote com 8 bastões.",
+       "foto": "listas/fotos/11832.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pasta catálogo com 50 folhas",
+       "qtd": 1,
+       "cod": 6195,
+       "produto": "PASTA CATALOGO PRETA C/50",
+       "marca": "ACP",
+       "preco": 25.9,
+       "obs": "Pasta catálogo preta com 50 plásticos.",
+       "foto": "listas/fotos/6195.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pasta com alça (opcional)",
+       "qtd": 1,
+       "cod": 1805,
+       "produto": "MALETA ESCOLAR 4CM-AZUL",
+       "marca": "POLIBRAS",
+       "preco": 19.9,
+       "obs": "Maleta escolar 4 cm. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/1805.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 fitas crepe",
+       "qtd": 2,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 caderno para recados pequeno",
+       "qtd": 1,
+       "cod": 12449,
+       "produto": "CADERNO PEQ. CD 48F (VERMELHO)",
+       "marca": "CREDEAL",
+       "preco": 5.9,
+       "obs": "Caderno pequeno capa dura 48 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12449.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 livro infantil para crianças de 5 anos (para ficar na escola)",
+       "qtd": 1,
+       "cod": 14658,
+       "produto": "LIVRO INFANTIL-HISTORIAS ENCANTADAS",
+       "marca": "TODO LIVRO",
+       "preco": 1.5,
+       "obs": "Livro infantil Histórias Encantadas (não temos livro de plástico ou de folhas grossas).",
+       "foto": "listas/fotos/14658.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 brinquedos pedagógicos (quebra-cabeça, jogo da memória e bloco de montar): quebra-cabeça",
+       "qtd": 1,
+       "cod": 10192,
+       "produto": "QUEBRA CABEÇA DINOSSAUROS C/30PÇ",
+       "marca": "PAIS&FILHO",
+       "preco": 21.9,
+       "obs": "Quebra-cabeça dinossauros com 30 peças.",
+       "foto": "listas/fotos/10192.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 brinquedos pedagógicos (quebra-cabeça, jogo da memória e bloco de montar): bloco de montar",
+       "qtd": 1,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças.",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 cartela de alfabeto móvel de plástico",
+       "qtd": 1,
+       "cod": 6107,
+       "produto": "BRINQUEDO PEDAG. BRINC. LETRAS C/62",
+       "marca": "PAIS&FILHO",
+       "preco": 17.9,
+       "obs": "Alfabeto móvel Brincando com as Letras, 62 peças.",
+       "foto": "listas/fotos/6107.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 garrafinha para água",
+       "qtd": 1,
+       "cod": 14685,
+       "produto": "GARRAFINHA ESCOLAR 350ML-VENEZA CORES",
+       "marca": "TIBA",
+       "preco": 9.9,
+       "obs": "Garrafinha escolar 350 ml Veneza. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/14685.jpg",
+       "grupo": "Uso pessoal"
+      },
+      {
+       "descricao": "1 toalha de mão (para a hora do lanche)",
+       "qtd": 1,
+       "cod": 8382,
+       "produto": "TOALHINHA ESCOLAR",
+       "marca": "CLAMATEX",
+       "preco": 8.9,
+       "obs": "Toalhinha escolar.",
+       "foto": "listas/fotos/8382.jpg",
+       "grupo": "Uso pessoal"
+      },
+      {
+       "descricao": "1 pacote de papel fotográfico com 20 folhas",
+       "qtd": 1,
+       "cod": 2099,
+       "produto": "PAPEL FOTO A4-180GR C/20-MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 12.9,
+       "obs": "Papel foto Masterprint A4 180 g com 20 folhas.",
+       "foto": "listas/fotos/2099.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "Canetinha Compactor com 12",
+       "qtd": 1,
+       "cod": 7530,
+       "produto": "CANETINHA C/12-LEO",
+       "marca": "LEO E LEO",
+       "preco": 6.9,
+       "obs": "Canetinha Leo e Leo com 12 cores (não temos a Compactor).",
+       "foto": "listas/fotos/7530.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de palito de picolé com 50",
+       "qtd": 1,
+       "cod": 1999,
+       "produto": "PALITO PICOLE COLORIDO C/50",
+       "marca": "ASSETE",
+       "preco": 8.9,
+       "obs": "Palito de picolé colorido com 50.",
+       "foto": "listas/fotos/1999.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 envelopes pardos A4",
+       "qtd": 2,
+       "cod": 1049,
+       "produto": "ENVELOPE KRAFT 229X324 (SKN 032)",
+       "marca": "SCRITY",
+       "preco": 0.5,
+       "obs": "Envelope kraft 229 x 324 mm.",
+       "foto": "listas/fotos/1049.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 folha de EVA lisa preta",
+       "qtd": 1,
+       "cod": 1238,
+       "produto": "EVA LISO-PRETO",
+       "marca": "MAKE +",
+       "preco": 1.5,
+       "obs": "EVA liso preto.",
+       "foto": "listas/fotos/1238.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 folhas de EVA com glitter (rosa e verde): rosa",
+       "qtd": 1,
+       "cod": 1223,
+       "produto": "EVA GLITER-ROSA PINK",
+       "marca": "MAKE +",
+       "preco": 3.9,
+       "obs": "EVA com glitter rosa pink.",
+       "foto": "listas/fotos/1223.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 folhas de EVA com glitter (rosa e verde): verde",
+       "qtd": 1,
+       "cod": 1225,
+       "produto": "EVA GLITER-VERDE BANDEIRA/GRAMA",
+       "preco": 3.9,
+       "obs": "EVA com glitter verde bandeira.",
+       "foto": "listas/fotos/1225.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 tinta roxa",
+       "qtd": 1,
+       "cod": 3027,
+       "produto": "GUACHE 250ML ACRILEX-VIOLETA",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml violeta.",
+       "foto": "listas/fotos/3027.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 durex largo",
+       "qtd": 1,
+       "cod": 1032,
+       "produto": "DUREX 24X50MT",
+       "preco": 2.5,
+       "obs": "Fita adesiva transparente 24 mm x 50 m.",
+       "foto": "listas/fotos/1032.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel glitter imprimível",
+       "qtd": 1,
+       "cod": 15558,
+       "produto": "PAPEL A4-(GLITTER IMPRIMIVEL) 250GR C/10-OFF PAPER",
+       "marca": "OFF PAPER",
+       "preco": 22.9,
+       "obs": "Papel glitter imprimível A4 250 g branco Off Paper, pacote com 10 folhas.",
+       "foto": "listas/fotos/15558.jpg",
+       "grupo": "Material escolar"
+      }
+     ],
+     "observacoes": [
+      "Todo o material de uso individual deve ser identificado com o nome do aluno.",
+      "O material deve ser entregue na primeira semana de aula (a escola pede para não entregar no primeiro dia).",
+      "O material é usado durante o ano letivo e não é devolvido no final do ano.",
+      "Os materiais de higiene pessoal vão na mochila diariamente."
+     ],
+     "idade": "5 anos"
+    },
+    {
+     "original": "listas/originais/primeirospassos-bercario.pdf",
+     "id": "primeirospassos-bercario",
+     "ano": "Berçário",
+     "orcamento": 674866,
+     "itens": [
+      {
+       "descricao": "1 caderno pequeno para recado",
+       "qtd": 1,
+       "cod": 12449,
+       "produto": "CADERNO PEQ. CD 48F (VERMELHO)",
+       "marca": "CREDEAL",
+       "preco": 5.9,
+       "obs": "Caderno pequeno capa dura 48 folhas. Cor de amostra: escolha a cor desejada.",
+       "foto": "listas/fotos/12449.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 cola branca grande",
+       "qtd": 1,
+       "cod": 14419,
+       "produto": "COLA LIQUIDA 90GR-APLICOLA",
+       "marca": "APLICOLA",
+       "preco": 2.9,
+       "obs": "Cola Aplicola 90 g.",
+       "foto": "listas/fotos/14419.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 brinquedo pedagógico grande (de acordo com a faixa etária)",
+       "qtd": 1,
+       "cod": 6043,
+       "produto": "BRINQUEDO PEDAG.MONTE BLOQUINHOS C/32",
+       "marca": "GGB PLAST",
+       "preco": 11.9,
+       "obs": "Brinquedo pedagógico monte bloquinhos com 32 peças.",
+       "foto": "listas/fotos/6043.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 livro de história de acordo com a faixa etária (de preferência de plástico)",
+       "qtd": 1,
+       "cod": 14658,
+       "produto": "LIVRO INFANTIL-HISTORIAS ENCANTADAS",
+       "marca": "TODO LIVRO",
+       "preco": 1.5,
+       "obs": "Livro infantil Histórias Encantadas (não temos livro de plástico ou de folhas grossas).",
+       "foto": "listas/fotos/14658.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 envelopes pardos A4",
+       "qtd": 2,
+       "cod": 1049,
+       "produto": "ENVELOPE KRAFT 229X324 (SKN 032)",
+       "marca": "SCRITY",
+       "preco": 0.5,
+       "obs": "Envelope kraft 229 x 324 mm.",
+       "foto": "listas/fotos/1049.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 pacote de papel fotográfico com 20 folhas",
+       "qtd": 1,
+       "cod": 2099,
+       "produto": "PAPEL FOTO A4-180GR C/20-MASTERPRINT",
+       "marca": "MASTERPRIN",
+       "preco": 12.9,
+       "obs": "Papel foto Masterprint A4 180 g com 20 folhas.",
+       "foto": "listas/fotos/2099.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "100 folhas de papel ofício A4 branco",
+       "qtd": 1,
+       "cod": 4502,
+       "produto": "PAPEL A4 C/100-BRANCO",
+       "marca": "CHAMEQUINH",
+       "preco": 7.9,
+       "obs": "Papel A4 branco com 100 folhas: 1 pacote.",
+       "foto": "listas/fotos/4502.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 tinta guache verde",
+       "qtd": 1,
+       "cod": 3028,
+       "produto": "GUACHE 250ML ACRILEX-VERDE BANDEIRA",
+       "marca": "ACRILEX",
+       "preco": 10.9,
+       "obs": "Guache Acrilex 250 ml verde bandeira.",
+       "foto": "listas/fotos/3028.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "5 bastões de cola quente fina",
+       "qtd": 1,
+       "cod": 11832,
+       "produto": "REFIL COLA QUENTE FINO C/8",
+       "marca": "IBEL",
+       "preco": 9.9,
+       "obs": "Refil de cola quente fino, pacote com 8 bastões.",
+       "foto": "listas/fotos/11832.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "2 fitas crepe",
+       "qtd": 2,
+       "cod": 1291,
+       "produto": "FITA CREPE 18X10MT",
+       "marca": "ADELBRAS",
+       "preco": 2.0,
+       "obs": "Fita crepe 18 mm x 10 m.",
+       "foto": "listas/fotos/1291.jpg",
+       "grupo": "Material escolar"
+      },
+      {
+       "descricao": "1 metro de TNT amarelo",
+       "qtd": 1,
+       "cod": 3057,
+       "produto": "TNT AMARELO",
+       "preco": 1.8,
+       "obs": "TNT amarelo, vendido por metro.",
+       "foto": "listas/fotos/3057.jpg",
+       "grupo": "Material escolar"
+      }
+     ],
+     "observacoes": [
+      "Todo o material de uso individual deve ser identificado com o nome do aluno.",
+      "O material deve ser entregue na primeira semana de aula (a escola pede para não entregar no primeiro dia).",
+      "O material é usado durante o ano letivo e não é devolvido no final do ano.",
+      "Os materiais de higiene pessoal vão na mochila diariamente."
+     ]
     }
    ]
   },
@@ -56538,5 +58026,5 @@
    ]
   }
  ],
- "atualizado": "17/12/2026 13:34"
+ "atualizado": "17/12/2026 16:50"
 }
