@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 2195,
+     "saldo": 2183,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 2195,
+       "saldo": 2183,
        "nova": 1
       },
       {
@@ -134,7 +134,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 257,
+       "saldo": 251,
        "nova": 1
       }
      ],
@@ -2117,7 +2117,7 @@
      "marca": "LEO E LEO",
      "preco": 12.9,
      "img": "produtos/3496.jpg",
-     "saldo": 50,
+     "saldo": 48,
      "nova": 1
     },
     {
@@ -2897,7 +2897,7 @@
      "marca": "FABER",
      "preco": 1.5,
      "img": "produtos/1683.jpg",
-     "saldo": 2596,
+     "saldo": 2592,
      "nova": 1
     },
     {
@@ -2931,7 +2931,7 @@
      "marca": "LEO E LEO",
      "preco": 1.5,
      "img": "produtos/6355.jpg",
-     "saldo": 102
+     "saldo": 100
     },
     {
      "cod": 15069,
@@ -3677,7 +3677,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.SLIM.JOCAR-PRETO",
        "img": "produtos/7533.jpg",
-       "saldo": 99
+       "saldo": 95
       },
       {
        "cod": 7532,
@@ -4931,7 +4931,7 @@
      "marca": "MERCUR",
      "preco": 1.8,
      "img": "produtos/276.jpg",
-     "saldo": 1870,
+     "saldo": 1868,
      "nova": 1
     },
     {
@@ -5046,7 +5046,7 @@
      "marca": "MERCUR",
      "preco": 2.9,
      "img": "produtos/13077.jpg",
-     "saldo": 158,
+     "saldo": 156,
      "nova": 1
     },
     {
@@ -9910,7 +9910,7 @@
        "cor": "Preto",
        "nome": "CADERNO PEQ. CD 48F (PRETO)",
        "img": "produtos/12452.jpg",
-       "saldo": 50,
+       "saldo": 49,
        "nova": 1
       },
       {
@@ -10170,7 +10170,7 @@
        "cor": "Vermelho",
        "nome": "CADERNO PEQ. CD 96F (VERMELHO)",
        "img": "produtos/9322.jpg",
-       "saldo": 103,
+       "saldo": 101,
        "nova": 1
       }
      ],
@@ -11274,7 +11274,7 @@
      "marca": "LEO E LEO",
      "preco": 10.9,
      "img": "produtos/15087.jpg",
-     "saldo": 48,
+     "saldo": 47,
      "nova": 1
     },
     {
@@ -11500,7 +11500,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1842,
+     "saldo": 1840,
      "nova": 1
     },
     {
@@ -14173,7 +14173,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 983,
+     "saldo": 973,
      "nova": 1
     },
     {
@@ -14182,7 +14182,7 @@
      "marca": "PRIMUS",
      "preco": 25.9,
      "img": "produtos/9052.jpg",
-     "saldo": 948,
+     "saldo": 946,
      "nova": 1
     },
     {
@@ -14391,15 +14391,6 @@
      "preco": 5.5,
      "img": "produtos/2128.jpg",
      "saldo": 2
-    },
-    {
-     "cod": 2129,
-     "nome": "PAPEL OFICIO 2 C/500",
-     "marca": "CHAMEX",
-     "preco": 49.9,
-     "img": "produtos/2129.jpg",
-     "saldo": 10,
-     "nova": 1
     },
     {
      "cod": 2130,
@@ -15438,7 +15429,7 @@
      "marca": "TIGRE",
      "preco": 3.9,
      "img": "produtos/6046.jpg",
-     "saldo": 37
+     "saldo": 36
     },
     {
      "cod": 2673,
@@ -16672,7 +16663,7 @@
        "cor": "Vermelho",
        "nome": "CAIXA ORGANIZADORA POLIBRAS G-VERMELHO",
        "img": "produtos/3259.jpg",
-       "saldo": 22,
+       "saldo": 21,
        "nova": 1
       }
      ],
@@ -17964,7 +17955,7 @@
      "marca": "ACP",
      "preco": 25.9,
      "img": "produtos/6195.jpg",
-     "saldo": 326,
+     "saldo": 325,
      "nova": 1
     },
     {
@@ -19501,7 +19492,7 @@
      "marca": "NX13C/MAST",
      "preco": 3.9,
      "img": "produtos/15547.jpg",
-     "saldo": 110,
+     "saldo": 109,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -19515,7 +19506,7 @@
       "AZUL": 17,
       "LARANJA": 7,
       "ROSA": 3,
-      "VERDE": 30,
+      "VERDE": 29,
       "VERMELHO": 28
      }
     },
@@ -25328,7 +25319,7 @@
      "marca": "LEO E LEO",
      "preco": 5.9,
      "img": "produtos/7509.jpg",
-     "saldo": 183
+     "saldo": 182
     },
     {
      "cod": 15074,
@@ -30247,20 +30238,12 @@
      "saldo": 97
     },
     {
-     "cod": 9058,
-     "nome": "CAIXA PAPELAO CORREIO Nº5 (54X36X27)",
-     "marca": "SANTECK",
-     "preco": 12.9,
-     "img": "produtos/9058.jpg",
-     "saldo": 3
-    },
-    {
      "cod": 12122,
      "nome": "CAIXA PAPELAO MUDANÇA N°1 (30X30X30)",
      "marca": "SANTECK",
      "preco": 7.9,
      "img": "produtos/12122.jpg",
-     "saldo": 16
+     "saldo": 13
     },
     {
      "cod": 12125,
@@ -30827,7 +30810,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/4668.jpg",
-     "saldo": 115,
+     "saldo": 112,
      "nova": 1
     },
     {
@@ -30953,7 +30936,7 @@
      "marca": "MIX",
      "preco": 4.5,
      "img": "produtos/40.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -30962,7 +30945,7 @@
      "marca": "MIX",
      "preco": 4.5,
      "img": "produtos/6012.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -31692,7 +31675,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2729.jpg",
-     "saldo": 157,
+     "saldo": 156,
      "un": "KG"
     },
     {
@@ -32792,7 +32775,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 895,
+     "saldo": 595,
      "un": "MT",
      "nova": 1
     },
@@ -33127,7 +33110,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 2075,
+     "saldo": 2067,
      "nova": 1
     },
     {
@@ -35997,7 +35980,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/12279.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -36189,7 +36172,7 @@
      "marca": "INTERFORTY",
      "preco": 19.9,
      "img": "produtos/2153.jpg",
-     "saldo": 337,
+     "saldo": 335,
      "nova": 1
     },
     {
@@ -36207,7 +36190,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 270,
+     "saldo": 268,
      "nova": 1
     },
     {
@@ -37266,7 +37249,7 @@
      "marca": "LEO E LEO",
      "preco": 1.9,
      "img": "produtos/15333.jpg",
-     "saldo": 143,
+     "saldo": 142,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -37278,7 +37261,7 @@
      ],
      "saldo_cor": {
       "AZUL": 24,
-      "LARANJA": 24,
+      "LARANJA": 23,
       "PRETO": 23,
       "ROSA": 24,
       "ROXO": 24,
