@@ -11867,7 +11867,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/6836.jpg",
-     "saldo": 2180,
+     "saldo": 2178,
      "nova": 1
     },
     {
@@ -12007,7 +12007,7 @@
      "marca": "MAPED",
      "preco": 46.9,
      "img": "produtos/1526.jpg",
-     "saldo": 33
+     "saldo": 31
     },
     {
      "cod": 11574,
@@ -12096,7 +12096,7 @@
      "marca": "JOCAR",
      "preco": 12.9,
      "img": "produtos/2297.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1
     },
     {
@@ -12915,7 +12915,7 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6612.jpg",
-     "saldo": 367,
+     "saldo": 366,
      "nova": 1
     },
     {
@@ -19709,7 +19709,7 @@
        "cor": "Preto",
        "nome": "EVA GLITER-PRETO",
        "img": "produtos/1222.jpg",
-       "saldo": 258,
+       "saldo": 257,
        "nova": 1
       },
       {
@@ -24203,21 +24203,21 @@
      "marca": "PROLAM",
      "preco": 7.9,
      "img": "produtos/660.jpg",
-     "saldo": 104,
+     "saldo": 94,
      "cores": [
       {
        "cod": 660,
        "cor": "Cristal",
        "nome": "CAPA ENCADERNAÇAO A4 C/10 CRISTAL",
        "img": "produtos/660.jpg",
-       "saldo": 104
+       "saldo": 94
       },
       {
        "cod": 661,
        "cor": "Preta",
        "nome": "CAPA ENCADERNAÇAO A4 C/10 PRETA",
        "img": "produtos/661.jpg",
-       "saldo": 160
+       "saldo": 150
       }
      ]
     },
@@ -24260,7 +24260,7 @@
      "marca": "",
      "preco": 38.9,
      "img": "produtos/1119.jpg",
-     "saldo": 6,
+     "saldo": 5,
      "nova": 1
     },
     {
@@ -25032,7 +25032,7 @@
      "marca": "",
      "preco": 19.9,
      "img": "produtos/8808.jpg",
-     "saldo": 11,
+     "saldo": 10,
      "nova": 1
     },
     {
@@ -27094,7 +27094,7 @@
      "marca": "TILIBRA",
      "preco": 2.9,
      "img": "produtos/13638.jpg",
-     "saldo": 19
+     "saldo": 18
     },
     {
      "cod": 13628,
@@ -29066,7 +29066,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 796,
+     "saldo": 794,
      "nova": 1
     },
     {
@@ -29899,7 +29899,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 60,
+     "saldo": 59,
      "nova": 1
     },
     {
@@ -29916,7 +29916,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/1379.jpg",
-     "saldo": 24,
+     "saldo": 23,
      "nova": 1
     },
     {
@@ -31548,7 +31548,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2709.jpg",
-     "saldo": 140,
+     "saldo": 130,
      "un": "KG",
      "nova": 1
     },
@@ -32852,7 +32852,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 13173,
+     "saldo": 12973,
      "un": "MT",
      "nova": 1
     },
@@ -33822,6 +33822,15 @@
      "nova": 1
     },
     {
+     "cod": 15338,
+     "nome": "BALAO LISO CAFE BRASIL C/50 SAO ROQUE Nº7",
+     "marca": "SAO ROQUE",
+     "preco": 10.9,
+     "img": "produtos/15338.jpg",
+     "saldo": 5,
+     "nova": 1
+    },
+    {
      "cod": 3185,
      "nome": "BALAO LISO LARANJA MANDARINA C/50 SAO ROQUE Nº7",
      "marca": "SAO ROQUE",
@@ -33866,11 +33875,29 @@
      "nova": 1
     },
     {
+     "cod": 15339,
+     "nome": "BALAO LISO ROSA BABY C/50 SAO ROQUE Nº7",
+     "marca": "SAO ROQUE",
+     "preco": 10.9,
+     "img": "produtos/15339.jpg",
+     "saldo": 20,
+     "nova": 1
+    },
+    {
      "cod": 109,
      "nome": "BALAO LISO ROSA C/50 Nº6,5",
      "marca": "IDEATEX",
      "preco": 7.9,
      "img": "produtos/109.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
+     "cod": 15340,
+     "nome": "BALAO LISO ROXO AMETISTA C/50 SAO ROQUE Nº7",
+     "marca": "SAO ROQUE",
+     "preco": 10.9,
+     "img": "produtos/15340.jpg",
      "saldo": 10,
      "nova": 1
     },
@@ -34952,7 +34979,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 877,
+     "saldo": 876,
      "nova": 1
     },
     {
@@ -35294,7 +35321,7 @@
      "marca": "READY",
      "preco": 1.5,
      "img": "produtos/6323.jpg",
-     "saldo": 213
+     "saldo": 211
     },
     {
      "cod": 6851,
@@ -36131,7 +36158,7 @@
      "marca": "NOAH",
      "preco": 69.9,
      "img": "produtos/7016.jpg",
-     "saldo": 199,
+     "saldo": 198,
      "nova": 1
     },
     {
@@ -36211,7 +36238,7 @@
      "marca": "INTERFORTY",
      "preco": 21.9,
      "img": "produtos/2152.jpg",
-     "saldo": 1049,
+     "saldo": 1039,
      "nova": 1
     },
     {
@@ -36238,7 +36265,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 1449,
+     "saldo": 1445,
      "nova": 1
     },
     {
@@ -37433,7 +37460,7 @@
      "marca": "LEO E LEO",
      "preco": 0.5,
      "img": "produtos/15332.jpg",
-     "saldo": 398,
+     "saldo": 397,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -37442,7 +37469,7 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 75,
+      "AZUL": 74,
       "LARANJA": 85,
       "ROSA": 163,
       "VERDE": 75
