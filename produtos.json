@@ -2939,7 +2939,7 @@
      "marca": "LEO E LEO",
      "preco": 0.9,
      "img": "produtos/15069.jpg",
-     "saldo": 271,
+     "saldo": 269,
      "nova": 1
     },
     {
@@ -5115,7 +5115,7 @@
      "marca": "MOLIN",
      "preco": 3.9,
      "img": "produtos/14680.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -11730,7 +11730,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 296,
+     "saldo": 294,
      "nova": 1
     },
     {
@@ -11876,7 +11876,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3374,
+     "saldo": 3371,
      "nova": 1
     },
     {
@@ -11885,7 +11885,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/4389.jpg",
-     "saldo": 612
+     "saldo": 611
     },
     {
      "cod": 1317,
@@ -14277,7 +14277,7 @@
      "marca": "MASTERPRIN",
      "preco": 29.9,
      "img": "produtos/2100.jpg",
-     "saldo": 134,
+     "saldo": 133,
      "nova": 1
     },
     {
@@ -28219,7 +28219,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 594,
+     "saldo": 586,
      "nova": 1
     },
     {
@@ -28657,7 +28657,7 @@
      "marca": "ISOMAX",
      "preco": 5.9,
      "img": "produtos/769.jpg",
-     "saldo": 164,
+     "saldo": 155,
      "nova": 1
     },
     {
@@ -28902,7 +28902,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 216,
+     "saldo": 215,
      "nova": 1
     },
     {
@@ -28911,7 +28911,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1482,
+     "saldo": 1481,
      "nova": 1
     },
     {
@@ -28938,7 +28938,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 108,
+     "saldo": 106,
      "nova": 1
     },
     {
@@ -29899,7 +29899,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 59,
+     "saldo": 58,
      "nova": 1
     },
     {
@@ -31576,7 +31576,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/2712.jpg",
-     "saldo": 202,
+     "saldo": 201,
      "un": "KG"
     },
     {
@@ -31893,7 +31893,7 @@
      "marca": "KROMASSA",
      "preco": 17.9,
      "img": "produtos/2738.jpg",
-     "saldo": 102
+     "saldo": 101
     },
     {
      "cod": 2766,
@@ -32031,7 +32031,7 @@
      "marca": "KROMASA",
      "preco": 1.8,
      "img": "produtos/2808.jpg",
-     "saldo": 1716
+     "saldo": 1706
     },
     {
      "cod": 9185,
@@ -32786,7 +32786,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/252.jpg",
-     "saldo": 182,
+     "saldo": 184,
      "un": "KG",
      "nova": 1
     },
@@ -32804,7 +32804,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/253.jpg",
-     "saldo": 222,
+     "saldo": 227,
      "un": "KG",
      "nova": 1
     },
@@ -34709,15 +34709,6 @@
      "nova": 1
     },
     {
-     "cod": 9257,
-     "nome": "BOBINA PRESENTE 60CM DIVERSAS (METRO)",
-     "marca": "GERSELE",
-     "preco": 1.5,
-     "img": "produtos/9257.jpg",
-     "saldo": 0,
-     "un": "MT"
-    },
-    {
      "cod": 262,
      "nome": "BOBINA PRESENTE 60CM-FEMININA (PESO 7,9KG)",
      "marca": "GERSELE",
@@ -35742,7 +35733,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 153,
+     "saldo": 152,
      "nova": 1
     },
     {
@@ -36062,7 +36053,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/10988.jpg",
-     "saldo": 40,
+     "saldo": 39,
      "nova": 1
     },
     {
@@ -36078,9 +36069,18 @@
      "cod": 1874,
      "nome": "MASCARA DESCARTAVEL C/50",
      "marca": "",
-     "preco": 39.9,
+     "preco": 21.9,
      "img": "produtos/1874.jpg",
      "saldo": 294,
+     "nova": 1
+    },
+    {
+     "cod": 1875,
+     "nome": "MASCARA DESCARTAVEL TRIPLA C/50-AZUL",
+     "marca": "",
+     "preco": 25.9,
+     "img": "produtos/1875.jpg",
+     "saldo": 557,
      "nova": 1
     },
     {
