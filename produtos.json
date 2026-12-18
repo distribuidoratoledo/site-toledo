@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 2066,
+     "saldo": 2056,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 2066,
+       "saldo": 2056,
        "nova": 1
       },
       {
@@ -3805,14 +3805,14 @@
      "marca": "JOCAR",
      "preco": 3.9,
      "img": "produtos/15094.jpg",
-     "saldo": 296,
+     "saldo": 295,
      "cores": [
       {
        "cod": 15094,
        "cor": "Azul",
        "nome": "PINCEL Q.BRC RECAR. JOCAR-AZUL",
        "img": "produtos/15094.jpg",
-       "saldo": 296,
+       "saldo": 295,
        "nova": 1
       },
       {
@@ -3820,7 +3820,7 @@
        "cor": "Vermelho",
        "nome": "PINCEL Q.BRC RECAR. JOCAR-VERMELHO",
        "img": "produtos/15095.jpg",
-       "saldo": 190,
+       "saldo": 189,
        "nova": 1
       }
      ],
@@ -5371,7 +5371,7 @@
      "marca": "TILIBRA",
      "preco": 89.9,
      "img": "produtos/4955.jpg",
-     "saldo": 21
+     "saldo": 19
     },
     {
      "cod": 14274,
@@ -8618,11 +8618,11 @@
      "saldo": 8
     },
     {
-     "cod": 5850,
-     "nome": "CADERNO CD 80F-MINNIE",
+     "cod": 15566,
+     "nome": "CADERNO CD 80F-MINNIE (BLACK)",
      "marca": "TILIBRA",
      "preco": 26.9,
-     "img": "produtos/5850.jpg",
+     "img": "produtos/15566.jpg",
      "saldo": 14
     },
     {
@@ -8642,11 +8642,11 @@
      "saldo": 11
     },
     {
-     "cod": 5726,
-     "nome": "CADERNO CD 80F-MY PETS",
+     "cod": 15564,
+     "nome": "CADERNO CD 80F-MY PETS (BLACK)",
      "marca": "SD",
      "preco": 22.9,
-     "img": "produtos/5726.jpg",
+     "img": "produtos/15564.jpg",
      "saldo": 15
     },
     {
@@ -8740,11 +8740,11 @@
      "saldo": 10
     },
     {
-     "cod": 10465,
-     "nome": "CADERNO CD 80F-REI LEAO",
+     "cod": 15565,
+     "nome": "CADERNO CD 80F-REI LEAO (BLACK)",
      "marca": "TILIBRA",
      "preco": 38.9,
-     "img": "produtos/10465.jpg",
+     "img": "produtos/15565.jpg",
      "saldo": 17
     },
     {
@@ -9099,8 +9099,16 @@
      "marca": "CREDEAL",
      "preco": 19.9,
      "img": "produtos/8244.jpg",
-     "saldo": 162,
+     "saldo": 150,
      "nova": 1
+    },
+    {
+     "cod": 15487,
+     "nome": "CADERNO CD 96F-FOXY KIDS (BLACK)",
+     "marca": "CREDEAL",
+     "preco": 16.9,
+     "img": "produtos/15487.jpg",
+     "saldo": 12
     },
     {
      "cod": 3244,
@@ -10774,7 +10782,7 @@
      "marca": "JOCAR",
      "preco": 0.4,
      "img": "produtos/2573.jpg",
-     "saldo": 556,
+     "saldo": 546,
      "nova": 1
     },
     {
@@ -11615,7 +11623,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2529
+     "saldo": 2522
     },
     {
      "cod": 14619,
@@ -11867,7 +11875,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/6836.jpg",
-     "saldo": 2175,
+     "saldo": 2174,
      "nova": 1
     },
     {
@@ -11876,7 +11884,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3371,
+     "saldo": 3369,
      "nova": 1
     },
     {
@@ -12335,7 +12343,7 @@
      "marca": "TRIS",
      "preco": 1.9,
      "img": "produtos/14593.jpg",
-     "saldo": 29,
+     "saldo": 28,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -16577,14 +16585,6 @@
      "nova": 1
     },
     {
-     "cod": 11715,
-     "nome": "BANDEJA ARAMADA 2 AND-PRETA",
-     "marca": "BRW",
-     "preco": 109.9,
-     "img": "produtos/11715.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 3255,
      "nome": "CAIXA CAMISA POLIBRAS-AZUL",
      "marca": "POLIBRAS",
@@ -19176,7 +19176,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/1142.jpg",
-     "saldo": 88
+     "saldo": 87
     },
     {
      "cod": 1144,
@@ -19534,7 +19534,7 @@
      "marca": "TRAMONTINA",
      "preco": 15.9,
      "img": "produtos/2963.jpg",
-     "saldo": 42,
+     "saldo": 41,
      "nova": 1
     },
     {
@@ -20001,7 +20001,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3065.jpg",
-     "saldo": 194,
+     "saldo": 188,
      "un": "MT",
      "nova": 1
     },
@@ -25904,7 +25904,7 @@
      "marca": "KENEDY",
      "preco": 16.9,
      "img": "produtos/5457.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -27951,7 +27951,7 @@
      "marca": "COPOPLAST",
      "preco": 3.5,
      "img": "produtos/3342.jpg",
-     "saldo": 1,
+     "saldo": 251,
      "nova": 1
     },
     {
@@ -28063,7 +28063,8 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/10120.jpg",
-     "saldo": 5
+     "saldo": 105,
+     "nova": 1
     },
     {
      "cod": 3348,
@@ -28822,12 +28823,21 @@
      "nova": 1
     },
     {
+     "cod": 7139,
+     "nome": "DISCO ISOPOR 18CM C/200",
+     "marca": "",
+     "preco": 46.9,
+     "img": "produtos/7139.jpg",
+     "saldo": 6,
+     "nova": 1
+    },
+    {
      "cod": 3991,
      "nome": "DISCO ISOPOR 20CM C/200",
      "marca": "",
      "preco": 62.9,
      "img": "produtos/3991.jpg",
-     "saldo": 2,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -28880,7 +28890,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 121,
+     "saldo": 117,
      "nova": 1
     },
     {
@@ -28992,7 +29002,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1474,
+     "saldo": 1473,
      "nova": 1
     },
     {
@@ -29010,7 +29020,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1343,
+     "saldo": 1342,
      "nova": 1
     },
     {
@@ -29205,6 +29215,15 @@
      "nova": 1
     },
     {
+     "cod": 1444,
+     "nome": "GARFO REFEIÇAO C/50",
+     "marca": "PLAZAPEL",
+     "preco": 5.9,
+     "img": "produtos/1444.jpg",
+     "saldo": 100,
+     "nova": 1
+    },
+    {
      "cod": 4277,
      "nome": "GARFO SOBREMESA C/50",
      "marca": "RIOFESTA",
@@ -29362,7 +29381,7 @@
      "marca": "ULTRA",
      "preco": 11.9,
      "img": "produtos/15026.jpg",
-     "saldo": 578,
+     "saldo": 577,
      "nova": 1
     },
     {
@@ -29388,7 +29407,7 @@
      "marca": "ULTRA",
      "preco": 15.9,
      "img": "produtos/4573.jpg",
-     "saldo": 396,
+     "saldo": 395,
      "nova": 1
     },
     {
@@ -29984,6 +30003,15 @@
      "nova": 1
     },
     {
+     "cod": 1376,
+     "nome": "FORMA S642 C/300-ECO",
+     "marca": "",
+     "preco": 52.9,
+     "img": "produtos/1376.jpg",
+     "saldo": 12,
+     "nova": 1
+    },
+    {
      "cod": 9164,
      "nome": "FORMA S65 C/50-SANPACK",
      "marca": "SANPACK",
@@ -30478,7 +30506,7 @@
      "marca": "",
      "preco": 25.9,
      "img": "produtos/10002.jpg",
-     "saldo": 60
+     "saldo": 57
     },
     {
      "cod": 4322,
@@ -30540,15 +30568,6 @@
      "nova": 1
     },
     {
-     "cod": 1553,
-     "nome": "GUARDANAPO 24X22 C/50-SANTEPEL",
-     "marca": "SANTEPEL",
-     "preco": 2.9,
-     "img": "produtos/1553.jpg",
-     "saldo": 39,
-     "nova": 1
-    },
-    {
      "cod": 11295,
      "nome": "GUARDANAPO 30X30 C/50-BRASIPEL/LIDER",
      "marca": "",
@@ -30603,7 +30622,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/30.jpg",
-     "saldo": 6,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -30637,7 +30656,7 @@
      "marca": "",
      "preco": 66.9,
      "img": "produtos/4676.jpg",
-     "saldo": 9,
+     "saldo": 45,
      "nova": 1
     },
     {
@@ -30805,6 +30824,15 @@
      "preco": 229.9,
      "img": "produtos/7818.jpg",
      "saldo": 5
+    },
+    {
+     "cod": 1343,
+     "nome": "FORMA ALUM. BOLO INGLES C/100",
+     "marca": "",
+     "preco": 62.9,
+     "img": "produtos/1343.jpg",
+     "saldo": 5,
+     "nova": 1
     },
     {
      "cod": 1852,
@@ -31250,7 +31278,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/5909.jpg",
-     "saldo": 4,
+     "saldo": 9,
      "nova": 1
     }
    ]
@@ -31583,7 +31611,7 @@
      "marca": "ROMA P.",
      "preco": 3.9,
      "img": "produtos/2704.jpg",
-     "saldo": 565,
+     "saldo": 564,
      "nova": 1
     },
     {
@@ -31908,7 +31936,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2733.jpg",
-     "saldo": 123,
+     "saldo": 122,
      "un": "KG"
     },
     {
@@ -32319,6 +32347,15 @@
      "nova": 1
     },
     {
+     "cod": 2824,
+     "nome": "SACOLA BRANCA 30X40 C/100",
+     "marca": "",
+     "preco": 4.9,
+     "img": "produtos/2824.jpg",
+     "saldo": 250,
+     "nova": 1
+    },
+    {
      "cod": 10972,
      "nome": "SACOLA BRANCA 38X48 C/100",
      "marca": "ECO",
@@ -32370,7 +32407,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2838.jpg",
-     "saldo": 72,
+     "saldo": 272,
      "un": "KG",
      "nova": 1
     },
@@ -32477,14 +32514,14 @@
      "marca": "",
      "preco": 26.9,
      "img": "produtos/9877.jpg",
-     "saldo": 1,
+     "saldo": 11,
      "cores": [
       {
        "cod": 9877,
        "cor": "Branca",
        "nome": "SACOLA PH 25X35 C/50-BRANCA",
        "img": "produtos/9877.jpg",
-       "saldo": 1,
+       "saldo": 11,
        "nova": 1
       },
       {
@@ -32529,7 +32566,8 @@
        "cor": "Vermelha",
        "nome": "SACOLA PH 25X35 C/50-VERMELHA",
        "img": "produtos/9880.jpg",
-       "saldo": 1
+       "saldo": 5,
+       "nova": 1
       }
      ],
      "nova": 1
@@ -32554,7 +32592,8 @@
        "cor": "Azul Escuro",
        "nome": "SACOLA PH 30X40 C/50-AZUL ESCURO",
        "img": "produtos/3672.jpg",
-       "saldo": 2
+       "saldo": 4,
+       "nova": 1
       },
       {
        "cod": 3958,
@@ -32654,7 +32693,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 747,
+     "saldo": 744,
      "un": "KG",
      "nova": 1
     },
@@ -32923,7 +32962,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/4427.jpg",
-     "saldo": 213,
+     "saldo": 210,
      "un": "KG",
      "nova": 1
     },
@@ -32933,7 +32972,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 12773,
+     "saldo": 12772,
      "un": "MT",
      "nova": 1
     },
@@ -33140,7 +33179,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1873
+     "saldo": 1870
     },
     {
      "cod": 2896,
@@ -33223,7 +33262,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1267,
+     "saldo": 1264,
      "nova": 1
     },
     {
@@ -33268,7 +33307,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 1701,
+     "saldo": 1671,
      "nova": 1
     },
     {
@@ -33361,7 +33400,7 @@
      "marca": "",
      "preco": 79.9,
      "img": "produtos/1279.jpg",
-     "saldo": 292,
+     "saldo": 291,
      "nova": 1
     },
     {
@@ -35129,7 +35168,7 @@
      "marca": "DAC",
      "preco": 13.9,
      "img": "produtos/15321.jpg",
-     "saldo": 12,
+     "saldo": 10,
      "nova": 1
     },
     {
@@ -35181,7 +35220,7 @@
      "marca": "SCRITY",
      "preco": 6.9,
      "img": "produtos/15360.jpg",
-     "saldo": 7,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -35222,7 +35261,7 @@
      "marca": "DAC",
      "preco": 7.9,
      "img": "produtos/15323.jpg",
-     "saldo": 12,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -35265,7 +35304,7 @@
      "marca": "ART LILLE",
      "preco": 7.9,
      "img": "produtos/15364.jpg",
-     "saldo": 17,
+     "saldo": 16,
      "nova": 1
     }
    ]
@@ -36328,7 +36367,7 @@
      "marca": "INTERFORTY",
      "preco": 19.9,
      "img": "produtos/2153.jpg",
-     "saldo": 935,
+     "saldo": 900,
      "nova": 1
     },
     {
@@ -36346,7 +36385,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 1434,
+     "saldo": 1433,
      "nova": 1
     },
     {
