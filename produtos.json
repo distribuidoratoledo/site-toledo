@@ -111,14 +111,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 2056,
+     "saldo": 2006,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 2056,
+       "saldo": 2006,
        "nova": 1
       },
       {
@@ -4083,14 +4083,14 @@
      "marca": "PILOT",
      "preco": 6.9,
      "img": "produtos/2656.jpg",
-     "saldo": 128,
+     "saldo": 125,
      "cores": [
       {
        "cod": 2656,
        "cor": "Azul",
        "nome": "RETRO 2.0 PILOT-AZUL",
        "img": "produtos/2656.jpg",
-       "saldo": 128,
+       "saldo": 125,
        "nova": 1
       },
       {
@@ -4098,7 +4098,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 134,
+       "saldo": 133,
        "nova": 1
       },
       {
@@ -4106,7 +4106,7 @@
        "cor": "Verde",
        "nome": "RETRO 2.0 PILOT-VERDE",
        "img": "produtos/2658.jpg",
-       "saldo": 13
+       "saldo": 12
       },
       {
        "cod": 2659,
@@ -8355,19 +8355,19 @@
      "saldo": 9
     },
     {
-     "cod": 8245,
-     "nome": "CADERNO CD 80F-ARCO IRIS",
+     "cod": 15574,
+     "nome": "CADERNO CD 80F-ARCO IRIS (BLACK)",
      "marca": "CREDEAL",
      "preco": 16.9,
-     "img": "produtos/8245.jpg",
+     "img": "produtos/15574.jpg",
      "saldo": 19
     },
     {
-     "cod": 6295,
-     "nome": "CADERNO CD 80F-AVENGERS",
+     "cod": 15571,
+     "nome": "CADERNO CD 80F-AVENGERS (BLACK)",
      "marca": "TILIBRA",
      "preco": 33.9,
-     "img": "produtos/6295.jpg",
+     "img": "produtos/15571.jpg",
      "saldo": 17
     },
     {
@@ -8551,11 +8551,11 @@
      "saldo": 3
     },
     {
-     "cod": 11480,
-     "nome": "CADERNO CD 80F-HULK",
+     "cod": 15569,
+     "nome": "CADERNO CD 80F-HULK (BLACK)",
      "marca": "TILIBRA",
      "preco": 36.9,
-     "img": "produtos/11480.jpg",
+     "img": "produtos/15569.jpg",
      "saldo": 26
     },
     {
@@ -8707,11 +8707,11 @@
      "saldo": 21
     },
     {
-     "cod": 12440,
-     "nome": "CADERNO CD 80F-PRINCESA FASHION",
+     "cod": 15570,
+     "nome": "CADERNO CD 80F-PRINCESA FASHION (BLACK)",
      "marca": "CREDEAL",
      "preco": 16.9,
-     "img": "produtos/12440.jpg",
+     "img": "produtos/15570.jpg",
      "saldo": 19
     },
     {
@@ -8848,11 +8848,11 @@
      "saldo": 7
     },
     {
-     "cod": 13170,
-     "nome": "CADERNO CD 80F-THE FLASH",
+     "cod": 15573,
+     "nome": "CADERNO CD 80F-THE FLASH (BLACK)",
      "marca": "SD",
      "preco": 26.9,
-     "img": "produtos/13170.jpg",
+     "img": "produtos/15573.jpg",
      "saldo": 7
     },
     {
@@ -8874,11 +8874,11 @@
      "nova": 1
     },
     {
-     "cod": 12990,
-     "nome": "CADERNO CD 80F-TURMA DA MONICA",
+     "cod": 15572,
+     "nome": "CADERNO CD 80F-TURMA DA MONICA (BLACK)",
      "marca": "SD",
      "preco": 24.9,
-     "img": "produtos/12990.jpg",
+     "img": "produtos/15572.jpg",
      "saldo": 6
     },
     {
@@ -9145,19 +9145,19 @@
      "saldo": 2
     },
     {
-     "cod": 5877,
-     "nome": "CADERNO CD 96F-PIMPOLHOS FEM.",
+     "cod": 15567,
+     "nome": "CADERNO CD 96F-PIMPOLHOS FEM. (BLACK)",
      "marca": "S.DOMINGOS",
      "preco": 18.9,
-     "img": "produtos/5877.jpg",
+     "img": "produtos/15567.jpg",
      "saldo": 37
     },
     {
-     "cod": 5882,
-     "nome": "CADERNO CD 96F-PIMPOLHOS MASC.",
+     "cod": 15568,
+     "nome": "CADERNO CD 96F-PIMPOLHOS MASC. (BLACK)",
      "marca": "SD",
      "preco": 18.9,
-     "img": "produtos/5882.jpg",
+     "img": "produtos/15568.jpg",
      "saldo": 26
     },
     {
@@ -10696,7 +10696,7 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/790.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 797,
@@ -11623,7 +11623,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2522
+     "saldo": 2496
     },
     {
      "cod": 14619,
@@ -11747,7 +11747,7 @@
      "marca": "ADELBRAS",
      "preco": 7.5,
      "img": "produtos/1293.jpg",
-     "saldo": 255,
+     "saldo": 253,
      "nova": 1
     },
     {
@@ -13166,6 +13166,14 @@
      "saldo": 58
     },
     {
+     "cod": 5165,
+     "nome": "BLOCO PEDIDO 2V TILIBRA (PEQ) C/40FL",
+     "marca": "TILIBRA",
+     "preco": 3.9,
+     "img": "produtos/5165.jpg",
+     "saldo": 60
+    },
+    {
      "cod": 2286,
      "nome": "BLOCO PEDIDO 2V TILIBRA C/50FL",
      "marca": "TILIBRA",
@@ -14172,7 +14180,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 941,
+     "saldo": 940,
      "nova": 1
     },
     {
@@ -14181,7 +14189,7 @@
      "marca": "PRIMUS",
      "preco": 25.9,
      "img": "produtos/9052.jpg",
-     "saldo": 940,
+     "saldo": 939,
      "nova": 1
     },
     {
@@ -14190,14 +14198,14 @@
      "marca": "CHAMEQUINH",
      "preco": 10.9,
      "img": "produtos/2007.jpg",
-     "saldo": 241,
+     "saldo": 238,
      "cores": [
       {
        "cod": 2007,
        "cor": "Amarelo",
        "nome": "PAPEL A4 COLOR. C/100-AMARELO",
        "img": "produtos/2007.jpg",
-       "saldo": 241,
+       "saldo": 238,
        "nova": 1
       },
       {
@@ -15559,7 +15567,7 @@
      "marca": "COLORE",
      "preco": 24.9,
      "img": "produtos/3682.jpg",
-     "saldo": 9,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -16141,7 +16149,7 @@
      "marca": "GRESPAN",
      "preco": 7.5,
      "img": "produtos/7389.jpg",
-     "saldo": 12
+     "saldo": 11
     },
     {
      "cod": 7388,
@@ -25088,7 +25096,7 @@
      "marca": "",
      "preco": 37.9,
      "img": "produtos/46.jpg",
-     "saldo": 15,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -27871,7 +27879,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 4102,
+     "saldo": 4077,
      "nova": 1
     },
     {
@@ -28835,7 +28843,7 @@
      "cod": 3991,
      "nome": "DISCO ISOPOR 20CM C/200",
      "marca": "",
-     "preco": 62.9,
+     "preco": 65.9,
      "img": "produtos/3991.jpg",
      "saldo": 6,
      "nova": 1
@@ -29002,7 +29010,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1473,
+     "saldo": 1468,
      "nova": 1
     },
     {
@@ -29020,7 +29028,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1342,
+     "saldo": 1337,
      "nova": 1
     },
     {
@@ -29056,7 +29064,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/3989.jpg",
-     "saldo": 45,
+     "saldo": 44,
      "nova": 1
     },
     {
@@ -29065,7 +29073,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/4129.jpg",
-     "saldo": 38,
+     "saldo": 37,
      "nova": 1
     },
     {
@@ -30006,7 +30014,7 @@
      "cod": 1376,
      "nome": "FORMA S642 C/300-ECO",
      "marca": "",
-     "preco": 52.9,
+     "preco": 56.9,
      "img": "produtos/1376.jpg",
      "saldo": 12,
      "nova": 1
@@ -30291,7 +30299,7 @@
      "marca": "PLASTIBOX",
      "preco": 5.5,
      "img": "produtos/2131.jpg",
-     "saldo": 1058,
+     "saldo": 1056,
      "un": "MT",
      "nova": 1
     },
@@ -30686,6 +30694,15 @@
      "nova": 1
     },
     {
+     "cod": 11841,
+     "nome": "ASSADEIRA 4500ML (OVAL)",
+     "marca": "VABENE",
+     "preco": 7.9,
+     "img": "produtos/11841.jpg",
+     "saldo": 96,
+     "nova": 1
+    },
+    {
      "cod": 83,
      "nome": "ASSADEIRA 7500ML (OVAL)",
      "marca": "MELLO",
@@ -30829,7 +30846,7 @@
      "cod": 1343,
      "nome": "FORMA ALUM. BOLO INGLES C/100",
      "marca": "",
-     "preco": 62.9,
+     "preco": 68.9,
      "img": "produtos/1343.jpg",
      "saldo": 5,
      "nova": 1
@@ -31647,7 +31664,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2707.jpg",
-     "saldo": 54,
+     "saldo": 53,
      "un": "KG",
      "nova": 1
     },
@@ -31657,7 +31674,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2709.jpg",
-     "saldo": 130,
+     "saldo": 129,
      "un": "KG",
      "nova": 1
     },
@@ -32426,7 +32443,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2840.jpg",
-     "saldo": 173,
+     "saldo": 172,
      "un": "KG"
     },
     {
@@ -32693,7 +32710,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 744,
+     "saldo": 743,
      "un": "KG",
      "nova": 1
     },
@@ -35853,7 +35870,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 152,
+     "saldo": 151,
      "nova": 1
     },
     {
@@ -36376,7 +36393,7 @@
      "marca": "INTERFORTY",
      "preco": 16.9,
      "img": "produtos/2151.jpg",
-     "saldo": 1365,
+     "saldo": 1369,
      "nova": 1
     },
     {
