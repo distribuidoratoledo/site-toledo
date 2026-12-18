@@ -155,14 +155,14 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 416,
+     "saldo": 415,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 416,
+       "saldo": 415,
        "nova": 1
       },
       {
@@ -170,7 +170,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 384,
+       "saldo": 383,
        "nova": 1
       },
       {
@@ -511,14 +511,14 @@
      "marca": "COMPACTOR",
      "preco": 1.5,
      "img": "produtos/569.jpg",
-     "saldo": 804,
+     "saldo": 803,
      "cores": [
       {
        "cod": 569,
        "cor": "Azul",
        "nome": "CANETA COMPACTOR-AZUL",
        "img": "produtos/569.jpg",
-       "saldo": 804,
+       "saldo": 803,
        "nova": 1
       },
       {
@@ -526,7 +526,7 @@
        "cor": "Preta",
        "nome": "CANETA COMPACTOR-PRETA",
        "img": "produtos/570.jpg",
-       "saldo": 697,
+       "saldo": 696,
        "nova": 1
       },
       {
@@ -869,7 +869,7 @@
      "marca": "MOLIN",
      "preco": 1.9,
      "img": "produtos/14462.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -2350,7 +2350,7 @@
      "marca": "MAPED",
      "preco": 21.9,
      "img": "produtos/1659.jpg",
-     "saldo": 188,
+     "saldo": 190,
      "nova": 1
     },
     {
@@ -3068,8 +3068,8 @@
       "ROSA"
      ],
      "saldo_cor": {
-      "AMARELO": 68,
-      "LARANJA": 95,
+      "AMARELO": 66,
+      "LARANJA": 93,
       "ROSA": 95
      }
     },
@@ -5187,7 +5187,7 @@
       "VERDE-ÁGUA"
      ],
      "saldo_cor": {
-      "AZUL": 10,
+      "AZUL": 9,
       "ROSA": 10,
       "ROXO": 11,
       "VERDE-ÁGUA": 12
@@ -11884,7 +11884,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/6836.jpg",
-     "saldo": 2185,
+     "saldo": 2180,
      "nova": 1
     },
     {
@@ -11893,7 +11893,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3395,
+     "saldo": 3385,
      "nova": 1
     },
     {
@@ -13119,7 +13119,7 @@
      "marca": "GRIFFE",
      "preco": 3.0,
      "img": "produtos/1981.jpg",
-     "saldo": 29,
+     "saldo": 24,
      "nova": 1
     },
     {
@@ -13555,7 +13555,7 @@
        "cor": "Branca",
        "nome": "CARTOLINA-BRANCA",
        "img": "produtos/2034.jpg",
-       "saldo": 126
+       "saldo": 124
       },
       {
        "cod": 2035,
@@ -14164,7 +14164,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 960,
+     "saldo": 958,
      "nova": 1
     },
     {
@@ -14173,7 +14173,7 @@
      "marca": "PRIMUS",
      "preco": 25.9,
      "img": "produtos/9052.jpg",
-     "saldo": 944,
+     "saldo": 943,
      "nova": 1
     },
     {
@@ -14182,14 +14182,14 @@
      "marca": "CHAMEQUINH",
      "preco": 10.9,
      "img": "produtos/2007.jpg",
-     "saldo": 242,
+     "saldo": 241,
      "cores": [
       {
        "cod": 2007,
        "cor": "Amarelo",
        "nome": "PAPEL A4 COLOR. C/100-AMARELO",
        "img": "produtos/2007.jpg",
-       "saldo": 242,
+       "saldo": 241,
        "nova": 1
       },
       {
@@ -14197,7 +14197,7 @@
        "cor": "Azul",
        "nome": "PAPEL A4 COLOR. C/100-AZUL",
        "img": "produtos/3975.jpg",
-       "saldo": 256,
+       "saldo": 255,
        "nova": 1
       },
       {
@@ -14213,7 +14213,7 @@
        "cor": "Verde",
        "nome": "PAPEL A4 COLOR. C/100-VERDE",
        "img": "produtos/6313.jpg",
-       "saldo": 273,
+       "saldo": 272,
        "nova": 1
       }
      ],
@@ -14285,7 +14285,7 @@
      "marca": "MASTERPRIN",
      "preco": 12.9,
      "img": "produtos/2099.jpg",
-     "saldo": 160,
+     "saldo": 159,
      "nova": 1
     },
     {
@@ -14294,7 +14294,7 @@
      "marca": "MASTERPRIN",
      "preco": 29.9,
      "img": "produtos/2100.jpg",
-     "saldo": 135,
+     "saldo": 134,
      "nova": 1
     },
     {
@@ -15825,14 +15825,6 @@
      "saldo": 41
     },
     {
-     "cod": 10548,
-     "nome": "TINTA P.Q.BRC 500ML AZUL-BRW",
-     "marca": "BRW",
-     "preco": 69.9,
-     "img": "produtos/10548.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 9699,
      "nome": "TINTA P.Q.BRC 500ML AZUL-JOCAR",
      "marca": "JOCAR",
@@ -15866,7 +15858,7 @@
     },
     {
      "cod": 3725,
-     "nome": "TINTA P.Q.BRC LITRO RADEX-VERMELHA",
+     "nome": "TINTA P.Q.BRC LITRO VERMELHA-RADEX",
      "marca": "RADEX",
      "preco": 249.9,
      "img": "produtos/3725.jpg",
@@ -17938,7 +17930,7 @@
      "marca": "",
      "preco": 21.9,
      "img": "produtos/6951.jpg",
-     "saldo": 160,
+     "saldo": 159,
      "nova": 1
     },
     {
@@ -18697,7 +18689,7 @@
        "cor": "Azul",
        "nome": "PASTA PP 4CM POLIBRAS-AZUL NEON",
        "img": "produtos/10021.jpg",
-       "saldo": 16
+       "saldo": 17
       },
       {
        "cod": 10019,
@@ -19484,7 +19476,7 @@
      "marca": "NX13C/MAST",
      "preco": 3.9,
      "img": "produtos/15547.jpg",
-     "saldo": 104,
+     "saldo": 105,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -22030,10 +22022,19 @@
      }
     },
     {
+     "cod": 15402,
+     "nome": "ESTOJO BASICO DECORADO JKF 1F-CORES",
+     "marca": "JKF",
+     "preco": 7.9,
+     "img": "produtos/15402.jpg",
+     "saldo": 60,
+     "nova": 1
+    },
+    {
      "cod": 8276,
      "nome": "ESTOJO BASICO JKF 1F-CORES",
      "marca": "JKF",
-     "preco": 7.9,
+     "preco": 6.9,
      "img": "produtos/8276.jpg",
      "saldo": 210,
      "nova": 1,
@@ -22284,7 +22285,7 @@
      "cod": 15401,
      "nome": "ESTOJO CANOA LISO JKF 1F-CORES",
      "marca": "JKF",
-     "preco": 9.9,
+     "preco": 8.9,
      "img": "produtos/15401.jpg",
      "saldo": 150,
      "nova": 1,
@@ -22748,7 +22749,7 @@
      "cod": 8286,
      "nome": "ESTOJO DECORADO JKF 1F-CORES",
      "marca": "JKF",
-     "preco": 12.9,
+     "preco": 11.9,
      "img": "produtos/8286.jpg",
      "saldo": 27,
      "nova": 1,
@@ -22765,7 +22766,7 @@
      "cod": 8288,
      "nome": "ESTOJO DECORADO JKF 3F-CORES",
      "marca": "JKF",
-     "preco": 19.9,
+     "preco": 18.9,
      "img": "produtos/8288.jpg",
      "saldo": 30,
      "nova": 1,
@@ -22791,7 +22792,7 @@
      "cod": 8280,
      "nome": "ESTOJO LISO COM VIVO JKF 1F-CORES",
      "marca": "JKF",
-     "preco": 11.9,
+     "preco": 10.9,
      "img": "produtos/8280.jpg",
      "saldo": 27,
      "nova": 1,
@@ -22810,7 +22811,7 @@
      "cod": 8281,
      "nome": "ESTOJO LISO COM VIVO JKF 2F-CORES",
      "marca": "JKF",
-     "preco": 19.9,
+     "preco": 18.9,
      "img": "produtos/8281.jpg",
      "saldo": 100,
      "nova": 1,
@@ -22827,7 +22828,7 @@
      "cod": 8282,
      "nome": "ESTOJO LISO COM VIVO JKF 3F-CORES",
      "marca": "JKF",
-     "preco": 19.9,
+     "preco": 18.9,
      "img": "produtos/8282.jpg",
      "saldo": 100,
      "nova": 1,
@@ -22844,7 +22845,7 @@
      "cod": 8278,
      "nome": "ESTOJO LISO JKF 2F-CORES",
      "marca": "JKF",
-     "preco": 12.9,
+     "preco": 11.9,
      "img": "produtos/8278.jpg",
      "saldo": 144,
      "nova": 1,
@@ -22863,7 +22864,7 @@
      "cod": 8279,
      "nome": "ESTOJO LISO JKF 3F-CORES",
      "marca": "JKF",
-     "preco": 14.9,
+     "preco": 13.9,
      "img": "produtos/8279.jpg",
      "saldo": 216,
      "nova": 1,
@@ -23078,15 +23079,6 @@
      "saldo": 2
     },
     {
-     "cod": 15402,
-     "nome": "ESTOJO RETANGULAR DECORADO JKF 1F-CORES",
-     "marca": "JKF",
-     "preco": 8.9,
-     "img": "produtos/15402.jpg",
-     "saldo": 60,
-     "nova": 1
-    },
-    {
      "cod": 13112,
      "nome": "ESTOJO SD 1F-LAVENDER",
      "marca": "SD",
@@ -23251,7 +23243,7 @@
      "cod": 8283,
      "nome": "ESTOJO TUBINHO DECORADO JKF 1F-CORES",
      "marca": "JKF",
-     "preco": 6.9,
+     "preco": 5.9,
      "img": "produtos/8283.jpg",
      "saldo": 160,
      "nova": 1
@@ -23260,7 +23252,7 @@
      "cod": 8277,
      "nome": "ESTOJO TUBINHO JKF 1F- AZUL",
      "marca": "JKF",
-     "preco": 5.9,
+     "preco": 4.9,
      "img": "produtos/8277.jpg",
      "saldo": 336,
      "nova": 1,
@@ -24000,7 +23992,7 @@
      "marca": "SCRITY",
      "preco": 0.7,
      "img": "produtos/1048.jpg",
-     "saldo": 333,
+     "saldo": 325,
      "nova": 1
     },
     {
@@ -25393,14 +25385,14 @@
      "marca": "DELTA",
      "preco": 7.9,
      "img": "produtos/1465.jpg",
-     "saldo": 35,
+     "saldo": 34,
      "cores": [
       {
        "cod": 1465,
        "cor": "Branco",
        "nome": "GIZ DELTA C/64 BRANCO",
        "img": "produtos/1465.jpg",
-       "saldo": 35,
+       "saldo": 34,
        "nova": 1
       },
       {
@@ -26147,7 +26139,7 @@
      "marca": "GGB PLAST",
      "preco": 11.9,
      "img": "produtos/6043.jpg",
-     "saldo": 59,
+     "saldo": 60,
      "nova": 1
     },
     {
@@ -27789,7 +27781,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 529,
+     "saldo": 528,
      "nova": 1
     },
     {
@@ -28098,7 +28090,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 401,
+     "saldo": 400,
      "nova": 1
     },
     {
@@ -28970,7 +28962,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1485,
+     "saldo": 1483,
      "nova": 1
     },
     {
@@ -29001,15 +28993,6 @@
      "nova": 1
     },
     {
-     "cod": 2489,
-     "nome": "PT104 COPOBRAS C/100 (FUNDO)",
-     "marca": "COPOBRAS",
-     "preco": 39.9,
-     "img": "produtos/2489.jpg",
-     "saldo": 2,
-     "nova": 1
-    },
-    {
      "cod": 7352,
      "nome": "PT104 COPOPLAST C/100 (FUNDO)",
      "marca": "COPOPLAST",
@@ -29033,7 +29016,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/3989.jpg",
-     "saldo": 48,
+     "saldo": 45,
      "nova": 1
     },
     {
@@ -29042,7 +29025,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/4129.jpg",
-     "saldo": 41,
+     "saldo": 38,
      "nova": 1
     },
     {
@@ -30447,7 +30430,7 @@
      "marca": "ABN",
      "preco": 87.9,
      "img": "produtos/6987.jpg",
-     "saldo": 37,
+     "saldo": 36,
      "nova": 1
     },
     {
@@ -31411,7 +31394,7 @@
      "marca": "TIBA",
      "preco": 9.9,
      "img": "produtos/14685.jpg",
-     "saldo": 44,
+     "saldo": 45,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -31420,7 +31403,7 @@
      ],
      "saldo_cor": {
       "AZUL": 13,
-      "PRETO": 18,
+      "PRETO": 19,
       "ROSA": 13
      }
     },
@@ -31548,7 +31531,7 @@
      "marca": "CLAMATEX",
      "preco": 8.9,
      "img": "produtos/8382.jpg",
-     "saldo": 40
+     "saldo": 41
     }
    ]
   },
@@ -32074,7 +32057,7 @@
      "marca": "KROMASA",
      "preco": 19.9,
      "img": "produtos/4947.jpg",
-     "saldo": 140
+     "saldo": 139
     },
     {
      "cod": 4948,
@@ -32327,7 +32310,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 429,
+     "saldo": 428,
      "nova": 1
     },
     {
@@ -32345,7 +32328,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/2827.jpg",
-     "saldo": 268,
+     "saldo": 267,
      "nova": 1
     },
     {
@@ -32354,7 +32337,7 @@
      "marca": "PACKFORT",
      "preco": 25.9,
      "img": "produtos/4362.jpg",
-     "saldo": 164,
+     "saldo": 163,
      "nova": 1
     },
     {
@@ -32888,7 +32871,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/253.jpg",
-     "saldo": 225,
+     "saldo": 222,
      "un": "KG",
      "nova": 1
     },
@@ -34999,7 +34982,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 928,
+     "saldo": 906,
      "nova": 1
     },
     {
@@ -35026,7 +35009,7 @@
      "marca": "GERSELE",
      "preco": 0.5,
      "img": "produtos/2773.jpg",
-     "saldo": 697,
+     "saldo": 687,
      "nova": 1
     },
     {
@@ -35053,7 +35036,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 852,
+     "saldo": 847,
      "nova": 1
     },
     {
@@ -35377,7 +35360,7 @@
      "marca": "READY",
      "preco": 1.5,
      "img": "produtos/6324.jpg",
-     "saldo": 638,
+     "saldo": 639,
      "nova": 1
     },
     {
@@ -36074,7 +36057,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/8293.jpg",
-     "saldo": 55,
+     "saldo": 54,
      "nova": 1
     },
     {
@@ -36994,7 +36977,7 @@
      "marca": "TIBA",
      "preco": 7.9,
      "img": "produtos/9093.jpg",
-     "saldo": 7,
+     "saldo": 5,
      "nova": 1
     },
     {
@@ -38400,7 +38383,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/11981.jpg",
-     "saldo": 653,
+     "saldo": 652,
      "nova": 1
     },
     {
@@ -39350,7 +39333,7 @@
      "marca": "MAXI PLAST",
      "preco": 12.5,
      "img": "produtos/3728.jpg",
-     "saldo": 598,
+     "saldo": 597,
      "nova": 1
     },
     {
