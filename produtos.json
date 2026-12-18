@@ -4083,14 +4083,14 @@
      "marca": "PILOT",
      "preco": 6.9,
      "img": "produtos/2656.jpg",
-     "saldo": 125,
+     "saldo": 124,
      "cores": [
       {
        "cod": 2656,
        "cor": "Azul",
        "nome": "RETRO 2.0 PILOT-AZUL",
        "img": "produtos/2656.jpg",
-       "saldo": 125,
+       "saldo": 124,
        "nova": 1
       },
       {
@@ -8667,27 +8667,27 @@
      "saldo": 1
     },
     {
-     "cod": 8890,
-     "nome": "CADERNO CD 80F-PET FUN",
+     "cod": 15580,
+     "nome": "CADERNO CD 80F-PET FUN (BLACK)",
      "marca": "CREDEAL",
      "preco": 14.9,
-     "img": "produtos/8890.jpg",
+     "img": "produtos/15580.jpg",
      "saldo": 15
     },
     {
-     "cod": 12978,
-     "nome": "CADERNO CD 80F-PICA PAU AMARELO",
+     "cod": 15575,
+     "nome": "CADERNO CD 80F-PICA PAU AMARELO (BLACK)",
      "marca": "SD",
      "preco": 24.9,
-     "img": "produtos/12978.jpg",
+     "img": "produtos/15575.jpg",
      "saldo": 20
     },
     {
-     "cod": 12980,
-     "nome": "CADERNO CD 80F-PIXAR",
+     "cod": 15576,
+     "nome": "CADERNO CD 80F-PIXAR (BLACK)",
      "marca": "SAO DOMING",
      "preco": 26.9,
-     "img": "produtos/12980.jpg",
+     "img": "produtos/15576.jpg",
      "saldo": 16
     },
     {
@@ -8748,19 +8748,19 @@
      "saldo": 17
     },
     {
-     "cod": 8550,
-     "nome": "CADERNO CD 80F-SISSI",
+     "cod": 15581,
+     "nome": "CADERNO CD 80F-SISSI (BLACK)",
      "marca": "SD",
      "preco": 19.9,
-     "img": "produtos/8550.jpg",
+     "img": "produtos/15581.jpg",
      "saldo": 1
     },
     {
-     "cod": 12806,
-     "nome": "CADERNO CD 80F-SNOOPY",
+     "cod": 15577,
+     "nome": "CADERNO CD 80F-SNOOPY (BLACK)",
      "marca": "TILIBRA",
      "preco": 38.9,
-     "img": "produtos/12806.jpg",
+     "img": "produtos/15577.jpg",
      "saldo": 7
     },
     {
@@ -8840,11 +8840,11 @@
      "saldo": 2
     },
     {
-     "cod": 8107,
-     "nome": "CADERNO CD 80F-SUPERMAN",
+     "cod": 15583,
+     "nome": "CADERNO CD 80F-SUPERMAN (BLACK)",
      "marca": "SD",
      "preco": 26.9,
-     "img": "produtos/8107.jpg",
+     "img": "produtos/15583.jpg",
      "saldo": 7
     },
     {
@@ -8870,8 +8870,16 @@
      "marca": "CREDEAL",
      "preco": 12.9,
      "img": "produtos/12405.jpg",
-     "saldo": 290,
+     "saldo": 280,
      "nova": 1
+    },
+    {
+     "cod": 15584,
+     "nome": "CADERNO CD 80F-TURMA DA LALA (BLACK)",
+     "marca": "CREDEAL",
+     "preco": 10.9,
+     "img": "produtos/15584.jpg",
+     "saldo": 10
     },
     {
      "cod": 15572,
@@ -8899,11 +8907,11 @@
      "saldo": 3
     },
     {
-     "cod": 8766,
-     "nome": "CADERNO CD 80F-WANDINHA",
+     "cod": 15578,
+     "nome": "CADERNO CD 80F-WANDINHA (BLACK)",
      "marca": "TILIBRA",
      "preco": 24.9,
-     "img": "produtos/8766.jpg",
+     "img": "produtos/15578.jpg",
      "saldo": 26
     },
     {
@@ -8924,11 +8932,11 @@
      "saldo": 1
     },
     {
-     "cod": 5964,
-     "nome": "CADERNO CD 80F-X MEN",
+     "cod": 15579,
+     "nome": "CADERNO CD 80F-X MEN (BLACK)",
      "marca": "S.DOMINGOS",
      "preco": 30.9,
-     "img": "produtos/5964.jpg",
+     "img": "produtos/15579.jpg",
      "saldo": 5
     },
     {
@@ -9293,11 +9301,11 @@
      "saldo": 43
     },
     {
-     "cod": 8384,
-     "nome": "CADERNO CD S/P 96F-DINOSSAURO",
+     "cod": 15582,
+     "nome": "CADERNO CD S/P 96F-DINOSSAURO (BLACK)",
      "marca": "MAXIMA",
      "preco": 14.9,
-     "img": "produtos/8384.jpg",
+     "img": "produtos/15582.jpg",
      "saldo": 39
     },
     {
@@ -11747,7 +11755,7 @@
      "marca": "ADELBRAS",
      "preco": 7.5,
      "img": "produtos/1293.jpg",
-     "saldo": 253,
+     "saldo": 252,
      "nova": 1
     },
     {
@@ -11756,7 +11764,7 @@
      "marca": "ADELBRAS",
      "preco": 15.9,
      "img": "produtos/1294.jpg",
-     "saldo": 166,
+     "saldo": 165,
      "nova": 1
     },
     {
@@ -11884,7 +11892,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3369,
+     "saldo": 3359,
      "nova": 1
     },
     {
@@ -13379,7 +13387,7 @@
      "marca": "ART FLOC",
      "preco": 1.8,
      "img": "produtos/15231.jpg",
-     "saldo": 920,
+     "saldo": 914,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -13402,7 +13410,7 @@
       "BRANCO": 50,
       "LARANJA": 86,
       "LILAS": 77,
-      "MARROM": 26,
+      "MARROM": 20,
       "PINK": 14,
       "PRETO": 102,
       "ROSA": 75,
@@ -24836,7 +24844,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/15097.jpg",
-     "saldo": 43,
+     "saldo": 48,
      "nova": 1
     },
     {
@@ -25165,7 +25173,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11832.jpg",
-     "saldo": 58,
+     "saldo": 57,
      "nova": 1
     },
     {
@@ -25190,7 +25198,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11831.jpg",
-     "saldo": 290
+     "saldo": 289
     }
    ]
   },
@@ -25819,7 +25827,7 @@
        "cor": "Azul",
        "nome": "MASSA POTE ACRILEX 500GR-AZUL",
        "img": "produtos/11392.jpg",
-       "saldo": 20,
+       "saldo": 19,
        "nova": 1
       },
       {
@@ -27862,7 +27870,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 329,
+     "saldo": 324,
      "nova": 1
     },
     {
@@ -27959,7 +27967,7 @@
      "marca": "COPOPLAST",
      "preco": 3.5,
      "img": "produtos/3342.jpg",
-     "saldo": 251,
+     "saldo": 201,
      "nova": 1
     },
     {
@@ -29001,7 +29009,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 215,
+     "saldo": 213,
      "nova": 1
     },
     {
@@ -29010,7 +29018,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1468,
+     "saldo": 1467,
      "nova": 1
     },
     {
@@ -29019,7 +29027,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 105,
+     "saldo": 104,
      "nova": 1
     },
     {
@@ -29037,7 +29045,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 86,
+     "saldo": 85,
      "nova": 1
     },
     {
@@ -29139,7 +29147,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/8361.jpg",
-     "saldo": 1185,
+     "saldo": 1184,
      "nova": 1
     },
     {
@@ -29192,7 +29200,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/11601.jpg",
-     "saldo": 220,
+     "saldo": 219,
      "nova": 1
     },
     {
@@ -29219,7 +29227,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/4274.jpg",
-     "saldo": 702,
+     "saldo": 701,
      "nova": 1
     },
     {
@@ -29328,7 +29336,7 @@
      "marca": "RIOPLASTIC",
      "preco": 9.9,
      "img": "produtos/2495.jpg",
-     "saldo": 98,
+     "saldo": 97,
      "nova": 1
     },
     {
@@ -30106,7 +30114,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/2550.jpg",
-     "saldo": 3759,
+     "saldo": 3729,
      "nova": 1
     },
     {
@@ -30159,7 +30167,7 @@
      "marca": "",
      "preco": 14.9,
      "img": "produtos/9246.jpg",
-     "saldo": 18,
+     "saldo": 16,
      "nova": 1
     },
     {
@@ -30572,7 +30580,7 @@
      "marca": "LIMPMAX",
      "preco": 2.9,
      "img": "produtos/14268.jpg",
-     "saldo": 1933,
+     "saldo": 1883,
      "nova": 1
     },
     {
@@ -30708,7 +30716,7 @@
      "marca": "MELLO",
      "preco": 9.5,
      "img": "produtos/83.jpg",
-     "saldo": 37,
+     "saldo": 27,
      "nova": 1
     },
     {
@@ -32009,7 +32017,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/14426.jpg",
-     "saldo": 116,
+     "saldo": 111,
      "un": "KG",
      "nova": 1
     },
@@ -32092,7 +32100,7 @@
      "marca": "KROMASA",
      "preco": 13.9,
      "img": "produtos/4943.jpg",
-     "saldo": 209
+     "saldo": 208
     },
     {
      "cod": 4944,
@@ -32999,7 +33007,7 @@
      "marca": "BOBPICOTE",
      "preco": 39.9,
      "img": "produtos/1337.jpg",
-     "saldo": 9,
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -33196,7 +33204,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1870
+     "saldo": 1867
     },
     {
      "cod": 2896,
@@ -33212,7 +33220,7 @@
      "marca": "GERAPLAST",
      "preco": 96.9,
      "img": "produtos/4314.jpg",
-     "saldo": 112
+     "saldo": 111
     },
     {
      "cod": 2897,
@@ -33279,7 +33287,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1264,
+     "saldo": 1208,
      "nova": 1
     },
     {
@@ -33391,7 +33399,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/1273.jpg",
-     "saldo": 216,
+     "saldo": 215,
      "nova": 1
     },
     {
@@ -33620,7 +33628,7 @@
      "marca": "IEC",
      "preco": 3.9,
      "img": "produtos/2783.jpg",
-     "saldo": 104
+     "saldo": 94
     },
     {
      "cod": 2784,
@@ -34897,7 +34905,7 @@
      "marca": "CROMUS",
      "preco": 6.9,
      "img": "produtos/13574.jpg",
-     "saldo": 12,
+     "saldo": 11,
      "nova": 1
     },
     {
@@ -35228,7 +35236,7 @@
      "marca": "CROMUS",
      "preco": 5.9,
      "img": "produtos/10440.jpg",
-     "saldo": 14,
+     "saldo": 12,
      "nova": 1
     },
     {
@@ -35641,7 +35649,7 @@
      "marca": "TRITEC",
      "preco": 129.9,
      "img": "produtos/1778.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 7838,
