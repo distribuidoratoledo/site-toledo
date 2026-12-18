@@ -205,7 +205,7 @@
       "4MM"
      ],
      "saldo_cor": {
-      "1MM": 7,
+      "1MM": 6,
       "4MM": 50
      }
     },
@@ -8183,7 +8183,7 @@
      "marca": "TILIBRA",
      "preco": 18.9,
      "img": "produtos/14765.jpg",
-     "saldo": 20,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -10867,7 +10867,7 @@
      "marca": "MOURE JAR",
      "preco": 29.9,
      "img": "produtos/15421.jpg",
-     "saldo": 10,
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -11641,7 +11641,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2594
+     "saldo": 2542
     },
     {
      "cod": 14619,
@@ -11658,7 +11658,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/1032.jpg",
-     "saldo": 1130,
+     "saldo": 1090,
      "nova": 1
     },
     {
@@ -13610,7 +13610,7 @@
        "cor": "Transparente",
        "nome": "CELOFANE-TRANSPARENTE",
        "img": "produtos/757.jpg",
-       "saldo": 308,
+       "saldo": 305,
        "nova": 1
       },
       {
@@ -19508,7 +19508,7 @@
       "LARANJA": 7,
       "ROSA": 3,
       "VERDE": 29,
-      "VERMELHO": 28
+      "VERMELHO": 24
      }
     },
     {
@@ -19972,7 +19972,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3060.jpg",
-     "saldo": 188,
+     "saldo": 182,
      "un": "MT"
     },
     {
@@ -22061,7 +22061,7 @@
      "cod": 8290,
      "nome": "ESTOJO BOX LISO JKF-CORES",
      "marca": "JKF",
-     "preco": 36.9,
+     "preco": 29.9,
      "img": "produtos/8290.jpg",
      "saldo": 112,
      "nova": 1,
@@ -22288,6 +22288,27 @@
      "preco": 79.9,
      "img": "produtos/13303.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15401,
+     "nome": "ESTOJO CANOA LISO JKF 1F-CORES",
+     "marca": "JKF",
+     "preco": 9.9,
+     "img": "produtos/15401.jpg",
+     "saldo": 150,
+     "nova": 1,
+     "controle": [
+      "AZUL",
+      "AZUL ESC",
+      "PRETO",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "AZUL": 30,
+      "AZUL ESC": 30,
+      "PRETO": 60,
+      "ROSA": 30
+     }
     },
     {
      "cod": 15375,
@@ -22753,7 +22774,7 @@
      "cod": 8288,
      "nome": "ESTOJO DECORADO JKF 3F-CORES",
      "marca": "JKF",
-     "preco": 20.9,
+     "preco": 19.9,
      "img": "produtos/8288.jpg",
      "saldo": 30,
      "nova": 1,
@@ -22779,7 +22800,7 @@
      "cod": 8280,
      "nome": "ESTOJO LISO COM VIVO JKF 1F-CORES",
      "marca": "JKF",
-     "preco": 14.9,
+     "preco": 11.9,
      "img": "produtos/8280.jpg",
      "saldo": 27,
      "nova": 1,
@@ -22798,7 +22819,7 @@
      "cod": 8281,
      "nome": "ESTOJO LISO COM VIVO JKF 2F-CORES",
      "marca": "JKF",
-     "preco": 24.9,
+     "preco": 19.9,
      "img": "produtos/8281.jpg",
      "saldo": 100,
      "nova": 1,
@@ -22815,7 +22836,7 @@
      "cod": 8282,
      "nome": "ESTOJO LISO COM VIVO JKF 3F-CORES",
      "marca": "JKF",
-     "preco": 29.9,
+     "preco": 19.9,
      "img": "produtos/8282.jpg",
      "saldo": 100,
      "nova": 1,
@@ -22851,7 +22872,7 @@
      "cod": 8279,
      "nome": "ESTOJO LISO JKF 3F-CORES",
      "marca": "JKF",
-     "preco": 19.9,
+     "preco": 14.9,
      "img": "produtos/8279.jpg",
      "saldo": 216,
      "nova": 1,
@@ -23066,6 +23087,15 @@
      "saldo": 2
     },
     {
+     "cod": 15402,
+     "nome": "ESTOJO RETANGULAR DECORADO JKF 1F-CORES",
+     "marca": "JKF",
+     "preco": 8.9,
+     "img": "produtos/15402.jpg",
+     "saldo": 60,
+     "nova": 1
+    },
+    {
      "cod": 13112,
      "nome": "ESTOJO SD 1F-LAVENDER",
      "marca": "SD",
@@ -23230,14 +23260,14 @@
      "cod": 8283,
      "nome": "ESTOJO TUBINHO DECORADO JKF 1F-CORES",
      "marca": "JKF",
-     "preco": 4.9,
+     "preco": 6.9,
      "img": "produtos/8283.jpg",
      "saldo": 160,
      "nova": 1
     },
     {
      "cod": 8277,
-     "nome": "ESTOJO TUBINHO JKF 1F-CORES",
+     "nome": "ESTOJO TUBINHO JKF 1F- AZUL",
      "marca": "JKF",
      "preco": 5.9,
      "img": "produtos/8277.jpg",
@@ -24750,7 +24780,7 @@
      "marca": "MP/JOC/NFX",
      "preco": 8.9,
      "img": "produtos/6619.jpg",
-     "saldo": 95
+     "saldo": 94
     },
     {
      "cod": 2477,
@@ -24759,14 +24789,6 @@
      "preco": 21.9,
      "img": "produtos/2477.jpg",
      "saldo": 10
-    },
-    {
-     "cod": 6618,
-     "nome": "POST-IT 38X50 C/4X100 NEON",
-     "marca": "",
-     "preco": 9.9,
-     "img": "produtos/6618.jpg",
-     "saldo": 1
     },
     {
      "cod": 2478,
@@ -28828,7 +28850,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 128,
+     "saldo": 127,
      "nova": 1
     },
     {
@@ -28949,7 +28971,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1495,
+     "saldo": 1489,
      "nova": 1
     },
     {
@@ -28967,7 +28989,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1358,
+     "saldo": 1352,
      "nova": 1
     },
     {
@@ -29012,7 +29034,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/3989.jpg",
-     "saldo": 52,
+     "saldo": 48,
      "nova": 1
     },
     {
@@ -29021,7 +29043,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/4129.jpg",
-     "saldo": 45,
+     "saldo": 41,
      "nova": 1
     },
     {
@@ -29087,7 +29109,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/8361.jpg",
-     "saldo": 1197,
+     "saldo": 1195,
      "nova": 1
     },
     {
@@ -30620,7 +30642,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/39.jpg",
-     "saldo": 45,
+     "saldo": 44,
      "nova": 1
     },
     {
@@ -32636,7 +32658,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 765,
+     "saldo": 764,
      "un": "KG",
      "nova": 1
     },
@@ -32666,7 +32688,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6825.jpg",
-     "saldo": 494,
+     "saldo": 493,
      "un": "KG",
      "nova": 1
     },
@@ -33122,7 +33144,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1889
+     "saldo": 1879
     },
     {
      "cod": 2896,
@@ -33399,7 +33421,7 @@
      "marca": "CHIARA",
      "preco": 49.9,
      "img": "produtos/2703.jpg",
-     "saldo": 42
+     "saldo": 41
     },
     {
      "cod": 6847,
@@ -34442,20 +34464,13 @@
      ]
     },
     {
-     "cod": 11911,
+     "cod": 11931,
      "nome": "LACO PRONTO (M)",
-     "marca": "GALA",
+     "marca": "CROMUS",
      "preco": 0.8,
-     "img": "produtos/11911.jpg",
-     "saldo": 1,
+     "img": "produtos/11931.jpg",
+     "saldo": 114,
      "cores": [
-      {
-       "cod": 11911,
-       "cor": "Branco",
-       "nome": "LAÇO PRONTO (M)-BRANCO",
-       "img": "produtos/11911.jpg",
-       "saldo": 1
-      },
       {
        "cod": 11931,
        "cor": "Prata",
@@ -35057,7 +35072,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 827,
+     "saldo": 826,
      "nova": 1
     },
     {
@@ -37463,7 +37478,7 @@
      "marca": "LEO E LEO",
      "preco": 0.9,
      "img": "produtos/15336.jpg",
-     "saldo": 386,
+     "saldo": 380,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -37474,12 +37489,12 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AMARELO": 63,
-      "AZUL": 63,
+      "AMARELO": 61,
+      "AZUL": 62,
       "ROSA": 62,
-      "VERDE": 64,
+      "VERDE": 62,
       "LARANJA": 70,
-      "LILAS": 64
+      "LILAS": 63
      }
     },
     {
@@ -39476,6 +39491,15 @@
      "preco": 47.9,
      "img": "produtos/12399.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 3180,
+     "nome": "AVENTAL ESCOLAR TRANSPARENTE",
+     "marca": "GOODIE",
+     "preco": 13.9,
+     "img": "produtos/3180.jpg",
+     "saldo": 30,
+     "nova": 1
     },
     {
      "cod": 10726,
