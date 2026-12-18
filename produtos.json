@@ -5718,7 +5718,7 @@
      "marca": "TAMOIO",
      "preco": 5.9,
      "img": "produtos/14789.jpg",
-     "saldo": 14,
+     "saldo": 13,
      "nova": 1
     },
     {
@@ -10786,15 +10786,6 @@
      "saldo": 18
     },
     {
-     "cod": 10652,
-     "nome": "PRENDEDOR PAPEL 25MM",
-     "marca": "CIS",
-     "preco": 1.5,
-     "img": "produtos/10652.jpg",
-     "saldo": 4,
-     "nova": 1
-    },
-    {
      "cod": 2573,
      "nome": "PRENDEDOR PAPEL 25MM-JOCAR",
      "marca": "JOCAR",
@@ -11397,7 +11388,7 @@
      "marca": "CASCOREZ",
      "preco": 58.9,
      "img": "produtos/823.jpg",
-     "saldo": 7,
+     "saldo": 2,
      "nova": 1
     },
     {
@@ -11616,7 +11607,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/1028.jpg",
-     "saldo": 2822
+     "saldo": 2821
     },
     {
      "cod": 1029,
@@ -11756,7 +11747,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 297,
+     "saldo": 296,
      "nova": 1
     },
     {
@@ -12651,7 +12642,7 @@
      "marca": "JOCAR",
      "preco": 8.9,
      "img": "produtos/7291.jpg",
-     "saldo": 325
+     "saldo": 324
     },
     {
      "cod": 12290,
@@ -14499,7 +14490,7 @@
      "marca": "VMP",
      "preco": 0.8,
      "img": "produtos/2142.jpg",
-     "saldo": 82,
+     "saldo": 79,
      "nova": 1
     },
     {
@@ -14508,7 +14499,7 @@
      "marca": "VMP",
      "preco": 0.8,
      "img": "produtos/2143.jpg",
-     "saldo": 203
+     "saldo": 197
     },
     {
      "cod": 2144,
@@ -17452,7 +17443,7 @@
      "marca": "MASTERPRIN",
      "preco": 39.9,
      "img": "produtos/6627.jpg",
-     "saldo": 31
+     "saldo": 29
     }
    ]
   },
@@ -18800,7 +18791,7 @@
      "marca": "POLIBRAS",
      "preco": 3.9,
      "img": "produtos/2260.jpg",
-     "saldo": 38,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -24780,7 +24771,7 @@
      "marca": "MP/JOC/NFX",
      "preco": 8.9,
      "img": "produtos/6619.jpg",
-     "saldo": 94
+     "saldo": 93
     },
     {
      "cod": 2477,
@@ -24789,6 +24780,14 @@
      "preco": 21.9,
      "img": "produtos/2477.jpg",
      "saldo": 10
+    },
+    {
+     "cod": 6618,
+     "nome": "POST-IT 38X50 C/4X100 NEON",
+     "marca": "",
+     "preco": 9.9,
+     "img": "produtos/6618.jpg",
+     "saldo": 1
     },
     {
      "cod": 2478,
@@ -28850,7 +28849,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 127,
+     "saldo": 126,
      "nova": 1
     },
     {
@@ -28980,7 +28979,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 129,
+     "saldo": 128,
      "nova": 1
     },
     {
@@ -28998,7 +28997,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 112,
+     "saldo": 111,
      "nova": 1
     },
     {
@@ -31261,7 +31260,7 @@
      "marca": "DECOPLAST",
      "preco": 152.9,
      "img": "produtos/1454.jpg",
-     "saldo": 3,
+     "saldo": 2,
      "nova": 1
     },
     {
@@ -31735,7 +31734,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2722.jpg",
-     "saldo": 45,
+     "saldo": 43,
      "un": "KG"
     },
     {
@@ -32311,7 +32310,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 169,
+     "saldo": 149,
      "nova": 1
     },
     {
@@ -32374,7 +32373,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2838.jpg",
-     "saldo": 75,
+     "saldo": 72,
      "un": "KG",
      "nova": 1
     },
@@ -32384,7 +32383,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2839.jpg",
-     "saldo": 359,
+     "saldo": 356,
      "un": "KG"
     },
     {
@@ -32937,7 +32936,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 175,
+     "saldo": 13175,
      "un": "MT",
      "nova": 1
     },
@@ -35063,7 +35062,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 1142,
+     "saldo": 1132,
      "nova": 1
     },
     {
@@ -35241,7 +35240,7 @@
      "marca": "PACKPEL",
      "preco": 6.9,
      "img": "produtos/15361.jpg",
-     "saldo": 11,
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -35731,7 +35730,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/195.jpg",
-     "saldo": 17,
+     "saldo": 16,
      "nova": 1
     },
     {
@@ -35740,7 +35739,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/196.jpg",
-     "saldo": 35
+     "saldo": 34
     },
     {
      "cod": 192,
