@@ -159,6 +159,7 @@
     .pagto .v { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 1.35rem; color: #157a3c; }
     .pagto .cartao-cred .v { color: var(--azul); }
     .pagto p { font-size: 0.85rem; color: var(--suave); }
+    .ast { display: block; font-size: 0.72rem; color: var(--suave); margin-top: 3px; font-style: italic; }
     .barra-acoes { position: sticky; top: 76px; z-index: 5; display: flex; gap: 0.6rem; flex-wrap: wrap; background: #fff; padding: 0.8rem 0;
                    margin: 1rem 0 0.4rem; border-bottom: 1px solid #eef1f5; }
     .itens { display: flex; flex-direction: column; }
@@ -483,7 +484,7 @@
 
   <div class="vantagens-topo">
     <div class="vant"><span class="ic" style="background:#e3f6ea">🚚</span><div><b>Entrega grátis</b><span class="t">Em compras acima de R$&nbsp;50 em Sete Lagoas.</span></div></div>
-    <div class="vant"><span class="ic" style="background:#fff4d6">💵</span><div><b>10% de desconto</b><span class="t">No pagamento em dinheiro, PIX ou débito.</span></div></div>
+    <div class="vant"><span class="ic" style="background:#fff4d6">💵</span><div><b>10% de desconto</b><span class="t">Em material escolar, no pagamento em dinheiro, PIX ou débito.</span><small class="ast">* Consultar vendedora para desconto nos demais produtos.</small></div></div>
     <div class="vant"><span class="ic" style="background:#e6efff">💳</span><div><b>Até 10x sem juros</b><span class="t">No cartão de crédito, parcela mínima de R$&nbsp;50,00.</span></div></div>
     <div class="vant"><span class="ic" style="background:#fdecef">🏪</span><div><b>Retire na loja</b><span class="t">Deixamos tudo separado para você buscar.</span></div></div>
   </div>
@@ -841,6 +842,8 @@
     // Condição de pagamento (Adriana, 04/11/2026): 10% de desconto em dinheiro, PIX ou débito;
     // cartão de crédito em até 10x, parcela mínima de R$&nbsp;50,00
     var DESCONTO_VISTA = 0.10, PARCELAS_MAX = 10, PARCELA_MINIMA = 50;
+    // Adriana 19/12/2026: "especificar no local da forma de pagamento que o desconto de 10% e' para material escolar ..
+    // deixar o texto com asterisco e pequeno: Consultar vendedora para desconto nos demais produtos"
     /* com total por ano (10/11/2026: "como se trata de varias opcoes, deixe todas informadas na aba de desconto a vista
        e cartao"): cada caixa traz uma linha por ano */
     function pagamento(total, anos) {
@@ -850,7 +853,8 @@
         var lin = function (f) { return '<ul class="pg-anos">' + anos.map(function (t) { return '<li><span>' + esc(t.ano) + '</span><b>' + f(t.valor) + '</b></li>'; }).join('') + '</ul>'; };
         return '<div class="pagto">' +
           '<div class="vista"><h3>💵 Dinheiro, PIX ou débito</h3>' + lin(function (v) { return reais(Math.round(v * (1 - DESCONTO_VISTA) * 100) / 100); }) +
-            '<p>10% de desconto sobre o total de cada ano</p></div>' +
+            '<p>10% de desconto em material escolar sobre o total de cada ano</p>' +
+            '<small class="ast">* Consultar vendedora para desconto nos demais produtos.</small></div>' +
           '<div class="cartao-cred"><h3>💳 Cartão de crédito</h3>' + lin(parc) +
             '<p>Até 10x sem juros, parcela mínima de R$&nbsp;50,00</p></div></div>';
       }
@@ -858,7 +862,8 @@
       var n = Math.max(1, Math.min(PARCELAS_MAX, Math.floor(total / PARCELA_MINIMA)));
       return '<div class="pagto">' +
         '<div class="vista"><h3>💵 Dinheiro, PIX ou débito</h3><div class="v">' + reais(vista) + '</div>' +
-          '<p>10% de desconto sobre ' + reais(total) + '</p></div>' +
+          '<p>10% de desconto em material escolar sobre ' + reais(total) + '</p>' +
+          '<small class="ast">* Consultar vendedora para desconto nos demais produtos.</small></div>' +
         '<div class="cartao-cred"><h3>💳 Cartão de crédito</h3><div class="v">' + (n > 1 ? n + 'x de ' + reais(total / n) : reais(total) + ' à vista') + '</div>' +
           '<p>Até 10x sem juros, parcela mínima de R$&nbsp;50,00</p></div></div>';
     }
@@ -1068,7 +1073,7 @@
         cabe(hb + 4);
         var bw2 = (LW - 4) / 2, xs2 = [M, M + bw2 + 4];
         var parcPdf = function (v) { var k = Math.max(1, Math.min(PARCELAS_MAX, Math.floor(v / PARCELA_MINIMA))); return k > 1 ? k + 'x de ' + rs(v / k) : rs(v) + ' à vista'; };
-        [[[233, 249, 239], [191, 233, 207], [21, 122, 60], 'Dinheiro, PIX ou débito', function (v) { return rs(Math.round(v * (1 - DESCONTO_VISTA) * 100) / 100); }, '10% de desconto sobre o total de cada ano'],
+        [[[233, 249, 239], [191, 233, 207], [21, 122, 60], 'Dinheiro, PIX ou débito', function (v) { return rs(Math.round(v * (1 - DESCONTO_VISTA) * 100) / 100); }, '10% de desconto em material escolar sobre o total de cada ano'],
          [[238, 243, 251], [211, 223, 242], AZ, 'Cartão de crédito', parcPdf, 'Até 10x sem juros, parcela mínima de R$ 50,00']]
           .forEach(function (k, j) {
             doc.setFillColor(k[0][0], k[0][1], k[0][2]); doc.setDrawColor(k[1][0], k[1][1], k[1][2]); doc.setLineWidth(0.3);
@@ -1087,7 +1092,7 @@
         var vista = Math.round(total * (1 - DESCONTO_VISTA) * 100) / 100;
         var np = Math.max(1, Math.min(PARCELAS_MAX, Math.floor(total / PARCELA_MINIMA)));
         var bw = (LW - 4) / 2, xs = [M, M + bw + 4];
-        [[[233, 249, 239], [191, 233, 207], [21, 122, 60], 'Dinheiro, PIX ou débito', rs(vista), '10% de desconto sobre ' + rs(total)],
+        [[[233, 249, 239], [191, 233, 207], [21, 122, 60], 'Dinheiro, PIX ou débito', rs(vista), '10% de desconto em material escolar sobre ' + rs(total) + ' (* consultar vendedora para desconto nos demais produtos)'],
          [[238, 243, 251], [211, 223, 242], AZ, 'Cartão de crédito', np > 1 ? np + 'x de ' + rs(total / np) : rs(total) + ' à vista',
           'Até 10x sem juros, parcela mínima de R$ 50,00']]
           .forEach(function (k, j) {
