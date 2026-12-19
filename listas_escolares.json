@@ -54484,7 +54484,7 @@
      "totais_por_ano": [
       {
        "ano": "6º ano",
-       "inclui": "Lista + 7 cadernos de 1 matéria (no lugar do caderno de 10 matérias) + material de arte; geometria completa",
+       "inclui": "Lista + 7 cadernos de 1 matéria (no lugar do caderno de 10 matérias) + material de arte",
        "partes": [
         "Só 6º ano",
         "Só 6º e 7º ano"
@@ -54495,25 +54495,19 @@
       },
       {
        "ano": "7º ano",
-       "inclui": "Lista (caderno de 10 matérias) + material de arte; geometria completa",
+       "inclui": "Lista (caderno de 10 matérias) + material de arte",
        "partes": [
         "Só 6º e 7º ano"
        ]
       },
       {
        "ano": "8º ano",
-       "inclui": "Lista (caderno de 10 matérias), sem material de arte; geometria só com transferidor, compasso e régua de 30 cm",
-       "partes": [],
-       "tira": [
-        14372,
-        1136,
-        1137,
-        276
-       ]
+       "inclui": "Lista (caderno de 10 matérias), sem material de arte",
+       "partes": []
       },
       {
        "ano": "9º ano",
-       "inclui": "Lista completa (caderno de 10 matérias e geometria completa), sem material de arte",
+       "inclui": "Lista (caderno de 10 matérias), sem material de arte",
        "partes": []
       }
      ],
@@ -54597,7 +54591,6 @@
        "produto": "REGUA 30CM REFORÇ. CRISTAL-MAXCRIL",
        "marca": "MAXCRIL",
        "preco": 3.9,
-       "obs": "Material de geometria: entra em todos os anos, inclusive no 8º.",
        "foto": "listas/fotos/2641.jpg"
       },
       {
@@ -54607,7 +54600,6 @@
        "produto": "COMPASSO LEO E LEO METALICO",
        "marca": "LEO E LEO",
        "preco": 10.9,
-       "obs": "Material de geometria: entra em todos os anos, inclusive no 8º.",
        "foto": "listas/fotos/4725.jpg"
       },
       {
@@ -54617,7 +54609,6 @@
        "produto": "LAPISEIRA 0.7-COMPACTOR LOOP CORES",
        "marca": "COMPACTOR",
        "preco": 3.9,
-       "obs": "Material de geometria: o 8º ano não leva este item (só transferidor, compasso e régua de 30 cm).",
        "foto": "listas/fotos/14372.jpg"
       },
       {
@@ -54627,7 +54618,6 @@
        "produto": "ESQUADRO 21X45-MAXCRIL",
        "marca": "MAXCRIL",
        "preco": 3.9,
-       "obs": "Material de geometria: o 8º ano não leva este item (só transferidor, compasso e régua de 30 cm).",
        "foto": "listas/fotos/1136.jpg"
       },
       {
@@ -54637,7 +54627,6 @@
        "produto": "ESQUADRO 21X60-MAXCRIL",
        "marca": "MAXCRIL",
        "preco": 3.9,
-       "obs": "Material de geometria: o 8º ano não leva este item (só transferidor, compasso e régua de 30 cm).",
        "foto": "listas/fotos/1137.jpg"
       },
       {
@@ -54647,7 +54636,6 @@
        "produto": "BORRACHA MERCUR 20",
        "marca": "MERCUR",
        "preco": 1.8,
-       "obs": "Material de geometria: o 8º ano não leva este item (só transferidor, compasso e régua de 30 cm).",
        "foto": "listas/fotos/276.jpg"
       },
       {
@@ -54657,7 +54645,6 @@
        "produto": "TRANSFERIDOR 180º-MAXCRIL",
        "marca": "MAXCRIL",
        "preco": 2.9,
-       "obs": "Material de geometria: entra em todos os anos, inclusive no 8º.",
        "foto": "listas/fotos/3087.jpg"
       },
       {
@@ -60575,5 +60562,5 @@
    ]
   }
  ],
- "atualizado": "19/12/2026 10:26"
+ "atualizado": "19/12/2026 10:29"
 }
