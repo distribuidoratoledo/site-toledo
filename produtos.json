@@ -155,14 +155,14 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 414,
+     "saldo": 412,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 414,
+       "saldo": 412,
        "nova": 1
       },
       {
@@ -857,7 +857,7 @@
        "cor": "Rosa",
        "nome": "CANETA GEL MOLIN-ROSA NEON",
        "img": "produtos/14468.jpg",
-       "saldo": 18,
+       "saldo": 17,
        "nova": 1
       }
      ],
@@ -1806,14 +1806,14 @@
      "marca": "UNI BALL",
      "preco": 16.9,
      "img": "produtos/10573.jpg",
-     "saldo": 55,
+     "saldo": 54,
      "cores": [
       {
        "cod": 10573,
        "cor": "Azul",
        "nome": "CANETA UNIBALL UB-177 DELUXE FINE-AZUL",
        "img": "produtos/10573.jpg",
-       "saldo": 55
+       "saldo": 54
       },
       {
        "cod": 10585,
@@ -2359,7 +2359,7 @@
      "marca": "TRIS",
      "preco": 24.9,
      "img": "produtos/12627.jpg",
-     "saldo": 83,
+     "saldo": 82,
      "nova": 1
     },
     {
@@ -3079,7 +3079,7 @@
      "marca": "MAPED",
      "preco": 1.9,
      "img": "produtos/4376.jpg",
-     "saldo": 288,
+     "saldo": 285,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -3087,9 +3087,9 @@
       "SALMÃO"
      ],
      "saldo_cor": {
-      "AZUL": 96,
-      "LILAS": 96,
-      "SALMÃO": 96
+      "AZUL": 95,
+      "LILAS": 95,
+      "SALMÃO": 95
      }
     },
     {
@@ -4106,7 +4106,7 @@
        "cor": "Verde",
        "nome": "RETRO 2.0 PILOT-VERDE",
        "img": "produtos/2658.jpg",
-       "saldo": 12
+       "saldo": 8
       },
       {
        "cod": 2659,
@@ -4348,7 +4348,7 @@
      "marca": "COMPACTOR",
      "preco": 3.9,
      "img": "produtos/14380.jpg",
-     "saldo": 99,
+     "saldo": 98,
      "nova": 1
     },
     {
@@ -4684,7 +4684,7 @@
      "saldo_cor": {
       "AZUL": 10,
       "ROSA": 8,
-      "ROXO": 8,
+      "ROXO": 7,
       "VERDE-ÁGUA": 11
      }
     },
@@ -4724,7 +4724,7 @@
      ],
      "saldo_cor": {
       "LARANJA": 5,
-      "ROSA": 5,
+      "ROSA": 4,
       "ROXO": 7
      }
     },
@@ -4854,7 +4854,7 @@
      "marca": "FABER",
      "preco": 3.9,
      "img": "produtos/283.jpg",
-     "saldo": 37
+     "saldo": 36
     },
     {
      "cod": 12771,
@@ -5700,7 +5700,7 @@
      "marca": "TAMOIO",
      "preco": 7.9,
      "img": "produtos/14790.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -7485,7 +7485,7 @@
      "marca": "TILIBRA",
      "preco": 14.9,
      "img": "produtos/14699.jpg",
-     "saldo": 232,
+     "saldo": 227,
      "nova": 1
     },
     {
@@ -9423,11 +9423,11 @@
      "saldo": 1
     },
     {
-     "cod": 8242,
-     "nome": "CADERNO DESENHO CD 60F-FOXY KIDS",
+     "cod": 15608,
+     "nome": "CADERNO DESENHO CD 60F-FOXY KIDS (BLACK)",
      "marca": "CREDEAL",
      "preco": 7.9,
-     "img": "produtos/8242.jpg",
+     "img": "produtos/15608.jpg",
      "saldo": 5
     },
     {
@@ -9500,7 +9500,7 @@
        "cor": "Preto",
        "nome": "CADERNO DESENHO CD 80F-(PRETO)",
        "img": "produtos/12431.jpg",
-       "saldo": 90
+       "saldo": 89
       },
       {
        "cod": 12435,
@@ -9683,11 +9683,11 @@
      "saldo": 17
     },
     {
-     "cod": 8813,
+     "cod": 15606,
      "nome": "CADERNO DESENHO CD 80F-UNICORNIO BLINK (BLACK)",
      "marca": "TILIBRA",
      "preco": 14.9,
-     "img": "produtos/8813.jpg",
+     "img": "produtos/15606.jpg",
      "saldo": 1
     },
     {
@@ -10332,11 +10332,11 @@
      "saldo": 2
     },
     {
-     "cod": 11634,
-     "nome": "CADERNO QUADRIC. CD 40F-DOMINGUINHOS",
+     "cod": 15607,
+     "nome": "CADERNO QUADRIC. CD 40F-DOMINGUINHOS (BLACK)",
      "marca": "ANIMATIVA",
      "preco": 14.9,
-     "img": "produtos/11634.jpg",
+     "img": "produtos/15607.jpg",
      "saldo": 14
     },
     {
@@ -11144,7 +11144,7 @@
      ],
      "saldo_cor": {
       "LILAS": 21,
-      "ROSA": 21
+      "ROSA": 20
      }
     },
     {
@@ -11362,7 +11362,7 @@
      "marca": "APLICOLA",
      "preco": 22.9,
      "img": "produtos/14421.jpg",
-     "saldo": 160,
+     "saldo": 155,
      "nova": 1
     },
     {
@@ -11414,7 +11414,7 @@
      "marca": "NEW MAGIC",
      "preco": 2.0,
      "img": "produtos/3318.jpg",
-     "saldo": 46
+     "saldo": 45
     },
     {
      "cod": 14601,
@@ -11590,7 +11590,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/1028.jpg",
-     "saldo": 2818
+     "saldo": 2817
     },
     {
      "cod": 1029,
@@ -11598,7 +11598,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 463,
+     "saldo": 462,
      "nova": 1
     },
     {
@@ -11607,7 +11607,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1561
+     "saldo": 1521
     },
     {
      "cod": 1031,
@@ -11867,7 +11867,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/6836.jpg",
-     "saldo": 2162,
+     "saldo": 2155,
      "nova": 1
     },
     {
@@ -12007,7 +12007,7 @@
      "marca": "MAPED",
      "preco": 46.9,
      "img": "produtos/1526.jpg",
-     "saldo": 31
+     "saldo": 30
     },
     {
      "cod": 11574,
@@ -12204,7 +12204,7 @@
      "marca": "MAXCRIL",
      "preco": 10.9,
      "img": "produtos/4847.jpg",
-     "saldo": 67,
+     "saldo": 66,
      "nova": 1
     },
     {
@@ -12736,7 +12736,7 @@
      "marca": "JOCAR",
      "preco": 3.9,
      "img": "produtos/7549.jpg",
-     "saldo": 79
+     "saldo": 78
     },
     {
      "cod": 4212,
@@ -12915,7 +12915,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 242,
+     "saldo": 241,
      "nova": 1
     },
     {
@@ -13257,7 +13257,7 @@
      "marca": "GRIFFE",
      "preco": 3.0,
      "img": "produtos/2603.jpg",
-     "saldo": 30,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -13609,7 +13609,7 @@
        "cor": "Transparente",
        "nome": "CELOFANE-TRANSPARENTE",
        "img": "produtos/757.jpg",
-       "saldo": 303,
+       "saldo": 302,
        "nova": 1
       },
       {
@@ -14293,7 +14293,7 @@
      "marca": "MASTERPRIN",
      "preco": 12.9,
      "img": "produtos/2099.jpg",
-     "saldo": 156,
+     "saldo": 155,
      "nova": 1
     },
     {
@@ -16395,7 +16395,7 @@
      "marca": "TILIBRA",
      "preco": 3.9,
      "img": "produtos/14786.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -17399,7 +17399,7 @@
      "marca": "ACRIMET",
      "preco": 9.9,
      "img": "produtos/14228.jpg",
-     "saldo": 56,
+     "saldo": 53,
      "nova": 1
     },
     {
@@ -17503,7 +17503,7 @@
      "marca": "JOCAR",
      "preco": 18.9,
      "img": "produtos/2912.jpg",
-     "saldo": 12
+     "saldo": 11
     },
     {
      "cod": 3687,
@@ -18078,7 +18078,7 @@
      "marca": "PLASCONY",
      "preco": 21.9,
      "img": "produtos/12931.jpg",
-     "saldo": 3
+     "saldo": 1
     },
     {
      "cod": 14196,
@@ -22480,7 +22480,7 @@
      "marca": "DAC",
      "preco": 15.9,
      "img": "produtos/12533.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -25314,7 +25314,7 @@
      "marca": "BICHO ESPE",
      "preco": 1.5,
      "img": "produtos/14657.jpg",
-     "saldo": 89,
+     "saldo": 88,
      "nova": 1
     },
     {
@@ -25751,7 +25751,7 @@
      "marca": "ACRILEX",
      "preco": 4.9,
      "img": "produtos/3538.jpg",
-     "saldo": 726,
+     "saldo": 723,
      "nova": 1
     },
     {
@@ -26376,7 +26376,7 @@
      "marca": "BORAKIBORA",
      "preco": 17.9,
      "img": "produtos/10143.jpg",
-     "saldo": 24,
+     "saldo": 23,
      "nova": 1
     },
     {
@@ -27920,7 +27920,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 299,
+     "saldo": 269,
      "nova": 1
     },
     {
@@ -27955,7 +27955,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 720,
+     "saldo": 716,
      "nova": 1
     },
     {
@@ -28093,7 +28093,7 @@
      "marca": "ULTRA",
      "preco": 13.9,
      "img": "produtos/953.jpg",
-     "saldo": 162,
+     "saldo": 156,
      "nova": 1
     },
     {
@@ -28102,7 +28102,7 @@
      "marca": "ULTRA",
      "preco": 10.9,
      "img": "produtos/958.jpg",
-     "saldo": 241,
+     "saldo": 239,
      "nova": 1
     },
     {
@@ -28247,7 +28247,7 @@
      "marca": "TOTAL",
      "preco": 9.8,
      "img": "produtos/11902.jpg",
-     "saldo": 12
+     "saldo": 6
     },
     {
      "cod": 2929,
@@ -28263,7 +28263,7 @@
      "marca": "ULTRA",
      "preco": 8.9,
      "img": "produtos/3698.jpg",
-     "saldo": 94
+     "saldo": 88
     },
     {
      "cod": 14233,
@@ -28287,7 +28287,7 @@
      "marca": "ULTRA",
      "preco": 8.9,
      "img": "produtos/3701.jpg",
-     "saldo": 9,
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -28724,7 +28724,7 @@
      "marca": "ISOMAX",
      "preco": 10.9,
      "img": "produtos/8229.jpg",
-     "saldo": 15,
+     "saldo": 13,
      "nova": 1
     },
     {
@@ -28956,7 +28956,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 111,
+     "saldo": 110,
      "nova": 1
     },
     {
@@ -29059,7 +29059,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 209,
+     "saldo": 199,
      "nova": 1
     },
     {
@@ -29068,7 +29068,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1449,
+     "saldo": 1429,
      "nova": 1
     },
     {
@@ -29086,7 +29086,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1323,
+     "saldo": 1312,
      "nova": 1
     },
     {
@@ -29232,7 +29232,7 @@
      "marca": "",
      "preco": 2.9,
      "img": "produtos/880.jpg",
-     "saldo": 236,
+     "saldo": 229,
      "nova": 1
     },
     {
@@ -29304,7 +29304,7 @@
      "marca": "PRAFESTA",
      "preco": 6.9,
      "img": "produtos/1881.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -29926,7 +29926,7 @@
      "marca": "ECO",
      "preco": 69.9,
      "img": "produtos/1363.jpg",
-     "saldo": 23,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -30165,7 +30165,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 413,
+     "saldo": 408,
      "nova": 1
     },
     {
@@ -31985,7 +31985,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2731.jpg",
-     "saldo": 68,
+     "saldo": 67,
      "un": "KG",
      "nova": 1
     },
@@ -32094,7 +32094,7 @@
      "marca": "KROMASA",
      "preco": 16.9,
      "img": "produtos/2768.jpg",
-     "saldo": 241
+     "saldo": 226
     },
     {
      "cod": 7308,
@@ -32110,7 +32110,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/4939.jpg",
-     "saldo": 524
+     "saldo": 521
     },
     {
      "cod": 4940,
@@ -32175,7 +32175,7 @@
      "marca": "KROMASA",
      "preco": 26.9,
      "img": "produtos/4948.jpg",
-     "saldo": 73,
+     "saldo": 72,
      "nova": 1
     },
     {
@@ -32200,7 +32200,7 @@
      "marca": "KROMASA",
      "preco": 1.8,
      "img": "produtos/2808.jpg",
-     "saldo": 1694
+     "saldo": 1692
     },
     {
      "cod": 9185,
@@ -32421,7 +32421,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 407,
+     "saldo": 397,
      "nova": 1
     },
     {
@@ -32819,7 +32819,7 @@
      "marca": "MP",
      "preco": 26.9,
      "img": "produtos/7678.jpg",
-     "saldo": 171,
+     "saldo": 158,
      "un": "KG"
     },
     {
@@ -33005,7 +33005,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/255.jpg",
-     "saldo": 347,
+     "saldo": 343,
      "un": "KG",
      "nova": 1
     },
@@ -33240,7 +33240,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 40
+     "saldo": 39
     },
     {
      "cod": 4314,
@@ -33273,7 +33273,7 @@
      "marca": "GERAPLAST",
      "preco": 112.9,
      "img": "produtos/2900.jpg",
-     "saldo": 29,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -33360,7 +33360,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 1641,
+     "saldo": 1596,
      "nova": 1
     },
     {
@@ -33493,7 +33493,7 @@
      "marca": "CHIARA",
      "preco": 32.9,
      "img": "produtos/7134.jpg",
-     "saldo": 30
+     "saldo": 29
     },
     {
      "cod": 2703,
@@ -33844,7 +33844,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/7128.jpg",
-     "saldo": 56,
+     "saldo": 54,
      "nova": 1
     },
     {
@@ -34332,14 +34332,14 @@
      "marca": "GITEX",
      "preco": 7.9,
      "img": "produtos/9069.jpg",
-     "saldo": 29,
+     "saldo": 28,
      "cores": [
       {
        "cod": 9069,
        "cor": "Branco",
        "nome": "FITA CETIM N3 15MMX10MT-BRANCO",
        "img": "produtos/9069.jpg",
-       "saldo": 29,
+       "saldo": 28,
        "nova": 1
       },
       {
@@ -34377,7 +34377,7 @@
        "cor": "Verde Bandeira",
        "nome": "FITA CETIM N3 15MMX10MT-VERDE BANDEIRA",
        "img": "produtos/9786.jpg",
-       "saldo": 23,
+       "saldo": 22,
        "nova": 1
       },
       {
@@ -34385,7 +34385,7 @@
        "cor": "Vermelho",
        "nome": "FITA CETIM N3 15MMX10MT-VERMELHO",
        "img": "produtos/6008.jpg",
-       "saldo": 20,
+       "saldo": 18,
        "nova": 1
       },
       {
@@ -35098,7 +35098,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 843,
+     "saldo": 812,
      "nova": 1
     },
     {
@@ -35143,7 +35143,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 797,
+     "saldo": 789,
      "nova": 1
     },
     {
@@ -35152,7 +35152,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 601,
+     "saldo": 596,
      "nova": 1
     },
     {
@@ -35161,7 +35161,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 1046,
+     "saldo": 1044,
      "nova": 1
     },
     {
@@ -35170,7 +35170,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 809,
+     "saldo": 808,
      "nova": 1
     },
     {
@@ -35179,7 +35179,7 @@
      "marca": "GERSELE",
      "preco": 3.8,
      "img": "produtos/6912.jpg",
-     "saldo": 319,
+     "saldo": 317,
      "nova": 1
     },
     {
@@ -35264,7 +35264,7 @@
      "marca": "CROMUS",
      "preco": 5.9,
      "img": "produtos/10440.jpg",
-     "saldo": 12,
+     "saldo": 10,
      "nova": 1
     },
     {
@@ -35339,7 +35339,7 @@
      "marca": "PACKPEL",
      "preco": 6.9,
      "img": "produtos/15361.jpg",
-     "saldo": 7,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -35476,7 +35476,7 @@
      "marca": "READY",
      "preco": 1.5,
      "img": "produtos/6324.jpg",
-     "saldo": 638,
+     "saldo": 637,
      "nova": 1
     },
     {
@@ -35493,7 +35493,7 @@
      "marca": "READY",
      "preco": 2.0,
      "img": "produtos/6851.jpg",
-     "saldo": 80,
+     "saldo": 69,
      "nova": 1
     },
     {
@@ -35906,7 +35906,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 138,
+     "saldo": 137,
      "nova": 1
     },
     {
@@ -36097,7 +36097,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/1785.jpg",
-     "saldo": 568,
+     "saldo": 548,
      "nova": 1
     },
     {
@@ -36262,7 +36262,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/3085.jpg",
-     "saldo": 105,
+     "saldo": 103,
      "nova": 1
     },
     {
@@ -36429,7 +36429,7 @@
      "marca": "INTERFORTY",
      "preco": 16.9,
      "img": "produtos/2151.jpg",
-     "saldo": 1370,
+     "saldo": 1360,
      "nova": 1
     },
     {
@@ -36438,7 +36438,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 1421,
+     "saldo": 1420,
      "nova": 1
     },
     {
@@ -37807,7 +37807,7 @@
      "marca": "MAPED",
      "preco": 5.9,
      "img": "produtos/11553.jpg",
-     "saldo": 46,
+     "saldo": 45,
      "nova": 1
     },
     {
@@ -37825,7 +37825,7 @@
      "marca": "MAPED",
      "preco": 3.9,
      "img": "produtos/7886.jpg",
-     "saldo": 21
+     "saldo": 19
     },
     {
      "cod": 15331,
@@ -38201,7 +38201,7 @@
      "marca": "TRIS",
      "preco": 14.9,
      "img": "produtos/14552.jpg",
-     "saldo": 11,
+     "saldo": 10,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -38212,7 +38212,7 @@
      "saldo_cor": {
       "AZUL": 3,
       "LILAS": 2,
-      "ROSA": 4,
+      "ROSA": 3,
       "VERMELHO": 2
      }
     },
@@ -38454,14 +38454,6 @@
      "preco": 5.9,
      "img": "produtos/12733.jpg",
      "saldo": 76
-    },
-    {
-     "cod": 9136,
-     "nome": "MARCA TEXTO GEL VERDE-TRIS TWIST",
-     "marca": "TRIS",
-     "preco": 6.9,
-     "img": "produtos/9136.jpg",
-     "saldo": 1
     },
     {
      "cod": 15093,
