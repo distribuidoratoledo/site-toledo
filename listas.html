@@ -756,36 +756,27 @@
     }
     function htmlDifAno(L, t) {
       var d = difAno(L, t), vl = function (it) { return it.preco == null ? null : (Number(it.qtd) || 0) * Number(it.preco); };
-      var linha = function (it, sai) {
+      var linha = function (it, tipo) {
         var v = vl(it);
-        return '<tr' + (sai ? ' class="sai"' : '') + '><td>' + (it.foto ? '<img src="' + esc(it.foto) + '" alt="">' : '📦') + '</td>' +
-          '<td class="nm">' + (sai ? '<b>Sai:</b> ' : '') + esc(it.descricao) + (it.produto ? '<br><small>' + esc(titulo(it.produto)) + '</small>' : '') + '</td>' +
+        return '<tr' + (tipo === 'sai' ? ' class="sai"' : tipo === 'fora' ? ' style="color:#7a8597"' : '') + '><td>' + (it.foto ? '<img src="' + esc(it.foto) + '" alt="">' : '📦') + '</td>' +
+          '<td class="nm">' + (tipo === 'sai' ? '<b>Sai:</b> ' : tipo === 'fora' ? '<b>Não entra:</b> ' : '<b>A mais:</b> ') + esc(it.descricao) +
+            (it.produto ? '<br><small>' + esc(titulo(it.produto)) + '</small>' : '') + (tipo === 'fora' ? '<br><small><i>' + esc(it.parte) + '</i></small>' : '') + '</td>' +
           '<td class="n">' + esc(it.qtd) + '</td>' +
           '<td class="n">' + (it.preco == null ? 'Em breve' : reais(Number(it.preco))) + '</td>' +
-          '<td class="n">' + (v == null ? '—' : (sai ? '− ' : '') + reais(v)) + '</td></tr>';
+          '<td class="n">' + (v == null ? '—' : (tipo === 'sai' ? '− ' : tipo === 'fora' ? '' : '+ ') + reais(v)) + '</td></tr>';
       };
-      if (!d.mais.length && !d.sai.length) {
-        if (!d.naoLeva.length) return '';
-        var tiraOutros = [];
-        (L.totais_por_ano || []).forEach(function (o) { (o.tira || []).forEach(function (c) { if (tiraOutros.indexOf(Number(c)) < 0) tiraOutros.push(Number(c)); }); });
-        var usa = (L.itens || []).filter(function (it) { return !it.parte && tiraOutros.indexOf(Number(it.cod)) >= 0; });
-        return '<div class="nao-leva">É a lista principal, sem itens a mais.' +
-          '</div>' +
-          '<details><summary>Ver o que não entra aqui (' + d.naoLeva.length + ' itens)</summary>' +
-          '<table class="dif"><thead><tr><th>Foto</th><th>Item / produto</th><th class="n">Qtd</th><th class="n">Valor unit.</th><th class="n">Total</th></tr></thead><tbody>' +
-          d.naoLeva.map(function (it) { var v = vl(it);
-            return '<tr><td>' + (it.foto ? '<img src="' + esc(it.foto) + '" alt="">' : '📦') + '</td><td>' + esc(it.descricao) +
-              (it.produto ? '<br><small>' + esc(titulo(it.produto)) + '</small>' : '') + '<br><small><i>' + esc(it.parte) + '</i></small></td>' +
-              '<td class="n">' + esc(it.qtd) + '</td><td class="n">' + (it.preco == null ? 'Em breve' : reais(Number(it.preco))) + '</td>' +
-              '<td class="n">' + (v == null ? '—' : reais(v)) + '</td></tr>'; }).join('') +
-          '</tbody></table></details>';
-      }
+      if (!d.mais.length && !d.sai.length && !d.naoLeva.length) return '';
       var soma = 0; d.mais.forEach(function (it) { soma += vl(it) || 0; }); d.sai.forEach(function (it) { soma -= vl(it) || 0; });
-      return '<details><summary>Ver os itens que mudam (' + (d.mais.length ? d.mais.length + ' a mais' : '') +
-          (d.mais.length && d.sai.length ? ', ' : '') + (d.sai.length ? d.sai.length + ' sai' : '') + ')</summary>' +
+      var cont = [];
+      if (d.mais.length) cont.push(d.mais.length + ' a mais');
+      if (d.sai.length) cont.push(d.sai.length + (d.sai.length > 1 ? ' saem' : ' sai'));
+      if (d.naoLeva.length) cont.push(d.naoLeva.length + (d.naoLeva.length > 1 ? ' não entram' : ' não entra'));
+      return (!d.mais.length && !d.sai.length ? '<div class="nao-leva">É a lista principal, sem itens a mais nem a menos.</div>' : '') +
+        '<details><summary>Ver o que muda (' + cont.join(', ') + ')</summary>' +
         '<table class="dif"><thead><tr><th>Foto</th><th>Item / produto</th><th class="n">Qtd</th><th class="n">Valor unit.</th><th class="n">Total</th></tr></thead><tbody>' +
-        d.mais.map(function (it) { return linha(it, false); }).join('') + d.sai.map(function (it) { return linha(it, true); }).join('') +
-        '<tr class="sub"><td></td><td>Diferença sobre a lista principal</td><td></td><td></td><td class="n">' + (soma < 0 ? '− ' : '+ ') + reais(Math.abs(soma)) + '</td></tr>' +
+        d.mais.map(function (it) { return linha(it, 'mais'); }).join('') + d.sai.map(function (it) { return linha(it, 'sai'); }).join('') +
+        (d.mais.length || d.sai.length ? '<tr class="sub"><td></td><td>Diferença sobre a lista principal</td><td></td><td></td><td class="n">' + (soma < 0 ? '− ' : '+ ') + reais(Math.abs(soma)) + '</td></tr>' : '') +
+        d.naoLeva.map(function (it) { return linha(it, 'fora'); }).join('') +
         '</tbody></table></details>';
     }
     function linhasTotais(L, total, partes) {
@@ -863,7 +854,7 @@
           '<div class="lista-topo"><div>' +
             '<div class="sub">' + n + ' itens' + (L.orcamento ? ' · orçamento nº ' + esc(L.orcamento) : '') +
             (dados.atualizado ? '<br>Preços de ' + esc(dados.atualizado) : '') + '</div></div>' +
-            '<div class="resumo"><div class="rot">' + (L.totais_por_ano ? 'A partir de' : 'Total da lista') + '</div><div class="valor">' + reais(total) + '</div>' +
+            '<div class="resumo"><div class="rot">' + (L.totais_por_ano ? 'A partir de' : 'Total da lista') + '</div><div class="valor">' + reais(L.totais_por_ano ? Math.min.apply(null, [total].concat(totaisPorAno(L, total, partes).map(function (t) { return t.valor; }))) : total) + '</div>' +
             '</div></div>' +
           '<div class="barra-acoes">' +
             '<a class="btn zap" target="_blank" rel="noopener" href="https://wa.me/' + WHATS + '?text=' + encodeURIComponent(msg) + '">' + ICONE_ZAP + 'Pedir pelo WhatsApp</a>' +
