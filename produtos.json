@@ -126,7 +126,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC CRISTAL-PRETA",
        "img": "produtos/553.jpg",
-       "saldo": 1768,
+       "saldo": 1767,
        "nova": 1
       },
       {
@@ -2350,7 +2350,7 @@
      "marca": "MAPED",
      "preco": 21.9,
      "img": "produtos/1659.jpg",
-     "saldo": 189,
+     "saldo": 187,
      "nova": 1
     },
     {
@@ -3060,7 +3060,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/15334.jpg",
-     "saldo": 254,
+     "saldo": 246,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -3070,7 +3070,7 @@
      "saldo_cor": {
       "AMARELO": 66,
       "LARANJA": 93,
-      "ROSA": 95
+      "ROSA": 87
      }
     },
     {
@@ -3098,7 +3098,7 @@
      "marca": "MOLIN",
      "preco": 3.9,
      "img": "produtos/14540.jpg",
-     "saldo": 16,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -4448,7 +4448,7 @@
       "VERDE-ÁGUA"
      ],
      "saldo_cor": {
-      "AZUL": 11,
+      "AZUL": 10,
       "LILAS": 9,
       "ROSA": 7,
       "VERDE-ÁGUA": 11
@@ -4931,7 +4931,7 @@
      "marca": "MERCUR",
      "preco": 1.8,
      "img": "produtos/276.jpg",
-     "saldo": 1863,
+     "saldo": 1861,
      "nova": 1
     },
     {
@@ -10679,7 +10679,7 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/782.jpg",
-     "saldo": 17
+     "saldo": 16
     },
     {
      "cod": 787,
@@ -11013,7 +11013,7 @@
      "marca": "LEO E LEO",
      "preco": 1.3,
      "img": "produtos/808.jpg",
-     "saldo": 151
+     "saldo": 150
     },
     {
      "cod": 807,
@@ -11492,7 +11492,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14523.jpg",
-     "saldo": 223,
+     "saldo": 222,
      "nova": 1
     },
     {
@@ -12335,7 +12335,7 @@
      "marca": "TRIS",
      "preco": 1.9,
      "img": "produtos/14593.jpg",
-     "saldo": 28,
+     "saldo": 27,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -12343,7 +12343,7 @@
       "ROSA"
      ],
      "saldo_cor": {
-      "AZUL": 10,
+      "AZUL": 9,
       "CRISTAL": 11,
       "ROSA": 7
      }
@@ -13609,7 +13609,7 @@
        "cor": "Transparente",
        "nome": "CELOFANE-TRANSPARENTE",
        "img": "produtos/757.jpg",
-       "saldo": 302,
+       "saldo": 252,
        "nova": 1
       },
       {
@@ -14515,7 +14515,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2144.jpg",
-     "saldo": 588
+     "saldo": 586
     },
     {
      "cod": 2145,
@@ -14913,7 +14913,7 @@
      "marca": "ACRILEX",
      "preco": 14.9,
      "img": "produtos/3017.jpg",
-     "saldo": 212,
+     "saldo": 211,
      "nova": 1
     },
     {
@@ -15358,7 +15358,7 @@
      "marca": "TIGRE",
      "preco": 2.5,
      "img": "produtos/6378.jpg",
-     "saldo": 135,
+     "saldo": 134,
      "nova": 1
     },
     {
@@ -17201,7 +17201,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/13782.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -19251,7 +19251,7 @@
      "marca": "",
      "preco": 2.8,
      "img": "produtos/1139.jpg",
-     "saldo": 85,
+     "saldo": 84,
      "nova": 1
     },
     {
@@ -19673,7 +19673,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14587.jpg",
-     "saldo": 217,
+     "saldo": 216,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -19683,7 +19683,7 @@
      ],
      "saldo_cor": {
       "AZUL": 75,
-      "ROSA": 72,
+      "ROSA": 71,
       "ROXO": 33,
       "VERDE": 37
      }
@@ -19779,7 +19779,7 @@
        "cor": "Laranja",
        "nome": "EVA GLITER-LARANJA",
        "img": "produtos/9160.jpg",
-       "saldo": 128,
+       "saldo": 127,
        "nova": 1
       },
       {
@@ -19802,7 +19802,7 @@
        "cor": "Ouro",
        "nome": "EVA GLITER-OURO",
        "img": "produtos/1220.jpg",
-       "saldo": 556,
+       "saldo": 555,
        "nova": 1
       },
       {
@@ -19818,7 +19818,7 @@
        "cor": "Preto",
        "nome": "EVA GLITER-PRETO",
        "img": "produtos/1222.jpg",
-       "saldo": 257,
+       "saldo": 255,
        "nova": 1
       },
       {
@@ -19850,7 +19850,7 @@
        "cor": "Vermelho",
        "nome": "EVA GLITER-VERMELHO",
        "img": "produtos/1226.jpg",
-       "saldo": 508,
+       "saldo": 507,
        "nova": 1
       }
      ]
@@ -23281,7 +23281,7 @@
        "cor": "Rosa",
        "nome": "ESTOJO TRIPLO LUXCEL-STITCH BALAO ROSA",
        "img": "produtos/14927.jpg",
-       "saldo": 2,
+       "saldo": 1,
        "nova": 1
       }
      ],
@@ -25305,7 +25305,7 @@
      "marca": "CULTURAMA",
      "preco": 6.9,
      "img": "produtos/13546.jpg",
-     "saldo": 71,
+     "saldo": 70,
      "nova": 1
     },
     {
@@ -25357,7 +25357,7 @@
      "marca": "TODOLIVRO",
      "preco": 1.8,
      "img": "produtos/14662.jpg",
-     "saldo": 154,
+     "saldo": 153,
      "nova": 1
     },
     {
@@ -25568,7 +25568,7 @@
      "marca": "ACRILEX",
      "preco": 9.9,
      "img": "produtos/1472.jpg",
-     "saldo": 263,
+     "saldo": 262,
      "nova": 1
     },
     {
@@ -25742,7 +25742,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/1877.jpg",
-     "saldo": 2694,
+     "saldo": 2693,
      "nova": 1
     },
     {
@@ -28093,7 +28093,7 @@
      "marca": "ULTRA",
      "preco": 13.9,
      "img": "produtos/953.jpg",
-     "saldo": 156,
+     "saldo": 157,
      "nova": 1
     },
     {
@@ -29277,7 +29277,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/4274.jpg",
-     "saldo": 694,
+     "saldo": 692,
      "nova": 1
     },
     {
@@ -29412,7 +29412,7 @@
      "marca": "TOTALPLAST",
      "preco": 10.9,
      "img": "produtos/11826.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -29592,7 +29592,7 @@
      "marca": "ULTRA",
      "preco": 17.9,
      "img": "produtos/14823.jpg",
-     "saldo": 137,
+     "saldo": 136,
      "nova": 1
     },
     {
@@ -29980,7 +29980,7 @@
      "marca": "",
      "preco": 59.9,
      "img": "produtos/7045.jpg",
-     "saldo": 24,
+     "saldo": 23,
      "nova": 1
     },
     {
@@ -29997,7 +29997,7 @@
      "marca": "",
      "preco": 59.9,
      "img": "produtos/1368.jpg",
-     "saldo": 7,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -30156,7 +30156,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/2550.jpg",
-     "saldo": 3669,
+     "saldo": 3660,
      "nova": 1
     },
     {
@@ -30165,7 +30165,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 408,
+     "saldo": 405,
      "nova": 1
     },
     {
@@ -30539,7 +30539,7 @@
      "marca": "",
      "preco": 19.9,
      "img": "produtos/10001.jpg",
-     "saldo": 25
+     "saldo": 24
     },
     {
      "cod": 6861,
@@ -30556,7 +30556,7 @@
      "marca": "",
      "preco": 25.9,
      "img": "produtos/10002.jpg",
-     "saldo": 55
+     "saldo": 54
     },
     {
      "cod": 4322,
@@ -30632,7 +30632,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/11295.jpg",
-     "saldo": 70
+     "saldo": 69
     },
     {
      "cod": 14698,
@@ -31131,7 +31131,7 @@
      "marca": "THEOTO",
      "preco": 5.9,
      "img": "produtos/1118.jpg",
-     "saldo": 48,
+     "saldo": 47,
      "nova": 1
     },
     {
@@ -31140,7 +31140,7 @@
      "marca": "BOMPACK",
      "preco": 1.0,
      "img": "produtos/7237.jpg",
-     "saldo": 156
+     "saldo": 155
     },
     {
      "cod": 7305,
@@ -31919,7 +31919,7 @@
      "marca": "SP",
      "preco": 32.9,
      "img": "produtos/2727.jpg",
-     "saldo": 138,
+     "saldo": 137,
      "un": "KG"
     },
     {
@@ -32736,7 +32736,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1808,
+     "saldo": 1803,
      "un": "KG",
      "nova": 1
     },
@@ -33915,7 +33915,7 @@
      "marca": "PACKPEL",
      "preco": 7.9,
      "img": "produtos/15357.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     }
    ]
@@ -34463,7 +34463,7 @@
      "marca": "PLASTILAND",
      "preco": 26.9,
      "img": "produtos/6947.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 1420,
@@ -34576,14 +34576,14 @@
      "marca": "CROMUS",
      "preco": 0.8,
      "img": "produtos/11931.jpg",
-     "saldo": 97,
+     "saldo": 63,
      "cores": [
       {
        "cod": 11931,
        "cor": "Prata",
        "nome": "LAÇO PRONTO (M)-PRATA",
        "img": "produtos/11931.jpg",
-       "saldo": 97
+       "saldo": 63
       },
       {
        "cod": 11932,
@@ -34887,7 +34887,7 @@
      "marca": "GERSELE",
      "preco": 1.5,
      "img": "produtos/9257.jpg",
-     "saldo": 6,
+     "saldo": 4,
      "un": "MT"
     },
     {
@@ -35107,7 +35107,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 811,
+     "saldo": 805,
      "nova": 1
     },
     {
@@ -35485,7 +35485,7 @@
      "marca": "READY",
      "preco": 1.5,
      "img": "produtos/6324.jpg",
-     "saldo": 636,
+     "saldo": 635,
      "nova": 1
     },
     {
@@ -35502,7 +35502,7 @@
      "marca": "READY",
      "preco": 2.0,
      "img": "produtos/6851.jpg",
-     "saldo": 69,
+     "saldo": 67,
      "nova": 1
     },
     {
@@ -37434,7 +37434,7 @@
      "marca": "FABER",
      "preco": 6.5,
      "img": "produtos/3147.jpg",
-     "saldo": 7
+     "saldo": 6
     },
     {
      "cod": 5216,
