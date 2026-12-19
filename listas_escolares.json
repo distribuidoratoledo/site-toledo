@@ -48865,6 +48865,30 @@
     },
     {
      "rotulo_total": "Total da lista (6º ao 8º ano)",
+     "totais_por_ano": [
+      {
+       "ano": "6º ano",
+       "inclui": "Lista (sem o bloco quadriculado)",
+       "partes": []
+      },
+      {
+       "ano": "7º ano",
+       "inclui": "Lista (sem o bloco quadriculado)",
+       "partes": []
+      },
+      {
+       "ano": "8º ano",
+       "inclui": "Lista (sem o bloco quadriculado)",
+       "partes": []
+      },
+      {
+       "ano": "9º ano",
+       "inclui": "Lista + bloco de papel quadriculado",
+       "partes": [
+        "Só 9º ano"
+       ]
+      }
+     ],
      "original": "listas/originais/alicemaciel-ano6a9.pdf",
      "id": "alicemaciel-ano6a9",
      "ano": "6º ao 9º Ano",
@@ -60562,5 +60586,5 @@
    ]
   }
  ],
- "atualizado": "19/12/2026 10:29"
+ "atualizado": "19/12/2026 10:33"
 }
