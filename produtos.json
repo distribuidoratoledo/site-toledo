@@ -2510,7 +2510,7 @@
      "saldo_cor": {
       "AZUL": 8,
       "PRETO": 10,
-      "ROSA": 5
+      "ROSA": 3
      }
     },
     {
@@ -3536,7 +3536,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.1100 PILOT-PRETO",
        "img": "produtos/2344.jpg",
-       "saldo": 76,
+       "saldo": 74,
        "nova": 1
       },
       {
@@ -4083,14 +4083,14 @@
      "marca": "PILOT",
      "preco": 6.9,
      "img": "produtos/2656.jpg",
-     "saldo": 124,
+     "saldo": 123,
      "cores": [
       {
        "cod": 2656,
        "cor": "Azul",
        "nome": "RETRO 2.0 PILOT-AZUL",
        "img": "produtos/2656.jpg",
-       "saldo": 124,
+       "saldo": 123,
        "nova": 1
       },
       {
@@ -4098,7 +4098,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 132,
+       "saldo": 130,
        "nova": 1
       },
       {
@@ -4705,7 +4705,7 @@
      "saldo_cor": {
       "LILAS": 6,
       "ROSA": 4,
-      "SALMÃO": 7,
+      "SALMÃO": 6,
       "VERDE": 8
      }
     },
@@ -5539,7 +5539,7 @@
      "marca": "LORIGRAF",
      "preco": 23.9,
      "img": "produtos/14311.jpg",
-     "saldo": 13
+     "saldo": 11
     },
     {
      "cod": 12512,
@@ -11362,7 +11362,7 @@
      "marca": "APLICOLA",
      "preco": 22.9,
      "img": "produtos/14421.jpg",
-     "saldo": 154,
+     "saldo": 151,
      "nova": 1
     },
     {
@@ -11414,7 +11414,7 @@
      "marca": "NEW MAGIC",
      "preco": 2.0,
      "img": "produtos/3318.jpg",
-     "saldo": 45
+     "saldo": 38
     },
     {
      "cod": 14601,
@@ -11924,7 +11924,7 @@
      "marca": "JOCAR",
      "preco": 13.9,
      "img": "produtos/1518.jpg",
-     "saldo": 35,
+     "saldo": 34,
      "nova": 1
     },
     {
@@ -13609,7 +13609,7 @@
        "cor": "Transparente",
        "nome": "CELOFANE-TRANSPARENTE",
        "img": "produtos/757.jpg",
-       "saldo": 248,
+       "saldo": 237,
        "nova": 1
       },
       {
@@ -13940,7 +13940,7 @@
        "cor": "Verde Bandeira",
        "nome": "CREPOM VERDE BANDEIRA",
        "img": "produtos/2079.jpg",
-       "saldo": 76,
+       "saldo": 73,
        "nova": 1
       },
       {
@@ -13948,7 +13948,7 @@
        "cor": "Vermelho",
        "nome": "CREPOM VERMELHO",
        "img": "produtos/2081.jpg",
-       "saldo": 193,
+       "saldo": 190,
        "nova": 1
       }
      ],
@@ -14250,7 +14250,7 @@
      "marca": "GRIFFE",
      "preco": 33.9,
      "img": "produtos/2067.jpg",
-     "saldo": 9
+     "saldo": 8
     },
     {
      "cod": 3340,
@@ -14548,7 +14548,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2148.jpg",
-     "saldo": 508,
+     "saldo": 498,
      "nova": 1
     },
     {
@@ -14565,7 +14565,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2150.jpg",
-     "saldo": 1059,
+     "saldo": 1049,
      "nova": 1
     },
     {
@@ -15153,7 +15153,7 @@
        "cor": "Laranja",
        "nome": "GUACHE 250ML EVIDENT LARANJA",
        "img": "produtos/3031.jpg",
-       "saldo": 24,
+       "saldo": 23,
        "nova": 1
       },
       {
@@ -15185,7 +15185,7 @@
        "cor": "Rosa",
        "nome": "GUACHE 250ML EVIDENT ROSA",
        "img": "produtos/14424.jpg",
-       "saldo": 24,
+       "saldo": 23,
        "nova": 1
       },
       {
@@ -16641,7 +16641,7 @@
      "marca": "PIM/REFL",
      "preco": 6.9,
      "img": "produtos/14668.jpg",
-     "saldo": 26,
+     "saldo": 25,
      "nova": 1
     }
    ]
@@ -19683,7 +19683,7 @@
      ],
      "saldo_cor": {
       "AZUL": 75,
-      "ROSA": 70,
+      "ROSA": 69,
       "ROXO": 33,
       "VERDE": 37
      }
@@ -24328,7 +24328,7 @@
      "marca": "SCRITY",
      "preco": 0.15,
      "img": "produtos/1098.jpg",
-     "saldo": 5479,
+     "saldo": 5474,
      "nova": 1
     },
     {
@@ -27956,7 +27956,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 414,
+     "saldo": 413,
      "nova": 1
     },
     {
@@ -28197,15 +28197,6 @@
      "preco": 6.9,
      "img": "produtos/14409.jpg",
      "saldo": 375,
-     "nova": 1
-    },
-    {
-     "cod": 7351,
-     "nome": "TAMPA 200/250ML (S/F) C/50-COPOPLAST",
-     "marca": "COPOPLAST",
-     "preco": 6.9,
-     "img": "produtos/7351.jpg",
-     "saldo": 4,
      "nova": 1
     },
     {
@@ -28534,14 +28525,6 @@
      "img": "produtos/9913.jpg",
      "saldo": 8,
      "nova": 1
-    },
-    {
-     "cod": 9915,
-     "nome": "BOLA ISOPOR 50MM C/5 (MACIÇA)",
-     "marca": "ISOMAX",
-     "preco": 7.9,
-     "img": "produtos/9915.jpg",
-     "saldo": 7
     },
     {
      "cod": 9918,
@@ -28948,7 +28931,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 88,
+     "saldo": 87,
      "nova": 1
     },
     {
@@ -29051,7 +29034,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 193,
+     "saldo": 192,
      "nova": 1
     },
     {
@@ -29334,7 +29317,7 @@
      "marca": "TOTALPLAST",
      "preco": 36.9,
      "img": "produtos/11829.jpg",
-     "saldo": 63,
+     "saldo": 62,
      "nova": 1
     },
     {
@@ -29352,7 +29335,7 @@
      "marca": "RIOPLASTIC",
      "preco": 9.9,
      "img": "produtos/2495.jpg",
-     "saldo": 91,
+     "saldo": 88,
      "nova": 1
     },
     {
@@ -29378,7 +29361,7 @@
      "marca": "RIOPLASTIC",
      "preco": 10.9,
      "img": "produtos/2499.jpg",
-     "saldo": 46
+     "saldo": 45
     },
     {
      "cod": 11826,
@@ -29439,7 +29422,7 @@
      "marca": "ULTRA",
      "preco": 15.9,
      "img": "produtos/4573.jpg",
-     "saldo": 386,
+     "saldo": 385,
      "nova": 1
     },
     {
@@ -29936,7 +29919,7 @@
      "marca": "ECO",
      "preco": 75.9,
      "img": "produtos/7074.jpg",
-     "saldo": 49,
+     "saldo": 48,
      "nova": 1
     },
     {
@@ -30606,7 +30589,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/11295.jpg",
-     "saldo": 69
+     "saldo": 67
     },
     {
      "cod": 14698,
@@ -31157,7 +31140,7 @@
      "marca": "RENATA",
      "preco": 3.9,
      "img": "produtos/3882.jpg",
-     "saldo": 432,
+     "saldo": 431,
      "nova": 1
     }
    ]
@@ -31781,7 +31764,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2716.jpg",
-     "saldo": 68,
+     "saldo": 67,
      "un": "KG",
      "nova": 1
     },
@@ -32538,7 +32521,7 @@
        "cor": "Vermelha",
        "nome": "SACOLA PH 20X30 C/50-VERMELHA",
        "img": "produtos/2847.jpg",
-       "saldo": 4
+       "saldo": 3
       }
      ]
     },
@@ -32906,7 +32889,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/251.jpg",
-     "saldo": 300,
+     "saldo": 298,
      "un": "KG",
      "nova": 1
     },
@@ -33028,7 +33011,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 1041,
+     "saldo": 1039,
      "un": "MT",
      "nova": 1
     },
@@ -33117,7 +33100,7 @@
      "marca": "GERAPLAST",
      "preco": 44.9,
      "img": "produtos/2889.jpg",
-     "saldo": 128
+     "saldo": 127
     },
     {
      "cod": 2890,
@@ -33206,7 +33189,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 38
+     "saldo": 36
     },
     {
      "cod": 4314,
@@ -33231,7 +33214,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 470
+     "saldo": 469
     },
     {
      "cod": 2900,
@@ -33792,7 +33775,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/7057.jpg",
-     "saldo": 57,
+     "saldo": 54,
      "nova": 1
     },
     {
@@ -34343,7 +34326,7 @@
        "cor": "Verde Bandeira",
        "nome": "FITA CETIM N3 15MMX10MT-VERDE BANDEIRA",
        "img": "produtos/9786.jpg",
-       "saldo": 22,
+       "saldo": 20,
        "nova": 1
       },
       {
@@ -34351,7 +34334,7 @@
        "cor": "Vermelho",
        "nome": "FITA CETIM N3 15MMX10MT-VERMELHO",
        "img": "produtos/6008.jpg",
-       "saldo": 18,
+       "saldo": 16,
        "nova": 1
       },
       {
@@ -35066,7 +35049,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 796,
+     "saldo": 781,
      "nova": 1
     },
     {
@@ -35129,7 +35112,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 1032,
+     "saldo": 1031,
      "nova": 1
     },
     {
@@ -35138,7 +35121,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 775,
+     "saldo": 772,
      "nova": 1
     },
     {
@@ -36230,7 +36213,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/3085.jpg",
-     "saldo": 102,
+     "saldo": 101,
      "nova": 1
     },
     {
@@ -36406,7 +36389,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 1420,
+     "saldo": 1410,
      "nova": 1
     },
     {
@@ -37183,14 +37166,14 @@
      "marca": "ACRILEX",
      "preco": 5.9,
      "img": "produtos/14628.jpg",
-     "saldo": 37,
+     "saldo": 35,
      "nova": 1,
      "controle": [
       "ROSA",
       "ROXO"
      ],
      "saldo_cor": {
-      "ROSA": 19,
+      "ROSA": 17,
       "ROXO": 18
      }
     },
