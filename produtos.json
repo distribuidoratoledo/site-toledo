@@ -390,7 +390,7 @@
      "marca": "CIS",
      "preco": 4.9,
      "img": "produtos/10629.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "escolar": 1
     },
     {
@@ -611,7 +611,7 @@
      "marca": "COMPACTOR",
      "preco": 1.9,
      "img": "produtos/14374.jpg",
-     "saldo": 194,
+     "saldo": 192,
      "nova": 1,
      "escolar": 1
     },
@@ -2433,7 +2433,7 @@
      "marca": "MAPED",
      "preco": 19.9,
      "img": "produtos/13745.jpg",
-     "saldo": 80,
+     "saldo": 79,
      "escolar": 1
     },
     {
@@ -4023,7 +4023,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.GROSSO JOCAR TOP-PRETO",
        "img": "produtos/2339.jpg",
-       "saldo": 195,
+       "saldo": 193,
        "escolar": 1
       },
       {
@@ -5529,7 +5529,7 @@
      "marca": "MERCUR",
      "preco": 2.9,
      "img": "produtos/14486.jpg",
-     "saldo": 212,
+     "saldo": 211,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -5538,7 +5538,7 @@
       "VERDE-ÁGUA"
      ],
      "saldo_cor": {
-      "AZUL": 50,
+      "AZUL": 49,
       "LILAS": 54,
       "ROSA": 54,
       "VERDE-ÁGUA": 54
@@ -7333,7 +7333,7 @@
      "marca": "SD",
      "preco": 37.9,
      "img": "produtos/15456.jpg",
-     "saldo": 25,
+     "saldo": 23,
      "escolar": 1
     },
     {
@@ -7342,7 +7342,7 @@
      "marca": "SD",
      "preco": 37.9,
      "img": "produtos/15440.jpg",
-     "saldo": 25,
+     "saldo": 22,
      "escolar": 1
     },
     {
@@ -7351,7 +7351,7 @@
      "marca": "SD",
      "preco": 37.9,
      "img": "produtos/15462.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "escolar": 1
     },
     {
@@ -10869,15 +10869,6 @@
      "escolar": 1
     },
     {
-     "cod": 15524,
-     "nome": "CADERNO PEQ. BROCHURA 32F-LUMINE (BLACK)",
-     "marca": "SD",
-     "preco": 13.9,
-     "img": "produtos/15524.jpg",
-     "saldo": 1,
-     "escolar": 1
-    },
-    {
      "cod": 10888,
      "nome": "CADERNO PEQ. BROCHURA 48F-TURMA DA LALA",
      "marca": "CREDEAL",
@@ -11212,7 +11203,7 @@
        "cor": "Azul",
        "nome": "CADERNO PEQ. CD 96F (AZUL)",
        "img": "produtos/9319.jpg",
-       "saldo": 145,
+       "saldo": 144,
        "nova": 1,
        "escolar": 1
       },
@@ -12647,7 +12638,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1836,
+     "saldo": 1832,
      "nova": 1,
      "escolar": 1
     },
@@ -12829,14 +12820,14 @@
      "marca": "ADELBRAS",
      "preco": 1.5,
      "img": "produtos/1021.jpg",
-     "saldo": 532,
+     "saldo": 531,
      "cores": [
       {
        "cod": 1021,
        "cor": "Amarelo",
        "nome": "DUREX COLOR.12X10M-AMARELO",
        "img": "produtos/1021.jpg",
-       "saldo": 532,
+       "saldo": 531,
        "nova": 1,
        "escolar": 1
       },
@@ -12845,7 +12836,7 @@
        "cor": "Azul",
        "nome": "DUREX COLOR.12X10M-AZUL",
        "img": "produtos/1022.jpg",
-       "saldo": 411,
+       "saldo": 410,
        "nova": 1,
        "escolar": 1
       },
@@ -12862,7 +12853,7 @@
        "cor": "Rosa",
        "nome": "DUREX COLOR.12X10M-ROSA",
        "img": "produtos/1025.jpg",
-       "saldo": 195,
+       "saldo": 194,
        "escolar": 1
       },
       {
@@ -12870,7 +12861,7 @@
        "cor": "Verde",
        "nome": "DUREX COLOR.12X10M-VERDE",
        "img": "produtos/1026.jpg",
-       "saldo": 420,
+       "saldo": 419,
        "nova": 1,
        "escolar": 1
       },
@@ -12879,7 +12870,7 @@
        "cor": "Vermelho",
        "nome": "DUREX COLOR.12X10M-VERMELHO",
        "img": "produtos/1027.jpg",
-       "saldo": 530,
+       "saldo": 529,
        "nova": 1,
        "escolar": 1
       }
@@ -12936,7 +12927,7 @@
      "marca": "ADELBRAS",
      "preco": 7.5,
      "img": "produtos/1293.jpg",
-     "saldo": 251,
+     "saldo": 250,
      "nova": 1
     },
     {
@@ -13084,7 +13075,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/4389.jpg",
-     "saldo": 599
+     "saldo": 595
     },
     {
      "cod": 1317,
@@ -13660,7 +13651,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/2641.jpg",
-     "saldo": 402,
+     "saldo": 401,
      "nova": 1,
      "escolar": 1
     },
@@ -13920,7 +13911,7 @@
      "marca": "MERCUR",
      "preco": 9.9,
      "img": "produtos/14525.jpg",
-     "saldo": 143,
+     "saldo": 142,
      "nova": 1,
      "escolar": 1
     },
@@ -15777,7 +15768,7 @@
      "marca": "MINASPEL",
      "preco": 9.9,
      "img": "produtos/2133.jpg",
-     "saldo": 402,
+     "saldo": 384,
      "escolar": 1
     },
     {
@@ -16843,7 +16834,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/10993.jpg",
-     "saldo": 29,
+     "saldo": 28,
      "escolar": 1
     },
     {
@@ -18133,7 +18124,7 @@
      "marca": "POLIBRAS",
      "preco": 32.9,
      "img": "produtos/3255.jpg",
-     "saldo": 35,
+     "saldo": 33,
      "nova": 1,
      "escolar": 1
     },
@@ -19113,7 +19104,7 @@
        "cor": "Azul",
        "nome": "MALETA ESCOLAR 4CM-AZUL",
        "img": "produtos/1805.jpg",
-       "saldo": 45,
+       "saldo": 44,
        "nova": 1,
        "escolar": 1
       },
@@ -19921,7 +19912,7 @@
        "cor": "Verde",
        "nome": "PASTA POLIONDA 2CM VERDE",
        "img": "produtos/6191.jpg",
-       "saldo": 20,
+       "saldo": 19,
        "escolar": 1
       },
       {
@@ -21107,7 +21098,7 @@
      "marca": "LEO E LEO",
      "preco": 3.9,
      "img": "produtos/15341.jpg",
-     "saldo": 215,
+     "saldo": 214,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -21118,7 +21109,7 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 35,
+      "AZUL": 34,
       "CINZA": 36,
       "LARANJA": 36,
       "ROSA": 36,
@@ -24210,7 +24201,7 @@
        "cor": "Rosa",
        "nome": "ESTOJO DAC 1F-ROSA",
        "img": "produtos/8223.jpg",
-       "saldo": 20,
+       "saldo": 19,
        "nova": 1,
        "escolar": 1
       }
@@ -26885,7 +26876,7 @@
        "cor": "Rosa",
        "nome": "POST-IT 76X76 C/100 ROSA",
        "img": "produtos/6621.jpg",
-       "saldo": 36
+       "saldo": 35
       },
       {
        "cod": 6622,
@@ -27198,7 +27189,7 @@
      "marca": "BICHO ESPE",
      "preco": 1.5,
      "img": "produtos/14657.jpg",
-     "saldo": 88,
+     "saldo": 86,
      "nova": 1,
      "escolar": 1
     },
@@ -27441,7 +27432,7 @@
      "marca": "ACRILEX",
      "preco": 39.9,
      "img": "produtos/1473.jpg",
-     "saldo": 96,
+     "saldo": 95,
      "nova": 1,
      "escolar": 1
     },
@@ -27638,7 +27629,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/1877.jpg",
-     "saldo": 2693,
+     "saldo": 2691,
      "nova": 1,
      "escolar": 1
     },
@@ -28182,7 +28173,7 @@
      "marca": "GGB PLAST",
      "preco": 11.9,
      "img": "produtos/6043.jpg",
-     "saldo": 60,
+     "saldo": 59,
      "nova": 1,
      "escolar": 1
     },
@@ -28292,7 +28283,7 @@
      "marca": "SMMART",
      "preco": 16.9,
      "img": "produtos/1880.jpg",
-     "saldo": 182,
+     "saldo": 181,
      "nova": 1,
      "escolar": 1
     },
@@ -29317,7 +29308,7 @@
        "cor": "Pink",
        "nome": "GLITER 3GR-PINK",
        "img": "produtos/1478.jpg",
-       "saldo": 186,
+       "saldo": 183,
        "escolar": 1
       },
       {
@@ -29794,7 +29785,7 @@
      "marca": "TATU",
      "preco": 2.0,
      "img": "produtos/1769.jpg",
-     "saldo": 43,
+     "saldo": 41,
      "escolar": 1
     },
     {
@@ -32354,7 +32345,7 @@
      "marca": "ABN",
      "preco": 35.9,
      "img": "produtos/7021.jpg",
-     "saldo": 62,
+     "saldo": 60,
      "nova": 1
     },
     {
@@ -33187,7 +33178,7 @@
      "marca": "MIX",
      "preco": 4.5,
      "img": "produtos/6012.jpg",
-     "saldo": 33,
+     "saldo": 29,
      "nova": 1,
      "escolar": 1
     },
@@ -34178,7 +34169,7 @@
      "marca": "KROMASA",
      "preco": 1.7,
      "img": "produtos/2807.jpg",
-     "saldo": 399
+     "saldo": 398
     },
     {
      "cod": 2808,
@@ -34716,7 +34707,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1801,
+     "saldo": 1781,
      "un": "KG",
      "nova": 1
     },
@@ -34726,7 +34717,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 720,
+     "saldo": 590,
      "un": "KG",
      "nova": 1
     },
@@ -35043,7 +35034,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 1036,
+     "saldo": 1034,
      "un": "MT",
      "nova": 1,
      "escolar": 1
@@ -35222,7 +35213,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 34
+     "saldo": 32
     },
     {
      "cod": 4314,
@@ -35435,7 +35426,7 @@
      "marca": "",
      "preco": 79.9,
      "img": "produtos/1279.jpg",
-     "saldo": 291,
+     "saldo": 289,
      "nova": 1
     },
     {
@@ -35452,7 +35443,7 @@
      "marca": "",
      "preco": 119.9,
      "img": "produtos/1282.jpg",
-     "saldo": 6
+     "saldo": 5
     }
    ]
   },
@@ -39117,7 +39108,7 @@
      "marca": "TIBA",
      "preco": 9.9,
      "img": "produtos/3543.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1,
      "escolar": 1
     },
@@ -39537,7 +39528,7 @@
      "marca": "LEO E LEO",
      "preco": 1.9,
      "img": "produtos/15333.jpg",
-     "saldo": 141,
+     "saldo": 140,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -39629,7 +39620,7 @@
      "marca": "LEO E LEO",
      "preco": 0.9,
      "img": "produtos/15336.jpg",
-     "saldo": 377,
+     "saldo": 372,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -39645,7 +39636,7 @@
       "ROSA": 62,
       "VERDE": 62,
       "LARANJA": 70,
-      "LILAS": 62
+      "LILAS": 61
      },
      "escolar": 1
     },
