@@ -123,14 +123,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 1923,
+     "saldo": 1873,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 1923,
+       "saldo": 1873,
        "nova": 1,
        "escolar": 1
       },
@@ -172,14 +172,14 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 409,
+     "saldo": 404,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 409,
+       "saldo": 404,
        "nova": 1,
        "escolar": 1
       },
@@ -188,7 +188,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 381,
+       "saldo": 376,
        "nova": 1,
        "escolar": 1
       },
@@ -2645,7 +2645,7 @@
      "marca": "TRIS",
      "preco": 52.9,
      "img": "produtos/14584.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "nova": 1,
      "escolar": 1
     },
@@ -4705,7 +4705,7 @@
       "AMARELO": 16,
       "AZUL ESC": 16,
       "CINZA": 16,
-      "LILAS": 16,
+      "LILAS": 14,
       "ROSA": 16,
       "VERDE-ÁGUA": 16
      },
@@ -4865,12 +4865,12 @@
       "VERDE-ÁGUA"
      ],
      "saldo_cor": {
-      "AMARELO": 16,
-      "AZUL ESC": 13,
-      "CINZA": 16,
+      "AMARELO": 15,
+      "AZUL ESC": 11,
+      "CINZA": 14,
       "LILAS": 12,
-      "ROSA": 16,
-      "VERDE-ÁGUA": 15
+      "ROSA": 15,
+      "VERDE-ÁGUA": 13
      },
      "escolar": 1
     },
@@ -5843,7 +5843,7 @@
      "marca": "TILIBRA",
      "preco": 26.9,
      "img": "produtos/7110.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 14280,
@@ -11668,7 +11668,7 @@
      "marca": "TOP",
      "preco": 15.9,
      "img": "produtos/781.jpg",
-     "saldo": 22
+     "saldo": 21
     },
     {
      "cod": 783,
@@ -12740,7 +12740,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 386,
+     "saldo": 385,
      "nova": 1
     },
     {
@@ -12757,7 +12757,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2416
+     "saldo": 2415
     },
     {
      "cod": 14619,
@@ -12774,7 +12774,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/1032.jpg",
-     "saldo": 1082,
+     "saldo": 1072,
      "nova": 1,
      "escolar": 1
     },
@@ -12966,7 +12966,7 @@
      "marca": "ADELBRAS",
      "preco": 8.9,
      "img": "produtos/1019.jpg",
-     "saldo": 88,
+     "saldo": 87,
      "nova": 1,
      "escolar": 1
     },
@@ -13029,7 +13029,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3292,
+     "saldo": 3272,
      "nova": 1,
      "escolar": 1
     },
@@ -14625,15 +14625,6 @@
      "escolar": 1
     },
     {
-     "cod": 673,
-     "nome": "CARBONO 1F CIS AZUL",
-     "marca": "CIS",
-     "preco": 0.8,
-     "img": "produtos/673.jpg",
-     "saldo": 81,
-     "nova": 1
-    },
-    {
      "cod": 674,
      "nome": "CARBONO 2F CIS AZUL",
      "marca": "CIS",
@@ -15931,15 +15922,6 @@
      "preco": 27.9,
      "img": "produtos/9698.jpg",
      "saldo": 5
-    },
-    {
-     "cod": 7337,
-     "nome": "VERGE 180G C/50 AZUL-USAPEL",
-     "marca": "USAPEL",
-     "preco": 22.9,
-     "img": "produtos/7337.jpg",
-     "saldo": 1,
-     "nova": 1
     },
     {
      "cod": 2163,
@@ -17817,7 +17799,7 @@
      "marca": "",
      "preco": 11.9,
      "img": "produtos/7481.jpg",
-     "saldo": 9,
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -19457,7 +19439,7 @@
      "marca": "ACP",
      "preco": 25.9,
      "img": "produtos/6195.jpg",
-     "saldo": 317,
+     "saldo": 316,
      "nova": 1,
      "escolar": 1
     },
@@ -21037,7 +21019,7 @@
      "marca": "NX13C/MAST",
      "preco": 3.9,
      "img": "produtos/15547.jpg",
-     "saldo": 102,
+     "saldo": 101,
      "controle": [
       "AMARELO",
       "AZUL",
@@ -21050,7 +21032,7 @@
       "AMARELO": 25,
       "AZUL": 17,
       "LARANJA": 7,
-      "ROSA": 3,
+      "ROSA": 2,
       "VERDE": 28,
       "VERMELHO": 22
      },
@@ -21417,7 +21399,7 @@
        "cor": "Bege",
        "nome": "EVA LISO-BEGE",
        "img": "produtos/1232.jpg",
-       "saldo": 81,
+       "saldo": 80,
        "escolar": 1
       },
       {
@@ -21425,7 +21407,7 @@
        "cor": "Branco",
        "nome": "EVA LISO-BRANCO",
        "img": "produtos/1233.jpg",
-       "saldo": 191,
+       "saldo": 189,
        "nova": 1,
        "escolar": 1
       },
@@ -21434,7 +21416,7 @@
        "cor": "Laranja",
        "nome": "EVA LISO-LARANJA",
        "img": "produtos/1235.jpg",
-       "saldo": 293,
+       "saldo": 292,
        "escolar": 1
       },
       {
@@ -21450,7 +21432,7 @@
        "cor": "Marrom",
        "nome": "EVA LISO-MARROM",
        "img": "produtos/1237.jpg",
-       "saldo": 143,
+       "saldo": 142,
        "nova": 1,
        "escolar": 1
       },
@@ -21468,7 +21450,7 @@
        "cor": "Rosa Claro / Bebe",
        "nome": "EVA LISO-ROSA CLARO/BEBE",
        "img": "produtos/1239.jpg",
-       "saldo": 135,
+       "saldo": 134,
        "escolar": 1
       },
       {
@@ -21508,7 +21490,7 @@
        "cor": "Vermelho",
        "nome": "EVA LISO-VERMELHO",
        "img": "produtos/1244.jpg",
-       "saldo": 148,
+       "saldo": 147,
        "escolar": 1
       }
      ],
@@ -21550,7 +21532,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/4206.jpg",
-     "saldo": 154,
+     "saldo": 151,
      "un": "MT",
      "nova": 1,
      "escolar": 1
@@ -21571,7 +21553,7 @@
      "marca": "",
      "preco": 11.9,
      "img": "produtos/14800.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "un": "MT",
      "nova": 1,
      "escolar": 1
@@ -26183,7 +26165,7 @@
      "marca": "USA FOLIEN",
      "preco": 10.9,
      "img": "produtos/8715.jpg",
-     "saldo": 55,
+     "saldo": 53,
      "nova": 1
     },
     {
@@ -27040,7 +27022,7 @@
      "marca": "",
      "preco": 19.9,
      "img": "produtos/8808.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -27058,7 +27040,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11832.jpg",
-     "saldo": 56,
+     "saldo": 55,
      "nova": 1,
      "escolar": 1
     },
@@ -27307,7 +27289,7 @@
      "marca": "TODO LIVRO",
      "preco": 1.5,
      "img": "produtos/14658.jpg",
-     "saldo": 162,
+     "saldo": 150,
      "nova": 1,
      "escolar": 1
     },
@@ -28055,7 +28037,7 @@
      "marca": "COLUNA",
      "preco": 22.9,
      "img": "produtos/11354.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -28317,7 +28299,7 @@
      "marca": "PAIS&FILHO",
      "preco": 21.9,
      "img": "produtos/13566.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "nova": 1,
      "escolar": 1
     },
@@ -28674,7 +28656,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/1257.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "nova": 1,
      "escolar": 1
     },
@@ -29936,7 +29918,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 411,
+     "saldo": 410,
      "nova": 1,
      "escolar": 1
     },
@@ -31136,7 +31118,7 @@
      "marca": "STRAWPLAST",
      "preco": 18.9,
      "img": "produtos/875.jpg",
-     "saldo": 19
+     "saldo": 17
     },
     {
      "cod": 7659,
@@ -32555,7 +32537,7 @@
      "marca": "LIMPMAX",
      "preco": 2.9,
      "img": "produtos/14268.jpg",
-     "saldo": 1862,
+     "saldo": 1861,
      "nova": 1
     },
     {
@@ -32564,7 +32546,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/11295.jpg",
-     "saldo": 64
+     "saldo": 63
     },
     {
      "cod": 14698,
@@ -33917,7 +33899,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2731.jpg",
-     "saldo": 66,
+     "saldo": 65,
      "un": "KG",
      "nova": 1
     },
@@ -34050,7 +34032,7 @@
      "marca": "KROMASA",
      "preco": 4.9,
      "img": "produtos/4940.jpg",
-     "saldo": 579
+     "saldo": 574
     },
     {
      "cod": 4941,
@@ -34058,7 +34040,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/4941.jpg",
-     "saldo": 167,
+     "saldo": 162,
      "nova": 1
     },
     {
@@ -34099,7 +34081,7 @@
      "marca": "KROMASA",
      "preco": 19.9,
      "img": "produtos/4947.jpg",
-     "saldo": 136
+     "saldo": 135
     },
     {
      "cod": 4948,
@@ -34459,7 +34441,7 @@
        "cor": "Preta",
        "nome": "SACOLA PH 20X30 C/50-PRETA",
        "img": "produtos/4550.jpg",
-       "saldo": 16,
+       "saldo": 15,
        "nova": 1
       },
       {
@@ -34755,7 +34737,7 @@
      "marca": "",
      "preco": 38.9,
      "img": "produtos/243.jpg",
-     "saldo": 66,
+     "saldo": 65,
      "nova": 1
     },
     {
@@ -36472,7 +36454,7 @@
        "cor": "Prata",
        "nome": "LAÇO PRONTO (G)-PRATA",
        "img": "produtos/11917.jpg",
-       "saldo": 13
+       "saldo": 7
       }
      ]
     },
@@ -36520,7 +36502,7 @@
        "cor": "Rosa Claro",
        "nome": "LAÇO PRONTO (M)-ROSA CLARO",
        "img": "produtos/11932.jpg",
-       "saldo": 108
+       "saldo": 101
       },
       {
        "cod": 11930,
@@ -37046,7 +37028,7 @@
      "marca": "GERSELE",
      "preco": 0.3,
      "img": "produtos/2772.jpg",
-     "saldo": 224,
+     "saldo": 214,
      "nova": 1
     },
     {
@@ -37055,7 +37037,7 @@
      "marca": "GERSELE",
      "preco": 0.5,
      "img": "produtos/2773.jpg",
-     "saldo": 513,
+     "saldo": 463,
      "nova": 1
     },
     {
@@ -38326,7 +38308,7 @@
      "marca": "SULLEG",
      "preco": 7.9,
      "img": "produtos/14357.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -39466,7 +39448,7 @@
      "marca": "LEO E LEO",
      "preco": 1.9,
      "img": "produtos/15333.jpg",
-     "saldo": 140,
+     "saldo": 141,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -39478,7 +39460,7 @@
      ],
      "saldo_cor": {
       "AZUL": 24,
-      "LARANJA": 22,
+      "LARANJA": 23,
       "PRETO": 22,
       "ROSA": 24,
       "ROXO": 24,
@@ -39558,7 +39540,7 @@
      "marca": "LEO E LEO",
      "preco": 0.9,
      "img": "produtos/15336.jpg",
-     "saldo": 366,
+     "saldo": 368,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -39571,10 +39553,10 @@
      "saldo_cor": {
       "AMARELO": 60,
       "AZUL": 61,
-      "ROSA": 60,
+      "ROSA": 59,
       "VERDE": 62,
       "LARANJA": 68,
-      "LILAS": 59
+      "LILAS": 58
      },
      "escolar": 1
     },
@@ -40673,7 +40655,7 @@
        "cor": "Azul",
        "nome": "MARCA TEXTO MASTERPRINT-AZUL",
        "img": "produtos/6051.jpg",
-       "saldo": 26,
+       "saldo": 25,
        "nova": 1,
        "escolar": 1
       },
@@ -40837,23 +40819,19 @@
      "marca": "TRIS",
      "preco": 1.5,
      "img": "produtos/11735.jpg",
-     "saldo": 30,
+     "saldo": 22,
      "nova": 1,
      "controle": [
       "AMARELO",
-      "AZUL",
       "LARANJA",
       "LILAS",
-      "ROSA",
       "VERDE"
      ],
      "saldo_cor": {
-      "AMARELO": 9,
-      "AZUL": 1,
+      "AMARELO": 6,
       "LARANJA": 13,
       "LILAS": 2,
-      "ROSA": 1,
-      "VERDE": 4
+      "VERDE": 1
      },
      "escolar": 1
     },
@@ -41406,7 +41384,7 @@
      "marca": "CONTACT",
      "preco": 10.9,
      "img": "produtos/920.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "un": "MT",
      "nova": 1
     },
