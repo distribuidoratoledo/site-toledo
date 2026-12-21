@@ -148,7 +148,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 243,
+       "saldo": 242,
        "nova": 1,
        "escolar": 1
       }
@@ -500,7 +500,7 @@
        "cor": "Azul Escuro",
        "nome": "CANETA CIS SPIRO-AZUL ESCURO",
        "img": "produtos/562.jpg",
-       "saldo": 123,
+       "saldo": 119,
        "nova": 1,
        "escolar": 1
       },
@@ -525,7 +525,7 @@
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO-PRETA",
        "img": "produtos/565.jpg",
-       "saldo": 130,
+       "saldo": 128,
        "nova": 1,
        "escolar": 1
       },
@@ -2635,7 +2635,7 @@
      "marca": "TRIS",
      "preco": 24.9,
      "img": "produtos/12627.jpg",
-     "saldo": 80,
+     "saldo": 79,
      "nova": 1,
      "escolar": 1
     },
@@ -3061,14 +3061,14 @@
      "marca": "FABER",
      "preco": 2.0,
      "img": "produtos/10272.jpg",
-     "saldo": 138,
+     "saldo": 137,
      "cores": [
       {
        "cod": 10272,
        "cor": "Cinza",
        "nome": "LAPIS ESCREVER FABER GRIP-CINZA",
        "img": "produtos/10272.jpg",
-       "saldo": 138,
+       "saldo": 137,
        "escolar": 1
       },
       {
@@ -3076,7 +3076,7 @@
        "cor": "Preto",
        "nome": "LAPIS ESCREVER FABER GRIP-PRETO",
        "img": "produtos/8415.jpg",
-       "saldo": 24,
+       "saldo": 23,
        "escolar": 1
       }
      ],
@@ -3219,7 +3219,7 @@
      "marca": "FABER",
      "preco": 1.5,
      "img": "produtos/4122.jpg",
-     "saldo": 2136,
+     "saldo": 2135,
      "nova": 1,
      "escolar": 1
     },
@@ -3238,7 +3238,7 @@
      "marca": "FABER",
      "preco": 1.5,
      "img": "produtos/1683.jpg",
-     "saldo": 2585,
+     "saldo": 2584,
      "nova": 1,
      "escolar": 1
     },
@@ -3335,7 +3335,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/11566.jpg",
-     "saldo": 205,
+     "saldo": 204,
      "nova": 1,
      "escolar": 1
     },
@@ -3766,7 +3766,7 @@
      "marca": "TRIS",
      "preco": 18.9,
      "img": "produtos/5279.jpg",
-     "saldo": 61,
+     "saldo": 60,
      "nova": 1,
      "escolar": 1
     },
@@ -4584,7 +4584,7 @@
      "marca": "FABER",
      "preco": 4.9,
      "img": "produtos/4463.jpg",
-     "saldo": 503,
+     "saldo": 501,
      "nova": 1,
      "escolar": 1
     },
@@ -4764,7 +4764,7 @@
      "marca": "COMPACTOR",
      "preco": 8.9,
      "img": "produtos/7038.jpg",
-     "saldo": 160,
+     "saldo": 158,
      "nova": 1,
      "escolar": 1
     },
@@ -5351,7 +5351,7 @@
      "marca": "FABER",
      "preco": 3.9,
      "img": "produtos/283.jpg",
-     "saldo": 36,
+     "saldo": 32,
      "escolar": 1
     },
     {
@@ -6078,7 +6078,7 @@
      "marca": "LORIGRAF",
      "preco": 23.9,
      "img": "produtos/14311.jpg",
-     "saldo": 11
+     "saldo": 7
     },
     {
      "cod": 12512,
@@ -7571,7 +7571,7 @@
      "marca": "CADERSIL",
      "preco": 28.9,
      "img": "produtos/15460.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "escolar": 1
     },
     {
@@ -7765,15 +7765,6 @@
      "escolar": 1
     },
     {
-     "cod": 15522,
-     "nome": "CADERNO 1X1 80F-JURASSIC PARK (BLACK)",
-     "marca": "SD",
-     "preco": 28.9,
-     "img": "produtos/15522.jpg",
-     "saldo": 1,
-     "escolar": 1
-    },
-    {
      "cod": 15490,
      "nome": "CADERNO 1X1 80F-KRAFTWORK (BLACK)",
      "marca": "TILIBRA",
@@ -7826,7 +7817,7 @@
      "marca": "TILIBRA",
      "preco": 14.9,
      "img": "produtos/5734.jpg",
-     "saldo": 215,
+     "saldo": 206,
      "nova": 1,
      "escolar": 1
     },
@@ -7865,15 +7856,6 @@
      "preco": 29.9,
      "img": "produtos/5739.jpg",
      "saldo": 2,
-     "escolar": 1
-    },
-    {
-     "cod": 15447,
-     "nome": "CADERNO 1X1 80F-MMA (BLACK)",
-     "marca": "CREDEAL",
-     "preco": 27.9,
-     "img": "produtos/15447.jpg",
-     "saldo": 1,
      "escolar": 1
     },
     {
@@ -8053,7 +8035,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/15449.jpg",
-     "saldo": 3,
+     "saldo": 2,
      "escolar": 1
     },
     {
@@ -8228,7 +8210,7 @@
      "marca": "TILIBRA",
      "preco": 14.9,
      "img": "produtos/14699.jpg",
-     "saldo": 226,
+     "saldo": 221,
      "nova": 1,
      "escolar": 1
     },
@@ -9994,14 +9976,14 @@
      "marca": "TILIBRA",
      "preco": 15.9,
      "img": "produtos/14760.jpg",
-     "saldo": 92,
+     "saldo": 91,
      "cores": [
       {
        "cod": 14760,
        "cor": "Laranja",
        "nome": "CADERNO CD 96F TILIBRA (LARANJA)",
        "img": "produtos/14760.jpg",
-       "saldo": 92,
+       "saldo": 91,
        "nova": 1,
        "escolar": 1
       },
@@ -10482,7 +10464,7 @@
        "cor": "Preto",
        "nome": "CADERNO DESENHO CD 80F-(PRETO)",
        "img": "produtos/12431.jpg",
-       "saldo": 87,
+       "saldo": 86,
        "escolar": 1
       },
       {
@@ -11264,7 +11246,7 @@
      "marca": "TILIBRA",
      "preco": 15.9,
      "img": "produtos/438.jpg",
-     "saldo": 134,
+     "saldo": 133,
      "nova": 1,
      "escolar": 1
     },
@@ -12161,7 +12143,7 @@
      "marca": "LEO E LEO",
      "preco": 3.5,
      "img": "produtos/812.jpg",
-     "saldo": 130,
+     "saldo": 129,
      "escolar": 1
     },
     {
@@ -12620,7 +12602,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1832,
+     "saldo": 1831,
      "nova": 1,
      "escolar": 1
     },
@@ -13710,7 +13692,7 @@
      "marca": "MAXCRIL",
      "preco": 2.9,
      "img": "produtos/3087.jpg",
-     "saldo": 74,
+     "saldo": 73,
      "nova": 1,
      "escolar": 1
     },
@@ -17817,7 +17799,7 @@
      "marca": "TILIBRA",
      "preco": 2.9,
      "img": "produtos/5746.jpg",
-     "saldo": 195,
+     "saldo": 194,
      "nova": 1
     },
     {
@@ -20059,14 +20041,14 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 136,
+     "saldo": 134,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 136,
+       "saldo": 134,
        "nova": 1,
        "escolar": 1
       },
@@ -24293,14 +24275,14 @@
      "marca": "DAC",
      "preco": 26.9,
      "img": "produtos/8191.jpg",
-     "saldo": 12,
+     "saldo": 11,
      "cores": [
       {
        "cod": 8191,
        "cor": "Azul",
        "nome": "ESTOJO DAC 2F-AZUL",
        "img": "produtos/8191.jpg",
-       "saldo": 12,
+       "saldo": 11,
        "nova": 1,
        "escolar": 1
       },
@@ -24309,7 +24291,7 @@
        "cor": "Preto",
        "nome": "ESTOJO DAC 2F-PRETO",
        "img": "produtos/8197.jpg",
-       "saldo": 24,
+       "saldo": 23,
        "nova": 1,
        "escolar": 1
       },
@@ -26575,7 +26557,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/9226.jpg",
-     "saldo": 626,
+     "saldo": 616,
      "nova": 1
     }
    ]
@@ -26608,7 +26590,7 @@
      "marca": "USAPEL",
      "preco": 21.9,
      "img": "produtos/3199.jpg",
-     "saldo": 6,
+     "saldo": 5,
      "escolar": 1
     },
     {
@@ -29502,7 +29484,7 @@
      "marca": "LEO E LEO",
      "preco": 10.9,
      "img": "produtos/4725.jpg",
-     "saldo": 65,
+     "saldo": 64,
      "nova": 1,
      "escolar": 1
     },
@@ -29900,7 +29882,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 216,
+     "saldo": 90,
      "nova": 1,
      "escolar": 1
     },
@@ -32412,7 +32394,7 @@
      "marca": "SANTECK",
      "preco": 6.9,
      "img": "produtos/7071.jpg",
-     "saldo": 52
+     "saldo": 44
     },
     {
      "cod": 9057,
@@ -32546,7 +32528,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 588,
+     "saldo": 587,
      "nova": 1
     },
     {
@@ -34084,7 +34066,7 @@
      "marca": "KROMASA",
      "preco": 16.9,
      "img": "produtos/4944.jpg",
-     "saldo": 149
+     "saldo": 148
     },
     {
      "cod": 4945,
@@ -34347,7 +34329,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 204,
+     "saldo": 194,
      "nova": 1
     },
     {
@@ -34402,7 +34384,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2838.jpg",
-     "saldo": 199,
+     "saldo": 198,
      "un": "KG",
      "nova": 1
     },
@@ -34722,7 +34704,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 69,
+     "saldo": 68,
      "nova": 1
     }
    ]
@@ -34887,7 +34869,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/252.jpg",
-     "saldo": 158,
+     "saldo": 156,
      "un": "KG",
      "nova": 1
     },
@@ -34963,7 +34945,7 @@
      "marca": "BOBPICOTE",
      "preco": 39.9,
      "img": "produtos/1337.jpg",
-     "saldo": 8,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -35347,7 +35329,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/1272.jpg",
-     "saldo": 115,
+     "saldo": 114,
      "nova": 1
     },
     {
@@ -35526,7 +35508,7 @@
      "marca": "CHIARA",
      "preco": 8.9,
      "img": "produtos/4285.jpg",
-     "saldo": 568
+     "saldo": 563
     },
     {
      "cod": 4936,
@@ -35534,7 +35516,7 @@
      "marca": "CHIARA",
      "preco": 9.9,
      "img": "produtos/4936.jpg",
-     "saldo": 302
+     "saldo": 297
     },
     {
      "cod": 2762,
@@ -37082,7 +37064,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 682,
+     "saldo": 681,
      "nova": 1
     },
     {
@@ -37118,7 +37100,7 @@
      "marca": "GERSELE",
      "preco": 3.8,
      "img": "produtos/6912.jpg",
-     "saldo": 296,
+     "saldo": 294,
      "nova": 1
     },
     {
@@ -37212,7 +37194,7 @@
      "marca": "SCRITY",
      "preco": 6.9,
      "img": "produtos/15360.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -38039,7 +38021,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/1785.jpg",
-     "saldo": 543,
+     "saldo": 443,
      "nova": 1
     },
     {
