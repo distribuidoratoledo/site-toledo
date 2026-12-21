@@ -698,14 +698,14 @@
      "marca": "FABER",
      "preco": 2.5,
      "img": "produtos/576.jpg",
-     "saldo": 49,
+     "saldo": 47,
      "cores": [
       {
        "cod": 576,
        "cor": "Azul",
        "nome": "CANETA FABER TRILUX-AZUL",
        "img": "produtos/576.jpg",
-       "saldo": 49,
+       "saldo": 47,
        "escolar": 1
       },
       {
@@ -902,14 +902,14 @@
      "marca": "MOLIN",
      "preco": 6.9,
      "img": "produtos/14465.jpg",
-     "saldo": 9,
+     "saldo": 5,
      "cores": [
       {
        "cod": 14465,
        "cor": "Azul",
        "nome": "CANETA GEL MOLIN-AZUL",
        "img": "produtos/14465.jpg",
-       "saldo": 9,
+       "saldo": 5,
        "nova": 1,
        "escolar": 1
       },
@@ -918,7 +918,7 @@
        "cor": "Preta",
        "nome": "CANETA GEL MOLIN-PRETA",
        "img": "produtos/14466.jpg",
-       "saldo": 32,
+       "saldo": 31,
        "nova": 1,
        "escolar": 1
       }
@@ -1342,14 +1342,14 @@
      "marca": "PAPER MATE",
      "preco": 1.8,
      "img": "produtos/14673.jpg",
-     "saldo": 24,
+     "saldo": 22,
      "cores": [
       {
        "cod": 14673,
        "cor": "Azul",
        "nome": "CANETA KILOMETRICA 0.7-AZUL (FINA)",
        "img": "produtos/14673.jpg",
-       "saldo": 24,
+       "saldo": 22,
        "escolar": 1
       },
       {
@@ -5967,7 +5967,7 @@
      "marca": "TILIBRA",
      "preco": 34.9,
      "img": "produtos/10984.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 4952,
@@ -6023,14 +6023,14 @@
      "marca": "LORIGRAF",
      "preco": 23.9,
      "img": "produtos/14313.jpg",
-     "saldo": 7,
+     "saldo": 5,
      "cores": [
       {
        "cod": 14313,
        "cor": "Azul",
        "nome": "AGENDA COMERCIAL ESPIRAL 352FLS AZUL",
        "img": "produtos/14313.jpg",
-       "saldo": 7
+       "saldo": 5
       },
       {
        "cod": 14312,
@@ -8081,7 +8081,7 @@
      "marca": "TILIBRA",
      "preco": 39.9,
      "img": "produtos/15472.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "escolar": 1
     },
     {
@@ -8108,7 +8108,7 @@
      "marca": "SD",
      "preco": 26.9,
      "img": "produtos/15439.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "escolar": 1
     },
     {
@@ -8145,7 +8145,7 @@
      "marca": "TILIBRA",
      "preco": 28.9,
      "img": "produtos/15134.jpg",
-     "saldo": 23,
+     "saldo": 20,
      "escolar": 1
     },
     {
@@ -11464,7 +11464,7 @@
        "cor": "Verde",
        "nome": "CADERNO TILIBOM CD 80F (VERDE)",
        "img": "produtos/14735.jpg",
-       "saldo": 245,
+       "saldo": 238,
        "nova": 1,
        "escolar": 1
       },
@@ -11751,7 +11751,7 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/782.jpg",
-     "saldo": 16
+     "saldo": 15
     },
     {
      "cod": 787,
@@ -12740,7 +12740,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 417,
+     "saldo": 416,
      "nova": 1
     },
     {
@@ -13828,7 +13828,7 @@
      "marca": "JOCAR",
      "preco": 8.9,
      "img": "produtos/7291.jpg",
-     "saldo": 323,
+     "saldo": 322,
      "escolar": 1
     },
     {
@@ -14698,7 +14698,7 @@
        "cor": "Branco",
        "nome": "CARTAO-BRANCO",
        "img": "produtos/3308.jpg",
-       "saldo": 18,
+       "saldo": 17,
        "escolar": 1
       },
       {
@@ -15475,7 +15475,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 897,
+     "saldo": 892,
      "nova": 1,
      "escolar": 1
     },
@@ -24621,7 +24621,7 @@
      "cod": 8288,
      "nome": "ESTOJO DECORADO JKF 3F-CORES",
      "marca": "JKF",
-     "preco": 18.9,
+     "preco": 22.9,
      "img": "produtos/8288.jpg",
      "saldo": 30,
      "nova": 1,
@@ -27373,6 +27373,15 @@
      "nova": 1
     },
     {
+     "cod": 1465,
+     "nome": "GIZ DELTA C/64 BRANCO",
+     "marca": "DELTA",
+     "preco": 7.9,
+     "img": "produtos/1465.jpg",
+     "saldo": 39,
+     "nova": 1
+    },
+    {
      "cod": 1469,
      "nome": "GIZ ESTACA ACRILEX C/12-VERMELHO",
      "marca": "ACRILEX",
@@ -29504,7 +29513,7 @@
      "marca": "LEO E LEO",
      "preco": 11.9,
      "img": "produtos/15090.jpg",
-     "saldo": 71,
+     "saldo": 70,
      "nova": 1
     },
     {
@@ -32682,7 +32691,7 @@
      "marca": "MELLO",
      "preco": 9.5,
      "img": "produtos/83.jpg",
-     "saldo": 27,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -34935,7 +34944,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 10610,
+     "saldo": 10510,
      "un": "MT",
      "nova": 1
     },
@@ -35329,7 +35338,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/1272.jpg",
-     "saldo": 114,
+     "saldo": 113,
      "nova": 1
     },
     {
@@ -35728,7 +35737,7 @@
      "marca": "",
      "preco": 28.9,
      "img": "produtos/6103.jpg",
-     "saldo": 70,
+     "saldo": 68,
      "nova": 1
     },
     {
@@ -37019,7 +37028,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 747,
+     "saldo": 744,
      "nova": 1
     },
     {
@@ -37064,7 +37073,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 681,
+     "saldo": 678,
      "nova": 1
     },
     {
@@ -37073,7 +37082,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 552,
+     "saldo": 550,
      "nova": 1
     },
     {
@@ -37082,7 +37091,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 1024,
+     "saldo": 1022,
      "nova": 1
     },
     {
@@ -37091,7 +37100,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 759,
+     "saldo": 757,
      "nova": 1
     },
     {
@@ -37185,7 +37194,7 @@
      "marca": "CROMUS",
      "preco": 5.9,
      "img": "produtos/10440.jpg",
-     "saldo": 3,
+     "saldo": 1,
      "nova": 1
     },
     {
@@ -40303,7 +40312,7 @@
      "marca": "DAC",
      "preco": 19.9,
      "img": "produtos/15317.jpg",
-     "saldo": 9,
+     "saldo": 8,
      "nova": 1,
      "escolar": 1
     },
