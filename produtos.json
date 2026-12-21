@@ -6023,14 +6023,14 @@
      "marca": "LORIGRAF",
      "preco": 23.9,
      "img": "produtos/14313.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "cores": [
       {
        "cod": 14313,
        "cor": "Azul",
        "nome": "AGENDA COMERCIAL ESPIRAL 352FLS AZUL",
        "img": "produtos/14313.jpg",
-       "saldo": 8
+       "saldo": 7
       },
       {
        "cod": 14312,
@@ -8302,7 +8302,7 @@
      "marca": "CREDEAL",
      "preco": 9.9,
      "img": "produtos/9324.jpg",
-     "saldo": 400,
+     "saldo": 398,
      "nova": 1,
      "escolar": 1
     },
@@ -11730,7 +11730,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/793.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -12802,7 +12802,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2463
+     "saldo": 2461
     },
     {
      "cod": 14619,
@@ -12926,7 +12926,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 293,
+     "saldo": 292,
      "nova": 1,
      "escolar": 1
     },
@@ -13011,7 +13011,7 @@
      "marca": "ADELBRAS",
      "preco": 8.9,
      "img": "produtos/1019.jpg",
-     "saldo": 89,
+     "saldo": 88,
      "nova": 1,
      "escolar": 1
     },
@@ -13660,7 +13660,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/2641.jpg",
-     "saldo": 403,
+     "saldo": 402,
      "nova": 1,
      "escolar": 1
     },
@@ -15520,7 +15520,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 910,
+     "saldo": 909,
      "nova": 1,
      "escolar": 1
     },
@@ -20371,7 +20371,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/12934.jpg",
-     "saldo": 129,
+     "saldo": 128,
      "escolar": 1
     },
     {
@@ -23877,7 +23877,7 @@
      "marca": "JKF",
      "preco": 6.9,
      "img": "produtos/8276.jpg",
-     "saldo": 210,
+     "saldo": 209,
      "nova": 1,
      "controle": [
       "AZUL ESC",
@@ -23885,7 +23885,7 @@
       "ROSA"
      ],
      "saldo_cor": {
-      "AZUL ESC": 45,
+      "AZUL ESC": 44,
       "PRETO": 105,
       "ROSA": 60
      },
@@ -29945,7 +29945,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 4058,
+     "saldo": 4054,
      "nova": 1
     },
     {
@@ -31051,7 +31051,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 192,
+     "saldo": 191,
      "nova": 1
     },
     {
@@ -31060,7 +31060,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1409,
+     "saldo": 1406,
      "nova": 1
     },
     {
@@ -31069,7 +31069,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 21,
+     "saldo": 26,
      "nova": 1
     },
     {
@@ -31078,7 +31078,16 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1299,
+     "saldo": 1298,
+     "nova": 1
+    },
+    {
+     "cod": 3887,
+     "nome": "PT102 COPOPLAST C/100 (FUNDO)",
+     "marca": "COPOPLAST",
+     "preco": 21.0,
+     "img": "produtos/3887.jpg",
+     "saldo": 5,
      "nova": 1
     },
     {
@@ -32549,7 +32558,7 @@
      "marca": "",
      "preco": 38.9,
      "img": "produtos/5063.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -34019,7 +34028,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/13863.jpg",
-     "saldo": 28,
+     "saldo": 8,
      "un": "KG"
     },
     {
@@ -34717,7 +34726,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 723,
+     "saldo": 722,
      "un": "KG",
      "nova": 1
     },
@@ -34737,7 +34746,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 278,
+     "saldo": 277,
      "un": "KG",
      "nova": 1
     },
@@ -34977,7 +34986,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/255.jpg",
-     "saldo": 339,
+     "saldo": 259,
      "un": "KG",
      "nova": 1
     },
@@ -35156,7 +35165,7 @@
      "marca": "GERAPLAST",
      "preco": 31.9,
      "img": "produtos/2893.jpg",
-     "saldo": 49
+     "saldo": 48
     },
     {
      "cod": 2894,
@@ -35197,7 +35206,7 @@
      "marca": "GERAPLAST",
      "preco": 11.9,
      "img": "produtos/2906.jpg",
-     "saldo": 89
+     "saldo": 88
     },
     {
      "cod": 2895,
@@ -35205,7 +35214,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1852
+     "saldo": 1752
     },
     {
      "cod": 2896,
@@ -35229,7 +35238,7 @@
      "marca": "GERAPLAST",
      "preco": 21.9,
      "img": "produtos/2897.jpg",
-     "saldo": 88,
+     "saldo": 78,
      "nova": 1
     },
     {
@@ -35238,7 +35247,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 469
+     "saldo": 468
     },
     {
      "cod": 2900,
@@ -35333,7 +35342,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 1499,
+     "saldo": 1439,
      "nova": 1
     },
     {
@@ -35790,7 +35799,7 @@
      "marca": "",
      "preco": 28.9,
      "img": "produtos/6103.jpg",
-     "saldo": 78,
+     "saldo": 76,
      "nova": 1
     },
     {
@@ -37090,7 +37099,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 762,
+     "saldo": 752,
      "nova": 1
     },
     {
@@ -37135,7 +37144,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 714,
+     "saldo": 705,
      "nova": 1
     },
     {
@@ -37144,7 +37153,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 564,
+     "saldo": 559,
      "nova": 1
     },
     {
@@ -38212,7 +38221,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/12279.jpg",
-     "saldo": 15,
+     "saldo": 10,
      "nova": 1
     },
     {
@@ -38257,7 +38266,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/3085.jpg",
-     "saldo": 101,
+     "saldo": 97,
      "nova": 1
     },
     {
@@ -38424,7 +38433,7 @@
      "marca": "INTERFORTY",
      "preco": 16.9,
      "img": "produtos/2151.jpg",
-     "saldo": 1357,
+     "saldo": 1355,
      "nova": 1
     },
     {
