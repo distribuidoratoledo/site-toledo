@@ -470,7 +470,7 @@
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO-PRETA",
        "img": "produtos/565.jpg",
-       "saldo": 132,
+       "saldo": 130,
        "nova": 1
       },
       {
@@ -5522,7 +5522,7 @@
        "cor": "Cinza",
        "nome": "AGENDA EXECUTIVA COURINO 352FLS CINZA",
        "img": "produtos/14316.jpg",
-       "saldo": 6
+       "saldo": 5
       },
       {
        "cod": 14314,
@@ -10146,7 +10146,7 @@
        "cor": "Colorido",
        "nome": "CADERNO PEQ. CD 96F (COLORIDO)",
        "img": "produtos/12451.jpg",
-       "saldo": 240,
+       "saldo": 238,
        "nova": 1
       },
       {
@@ -10898,7 +10898,7 @@
      "marca": "MOURE JAR",
      "preco": 19.9,
      "img": "produtos/3283.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -12007,7 +12007,7 @@
      "marca": "MAPED",
      "preco": 46.9,
      "img": "produtos/1526.jpg",
-     "saldo": 30
+     "saldo": 29
     },
     {
      "cod": 11574,
@@ -12924,7 +12924,7 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6612.jpg",
-     "saldo": 365,
+     "saldo": 364,
      "nova": 1
     },
     {
@@ -14136,7 +14136,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 568,
+     "saldo": 567,
      "nova": 1
     },
     {
@@ -14172,7 +14172,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 920,
+     "saldo": 910,
      "nova": 1
     },
     {
@@ -14302,7 +14302,7 @@
      "marca": "MASTERPRIN",
      "preco": 29.9,
      "img": "produtos/2100.jpg",
-     "saldo": 130,
+     "saldo": 129,
      "nova": 1
     },
     {
@@ -17201,7 +17201,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/13782.jpg",
-     "saldo": 18,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -24911,7 +24911,7 @@
      "marca": "MP/JOC/NFX",
      "preco": 8.9,
      "img": "produtos/6619.jpg",
-     "saldo": 92
+     "saldo": 88
     },
     {
      "cod": 2477,
@@ -25743,7 +25743,7 @@
      "marca": "ACRILEX",
      "preco": 4.9,
      "img": "produtos/3538.jpg",
-     "saldo": 723,
+     "saldo": 722,
      "nova": 1
     },
     {
@@ -27912,7 +27912,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 258,
+     "saldo": 255,
      "nova": 1
     },
     {
@@ -27929,7 +27929,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 4059,
+     "saldo": 4058,
      "nova": 1
     },
     {
@@ -28368,7 +28368,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 576,
+     "saldo": 573,
      "nova": 1
     },
     {
@@ -29060,7 +29060,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1411,
+     "saldo": 1410,
      "nova": 1
     },
     {
@@ -30130,7 +30130,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/2550.jpg",
-     "saldo": 3652,
+     "saldo": 3647,
      "nova": 1
     },
     {
@@ -30139,7 +30139,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 405,
+     "saldo": 410,
      "nova": 1
     },
     {
@@ -30456,6 +30456,14 @@
      "saldo": 97
     },
     {
+     "cod": 12122,
+     "nome": "CAIXA PAPELAO MUDANÇA N°1 (30X30X30)",
+     "marca": "SANTECK",
+     "preco": 7.9,
+     "img": "produtos/12122.jpg",
+     "saldo": 5
+    },
+    {
      "cod": 12125,
      "nome": "CAIXA PAPELAO MUDANÇA N°4 (60X50X60)",
      "marca": "SANTECK",
@@ -30571,7 +30579,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 591,
+     "saldo": 588,
      "nova": 1
     },
     {
@@ -32452,7 +32460,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2840.jpg",
-     "saldo": 172,
+     "saldo": 122,
      "un": "KG"
     },
     {
@@ -32714,7 +32722,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 406,
+     "saldo": 355,
      "un": "KG",
      "nova": 1
     },
@@ -32724,7 +32732,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 338,
+     "saldo": 288,
      "un": "KG",
      "nova": 1
     },
@@ -32734,7 +32742,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6825.jpg",
-     "saldo": 485,
+     "saldo": 465,
      "un": "KG",
      "nova": 1
     },
@@ -32744,7 +32752,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 79,
+     "saldo": 69,
      "nova": 1
     }
    ]
@@ -32983,7 +32991,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 11740,
+     "saldo": 11220,
      "un": "MT",
      "nova": 1
     },
@@ -33318,7 +33326,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 1594,
+     "saldo": 1589,
      "nova": 1
     },
     {
@@ -33811,7 +33819,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/6860.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1
     },
     {
@@ -34376,7 +34384,7 @@
        "cor": "Laranja",
        "nome": "FITILHO 50MT LARANJA",
        "img": "produtos/1323.jpg",
-       "saldo": 8
+       "saldo": 7
       },
       {
        "cod": 1324,
@@ -34398,13 +34406,6 @@
        "nome": "FITILHO 50MT SALMAO",
        "img": "produtos/5992.jpg",
        "saldo": 15
-      },
-      {
-       "cod": 1330,
-       "cor": "Verde Claro",
-       "nome": "FITILHO 50MT VERDE CLARO",
-       "img": "produtos/1330.jpg",
-       "saldo": 1
       },
       {
        "cod": 1331,
@@ -36396,7 +36397,7 @@
      "marca": "INTERFORTY",
      "preco": 16.9,
      "img": "produtos/2151.jpg",
-     "saldo": 1359,
+     "saldo": 1357,
      "nova": 1
     },
     {
@@ -36635,7 +36636,7 @@
      "marca": "SANREMO",
      "preco": 18.9,
      "img": "produtos/11763.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 11766,
@@ -39425,7 +39426,7 @@
      "marca": "MAXI PLAST",
      "preco": 12.5,
      "img": "produtos/3728.jpg",
-     "saldo": 595,
+     "saldo": 593,
      "nova": 1
     },
     {
