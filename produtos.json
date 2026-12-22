@@ -6007,7 +6007,7 @@
      "marca": "TILIBRA",
      "preco": 49.9,
      "img": "produtos/4957.jpg",
-     "saldo": 14
+     "saldo": 13
     },
     {
      "cod": 3118,
@@ -11668,7 +11668,8 @@
      "marca": "TOP",
      "preco": 15.9,
      "img": "produtos/781.jpg",
-     "saldo": 21
+     "saldo": 61,
+     "nova": 1
     },
     {
      "cod": 783,
@@ -11676,7 +11677,25 @@
      "marca": "TOP",
      "preco": 15.9,
      "img": "produtos/783.jpg",
-     "saldo": 86,
+     "saldo": 146,
+     "nova": 1
+    },
+    {
+     "cod": 785,
+     "nome": "CLIPS (GR) 3/0 (MEDIA 440 UN)",
+     "marca": "TOP",
+     "preco": 15.9,
+     "img": "produtos/785.jpg",
+     "saldo": 100,
+     "nova": 1
+    },
+    {
+     "cod": 788,
+     "nome": "CLIPS (GR) 4/0 (MEDIA 420 UN)",
+     "marca": "",
+     "preco": 15.9,
+     "img": "produtos/788.jpg",
+     "saldo": 100,
      "nova": 1
     },
     {
@@ -11685,7 +11704,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/793.jpg",
-     "saldo": 3,
+     "saldo": 63,
      "nova": 1
     },
     {
@@ -11694,7 +11713,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/798.jpg",
-     "saldo": 37,
+     "saldo": 97,
      "nova": 1
     },
     {
@@ -11751,7 +11770,8 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/782.jpg",
-     "saldo": 14
+     "saldo": 64,
+     "nova": 1
     },
     {
      "cod": 787,
@@ -11759,7 +11779,25 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/787.jpg",
-     "saldo": 25,
+     "saldo": 75,
+     "nova": 1
+    },
+    {
+     "cod": 790,
+     "nome": "CLIPS (PEQ) 4/0 C/50-TOP",
+     "marca": "TOP",
+     "preco": 2.9,
+     "img": "produtos/790.jpg",
+     "saldo": 50,
+     "nova": 1
+    },
+    {
+     "cod": 795,
+     "nome": "CLIPS (PEQ) 6/0 C/50-TOP",
+     "marca": "TOP",
+     "preco": 2.9,
+     "img": "produtos/795.jpg",
+     "saldo": 50,
      "nova": 1
     },
     {
@@ -11768,7 +11806,8 @@
      "marca": "TOP",
      "preco": 2.9,
      "img": "produtos/797.jpg",
-     "saldo": 11
+     "saldo": 61,
+     "nova": 1
     },
     {
      "cod": 14697,
@@ -12749,7 +12788,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1476
+     "saldo": 1475
     },
     {
      "cod": 1031,
@@ -13029,7 +13068,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3271,
+     "saldo": 3270,
      "nova": 1,
      "escolar": 1
     },
@@ -13096,7 +13135,7 @@
      "marca": "JOCAR",
      "preco": 22.9,
      "img": "produtos/1519.jpg",
-     "saldo": 84,
+     "saldo": 83,
      "nova": 1
     },
     {
@@ -14126,7 +14165,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/1538.jpg",
-     "saldo": 66
+     "saldo": 64
     },
     {
      "cod": 9505,
@@ -14134,7 +14173,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 240,
+     "saldo": 239,
      "nova": 1
     },
     {
@@ -15624,7 +15663,7 @@
      "marca": "SCRITY",
      "preco": 1.5,
      "img": "produtos/2113.jpg",
-     "saldo": 1347,
+     "saldo": 1327,
      "nova": 1,
      "escolar": 1
     },
@@ -29873,7 +29912,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 45,
+     "saldo": 42,
      "nova": 1,
      "escolar": 1
     },
@@ -30894,7 +30933,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 75,
+     "saldo": 73,
      "nova": 1
     },
     {
@@ -31006,7 +31045,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1375,
+     "saldo": 1373,
      "nova": 1
     },
     {
@@ -31024,7 +31063,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1274,
+     "saldo": 1272,
      "nova": 1
     },
     {
@@ -31874,7 +31913,7 @@
      "marca": "",
      "preco": 59.9,
      "img": "produtos/9820.jpg",
-     "saldo": 64,
+     "saldo": 63,
      "nova": 1
     },
     {
@@ -33576,7 +33615,7 @@
      "marca": "ROMA P.",
      "preco": 5.9,
      "img": "produtos/2705.jpg",
-     "saldo": 343,
+     "saldo": 342,
      "nova": 1
     },
     {
@@ -34047,7 +34086,7 @@
      "marca": "KROMASA",
      "preco": 18.9,
      "img": "produtos/4946.jpg",
-     "saldo": 113
+     "saldo": 110
     },
     {
      "cod": 4947,
@@ -34228,7 +34267,7 @@
      "marca": "GRESPAN",
      "preco": 4.9,
      "img": "produtos/7171.jpg",
-     "saldo": 73,
+     "saldo": 72,
      "nova": 1
     },
     {
@@ -34303,7 +34342,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 284,
+     "saldo": 263,
      "nova": 1
     },
     {
@@ -35693,7 +35732,7 @@
      "marca": "",
      "preco": 28.9,
      "img": "produtos/6103.jpg",
-     "saldo": 68,
+     "saldo": 66,
      "nova": 1
     },
     {
@@ -36452,7 +36491,7 @@
        "cor": "Vermelho",
        "nome": "LAÇO PRONTO (GG)-VERMELHO",
        "img": "produtos/11918.jpg",
-       "saldo": 14
+       "saldo": 13
       }
      ]
     },
@@ -36462,14 +36501,14 @@
      "marca": "CROMUS",
      "preco": 0.8,
      "img": "produtos/11931.jpg",
-     "saldo": 58,
+     "saldo": 56,
      "cores": [
       {
        "cod": 11931,
        "cor": "Prata",
        "nome": "LAÇO PRONTO (M)-PRATA",
        "img": "produtos/11931.jpg",
-       "saldo": 58
+       "saldo": 56
       },
       {
        "cod": 11932,
@@ -36984,7 +37023,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 731,
+     "saldo": 728,
      "nova": 1
     },
     {
@@ -37029,7 +37068,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 647,
+     "saldo": 642,
      "nova": 1
     },
     {
@@ -37047,7 +37086,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 950,
+     "saldo": 949,
      "nova": 1
     },
     {
@@ -37056,7 +37095,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 753,
+     "saldo": 752,
      "nova": 1
     },
     {
@@ -37243,7 +37282,7 @@
      "marca": "ART LILLE",
      "preco": 7.9,
      "img": "produtos/15364.jpg",
-     "saldo": 14,
+     "saldo": 13,
      "nova": 1
     }
    ]
@@ -37258,7 +37297,7 @@
      "marca": "PRIMUS",
      "preco": 24.9,
      "img": "produtos/1153.jpg",
-     "saldo": 159,
+     "saldo": 158,
      "nova": 1
     },
     {
