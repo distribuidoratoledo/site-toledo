@@ -1295,14 +1295,14 @@
      "marca": "JOCAR",
      "preco": 1.0,
      "img": "produtos/9369.jpg",
-     "saldo": 1044,
+     "saldo": 1043,
      "cores": [
       {
        "cod": 9369,
        "cor": "Azul",
        "nome": "CANETA JOCAR 1.0-AZUL",
        "img": "produtos/9369.jpg",
-       "saldo": 1044,
+       "saldo": 1043,
        "nova": 1,
        "escolar": 1
       },
@@ -9171,7 +9171,7 @@
      "marca": "CREDEAL",
      "preco": 14.9,
      "img": "produtos/15596.jpg",
-     "saldo": 10,
+     "saldo": 6,
      "escolar": 1
     },
     {
@@ -9189,7 +9189,7 @@
      "marca": "PAULISTA",
      "preco": 10.9,
      "img": "produtos/15602.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "escolar": 1
     },
     {
@@ -9520,7 +9520,7 @@
      "marca": "CREDEAL",
      "preco": 14.9,
      "img": "produtos/15580.jpg",
-     "saldo": 15,
+     "saldo": 13,
      "escolar": 1
     },
     {
@@ -9696,7 +9696,7 @@
      "marca": "CREDEAL",
      "preco": 15.9,
      "img": "produtos/15562.jpg",
-     "saldo": 11,
+     "saldo": 9,
      "escolar": 1
     },
     {
@@ -10017,7 +10017,7 @@
      "marca": "CREDEAL",
      "preco": 16.9,
      "img": "produtos/15487.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "escolar": 1
     },
     {
@@ -15787,7 +15787,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2137.jpg",
-     "saldo": 1224,
+     "saldo": 1195,
      "nova": 1,
      "escolar": 1
     },
@@ -17969,7 +17969,7 @@
      "marca": "PIMACO",
      "preco": 6.9,
      "img": "produtos/4334.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -20642,7 +20642,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/4920.jpg",
-     "saldo": 5
+     "saldo": 9
     },
     {
      "cod": 4921,
@@ -29983,7 +29983,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 3209,
+     "saldo": 3205,
      "nova": 1
     },
     {
@@ -30064,7 +30064,7 @@
      "marca": "COPOPLAST",
      "preco": 3.5,
      "img": "produtos/3342.jpg",
-     "saldo": 124,
+     "saldo": 618,
      "nova": 1
     },
     {
@@ -30736,7 +30736,7 @@
      "marca": "",
      "preco": 59.9,
      "img": "produtos/7359.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -30924,7 +30924,7 @@
      "marca": "",
      "preco": 46.9,
      "img": "produtos/7139.jpg",
-     "saldo": 5,
+     "saldo": 11,
      "nova": 1
     },
     {
@@ -30933,7 +30933,7 @@
      "marca": "",
      "preco": 65.9,
      "img": "produtos/3991.jpg",
-     "saldo": 6,
+     "saldo": 10,
      "nova": 1
     },
     {
@@ -31294,6 +31294,15 @@
      "nova": 1
     },
     {
+     "cod": 1444,
+     "nome": "GARFO REFEIÇAO C/50",
+     "marca": "PLAZAPEL",
+     "preco": 5.9,
+     "img": "produtos/1444.jpg",
+     "saldo": 100,
+     "nova": 1
+    },
+    {
      "cod": 4277,
      "nome": "GARFO SOBREMESA C/50",
      "marca": "RIOFESTA",
@@ -31605,7 +31614,7 @@
      "marca": "TOTALPLAST",
      "preco": 34.9,
      "img": "produtos/11690.jpg",
-     "saldo": 225,
+     "saldo": 224,
      "nova": 1
     },
     {
@@ -32671,7 +32680,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/30.jpg",
-     "saldo": 14,
+     "saldo": 26,
      "nova": 1
     },
     {
@@ -32705,7 +32714,7 @@
      "marca": "",
      "preco": 66.9,
      "img": "produtos/4676.jpg",
-     "saldo": 43,
+     "saldo": 49,
      "nova": 1
     },
     {
@@ -32724,6 +32733,15 @@
      "preco": 6.9,
      "img": "produtos/13605.jpg",
      "saldo": 76
+    },
+    {
+     "cod": 80,
+     "nome": "ASSADEIRA 4000ML (OVAL)",
+     "marca": "VABENE",
+     "preco": 6.9,
+     "img": "produtos/80.jpg",
+     "saldo": 80,
+     "nova": 1
     },
     {
      "cod": 11841,
@@ -32823,6 +32841,15 @@
      "nova": 1
     },
     {
+     "cod": 1347,
+     "nome": "FORMA ALUM D6 (122X162) 500ML C/100-MARMITINHA",
+     "marca": "MARMITINHA",
+     "preco": 79.9,
+     "img": "produtos/1347.jpg",
+     "saldo": 5,
+     "nova": 1
+    },
+    {
      "cod": 14487,
      "nome": "FORMA ALUM D6 (122X162) 500ML C/100-MELLO",
      "marca": "MELLO",
@@ -32880,7 +32907,7 @@
      "marca": "",
      "preco": 68.9,
      "img": "produtos/1343.jpg",
-     "saldo": 5,
+     "saldo": 10,
      "nova": 1
     },
     {
@@ -33332,7 +33359,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/5909.jpg",
-     "saldo": 7,
+     "saldo": 12,
      "nova": 1
     }
    ]
@@ -33770,7 +33797,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/2715.jpg",
-     "saldo": 90,
+     "saldo": 89,
      "un": "KG"
     },
     {
@@ -33890,7 +33917,7 @@
      "marca": "SP",
      "preco": 32.9,
      "img": "produtos/2727.jpg",
-     "saldo": 103,
+     "saldo": 101,
      "un": "KG"
     },
     {
@@ -34376,7 +34403,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 177,
+     "saldo": 427,
      "nova": 1
     },
     {
@@ -34431,7 +34458,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2838.jpg",
-     "saldo": 160,
+     "saldo": 360,
      "un": "KG",
      "nova": 1
     },
@@ -34907,7 +34934,7 @@
      "marca": "",
      "preco": 21.9,
      "img": "produtos/6858.jpg",
-     "saldo": 6,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -35341,7 +35368,7 @@
      "marca": "PACKSEVEN",
      "preco": 69.9,
      "img": "produtos/269.jpg",
-     "saldo": 49,
+     "saldo": 89,
      "nova": 1
     },
     {
@@ -35750,7 +35777,7 @@
      "marca": "CIPAPEL",
      "preco": 39.9,
      "img": "produtos/2804.jpg",
-     "saldo": 115
+     "saldo": 116
     },
     {
      "cod": 2805,
@@ -37114,7 +37141,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 650,
+     "saldo": 646,
      "nova": 1
     },
     {
@@ -37177,7 +37204,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 842,
+     "saldo": 837,
      "nova": 1
     },
     {
