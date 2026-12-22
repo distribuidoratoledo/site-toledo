@@ -188,7 +188,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 374,
+       "saldo": 373,
        "nova": 1,
        "escolar": 1
       },
@@ -197,7 +197,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC FINE PLUS-VERMELHA",
        "img": "produtos/557.jpg",
-       "saldo": 373,
+       "saldo": 372,
        "nova": 1,
        "escolar": 1
       }
@@ -4011,14 +4011,14 @@
      "marca": "JOCAR",
      "preco": 2.9,
      "img": "produtos/2338.jpg",
-     "saldo": 56,
+     "saldo": 49,
      "cores": [
       {
        "cod": 2338,
        "cor": "Azul",
        "nome": "PINCEL ATOM.GROSSO JOCAR TOP-AZUL",
        "img": "produtos/2338.jpg",
-       "saldo": 56,
+       "saldo": 49,
        "escolar": 1
       },
       {
@@ -5584,7 +5584,7 @@
      "marca": "MERCUR",
      "preco": 2.5,
      "img": "produtos/3223.jpg",
-     "saldo": 98,
+     "saldo": 97,
      "escolar": 1
     },
     {
@@ -5921,7 +5921,7 @@
      "marca": "TILIBRA",
      "preco": 55.9,
      "img": "produtos/14274.jpg",
-     "saldo": 16
+     "saldo": 15
     },
     {
      "cod": 14273,
@@ -12764,7 +12764,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/1028.jpg",
-     "saldo": 2809,
+     "saldo": 2808,
      "escolar": 1
     },
     {
@@ -12782,7 +12782,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1465
+     "saldo": 1464
     },
     {
      "cod": 1031,
@@ -12790,7 +12790,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2364
+     "saldo": 2234
     },
     {
      "cod": 14619,
@@ -12807,7 +12807,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/1032.jpg",
-     "saldo": 1069,
+     "saldo": 1049,
      "nova": 1,
      "escolar": 1
     },
@@ -13946,7 +13946,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/982.jpg",
-     "saldo": 1516,
+     "saldo": 1515,
      "nova": 1,
      "escolar": 1
     },
@@ -14167,7 +14167,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 233,
+     "saldo": 230,
      "nova": 1
     },
     {
@@ -14879,7 +14879,7 @@
        "cor": "Transparente",
        "nome": "CELOFANE-TRANSPARENTE",
        "img": "produtos/757.jpg",
-       "saldo": 186,
+       "saldo": 185,
        "nova": 1,
        "escolar": 1
       },
@@ -15889,7 +15889,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2146.jpg",
-     "saldo": 441,
+     "saldo": 440,
      "nova": 1,
      "escolar": 1
     },
@@ -18668,6 +18668,15 @@
      "saldo": 13
     },
     {
+     "cod": 13579,
+     "nome": "PORTA OBJETO 1 LUG ARAMADO-CINZA/PRATA",
+     "marca": "KIT",
+     "preco": 10.9,
+     "img": "produtos/13579.jpg",
+     "saldo": 12,
+     "nova": 1
+    },
+    {
      "cod": 13578,
      "nome": "PORTA OBJETO 1 LUG ARAMADO-PRETO",
      "marca": "BRW",
@@ -18708,15 +18717,6 @@
      "preco": 16.9,
      "img": "produtos/2464.jpg",
      "saldo": 1
-    },
-    {
-     "cod": 3625,
-     "nome": "PORTA OBJETO 1 LUGAR REDONDO METAL-CINZA",
-     "marca": "KEEP",
-     "preco": 11.9,
-     "img": "produtos/3625.jpg",
-     "saldo": 12,
-     "nova": 1
     },
     {
      "cod": 4862,
@@ -31125,7 +31125,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1364,
+     "saldo": 1352,
      "nova": 1
     },
     {
@@ -31143,7 +31143,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1265,
+     "saldo": 1253,
      "nova": 1
     },
     {
@@ -31170,7 +31170,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/3989.jpg",
-     "saldo": 34,
+     "saldo": 32,
      "nova": 1
     },
     {
@@ -31179,7 +31179,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/4129.jpg",
-     "saldo": 28,
+     "saldo": 26,
      "nova": 1
     },
     {
@@ -31984,7 +31984,7 @@
      "marca": "ECO",
      "preco": 75.9,
      "img": "produtos/7074.jpg",
-     "saldo": 46,
+     "saldo": 45,
      "nova": 1
     },
     {
@@ -32079,7 +32079,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 50,
+     "saldo": 46,
      "nova": 1
     },
     {
@@ -33740,7 +33740,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2707.jpg",
-     "saldo": 47,
+     "saldo": 46,
      "un": "KG",
      "nova": 1
     },
@@ -33916,7 +33916,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/2726.jpg",
-     "saldo": 140,
+     "saldo": 139,
      "un": "KG"
     },
     {
@@ -34200,7 +34200,7 @@
      "marca": "KROMASA",
      "preco": 26.9,
      "img": "produtos/4948.jpg",
-     "saldo": 72,
+     "saldo": 71,
      "nova": 1
     },
     {
@@ -34431,7 +34431,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 90,
+     "saldo": 80,
      "nova": 1
     },
     {
@@ -34440,7 +34440,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 182,
+     "saldo": 179,
      "nova": 1
     },
     {
@@ -34467,7 +34467,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/2827.jpg",
-     "saldo": 253,
+     "saldo": 250,
      "nova": 1
     },
     {
@@ -34476,7 +34476,7 @@
      "marca": "PACKFORT",
      "preco": 25.9,
      "img": "produtos/4362.jpg",
-     "saldo": 162,
+     "saldo": 161,
      "nova": 1
     },
     {
@@ -34756,7 +34756,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1736,
+     "saldo": 1731,
      "un": "KG",
      "nova": 1
     },
@@ -34766,7 +34766,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 535,
+     "saldo": 534,
      "un": "KG",
      "nova": 1
     },
@@ -34786,7 +34786,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 271,
+     "saldo": 270,
      "un": "KG",
      "nova": 1
     },
@@ -34909,7 +34909,7 @@
      "marca": "HIPERROLL",
      "preco": 20.9,
      "img": "produtos/13856.jpg",
-     "saldo": 99,
+     "saldo": 98,
      "escolar": 1
     },
     {
@@ -34998,7 +34998,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/253.jpg",
-     "saldo": 222,
+     "saldo": 177,
      "un": "KG",
      "nova": 1
     },
@@ -35531,7 +35531,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/6847.jpg",
-     "saldo": 12
+     "saldo": 10
     },
     {
      "cod": 7142,
@@ -35555,7 +35555,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2750.jpg",
-     "saldo": 26
+     "saldo": 24
     },
     {
      "cod": 7181,
@@ -36622,14 +36622,14 @@
      "marca": "GRESPAN",
      "preco": 1.5,
      "img": "produtos/11919.jpg",
-     "saldo": 35,
+     "saldo": 34,
      "cores": [
       {
        "cod": 11919,
        "cor": "Rosa",
        "nome": "LAÇO PRONTO (GG)-ROSA",
        "img": "produtos/11919.jpg",
-       "saldo": 35
+       "saldo": 34
       },
       {
        "cod": 11918,
@@ -37169,7 +37169,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 718,
+     "saldo": 697,
      "nova": 1
     },
     {
@@ -37214,7 +37214,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 617,
+     "saldo": 614,
      "nova": 1
     },
     {
@@ -37232,7 +37232,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 938,
+     "saldo": 935,
      "nova": 1
     },
     {
@@ -37241,7 +37241,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 698,
+     "saldo": 694,
      "nova": 1
     },
     {
@@ -37980,7 +37980,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 115,
+     "saldo": 114,
      "nova": 1
     },
     {
@@ -38405,7 +38405,7 @@
      "marca": "NOAH",
      "preco": 69.9,
      "img": "produtos/7016.jpg",
-     "saldo": 188,
+     "saldo": 187,
      "nova": 1
     },
     {
@@ -38512,7 +38512,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 1393,
+     "saldo": 1391,
      "nova": 1
     },
     {
