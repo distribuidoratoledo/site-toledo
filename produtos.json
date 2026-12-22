@@ -4514,14 +4514,14 @@
      "marca": "PILOT",
      "preco": 6.9,
      "img": "produtos/2656.jpg",
-     "saldo": 110,
+     "saldo": 98,
      "cores": [
       {
        "cod": 2656,
        "cor": "Azul",
        "nome": "RETRO 2.0 PILOT-AZUL",
        "img": "produtos/2656.jpg",
-       "saldo": 110,
+       "saldo": 98,
        "nova": 1,
        "escolar": 1
       },
@@ -10608,11 +10608,11 @@
      "escolar": 1
     },
     {
-     "cod": 11488,
-     "nome": "CADERNO DESENHO CD 80F-LULUCA",
+     "cod": 15640,
+     "nome": "CADERNO DESENHO CD 80F-LULUCA (BLACK)",
      "marca": "TILIBRA",
      "preco": 17.9,
-     "img": "produtos/11488.jpg",
+     "img": "produtos/15640.jpg",
      "saldo": 1,
      "escolar": 1
     },
@@ -12011,7 +12011,7 @@
      "marca": "MOURE JAR",
      "preco": 19.9,
      "img": "produtos/3283.jpg",
-     "saldo": 14,
+     "saldo": 13,
      "nova": 1
     },
     {
@@ -12789,7 +12789,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1461
+     "saldo": 1457
     },
     {
      "cod": 1031,
@@ -12797,7 +12797,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2221
+     "saldo": 2220
     },
     {
      "cod": 14619,
@@ -12814,7 +12814,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/1032.jpg",
-     "saldo": 1049,
+     "saldo": 1045,
      "nova": 1,
      "escolar": 1
     },
@@ -13069,7 +13069,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3200,
+     "saldo": 3195,
      "nova": 1,
      "escolar": 1
     },
@@ -16253,7 +16253,7 @@
      "marca": "ACRILEX",
      "preco": 14.9,
      "img": "produtos/3017.jpg",
-     "saldo": 209,
+     "saldo": 208,
      "nova": 1,
      "escolar": 1
     },
@@ -19384,14 +19384,14 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/4153.jpg",
-     "saldo": 509,
+     "saldo": 504,
      "cores": [
       {
        "cod": 4153,
        "cor": "Cristal",
        "nome": "PASTA CANALETA A4 CRISTAL",
        "img": "produtos/4153.jpg",
-       "saldo": 509
+       "saldo": 504
       },
       {
        "cod": 11014,
@@ -26241,7 +26241,7 @@
      "marca": "SCRITY",
      "preco": 0.15,
      "img": "produtos/1098.jpg",
-     "saldo": 5469,
+     "saldo": 5459,
      "nova": 1
     },
     {
@@ -29965,7 +29965,7 @@
      "marca": "COPOPLAST",
      "preco": 6.9,
      "img": "produtos/938.jpg",
-     "saldo": 355
+     "saldo": 155
     },
     {
      "cod": 943,
@@ -29973,7 +29973,7 @@
      "marca": "COPOBRAS",
      "preco": 6.9,
      "img": "produtos/943.jpg",
-     "saldo": 77,
+     "saldo": 76,
      "nova": 1
     },
     {
@@ -30000,7 +30000,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 3940,
+     "saldo": 3415,
      "nova": 1
     },
     {
@@ -30027,7 +30027,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 384,
+     "saldo": 364,
      "nova": 1,
      "escolar": 1
     },
@@ -30268,7 +30268,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 369,
+     "saldo": 129,
      "nova": 1
     },
     {
@@ -30413,7 +30413,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/4618.jpg",
-     "saldo": 319,
+     "saldo": 315,
      "nova": 1
     },
     {
@@ -31124,7 +31124,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 24,
+     "saldo": 22,
      "nova": 1
     },
     {
@@ -31235,7 +31235,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/8361.jpg",
-     "saldo": 1167,
+     "saldo": 647,
      "nova": 1
     },
     {
@@ -32696,7 +32696,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/30.jpg",
-     "saldo": 16,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -32722,7 +32722,7 @@
      "marca": "",
      "preco": 5.45,
      "img": "produtos/3151.jpg",
-     "saldo": 129
+     "saldo": 127
     },
     {
      "cod": 4676,
@@ -32748,16 +32748,7 @@
      "marca": "MELLO",
      "preco": 6.9,
      "img": "produtos/13605.jpg",
-     "saldo": 96
-    },
-    {
-     "cod": 80,
-     "nome": "ASSADEIRA 4000ML (OVAL)",
-     "marca": "VABENE",
-     "preco": 6.9,
-     "img": "produtos/80.jpg",
-     "saldo": 13,
-     "nova": 1
+     "saldo": 76
     },
     {
      "cod": 11841,
@@ -32923,7 +32914,7 @@
      "marca": "MELLO",
      "preco": 47.9,
      "img": "produtos/1852.jpg",
-     "saldo": 152,
+     "saldo": 2,
      "nova": 1
     },
     {
@@ -32932,7 +32923,7 @@
      "marca": "MELLO",
      "preco": 65.9,
      "img": "produtos/1855.jpg",
-     "saldo": 11
+     "saldo": 1
     },
     {
      "cod": 14128,
@@ -33721,7 +33712,7 @@
      "marca": "ROMA P.",
      "preco": 26.9,
      "img": "produtos/6862.jpg",
-     "saldo": 14,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -34085,7 +34076,7 @@
      "marca": "KROMASSA",
      "preco": 17.9,
      "img": "produtos/2738.jpg",
-     "saldo": 96
+     "saldo": 88
     },
     {
      "cod": 2766,
@@ -34786,7 +34777,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6825.jpg",
-     "saldo": 465,
+     "saldo": 455,
      "un": "KG",
      "nova": 1
     },
@@ -35036,7 +35027,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 10169,
+     "saldo": 10166,
      "un": "MT",
      "nova": 1
     },
@@ -35421,7 +35412,7 @@
      "marca": "",
      "preco": 14.9,
      "img": "produtos/1270.jpg",
-     "saldo": 76,
+     "saldo": 75,
      "nova": 1
     },
     {
@@ -35439,7 +35430,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/1273.jpg",
-     "saldo": 194,
+     "saldo": 146,
      "nova": 1
     },
     {
@@ -35465,7 +35456,7 @@
      "marca": "",
      "preco": 79.9,
      "img": "produtos/1279.jpg",
-     "saldo": 275,
+     "saldo": 272,
      "nova": 1
     },
     {
@@ -35634,7 +35625,7 @@
      "marca": "IEC",
      "preco": 13.9,
      "img": "produtos/2763.jpg",
-     "saldo": 70,
+     "saldo": 60,
      "nova": 1
     },
     {
@@ -35927,7 +35918,7 @@
      "marca": "PACKPEL",
      "preco": 7.9,
      "img": "produtos/15357.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     }
    ]
@@ -36484,7 +36475,7 @@
        "cor": "Salmao",
        "nome": "FITILHO 50MT SALMAO",
        "img": "produtos/5992.jpg",
-       "saldo": 14,
+       "saldo": 13,
        "escolar": 1
       },
       {
@@ -37110,7 +37101,7 @@
      "marca": "CRISTINA",
      "preco": 6.9,
      "img": "produtos/3262.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 6772,
@@ -37204,7 +37195,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 492,
+     "saldo": 491,
      "nova": 1
     },
     {
@@ -37222,7 +37213,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 864,
+     "saldo": 862,
      "nova": 1
     },
     {
@@ -37231,7 +37222,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 678,
+     "saldo": 671,
      "nova": 1
     },
     {
@@ -37519,7 +37510,7 @@
      "marca": "READY",
      "preco": 2.5,
      "img": "produtos/6468.jpg",
-     "saldo": 442,
+     "saldo": 437,
      "nova": 1
     },
     {
@@ -37528,7 +37519,7 @@
      "marca": "READY",
      "preco": 1.5,
      "img": "produtos/6324.jpg",
-     "saldo": 558,
+     "saldo": 557,
      "nova": 1,
      "escolar": 1
     },
@@ -38475,7 +38466,7 @@
      "marca": "INTERFORTY",
      "preco": 19.9,
      "img": "produtos/2153.jpg",
-     "saldo": 900,
+     "saldo": 898,
      "nova": 1
     },
     {
@@ -40697,14 +40688,14 @@
      "marca": "JOCAR",
      "preco": 2.9,
      "img": "produtos/13364.jpg",
-     "saldo": 102,
+     "saldo": 101,
      "cores": [
       {
        "cod": 13364,
        "cor": "Laranja",
        "nome": "MARCA TEXTO JOCAR-LARANJA",
        "img": "produtos/13364.jpg",
-       "saldo": 102,
+       "saldo": 101,
        "escolar": 1
       },
       {
@@ -40712,7 +40703,7 @@
        "cor": "Rosa",
        "nome": "MARCA TEXTO JOCAR-ROSA",
        "img": "produtos/11016.jpg",
-       "saldo": 21,
+       "saldo": 20,
        "nova": 1,
        "escolar": 1
       },
@@ -40721,7 +40712,7 @@
        "cor": "Verde",
        "nome": "MARCA TEXTO JOCAR-VERDE",
        "img": "produtos/14355.jpg",
-       "saldo": 729,
+       "saldo": 728,
        "nova": 1,
        "escolar": 1
       }
@@ -40779,14 +40770,14 @@
      "marca": "MASTERPRIN",
      "preco": 2.0,
      "img": "produtos/6050.jpg",
-     "saldo": 105,
+     "saldo": 103,
      "cores": [
       {
        "cod": 6050,
        "cor": "Amarelo",
        "nome": "MARCA TEXTO MASTERPRINT-AMARELO",
        "img": "produtos/6050.jpg",
-       "saldo": 105,
+       "saldo": 103,
        "nova": 1,
        "escolar": 1
       },
