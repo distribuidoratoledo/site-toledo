@@ -2917,41 +2917,6 @@
      "escolar": 1
     },
     {
-     "cod": 5838,
-     "nome": "LAPIS ESCREVER FABER (STRASS) SPARKLE",
-     "marca": "FABER",
-     "preco": 2.0,
-     "img": "produtos/5838.jpg",
-     "saldo": 12,
-     "cores": [
-      {
-       "cod": 5838,
-       "cor": "Azul",
-       "nome": "LAPIS ESCREVER FABER (STRASS) SPARKLE-AZUL",
-       "img": "produtos/5838.jpg",
-       "saldo": 12,
-       "escolar": 1
-      },
-      {
-       "cod": 8419,
-       "cor": "Rosa",
-       "nome": "LAPIS ESCREVER FABER (STRASS) SPARKLE-ROSA",
-       "img": "produtos/8419.jpg",
-       "saldo": 220,
-       "escolar": 1
-      },
-      {
-       "cod": 5408,
-       "cor": "Roxo",
-       "nome": "LAPIS ESCREVER FABER (STRASS) SPARKLE-ROXO",
-       "img": "produtos/5408.jpg",
-       "saldo": 199,
-       "escolar": 1
-      }
-     ],
-     "escolar": 1
-    },
-    {
      "cod": 3500,
      "nome": "LAPIS ESCREVER FABER BLACK SUPERSOFT",
      "marca": "FABER",
@@ -3673,14 +3638,14 @@
      "marca": "FABER",
      "preco": 2.0,
      "img": "produtos/3507.jpg",
-     "saldo": 72,
+     "saldo": 62,
      "cores": [
       {
        "cod": 3507,
        "cor": "Lilas",
        "nome": "LAPIS FABER GRIP-LILAS",
        "img": "produtos/3507.jpg",
-       "saldo": 72,
+       "saldo": 62,
        "escolar": 1
       },
       {
@@ -4874,7 +4839,7 @@
      "marca": "TRIS",
      "preco": 5.9,
      "img": "produtos/14555.jpg",
-     "saldo": 35,
+     "saldo": 34,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -12002,7 +11967,7 @@
      "marca": "MOURE JAR",
      "preco": 19.9,
      "img": "produtos/3283.jpg",
-     "saldo": 9,
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -12156,7 +12121,7 @@
      "marca": "PRITT",
      "preco": 16.9,
      "img": "produtos/811.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "escolar": 1
     },
     {
@@ -12183,7 +12148,7 @@
      "marca": "BIC",
      "preco": 15.9,
      "img": "produtos/9047.jpg",
-     "saldo": 40,
+     "saldo": 39,
      "escolar": 1
     },
     {
@@ -12762,7 +12727,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/1028.jpg",
-     "saldo": 2802,
+     "saldo": 2801,
      "escolar": 1
     },
     {
@@ -12989,7 +12954,7 @@
      "marca": "TEKBOND",
      "preco": 24.9,
      "img": "produtos/3434.jpg",
-     "saldo": 5
+     "saldo": 4
     },
     {
      "cod": 1019,
@@ -13007,7 +12972,7 @@
      "marca": "ADELBRAS",
      "preco": 13.9,
      "img": "produtos/1020.jpg",
-     "saldo": 32,
+     "saldo": 31,
      "nova": 1
     },
     {
@@ -13168,7 +13133,7 @@
      "marca": "MAPED",
      "preco": 33.9,
      "img": "produtos/3971.jpg",
-     "saldo": 19
+     "saldo": 18
     },
     {
      "cod": 5148,
@@ -13567,7 +13532,7 @@
      "marca": "CIS",
      "preco": 15.9,
      "img": "produtos/4958.jpg",
-     "saldo": 68,
+     "saldo": 67,
      "nova": 1,
      "escolar": 1
     },
@@ -13646,7 +13611,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/2641.jpg",
-     "saldo": 393,
+     "saldo": 392,
      "nova": 1,
      "escolar": 1
     },
@@ -13665,7 +13630,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/6972.jpg",
-     "saldo": 180,
+     "saldo": 179,
      "nova": 1,
      "escolar": 1
     },
@@ -18908,7 +18873,7 @@
      "marca": "AMBIENTE",
      "preco": 26.9,
      "img": "produtos/2648.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -20059,7 +20024,7 @@
      "marca": "PLASCONY",
      "preco": 4.9,
      "img": "produtos/6065.jpg",
-     "saldo": 69,
+     "saldo": 68,
      "nova": 1
     },
     {
@@ -26103,7 +26068,7 @@
      "marca": "SCRITY",
      "preco": 0.25,
      "img": "produtos/1038.jpg",
-     "saldo": 11680
+     "saldo": 11665
     },
     {
      "cod": 1040,
@@ -28641,7 +28606,7 @@
      "marca": "",
      "preco": 0.7,
      "img": "produtos/986.jpg",
-     "saldo": 113
+     "saldo": 110
     },
     {
      "cod": 6796,
@@ -31968,7 +31933,7 @@
      "marca": "",
      "preco": 59.9,
      "img": "produtos/9820.jpg",
-     "saldo": 59,
+     "saldo": 58,
      "nova": 1
     },
     {
@@ -32615,7 +32580,7 @@
      "marca": "LIMPMAX",
      "preco": 2.9,
      "img": "produtos/14268.jpg",
-     "saldo": 1861,
+     "saldo": 1811,
      "nova": 1
     },
     {
@@ -32751,7 +32716,7 @@
      "marca": "MELLO",
      "preco": 9.5,
      "img": "produtos/83.jpg",
-     "saldo": 21,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -32874,15 +32839,6 @@
      "marca": "MELLO",
      "preco": 204.9,
      "img": "produtos/1350.jpg",
-     "saldo": 1,
-     "nova": 1
-    },
-    {
-     "cod": 14192,
-     "nome": "FORMA ALUM D8 (185X275) 1.500ML C/100-PRAVIAGEM",
-     "marca": "PRAVIAGEM",
-     "preco": 175.9,
-     "img": "produtos/14192.jpg",
      "saldo": 1,
      "nova": 1
     },
@@ -34226,14 +34182,6 @@
      "saldo": 1
     },
     {
-     "cod": 4204,
-     "nome": "SACO VACUO 20X25 C/500 (0.8)",
-     "marca": "PARMA",
-     "preco": 118.9,
-     "img": "produtos/4204.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 4205,
      "nome": "SACO VACUO 20X30 C/500 (0.8)",
      "marca": "PARMA",
@@ -34249,15 +34197,6 @@
      "preco": 119.9,
      "img": "produtos/5069.jpg",
      "saldo": 4,
-     "nova": 1
-    },
-    {
-     "cod": 14624,
-     "nome": "SACO VACUO 25X30 C/500 (0.8)",
-     "marca": "ALIPROT",
-     "preco": 196.9,
-     "img": "produtos/14624.jpg",
-     "saldo": 1,
      "nova": 1
     },
     {
@@ -35329,7 +35268,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 1000,
+     "saldo": 940,
      "nova": 1
     },
     {
@@ -35746,7 +35685,7 @@
      "marca": "DALPAC",
      "preco": 92.9,
      "img": "produtos/10456.jpg",
-     "saldo": 28
+     "saldo": 20
     },
     {
      "cod": 14255,
@@ -37151,7 +37090,7 @@
      "marca": "GERSELE",
      "preco": 0.7,
      "img": "produtos/2774.jpg",
-     "saldo": 466,
+     "saldo": 465,
      "nova": 1
     },
     {
@@ -37160,7 +37099,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 306,
+     "saldo": 304,
      "nova": 1
     },
     {
@@ -37169,7 +37108,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 381,
+     "saldo": 374,
      "nova": 1
     },
     {
@@ -37178,7 +37117,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 791,
+     "saldo": 790,
      "nova": 1
     },
     {
@@ -37685,7 +37624,7 @@
      "marca": "ERCAPLAST",
      "preco": 32.9,
      "img": "produtos/11753.jpg",
-     "saldo": 4,
+     "saldo": 2,
      "nova": 1
     },
     {
@@ -37811,7 +37750,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/195.jpg",
-     "saldo": 12,
+     "saldo": 10,
      "nova": 1
     },
     {
@@ -37854,7 +37793,7 @@
      "marca": "TANQUE NOV",
      "preco": 37.9,
      "img": "produtos/14329.jpg",
-     "saldo": 12,
+     "saldo": 2,
      "nova": 1
     },
     {
@@ -38422,7 +38361,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 1036,
+     "saldo": 986,
      "nova": 1
     },
     {
