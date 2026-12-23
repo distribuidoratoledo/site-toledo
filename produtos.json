@@ -1055,7 +1055,7 @@
       "BRANCO"
      ],
      "saldo_cor": {
-      "AZUL": 4,
+      "AZUL": 2,
       "AZUL CL": 5,
       "BRANCO": 5
      },
@@ -2708,7 +2708,7 @@
      "marca": "FABER",
      "preco": 106.9,
      "img": "produtos/1664.jpg",
-     "saldo": 11,
+     "saldo": 10,
      "nova": 1,
      "escolar": 1
     },
@@ -12324,7 +12324,7 @@
      "marca": "ACRILEX",
      "preco": 5.9,
      "img": "produtos/831.jpg",
-     "saldo": 51,
+     "saldo": 50,
      "nova": 1,
      "escolar": 1
     },
@@ -12771,7 +12771,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 373,
+     "saldo": 372,
      "nova": 1
     },
     {
@@ -12780,7 +12780,7 @@
      "marca": "KORETECH",
      "preco": 0.9,
      "img": "produtos/4438.jpg",
-     "saldo": 1432
+     "saldo": 1431
     },
     {
      "cod": 1031,
@@ -12805,7 +12805,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/1032.jpg",
-     "saldo": 1045,
+     "saldo": 1043,
      "nova": 1,
      "escolar": 1
     },
@@ -14156,7 +14156,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 223,
+     "saldo": 222,
      "nova": 1
     },
     {
@@ -14491,7 +14491,7 @@
      "marca": "GRIFFE",
      "preco": 3.0,
      "img": "produtos/2603.jpg",
-     "saldo": 23,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -15473,7 +15473,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 721,
+     "saldo": 741,
      "nova": 1,
      "escolar": 1
     },
@@ -15596,7 +15596,7 @@
      "marca": "OFF PAPER",
      "preco": 39.9,
      "img": "produtos/13498.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -15623,7 +15623,7 @@
      "marca": "MASTERPRIN",
      "preco": 29.9,
      "img": "produtos/2100.jpg",
-     "saldo": 125,
+     "saldo": 124,
      "nova": 1
     },
     {
@@ -15946,7 +15946,7 @@
      "marca": "MASTERPRIN",
      "preco": 19.9,
      "img": "produtos/2163.jpg",
-     "saldo": 17,
+     "saldo": 16,
      "nova": 1,
      "escolar": 1
     },
@@ -17235,14 +17235,14 @@
      "marca": "RADEX",
      "preco": 8.9,
      "img": "produtos/2975.jpg",
-     "saldo": 13,
+     "saldo": 12,
      "cores": [
       {
        "cod": 2975,
        "cor": "Azul",
        "nome": "TINTA CARIMBO AUTOM-AZUL",
        "img": "produtos/2975.jpg",
-       "saldo": 13
+       "saldo": 12
       },
       {
        "cod": 2976,
@@ -18951,7 +18951,7 @@
      "marca": "ACRIMET",
      "preco": 31.9,
      "img": "produtos/5229.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 2911,
@@ -20747,7 +20747,7 @@
      "marca": "CROMUS",
      "preco": 11.9,
      "img": "produtos/2745.jpg",
-     "saldo": 42,
+     "saldo": 40,
      "nova": 1
     },
     {
@@ -31547,7 +31547,7 @@
      "marca": "TOTALPLAST",
      "preco": 6.9,
      "img": "produtos/2504.jpg",
-     "saldo": 13
+     "saldo": 12
     },
     {
      "cod": 3635,
@@ -32649,7 +32649,7 @@
      "marca": "SANTEPEL",
      "preco": 5.9,
      "img": "produtos/1555.jpg",
-     "saldo": 169,
+     "saldo": 121,
      "nova": 1
     },
     {
@@ -32733,7 +32733,7 @@
      "marca": "MELLO",
      "preco": 6.9,
      "img": "produtos/13605.jpg",
-     "saldo": 76
+     "saldo": 72
     },
     {
      "cod": 80,
@@ -32759,7 +32759,7 @@
      "marca": "MELLO",
      "preco": 9.5,
      "img": "produtos/83.jpg",
-     "saldo": 24,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -33140,7 +33140,7 @@
      "marca": "THEOTO",
      "preco": 5.9,
      "img": "produtos/1118.jpg",
-     "saldo": 45,
+     "saldo": 43,
      "nova": 1
     },
     {
@@ -33706,7 +33706,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/2706.jpg",
-     "saldo": 768,
+     "saldo": 767,
      "nova": 1
     },
     {
@@ -33853,7 +33853,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/2723.jpg",
-     "saldo": 264,
+     "saldo": 263,
      "un": "KG"
     },
     {
@@ -34107,7 +34107,7 @@
      "marca": "KROMASA",
      "preco": 4.9,
      "img": "produtos/4940.jpg",
-     "saldo": 570
+     "saldo": 559
     },
     {
      "cod": 4941,
@@ -34283,7 +34283,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/7178.jpg",
-     "saldo": 204,
+     "saldo": 194,
      "nova": 1
     },
     {
@@ -34404,7 +34404,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 427,
+     "saldo": 417,
      "nova": 1
     },
     {
@@ -34847,7 +34847,7 @@
      "marca": "",
      "preco": 27.9,
      "img": "produtos/247.jpg",
-     "saldo": 28,
+     "saldo": 27,
      "nova": 1
     },
     {
@@ -35010,7 +35010,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 8062,
+     "saldo": 19062,
      "un": "MT",
      "nova": 1
     },
@@ -35218,7 +35218,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1745
+     "saldo": 1733
     },
     {
      "cod": 2896,
@@ -35277,7 +35277,7 @@
      "marca": "GERAPLAST",
      "preco": 58.9,
      "img": "produtos/7358.jpg",
-     "saldo": 146,
+     "saldo": 142,
      "nova": 1
     }
    ]
@@ -35422,7 +35422,7 @@
      "marca": "",
      "preco": 56.9,
      "img": "produtos/1277.jpg",
-     "saldo": 113,
+     "saldo": 112,
      "nova": 1
     },
     {
@@ -35839,7 +35839,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/6860.jpg",
-     "saldo": 12,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -35884,15 +35884,6 @@
      "preco": 6.9,
      "img": "produtos/2833.jpg",
      "saldo": 7,
-     "nova": 1
-    },
-    {
-     "cod": 15356,
-     "nome": "SACOLA PRES. KRAFT DECORADA (GARRAFA) 11X35X11",
-     "marca": "CRISTINA",
-     "preco": 5.9,
-     "img": "produtos/15356.jpg",
-     "saldo": 26,
      "nova": 1
     },
     {
@@ -36586,14 +36577,14 @@
      "marca": "GRESPAN",
      "preco": 1.5,
      "img": "produtos/11919.jpg",
-     "saldo": 33,
+     "saldo": 32,
      "cores": [
       {
        "cod": 11919,
        "cor": "Rosa",
        "nome": "LAÇO PRONTO (GG)-ROSA",
        "img": "produtos/11919.jpg",
-       "saldo": 33
+       "saldo": 32
       },
       {
        "cod": 11918,
@@ -37011,7 +37002,7 @@
      "marca": "CROMUS",
      "preco": 36.9,
      "img": "produtos/13584.jpg",
-     "saldo": 14,
+     "saldo": 13,
      "nova": 1
     },
     {
@@ -37142,7 +37133,7 @@
      "marca": "GESELE",
      "preco": 0.8,
      "img": "produtos/1340.jpg",
-     "saldo": 641,
+     "saldo": 617,
      "nova": 1
     },
     {
@@ -37187,7 +37178,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 384,
+     "saldo": 373,
      "nova": 1
     },
     {
@@ -37214,7 +37205,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 670,
+     "saldo": 668,
      "nova": 1
     },
     {
@@ -37223,7 +37214,7 @@
      "marca": "GERSELE",
      "preco": 3.8,
      "img": "produtos/6912.jpg",
-     "saldo": 275,
+     "saldo": 274,
      "nova": 1
     },
     {
@@ -37243,15 +37234,6 @@
      "saldo": 1
     },
     {
-     "cod": 8076,
-     "nome": "SACOLA PRES. (G)-DECORADA (32X40X12)",
-     "marca": "CRISTINA",
-     "preco": 10.9,
-     "img": "produtos/8076.jpg",
-     "saldo": 3,
-     "nova": 1
-    },
-    {
      "cod": 10420,
      "nome": "SACOLA PRES. (G)-MAISON ESPECIAL PRA VOCE (32X26,5X13)",
      "marca": "CROMUS",
@@ -37265,7 +37247,7 @@
      "marca": "DAC",
      "preco": 13.9,
      "img": "produtos/15321.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -37291,7 +37273,7 @@
      "marca": "CRISTINA",
      "preco": 5.9,
      "img": "produtos/15359.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -37374,7 +37356,7 @@
      "marca": "CRISTINA",
      "preco": 6.9,
      "img": "produtos/8077.jpg",
-     "saldo": 19,
+     "saldo": 1,
      "nova": 1
     },
     {
@@ -37935,7 +37917,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 94,
+     "saldo": 84,
      "nova": 1
     },
     {
@@ -38126,7 +38108,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/1785.jpg",
-     "saldo": 415,
+     "saldo": 410,
      "nova": 1
     },
     {
@@ -38300,7 +38282,7 @@
      "marca": "VABENE",
      "preco": 9.9,
      "img": "produtos/7275.jpg",
-     "saldo": 52,
+     "saldo": 51,
      "nova": 1
     }
    ]
@@ -38440,7 +38422,7 @@
      "marca": "INTERFORTY",
      "preco": 21.9,
      "img": "produtos/2152.jpg",
-     "saldo": 994,
+     "saldo": 984,
      "nova": 1
     },
     {
@@ -38467,7 +38449,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 1064,
+     "saldo": 1056,
      "nova": 1
     },
     {
@@ -39142,7 +39124,7 @@
      "marca": "TIBA",
      "preco": 9.9,
      "img": "produtos/3543.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1,
      "escolar": 1
     },
@@ -40552,7 +40534,7 @@
        "cor": "Rosa",
        "nome": "MARCA TEXTO (RETRATIL) CIS-ROSA",
        "img": "produtos/13795.jpg",
-       "saldo": 74,
+       "saldo": 73,
        "escolar": 1
       },
       {
@@ -40560,7 +40542,7 @@
        "cor": "Verde",
        "nome": "MARCA TEXTO (RETRATIL) CIS-VERDE",
        "img": "produtos/13800.jpg",
-       "saldo": 103,
+       "saldo": 102,
        "escolar": 1
       }
      ],
@@ -40955,7 +40937,7 @@
      "marca": "TRIS",
      "preco": 7.9,
      "img": "produtos/14565.jpg",
-     "saldo": 68,
+     "saldo": 66,
      "nova": 1,
      "controle": [
       "AM/LARANJA",
@@ -40965,7 +40947,7 @@
      "saldo_cor": {
       "AM/LARANJA": 23,
       "AM/ROSA": 23,
-      "AM/VERDE": 22
+      "AM/VERDE": 20
      },
      "escolar": 1
     },
@@ -40975,7 +40957,7 @@
      "marca": "TRIS",
      "preco": 8.9,
      "img": "produtos/14562.jpg",
-     "saldo": 36,
+     "saldo": 33,
      "nova": 1,
      "controle": [
       "AM/AZUL",
@@ -40985,7 +40967,7 @@
      ],
      "saldo_cor": {
       "AM/AZUL": 10,
-      "LA/ROXO": 7,
+      "LA/ROXO": 4,
       "RS/CIANO": 10,
       "VD/ROSA": 9
      },
