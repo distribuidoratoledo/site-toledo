@@ -2907,15 +2907,6 @@
      "escolar": 1
     },
     {
-     "cod": 5408,
-     "nome": "LAPIS ESCREVER FABER (STRASS) SPARKLE-ROXO",
-     "marca": "FABER",
-     "preco": 2.0,
-     "img": "produtos/5408.jpg",
-     "saldo": 10,
-     "escolar": 1
-    },
-    {
      "cod": 3500,
      "nome": "LAPIS ESCREVER FABER BLACK SUPERSOFT",
      "marca": "FABER",
@@ -12726,7 +12717,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/1028.jpg",
-     "saldo": 2801,
+     "saldo": 2800,
      "escolar": 1
     },
     {
@@ -12752,7 +12743,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2192
+     "saldo": 2188
     },
     {
      "cod": 14619,
@@ -15761,7 +15752,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2137.jpg",
-     "saldo": 1085,
+     "saldo": 1075,
      "nova": 1,
      "escolar": 1
     },
@@ -20186,7 +20177,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/3592.jpg",
-     "saldo": 211,
+     "saldo": 210,
      "nova": 1,
      "escolar": 1
     },
@@ -20599,7 +20590,7 @@
      "marca": "MP",
      "preco": 42.9,
      "img": "produtos/4919.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 4920,
@@ -26057,7 +26048,7 @@
      "marca": "SCRITY",
      "preco": 0.2,
      "img": "produtos/1070.jpg",
-     "saldo": 7941,
+     "saldo": 7901,
      "nova": 1,
      "escolar": 1
     },
@@ -29702,7 +29693,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14573.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -29712,7 +29703,7 @@
      ],
      "saldo_cor": {
       "AMARELO": 5,
-      "AZUL": 5,
+      "AZUL": 4,
       "ROSA": 2,
       "VERMELHO": 4
      }
@@ -30114,7 +30105,7 @@
      "marca": "ULTRA",
      "preco": 10.9,
      "img": "produtos/958.jpg",
-     "saldo": 230,
+     "saldo": 224,
      "nova": 1
     },
     {
@@ -30952,7 +30943,7 @@
      "marca": "",
      "preco": 24.9,
      "img": "produtos/3731.jpg",
-     "saldo": 296,
+     "saldo": 294,
      "nova": 1
     },
     {
@@ -33791,7 +33782,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2722.jpg",
-     "saldo": 24,
+     "saldo": 23,
      "un": "KG"
     },
     {
@@ -34650,7 +34641,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1726,
+     "saldo": 1723,
      "un": "KG",
      "nova": 1
     },
@@ -34660,7 +34651,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 410,
+     "saldo": 405,
      "un": "KG",
      "nova": 1
     },
@@ -34670,7 +34661,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 140,
+     "saldo": 137,
      "un": "KG",
      "nova": 1
     },
@@ -34803,7 +34794,7 @@
      "marca": "HIPERROLL",
      "preco": 20.9,
      "img": "produtos/13856.jpg",
-     "saldo": 79,
+     "saldo": 78,
      "escolar": 1
     },
     {
@@ -34892,7 +34883,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/253.jpg",
-     "saldo": 147,
+     "saldo": 145,
      "un": "KG",
      "nova": 1
     },
@@ -34920,7 +34911,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/255.jpg",
-     "saldo": 201,
+     "saldo": 197,
      "un": "KG",
      "nova": 1
     },
@@ -35231,7 +35222,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 960,
+     "saldo": 904,
      "nova": 1
     },
     {
@@ -35267,7 +35258,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 940,
+     "saldo": 910,
      "nova": 1
     },
     {
@@ -35276,7 +35267,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 12,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -35529,7 +35520,7 @@
      "marca": "RIO BRANCO",
      "preco": 4.5,
      "img": "produtos/2762.jpg",
-     "saldo": 144,
+     "saldo": 142,
      "nova": 1
     },
     {
@@ -35822,7 +35813,7 @@
      "marca": "PACKPEL",
      "preco": 7.9,
      "img": "produtos/15357.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     }
    ]
@@ -36843,7 +36834,7 @@
      "marca": "GERSELE",
      "preco": 1.5,
      "img": "produtos/9257.jpg",
-     "saldo": 146,
+     "saldo": 144,
      "un": "MT"
     },
     {
@@ -37116,7 +37107,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 790,
+     "saldo": 789,
      "nova": 1
     },
     {
@@ -37291,7 +37282,7 @@
      "marca": "PRIMUS",
      "preco": 24.9,
      "img": "produtos/1153.jpg",
-     "saldo": 118,
+     "saldo": 117,
      "nova": 1
     },
     {
@@ -37828,7 +37819,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 84,
+     "saldo": 64,
      "nova": 1
     },
     {
@@ -38465,7 +38456,7 @@
      "marca": "",
      "preco": 17.9,
      "img": "produtos/9829.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "nova": 1
     },
     {
