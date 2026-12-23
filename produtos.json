@@ -2242,16 +2242,6 @@
      "saldo": 4,
      "nova": 1,
      "escolar": 1
-    },
-    {
-     "cod": 14567,
-     "nome": "KIT ESCOLAR TRIS-PRINCESAS (7 PÇ)",
-     "marca": "TRIS",
-     "preco": 39.9,
-     "img": "produtos/14567.jpg",
-     "saldo": 1,
-     "nova": 1,
-     "escolar": 1
     }
    ]
   },
@@ -2914,6 +2904,15 @@
        "escolar": 1
       }
      ],
+     "escolar": 1
+    },
+    {
+     "cod": 5408,
+     "nome": "LAPIS ESCREVER FABER (STRASS) SPARKLE-ROXO",
+     "marca": "FABER",
+     "preco": 2.0,
+     "img": "produtos/5408.jpg",
+     "saldo": 10,
      "escolar": 1
     },
     {
@@ -5980,21 +5979,21 @@
      "marca": "LORIGRAF",
      "preco": 23.9,
      "img": "produtos/14313.jpg",
-     "saldo": 3,
+     "saldo": 2,
      "cores": [
       {
        "cod": 14313,
        "cor": "Azul",
        "nome": "AGENDA COMERCIAL ESPIRAL 352FLS AZUL",
        "img": "produtos/14313.jpg",
-       "saldo": 3
+       "saldo": 2
       },
       {
        "cod": 14312,
        "cor": "Preto",
        "nome": "AGENDA COMERCIAL ESPIRAL 352FLS PRETO",
        "img": "produtos/14312.jpg",
-       "saldo": 2
+       "saldo": 1
       }
      ]
     },
@@ -8845,7 +8844,7 @@
      "marca": "FORONI",
      "preco": 3.9,
      "img": "produtos/13538.jpg",
-     "saldo": 29,
+     "saldo": 28,
      "nova": 1,
      "escolar": 1
     },
@@ -11536,7 +11535,7 @@
      "marca": "ACC",
      "preco": 9.9,
      "img": "produtos/14636.jpg",
-     "saldo": 50,
+     "saldo": 49,
      "nova": 1
     },
     {
@@ -11545,7 +11544,7 @@
      "marca": "ACC",
      "preco": 11.9,
      "img": "produtos/3993.jpg",
-     "saldo": 49,
+     "saldo": 48,
      "nova": 1
     },
     {
@@ -12084,7 +12083,7 @@
      "marca": "LEO E LEO",
      "preco": 1.3,
      "img": "produtos/808.jpg",
-     "saldo": 141,
+     "saldo": 140,
      "escolar": 1
     },
     {
@@ -12736,7 +12735,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 368,
+     "saldo": 367,
      "nova": 1
     },
     {
@@ -14336,7 +14335,7 @@
      "marca": "GRIFFE",
      "preco": 4.5,
      "img": "produtos/2283.jpg",
-     "saldo": 35,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -16654,7 +16653,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/10991.jpg",
-     "saldo": 127,
+     "saldo": 112,
      "nova": 1,
      "escolar": 1
     },
@@ -16664,7 +16663,7 @@
      "marca": "",
      "preco": 2.0,
      "img": "produtos/10992.jpg",
-     "saldo": 141,
+     "saldo": 126,
      "nova": 1,
      "escolar": 1
     },
@@ -16817,7 +16816,7 @@
      "marca": "DAC",
      "preco": 24.9,
      "img": "produtos/10737.jpg",
-     "saldo": 9,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -17953,7 +17952,7 @@
      "marca": "GRESPAN",
      "preco": 6.9,
      "img": "produtos/2907.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 4335,
@@ -20296,7 +20295,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/3929.jpg",
-     "saldo": 161,
+     "saldo": 160,
      "nova": 1
     },
     {
@@ -21279,7 +21278,7 @@
        "cor": "Azul Claro",
        "nome": "EVA GLITER-AZUL CLARO",
        "img": "produtos/4829.jpg",
-       "saldo": 193,
+       "saldo": 188,
        "nova": 1,
        "escolar": 1
       },
@@ -21297,7 +21296,7 @@
        "cor": "Branco",
        "nome": "EVA GLITER-BRANCO",
        "img": "produtos/1217.jpg",
-       "saldo": 177,
+       "saldo": 172,
        "nova": 1,
        "escolar": 1
       },
@@ -21332,7 +21331,7 @@
        "cor": "Ouro",
        "nome": "EVA GLITER-OURO",
        "img": "produtos/1220.jpg",
-       "saldo": 554,
+       "saldo": 549,
        "nova": 1,
        "escolar": 1
       },
@@ -21341,7 +21340,7 @@
        "cor": "Prata",
        "nome": "EVA GLITER-PRATA",
        "img": "produtos/1221.jpg",
-       "saldo": 343,
+       "saldo": 338,
        "nova": 1,
        "escolar": 1
       },
@@ -21350,7 +21349,7 @@
        "cor": "Preto",
        "nome": "EVA GLITER-PRETO",
        "img": "produtos/1222.jpg",
-       "saldo": 255,
+       "saldo": 250,
        "nova": 1,
        "escolar": 1
       },
@@ -21368,7 +21367,7 @@
        "cor": "Rosa Pink",
        "nome": "EVA GLITER-ROSA PINK",
        "img": "produtos/1223.jpg",
-       "saldo": 184,
+       "saldo": 179,
        "nova": 1,
        "escolar": 1
       },
@@ -21386,7 +21385,7 @@
        "cor": "Vermelho",
        "nome": "EVA GLITER-VERMELHO",
        "img": "produtos/1226.jpg",
-       "saldo": 501,
+       "saldo": 496,
        "nova": 1,
        "escolar": 1
       }
@@ -21408,7 +21407,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/1225.jpg",
-     "saldo": 169,
+     "saldo": 164,
      "nova": 1,
      "escolar": 1
     },
@@ -22149,7 +22148,7 @@
      "marca": "LUXCEL",
      "preco": 219.9,
      "img": "produtos/15005.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "nova": 1,
      "escolar": 1
     },
@@ -27886,7 +27885,7 @@
      "marca": "KENEDY",
      "preco": 16.9,
      "img": "produtos/5457.jpg",
-     "saldo": 35,
+     "saldo": 33,
      "nova": 1,
      "escolar": 1
     },
@@ -28221,7 +28220,7 @@
      "marca": "GGB BRINQ.",
      "preco": 5.9,
      "img": "produtos/13649.jpg",
-     "saldo": 53,
+     "saldo": 52,
      "nova": 1,
      "escolar": 1
     },
@@ -28339,7 +28338,7 @@
      "marca": "AQUARELA B",
      "preco": 23.9,
      "img": "produtos/13564.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 10192,
@@ -28356,7 +28355,7 @@
      "marca": "PAIS&FILHO",
      "preco": 21.9,
      "img": "produtos/13566.jpg",
-     "saldo": 9,
+     "saldo": 8,
      "nova": 1,
      "escolar": 1
     },
@@ -29288,14 +29287,14 @@
      "marca": "LANTECOR",
      "preco": 1.0,
      "img": "produtos/1475.jpg",
-     "saldo": 32,
+     "saldo": 31,
      "cores": [
       {
        "cod": 1475,
        "cor": "Azul Escuro",
        "nome": "GLITER 3GR-AZUL ESCURO",
        "img": "produtos/1475.jpg",
-       "saldo": 32,
+       "saldo": 31,
        "escolar": 1
       },
       {
@@ -29303,7 +29302,7 @@
        "cor": "Azul Turquesa",
        "nome": "GLITER 3GR-AZUL TURQUESA",
        "img": "produtos/10923.jpg",
-       "saldo": 80,
+       "saldo": 79,
        "escolar": 1
       },
       {
@@ -29320,7 +29319,7 @@
        "cor": "Pink",
        "nome": "GLITER 3GR-PINK",
        "img": "produtos/1478.jpg",
-       "saldo": 183,
+       "saldo": 182,
        "escolar": 1
       },
       {
@@ -29337,7 +29336,7 @@
        "cor": "Preto",
        "nome": "GLITER 3GR-PRETO",
        "img": "produtos/1480.jpg",
-       "saldo": 36,
+       "saldo": 35,
        "nova": 1,
        "escolar": 1
       },
@@ -29354,7 +29353,7 @@
        "cor": "Verde",
        "nome": "GLITER 3GR-VERDE",
        "img": "produtos/1483.jpg",
-       "saldo": 71,
+       "saldo": 70,
        "escolar": 1
       },
       {
@@ -29362,7 +29361,7 @@
        "cor": "Vermelho",
        "nome": "GLITER 3GR-VERMELHO",
        "img": "produtos/1484.jpg",
-       "saldo": 68,
+       "saldo": 67,
        "nova": 1,
        "escolar": 1
       }
@@ -29466,7 +29465,7 @@
        "cor": "Ouro",
        "nome": "LANTEJOULA Nº6 C/2G OURO",
        "img": "produtos/3492.jpg",
-       "saldo": 114,
+       "saldo": 113,
        "escolar": 1
       },
       {
@@ -29482,7 +29481,7 @@
        "cor": "Prata",
        "nome": "LANTEJOULA Nº6 C/2G PRATA",
        "img": "produtos/3493.jpg",
-       "saldo": 135,
+       "saldo": 134,
        "escolar": 1
       },
       {
@@ -29506,7 +29505,7 @@
        "cor": "Vermelho",
        "nome": "LANTEJOULA Nº6 C/2G VERMELHO",
        "img": "produtos/6354.jpg",
-       "saldo": 78,
+       "saldo": 77,
        "escolar": 1
       }
      ],
@@ -29749,7 +29748,7 @@
      "marca": "TRIS",
      "preco": 3.9,
      "img": "produtos/14612.jpg",
-     "saldo": 10,
+     "saldo": 8,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -29758,9 +29757,9 @@
       "ROXO"
      ],
      "saldo_cor": {
-      "AZUL": 3,
+      "AZUL": 2,
       "PINK": 1,
-      "ROSA": 3,
+      "ROSA": 2,
       "ROXO": 3
      }
     }
@@ -33063,7 +33062,7 @@
      "marca": "INOVEN",
      "preco": 4.9,
      "img": "produtos/11674.jpg",
-     "saldo": 36
+     "saldo": 34
     },
     {
      "cod": 1113,
@@ -34129,7 +34128,7 @@
      "marca": "KROMASA",
      "preco": 1.7,
      "img": "produtos/2807.jpg",
-     "saldo": 398
+     "saldo": 388
     },
     {
      "cod": 2808,
@@ -34137,7 +34136,7 @@
      "marca": "KROMASA",
      "preco": 1.8,
      "img": "produtos/2808.jpg",
-     "saldo": 1652
+     "saldo": 1651
     },
     {
      "cod": 9185,
@@ -34278,7 +34277,7 @@
      "marca": "",
      "preco": 11.9,
      "img": "produtos/7173.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 4058,
@@ -35149,7 +35148,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1731
+     "saldo": 1730
     },
     {
      "cod": 2896,
@@ -35277,7 +35276,7 @@
      "marca": "THEGA",
      "preco": 4.9,
      "img": "produtos/235.jpg",
-     "saldo": 102,
+     "saldo": 42,
      "nova": 1
     },
     {
@@ -37063,7 +37062,7 @@
      "marca": "GERSELE",
      "preco": 0.2,
      "img": "produtos/3674.jpg",
-     "saldo": 538,
+     "saldo": 535,
      "nova": 1
     },
     {
@@ -37081,7 +37080,7 @@
      "marca": "GERSELE",
      "preco": 0.5,
      "img": "produtos/2773.jpg",
-     "saldo": 459,
+     "saldo": 458,
      "nova": 1
     },
     {
@@ -37090,7 +37089,7 @@
      "marca": "GERSELE",
      "preco": 0.7,
      "img": "produtos/2774.jpg",
-     "saldo": 465,
+     "saldo": 464,
      "nova": 1
     },
     {
@@ -37099,7 +37098,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 304,
+     "saldo": 301,
      "nova": 1
     },
     {
@@ -37108,7 +37107,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 374,
+     "saldo": 373,
      "nova": 1
     },
     {
@@ -37126,7 +37125,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 666,
+     "saldo": 657,
      "nova": 1
     },
     {
