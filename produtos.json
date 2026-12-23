@@ -1342,14 +1342,14 @@
      "marca": "PAPER MATE",
      "preco": 1.9,
      "img": "produtos/14673.jpg",
-     "saldo": 222,
+     "saldo": 221,
      "cores": [
       {
        "cod": 14673,
        "cor": "Azul",
        "nome": "CANETA KILOMETRICA 0.7-AZUL (FINA)",
        "img": "produtos/14673.jpg",
-       "saldo": 222,
+       "saldo": 221,
        "nova": 1,
        "escolar": 1
       },
@@ -2618,7 +2618,7 @@
      "marca": "MAPED",
      "preco": 21.9,
      "img": "produtos/1659.jpg",
-     "saldo": 185,
+     "saldo": 183,
      "nova": 1,
      "escolar": 1
     },
@@ -5649,7 +5649,7 @@
      "marca": "TRIS",
      "preco": 1.9,
      "img": "produtos/14590.jpg",
-     "saldo": 41,
+     "saldo": 39,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -5660,8 +5660,8 @@
      "saldo_cor": {
       "AZUL": 9,
       "ROSA": 9,
-      "ROXO": 11,
-      "VERDE-ÁGUA": 12
+      "ROXO": 10,
+      "VERDE-ÁGUA": 11
      },
      "escolar": 1
     },
@@ -12514,7 +12514,7 @@
      "marca": "NEW MAGIC",
      "preco": 2.0,
      "img": "produtos/3318.jpg",
-     "saldo": 31,
+     "saldo": 29,
      "escolar": 1
     },
     {
@@ -12710,7 +12710,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/1028.jpg",
-     "saldo": 2800,
+     "saldo": 2799,
      "escolar": 1
     },
     {
@@ -12736,7 +12736,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2186
+     "saldo": 2180
     },
     {
      "cod": 14619,
@@ -13008,7 +13008,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3096,
+     "saldo": 3095,
      "nova": 1,
      "escolar": 1
     },
@@ -13230,7 +13230,7 @@
      "marca": "JOCAR",
      "preco": 12.9,
      "img": "produtos/2297.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -15402,7 +15402,7 @@
      "marca": "CHAMEQUINH",
      "preco": 7.9,
      "img": "produtos/4502.jpg",
-     "saldo": 474,
+     "saldo": 473,
      "nova": 1,
      "escolar": 1
     },
@@ -15421,7 +15421,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 677,
+     "saldo": 673,
      "nova": 1,
      "escolar": 1
     },
@@ -15857,7 +15857,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2150.jpg",
-     "saldo": 1006,
+     "saldo": 1004,
      "nova": 1,
      "escolar": 1
     },
@@ -16149,7 +16149,7 @@
      "marca": "LEO E LEO",
      "preco": 9.9,
      "img": "produtos/6237.jpg",
-     "saldo": 90,
+     "saldo": 88,
      "nova": 1,
      "escolar": 1
     },
@@ -17921,14 +17921,6 @@
      "img": "produtos/4334.jpg",
      "saldo": 14,
      "nova": 1
-    },
-    {
-     "cod": 2907,
-     "nome": "SELO CONVITE OURO 15MM C/210",
-     "marca": "GRESPAN",
-     "preco": 6.9,
-     "img": "produtos/2907.jpg",
-     "saldo": 1
     },
     {
      "cod": 4335,
@@ -20777,7 +20769,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/7200.jpg",
-     "saldo": 86
+     "saldo": 85
     },
     {
      "cod": 7201,
@@ -20819,7 +20811,7 @@
      "marca": "TRAMONTINA",
      "preco": 24.9,
      "img": "produtos/2959.jpg",
-     "saldo": 36,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -21167,7 +21159,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14587.jpg",
-     "saldo": 211,
+     "saldo": 209,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -21177,9 +21169,9 @@
      ],
      "saldo_cor": {
       "AZUL": 74,
-      "ROSA": 68,
+      "ROSA": 67,
       "ROXO": 32,
-      "VERDE": 37
+      "VERDE": 36
      }
     },
     {
@@ -27286,7 +27278,7 @@
      "marca": "CULTURAMA",
      "preco": 4.9,
      "img": "produtos/14655.jpg",
-     "saldo": 126,
+     "saldo": 124,
      "nova": 1
     },
     {
@@ -29889,7 +29881,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 476,
+     "saldo": 475,
      "nova": 1
     },
     {
@@ -30201,7 +30193,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 127,
+     "saldo": 126,
      "nova": 1
     },
     {
@@ -30210,7 +30202,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14412.jpg",
-     "saldo": 428,
+     "saldo": 426,
      "nova": 1
     },
     {
@@ -30928,7 +30920,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 60,
+     "saldo": 59,
      "nova": 1
     },
     {
@@ -31040,7 +31032,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1299,
+     "saldo": 1297,
      "nova": 1
     },
     {
@@ -31058,7 +31050,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1213,
+     "saldo": 1211,
      "nova": 1
     },
     {
@@ -31085,7 +31077,7 @@
      "marca": "ULTRA",
      "preco": 12.9,
      "img": "produtos/3536.jpg",
-     "saldo": 64,
+     "saldo": 62,
      "nova": 1
     },
     {
@@ -31120,7 +31112,7 @@
      "marca": "TOTAPLAST",
      "preco": 14.9,
      "img": "produtos/4734.jpg",
-     "saldo": 33,
+     "saldo": 32,
      "nova": 1
     },
     {
@@ -31129,7 +31121,7 @@
      "marca": "TOTAPLAST",
      "preco": 8.9,
      "img": "produtos/4733.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -31195,7 +31187,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 673,
+     "saldo": 670,
      "nova": 1,
      "escolar": 1
     },
@@ -31250,7 +31242,7 @@
      "marca": "PLAZAPEL",
      "preco": 5.9,
      "img": "produtos/1444.jpg",
-     "saldo": 97,
+     "saldo": 96,
      "nova": 1
     },
     {
@@ -31454,7 +31446,7 @@
      "marca": "COPOMAIS",
      "preco": 5.9,
      "img": "produtos/14410.jpg",
-     "saldo": 408,
+     "saldo": 406,
      "nova": 1
     },
     {
@@ -32094,7 +32086,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 399,
+     "saldo": 394,
      "nova": 1
     },
     {
@@ -32761,7 +32753,7 @@
      "marca": "PITPRATOS",
      "preco": 1.5,
      "img": "produtos/190.jpg",
-     "saldo": 99,
+     "saldo": 98,
      "nova": 1
     },
     {
@@ -34319,7 +34311,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 66,
+     "saldo": 63,
      "nova": 1
     },
     {
@@ -35564,7 +35556,7 @@
      "marca": "IEC",
      "preco": 5.9,
      "img": "produtos/2785.jpg",
-     "saldo": 140
+     "saldo": 139
     },
     {
      "cod": 2786,
@@ -36483,14 +36475,14 @@
      "marca": "GRESPAN",
      "preco": 1.5,
      "img": "produtos/11919.jpg",
-     "saldo": 32,
+     "saldo": 31,
      "cores": [
       {
        "cod": 11919,
        "cor": "Rosa",
        "nome": "LAÇO PRONTO (GG)-ROSA",
        "img": "produtos/11919.jpg",
-       "saldo": 32
+       "saldo": 31
       },
       {
        "cod": 11918,
@@ -36521,7 +36513,7 @@
        "cor": "Rosa Claro",
        "nome": "LAÇO PRONTO (M)-ROSA CLARO",
        "img": "produtos/11932.jpg",
-       "saldo": 87
+       "saldo": 83
       },
       {
        "cod": 11930,
@@ -37065,7 +37057,7 @@
      "marca": "GERSELE",
      "preco": 0.7,
      "img": "produtos/2774.jpg",
-     "saldo": 464,
+     "saldo": 460,
      "nova": 1
     },
     {
@@ -37074,7 +37066,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 301,
+     "saldo": 297,
      "nova": 1
     },
     {
@@ -37083,7 +37075,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 271,
+     "saldo": 268,
      "nova": 1
     },
     {
@@ -37092,7 +37084,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 786,
+     "saldo": 783,
      "nova": 1
     },
     {
@@ -37101,7 +37093,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 657,
+     "saldo": 654,
      "nova": 1
     },
     {
@@ -37169,7 +37161,7 @@
      "marca": "CRISTINA",
      "preco": 5.9,
      "img": "produtos/15359.jpg",
-     "saldo": 7,
+     "saldo": 5,
      "nova": 1
     },
     {
@@ -37276,7 +37268,7 @@
      "marca": "BOBMAX",
      "preco": 34.9,
      "img": "produtos/1156.jpg",
-     "saldo": 80
+     "saldo": 79
     },
     {
      "cod": 3410,
@@ -37742,7 +37734,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/193.jpg",
-     "saldo": 17,
+     "saldo": 16,
      "nova": 1
     },
     {
@@ -39448,7 +39440,7 @@
      "marca": "LEO E LEO",
      "preco": 2.5,
      "img": "produtos/14145.jpg",
-     "saldo": 122,
+     "saldo": 120,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -39459,8 +39451,8 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 18,
-      "LARANJA": 20,
+      "AZUL": 17,
+      "LARANJA": 19,
       "PRETO": 18,
       "ROSA": 19,
       "ROXO": 20,
