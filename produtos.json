@@ -892,7 +892,7 @@
      "marca": "COMPACOTOR",
      "preco": 6.9,
      "img": "produtos/14399.jpg",
-     "saldo": 67,
+     "saldo": 66,
      "nova": 1,
      "escolar": 1
     },
@@ -1161,14 +1161,14 @@
      "marca": "COMPACOTOR",
      "preco": 6.9,
      "img": "produtos/14400.jpg",
-     "saldo": 68,
+     "saldo": 67,
      "cores": [
       {
        "cod": 14400,
        "cor": "Branca",
        "nome": "CANETA GEL/CONVITE COMPACTOR-BRANCA",
        "img": "produtos/14400.jpg",
-       "saldo": 68,
+       "saldo": 67,
        "nova": 1,
        "escolar": 1
       },
@@ -1177,7 +1177,7 @@
        "cor": "Prata",
        "nome": "CANETA GEL/CONVITE COMPACTOR-PRATA",
        "img": "produtos/5598.jpg",
-       "saldo": 71,
+       "saldo": 70,
        "nova": 1,
        "escolar": 1
       }
@@ -1398,7 +1398,7 @@
      "marca": "MOLIN",
      "preco": 6.9,
      "img": "produtos/14464.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1,
      "escolar": 1
     },
@@ -4535,7 +4535,7 @@
      "marca": "FABER",
      "preco": 4.9,
      "img": "produtos/1509.jpg",
-     "saldo": 178,
+     "saldo": 177,
      "nova": 1,
      "escolar": 1
     },
@@ -7465,7 +7465,7 @@
      "marca": "CADERSIL",
      "preco": 27.9,
      "img": "produtos/15468.jpg",
-     "saldo": 3,
+     "saldo": 2,
      "escolar": 1
     },
     {
@@ -8013,15 +8013,6 @@
      "preco": 39.9,
      "img": "produtos/15475.jpg",
      "saldo": 4,
-     "escolar": 1
-    },
-    {
-     "cod": 15472,
-     "nome": "CADERNO 1X1 80F-POOH CONNECT (BLACK)",
-     "marca": "TILIBRA",
-     "preco": 39.9,
-     "img": "produtos/15472.jpg",
-     "saldo": 1,
      "escolar": 1
     },
     {
@@ -12581,7 +12572,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1820,
+     "saldo": 1819,
      "nova": 1,
      "escolar": 1
     },
@@ -15745,7 +15736,7 @@
      "marca": "V.M.P",
      "preco": 0.4,
      "img": "produtos/2137.jpg",
-     "saldo": 1075,
+     "saldo": 1073,
      "nova": 1,
      "escolar": 1
     },
@@ -26722,7 +26713,7 @@
      "marca": "MP/JOC/NFX",
      "preco": 8.9,
      "img": "produtos/6619.jpg",
-     "saldo": 86,
+     "saldo": 85,
      "escolar": 1
     },
     {
@@ -37023,7 +37014,7 @@
      "marca": "GERSELE",
      "preco": 0.3,
      "img": "produtos/2772.jpg",
-     "saldo": 182,
+     "saldo": 176,
      "nova": 1
     },
     {
@@ -40644,7 +40635,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14526.jpg",
-     "saldo": 43,
+     "saldo": 42,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -40654,7 +40645,7 @@
      ],
      "saldo_cor": {
       "AZUL": 12,
-      "LILAS": 8,
+      "LILAS": 7,
       "ROSA": 8,
       "VERDE": 14
      },
