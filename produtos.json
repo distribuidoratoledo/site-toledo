@@ -123,14 +123,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 1643,
+     "saldo": 1588,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 1643,
+       "saldo": 1588,
        "nova": 1,
        "escolar": 1
       },
@@ -4521,7 +4521,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 108,
+       "saldo": 105,
        "nova": 1,
        "escolar": 1
       },
@@ -6181,7 +6181,7 @@
      "marca": "TAMOIO",
      "preco": 4.9,
      "img": "produtos/13533.jpg",
-     "saldo": 24,
+     "saldo": 23,
      "nova": 1,
      "escolar": 1
     },
@@ -12230,7 +12230,7 @@
      "marca": "SCOTCH",
      "preco": 24.9,
      "img": "produtos/9043.jpg",
-     "saldo": 28,
+     "saldo": 23,
      "escolar": 1
     },
     {
@@ -13060,7 +13060,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3175,
+     "saldo": 3174,
      "nova": 1,
      "escolar": 1
     },
@@ -13127,7 +13127,7 @@
      "marca": "JOCAR",
      "preco": 22.9,
      "img": "produtos/1519.jpg",
-     "saldo": 80,
+     "saldo": 79,
      "nova": 1
     },
     {
@@ -14139,7 +14139,7 @@
      "marca": "ACC",
      "preco": 13.9,
      "img": "produtos/1537.jpg",
-     "saldo": 393,
+     "saldo": 392,
      "nova": 1
     },
     {
@@ -14156,7 +14156,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 224,
+     "saldo": 223,
      "nova": 1
     },
     {
@@ -14371,7 +14371,7 @@
      "marca": "GRIFFE",
      "preco": 4.5,
      "img": "produtos/2283.jpg",
-     "saldo": 38,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -15473,7 +15473,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 731,
+     "saldo": 721,
      "nova": 1,
      "escolar": 1
     },
@@ -15531,6 +15531,16 @@
        "escolar": 1
       }
      ],
+     "nova": 1,
+     "escolar": 1
+    },
+    {
+     "cod": 15558,
+     "nome": "PAPEL A4 GLITTER IMPRIMIVEL 250GR C/10",
+     "marca": "OFF PAPER",
+     "preco": 22.9,
+     "img": "produtos/15558.jpg",
+     "saldo": 40,
      "nova": 1,
      "escolar": 1
     },
@@ -15631,7 +15641,7 @@
      "marca": "SCRITY",
      "preco": 1.5,
      "img": "produtos/2113.jpg",
-     "saldo": 1327,
+     "saldo": 1277,
      "nova": 1,
      "escolar": 1
     },
@@ -15739,7 +15749,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2134.jpg",
-     "saldo": 314,
+     "saldo": 311,
      "escolar": 1
     },
     {
@@ -15806,7 +15816,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2140.jpg",
-     "saldo": 229,
+     "saldo": 225,
      "escolar": 1
     },
     {
@@ -15899,7 +15909,7 @@
      "marca": "VMP",
      "preco": 0.4,
      "img": "produtos/2150.jpg",
-     "saldo": 1013,
+     "saldo": 1010,
      "nova": 1,
      "escolar": 1
     },
@@ -18201,15 +18211,6 @@
      "preco": 29.9,
      "img": "produtos/543.jpg",
      "saldo": 1
-    },
-    {
-     "cod": 5442,
-     "nome": "CESTO ORGANIZ. VAZADO 675 PLASUTIL",
-     "marca": "PLASUTIL",
-     "preco": 16.9,
-     "img": "produtos/5442.jpg",
-     "saldo": 54,
-     "nova": 1
     },
     {
      "cod": 778,
@@ -26119,7 +26120,7 @@
      "marca": "SCRITY",
      "preco": 0.3,
      "img": "produtos/1042.jpg",
-     "saldo": 9199,
+     "saldo": 9189,
      "nova": 1
     },
     {
@@ -26147,7 +26148,7 @@
      "marca": "SCRITY",
      "preco": 0.55,
      "img": "produtos/1051.jpg",
-     "saldo": 4825,
+     "saldo": 4795,
      "nova": 1
     },
     {
@@ -26174,7 +26175,7 @@
      "marca": "SCRITY",
      "preco": 0.9,
      "img": "produtos/1058.jpg",
-     "saldo": 1204
+     "saldo": 1199
     },
     {
      "cod": 1060,
@@ -26490,7 +26491,7 @@
      "marca": "MASTERPRIN",
      "preco": 10.9,
      "img": "produtos/13982.jpg",
-     "saldo": 618,
+     "saldo": 608,
      "nova": 1,
      "escolar": 1
     },
@@ -30010,7 +30011,7 @@
      "marca": "TOTALPLAST",
      "preco": 8.9,
      "img": "produtos/949.jpg",
-     "saldo": 339,
+     "saldo": 338,
      "nova": 1,
      "escolar": 1
     },
@@ -31578,7 +31579,7 @@
      "marca": "TOTALPLAST",
      "preco": 38.9,
      "img": "produtos/11683.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -33705,7 +33706,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/2706.jpg",
-     "saldo": 771,
+     "saldo": 768,
      "nova": 1
     },
     {
@@ -33723,7 +33724,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2707.jpg",
-     "saldo": 45,
+     "saldo": 44,
      "un": "KG",
      "nova": 1
     },
@@ -33917,7 +33918,7 @@
      "marca": "SP",
      "preco": 32.9,
      "img": "produtos/2727.jpg",
-     "saldo": 101,
+     "saldo": 100,
      "un": "KG"
     },
     {
@@ -35009,7 +35010,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 8162,
+     "saldo": 8062,
      "un": "MT",
      "nova": 1
     },
@@ -35250,7 +35251,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 425
+     "saldo": 421
     },
     {
      "cod": 2900,
@@ -35318,7 +35319,7 @@
      "marca": "PRIMUS",
      "preco": 3.0,
      "img": "produtos/6098.jpg",
-     "saldo": 704,
+     "saldo": 674,
      "nova": 1
     },
     {
@@ -35438,7 +35439,7 @@
      "marca": "",
      "preco": 79.9,
      "img": "produtos/1279.jpg",
-     "saldo": 268,
+     "saldo": 267,
      "nova": 1
     },
     {
@@ -35829,7 +35830,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/7128.jpg",
-     "saldo": 43,
+     "saldo": 38,
      "nova": 1
     },
     {
@@ -35838,7 +35839,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/6860.jpg",
-     "saldo": 17,
+     "saldo": 12,
      "nova": 1
     },
     {
@@ -35847,7 +35848,7 @@
      "marca": "CROMUS",
      "preco": 3.9,
      "img": "produtos/2831.jpg",
-     "saldo": 65,
+     "saldo": 63,
      "nova": 1
     },
     {
@@ -37186,7 +37187,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 396,
+     "saldo": 384,
      "nova": 1
     },
     {
@@ -37204,7 +37205,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 811,
+     "saldo": 800,
      "nova": 1
     },
     {
@@ -37511,7 +37512,7 @@
      "marca": "READY",
      "preco": 1.5,
      "img": "produtos/6323.jpg",
-     "saldo": 187
+     "saldo": 186
     },
     {
      "cod": 6851,
@@ -40752,14 +40753,14 @@
      "marca": "MASTERPRIN",
      "preco": 2.0,
      "img": "produtos/6050.jpg",
-     "saldo": 99,
+     "saldo": 87,
      "cores": [
       {
        "cod": 6050,
        "cor": "Amarelo",
        "nome": "MARCA TEXTO MASTERPRINT-AMARELO",
        "img": "produtos/6050.jpg",
-       "saldo": 99,
+       "saldo": 87,
        "nova": 1,
        "escolar": 1
       },
