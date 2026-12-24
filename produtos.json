@@ -148,7 +148,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 236,
+       "saldo": 235,
        "nova": 1,
        "escolar": 1
       }
@@ -188,7 +188,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 364,
+       "saldo": 363,
        "nova": 1,
        "escolar": 1
       },
@@ -500,7 +500,7 @@
        "cor": "Azul Escuro",
        "nome": "CANETA CIS SPIRO-AZUL ESCURO",
        "img": "produtos/562.jpg",
-       "saldo": 103,
+       "saldo": 100,
        "nova": 1,
        "escolar": 1
       },
@@ -1047,7 +1047,7 @@
      "marca": "TRIS",
      "preco": 18.9,
      "img": "produtos/14558.jpg",
-     "saldo": 12,
+     "saldo": 11,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -1056,7 +1056,7 @@
      ],
      "saldo_cor": {
       "AZUL": 2,
-      "AZUL CL": 5,
+      "AZUL CL": 4,
       "BRANCO": 5
      },
      "escolar": 1
@@ -1295,14 +1295,14 @@
      "marca": "JOCAR",
      "preco": 1.0,
      "img": "produtos/9369.jpg",
-     "saldo": 1040,
+     "saldo": 1039,
      "cores": [
       {
        "cod": 9369,
        "cor": "Azul",
        "nome": "CANETA JOCAR 1.0-AZUL",
        "img": "produtos/9369.jpg",
-       "saldo": 1040,
+       "saldo": 1039,
        "nova": 1,
        "escolar": 1
       },
@@ -6196,7 +6196,7 @@
      "marca": "TILIBRA",
      "preco": 7.9,
      "img": "produtos/14791.jpg",
-     "saldo": 14,
+     "saldo": 13,
      "nova": 1,
      "escolar": 1
     },
@@ -11626,7 +11626,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/788.jpg",
-     "saldo": 98,
+     "saldo": 97,
      "nova": 1
     },
     {
@@ -12701,7 +12701,7 @@
      "marca": "",
      "preco": 1.0,
      "img": "produtos/1028.jpg",
-     "saldo": 2795,
+     "saldo": 2794,
      "escolar": 1
     },
     {
@@ -12727,7 +12727,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2159
+     "saldo": 2155
     },
     {
      "cod": 14619,
@@ -12999,7 +12999,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3089,
+     "saldo": 3088,
      "nova": 1,
      "escolar": 1
     },
@@ -13941,7 +13941,7 @@
      "marca": "MERCUR",
      "preco": 12.9,
      "img": "produtos/2618.jpg",
-     "saldo": 314,
+     "saldo": 313,
      "nova": 1,
      "escolar": 1
     }
@@ -13957,7 +13957,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/6613.jpg",
-     "saldo": 30
+     "saldo": 29
     }
    ]
   },
@@ -14095,7 +14095,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 210,
+     "saldo": 209,
      "nova": 1
     },
     {
@@ -15412,7 +15412,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 671,
+     "saldo": 669,
      "nova": 1,
      "escolar": 1
     },
@@ -21376,14 +21376,14 @@
      "marca": "LEOARTE",
      "preco": 1.5,
      "img": "produtos/1228.jpg",
-     "saldo": 198,
+     "saldo": 197,
      "cores": [
       {
        "cod": 1228,
        "cor": "Amarelo",
        "nome": "EVA LISO-AMARELO",
        "img": "produtos/1228.jpg",
-       "saldo": 198,
+       "saldo": 197,
        "escolar": 1
       },
       {
@@ -22474,12 +22474,22 @@
     },
     {
      "cod": 15043,
-     "nome": "MOCHILA COSTAS PAULISTA J-K602 BEGE",
+     "nome": "MOCHILA COSTAS PAULISTA J-K602-CORES",
      "marca": "PAULISTA",
      "preco": 159.9,
      "img": "produtos/15043.jpg",
      "saldo": 36,
      "nova": 1,
+     "controle": [
+      "BEGE",
+      "PRETO",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "BEGE": 13,
+      "PRETO": 13,
+      "ROSA": 10
+     },
      "escolar": 1
     },
     {
@@ -25975,7 +25985,7 @@
      "marca": "",
      "preco": 0.1,
      "img": "produtos/1065.jpg",
-     "saldo": 41086,
+     "saldo": 41084,
      "nova": 1
     },
     {
@@ -29943,7 +29953,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 475,
+     "saldo": 474,
      "nova": 1
     },
     {
@@ -29952,7 +29962,7 @@
      "marca": "COPOPLAST",
      "preco": 6.9,
      "img": "produtos/938.jpg",
-     "saldo": 155
+     "saldo": 154
     },
     {
      "cod": 943,
@@ -29960,7 +29970,7 @@
      "marca": "COPOBRAS",
      "preco": 6.9,
      "img": "produtos/943.jpg",
-     "saldo": 71,
+     "saldo": 69,
      "nova": 1
     },
     {
@@ -29969,7 +29979,7 @@
      "marca": "COPOJU",
      "preco": 4.9,
      "img": "produtos/14406.jpg",
-     "saldo": 23,
+     "saldo": 22,
      "nova": 1,
      "escolar": 1
     },
@@ -30068,7 +30078,7 @@
      "marca": "COPOPLAST",
      "preco": 3.5,
      "img": "produtos/3342.jpg",
-     "saldo": 584,
+     "saldo": 582,
      "nova": 1
     },
     {
@@ -30118,7 +30128,7 @@
      "marca": "ULTRA",
      "preco": 10.9,
      "img": "produtos/6922.jpg",
-     "saldo": 441,
+     "saldo": 433,
      "nova": 1
     },
     {
@@ -30153,7 +30163,7 @@
      "marca": "ULTRA",
      "preco": 10.9,
      "img": "produtos/958.jpg",
-     "saldo": 204,
+     "saldo": 203,
      "nova": 1
     },
     {
@@ -30255,7 +30265,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 126,
+     "saldo": 125,
      "nova": 1
     },
     {
@@ -30321,7 +30331,7 @@
      "marca": "ULTRA",
      "preco": 8.9,
      "img": "produtos/3701.jpg",
-     "saldo": 7,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -31094,7 +31104,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1291,
+     "saldo": 1287,
      "nova": 1
     },
     {
@@ -31112,7 +31122,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1208,
+     "saldo": 1204,
      "nova": 1
     },
     {
@@ -31148,7 +31158,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/3989.jpg",
-     "saldo": 28,
+     "saldo": 27,
      "nova": 1
     },
     {
@@ -31157,7 +31167,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/4129.jpg",
-     "saldo": 26,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -31214,7 +31224,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/7659.jpg",
-     "saldo": 43,
+     "saldo": 41,
      "nova": 1
     },
     {
@@ -31249,7 +31259,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 649,
+     "saldo": 647,
      "nova": 1,
      "escolar": 1
     },
@@ -31295,7 +31305,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/4274.jpg",
-     "saldo": 628,
+     "saldo": 626,
      "nova": 1
     },
     {
@@ -31794,7 +31804,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/1411.jpg",
-     "saldo": 226,
+     "saldo": 221,
      "nova": 1
     },
     {
@@ -32139,7 +32149,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/2550.jpg",
-     "saldo": 3516,
+     "saldo": 3513,
      "nova": 1
     },
     {
@@ -32148,7 +32158,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 294,
+     "saldo": 288,
      "nova": 1
     },
     {
@@ -32166,7 +32176,7 @@
      "marca": "COPOPLAST",
      "preco": 3.9,
      "img": "produtos/3898.jpg",
-     "saldo": 579
+     "saldo": 576
     },
     {
      "cod": 2553,
@@ -32192,7 +32202,7 @@
      "marca": "",
      "preco": 14.9,
      "img": "produtos/9246.jpg",
-     "saldo": 7,
+     "saldo": 5,
      "nova": 1
     },
     {
@@ -32600,7 +32610,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 521,
+     "saldo": 519,
      "nova": 1
     },
     {
@@ -32736,7 +32746,7 @@
      "marca": "VABENE",
      "preco": 6.9,
      "img": "produtos/80.jpg",
-     "saldo": 60,
+     "saldo": 59,
      "nova": 1
     },
     {
@@ -32745,7 +32755,7 @@
      "marca": "VABENE",
      "preco": 7.9,
      "img": "produtos/11841.jpg",
-     "saldo": 91,
+     "saldo": 90,
      "nova": 1
     },
     {
@@ -32754,7 +32764,7 @@
      "marca": "MELLO",
      "preco": 9.5,
      "img": "produtos/83.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -33049,7 +33059,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/3301.jpg",
-     "saldo": 33,
+     "saldo": 31,
      "nova": 1
     },
     {
@@ -33076,7 +33086,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/654.jpg",
-     "saldo": 52,
+     "saldo": 51,
      "nova": 1
     },
     {
@@ -33109,7 +33119,7 @@
      "marca": "M. E MOTA",
      "preco": 6.9,
      "img": "produtos/1113.jpg",
-     "saldo": 47,
+     "saldo": 46,
      "nova": 1
     },
     {
@@ -33126,7 +33136,7 @@
      "marca": "THEOTO",
      "preco": 5.9,
      "img": "produtos/1118.jpg",
-     "saldo": 42,
+     "saldo": 41,
      "nova": 1
     },
     {
@@ -34185,7 +34195,7 @@
      "marca": "KROMASA",
      "preco": 1.8,
      "img": "produtos/2808.jpg",
-     "saldo": 1650
+     "saldo": 1640
     },
     {
      "cod": 9185,
@@ -34383,7 +34393,7 @@
      "marca": "ECO",
      "preco": 6.9,
      "img": "produtos/10972.jpg",
-     "saldo": 61,
+     "saldo": 51,
      "nova": 1
     },
     {
@@ -35196,7 +35206,7 @@
      "marca": "GERAPLAST",
      "preco": 64.9,
      "img": "produtos/2896.jpg",
-     "saldo": 17
+     "saldo": 16
     },
     {
      "cod": 4314,
@@ -35307,7 +35317,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 1208,
+     "saldo": 1178,
      "nova": 1
     },
     {
@@ -35809,7 +35819,7 @@
      "marca": "CROMUS",
      "preco": 3.9,
      "img": "produtos/2831.jpg",
-     "saldo": 59,
+     "saldo": 58,
      "nova": 1
     },
     {
@@ -36070,7 +36080,7 @@
      "marca": "SAO ROQUE",
      "preco": 10.9,
      "img": "produtos/10762.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -37086,7 +37096,7 @@
      "marca": "GERSELE",
      "preco": 0.2,
      "img": "produtos/3674.jpg",
-     "saldo": 535,
+     "saldo": 531,
      "nova": 1
     },
     {
@@ -37104,7 +37114,7 @@
      "marca": "GERSELE",
      "preco": 0.5,
      "img": "produtos/2773.jpg",
-     "saldo": 450,
+     "saldo": 448,
      "nova": 1
     },
     {
@@ -37122,7 +37132,7 @@
      "marca": "GERSELE",
      "preco": 1.0,
      "img": "produtos/2776.jpg",
-     "saldo": 277,
+     "saldo": 270,
      "nova": 1
     },
     {
@@ -37131,7 +37141,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 201,
+     "saldo": 200,
      "nova": 1
     },
     {
@@ -37219,14 +37229,6 @@
      "img": "produtos/15359.jpg",
      "saldo": 4,
      "nova": 1
-    },
-    {
-     "cod": 10418,
-     "nome": "SACOLA PRES. (M)-MAE TE AMO (22,5X31,5X10)",
-     "marca": "SCRITY",
-     "preco": 3.9,
-     "img": "produtos/10418.jpg",
-     "saldo": 1
     },
     {
      "cod": 5343,
@@ -38199,7 +38201,7 @@
      "marca": "",
      "preco": 10.9,
      "img": "produtos/3085.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -38366,7 +38368,7 @@
      "marca": "INTERFORTY",
      "preco": 16.9,
      "img": "produtos/2151.jpg",
-     "saldo": 1302,
+     "saldo": 1297,
      "nova": 1
     },
     {
@@ -38375,7 +38377,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 960,
+     "saldo": 959,
      "nova": 1
     },
     {
@@ -38393,7 +38395,7 @@
      "marca": "INTERFORTY",
      "preco": 139.9,
      "img": "produtos/2155.jpg",
-     "saldo": 29,
+     "saldo": 28,
      "nova": 1
     },
     {
@@ -41249,7 +41251,7 @@
        "cor": "Prata",
        "nome": "CONTACT GLITER-PRATA",
        "img": "produtos/7626.jpg",
-       "saldo": 6
+       "saldo": 5
       },
       {
        "cod": 4938,
