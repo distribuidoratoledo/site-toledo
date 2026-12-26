@@ -3922,7 +3922,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/2334.jpg",
-     "saldo": 32
+     "saldo": 29
     },
     {
      "cod": 11978,
@@ -5987,14 +5987,14 @@
      "marca": "LORIGRAF",
      "preco": 31.9,
      "img": "produtos/14315.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "cores": [
       {
        "cod": 14315,
        "cor": "Azul Escuro",
        "nome": "AGENDA EXECUTIVA COURINO 352FLS AZUL ESCURO",
        "img": "produtos/14315.jpg",
-       "saldo": 5
+       "saldo": 4
       },
       {
        "cod": 14316,
@@ -6008,7 +6008,7 @@
        "cor": "Preto",
        "nome": "AGENDA EXECUTIVA COURINO 352FLS PRETO",
        "img": "produtos/14314.jpg",
-       "saldo": 29
+       "saldo": 28
       }
      ]
     },
@@ -12131,7 +12131,7 @@
      "marca": "ACRILEX",
      "preco": 14.9,
      "img": "produtos/7690.jpg",
-     "saldo": 69,
+     "saldo": 67,
      "nova": 1,
      "escolar": 1
     },
@@ -15373,7 +15373,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 544,
+     "saldo": 543,
      "nova": 1,
      "escolar": 1
     },
@@ -15530,6 +15530,15 @@
      "escolar": 1
     },
     {
+     "cod": 2096,
+     "nome": "PAPEL FOTO A4-(ADESIVO) 130GR C/50-MASTERPRINT",
+     "marca": "MASTERPRIN",
+     "preco": 39.9,
+     "img": "produtos/2096.jpg",
+     "saldo": 216,
+     "nova": 1
+    },
+    {
      "cod": 13498,
      "nome": "PAPEL FOTO A4-(ADESIVO) 130GR C/50-OFF PAPER",
      "marca": "OFF PAPER",
@@ -15552,7 +15561,7 @@
      "marca": "MASTERPRIN",
      "preco": 12.9,
      "img": "produtos/2099.jpg",
-     "saldo": 138,
+     "saldo": 238,
      "nova": 1,
      "escolar": 1
     },
@@ -15562,7 +15571,7 @@
      "marca": "MASTERPRIN",
      "preco": 29.9,
      "img": "produtos/2100.jpg",
-     "saldo": 122,
+     "saldo": 342,
      "nova": 1
     },
     {
@@ -15571,7 +15580,7 @@
      "marca": "MASTERPRIN",
      "preco": 18.9,
      "img": "produtos/4344.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -15858,7 +15867,7 @@
      "marca": "USA FOLIEN",
      "preco": 8.9,
      "img": "produtos/2159.jpg",
-     "saldo": 38,
+     "saldo": 37,
      "nova": 1,
      "escolar": 1
     },
@@ -16121,7 +16130,7 @@
      "marca": "DACART",
      "preco": 19.9,
      "img": "produtos/12519.jpg",
-     "saldo": 4,
+     "saldo": 2,
      "nova": 1
     },
     {
@@ -16974,7 +16983,7 @@
      "marca": "COLORE",
      "preco": 24.9,
      "img": "produtos/3682.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -23150,7 +23159,7 @@
      "marca": "LUXCEL",
      "preco": 264.9,
      "img": "produtos/14942.jpg",
-     "saldo": 3,
+     "saldo": 2,
      "nova": 1,
      "escolar": 1
     },
@@ -25735,7 +25744,7 @@
      "marca": "LUXCEL",
      "preco": 94.9,
      "img": "produtos/14954.jpg",
-     "saldo": 3,
+     "saldo": 2,
      "nova": 1
     },
     {
@@ -29970,7 +29979,7 @@
      "marca": "COPOBRAS",
      "preco": 6.9,
      "img": "produtos/943.jpg",
-     "saldo": 69,
+     "saldo": 64,
      "nova": 1
     },
     {
@@ -30006,7 +30015,7 @@
      "marca": "COPOBRAS",
      "preco": 11.9,
      "img": "produtos/947.jpg",
-     "saldo": 293,
+     "saldo": 292,
      "nova": 1
     },
     {
@@ -30832,7 +30841,7 @@
      "marca": "ISOMAX",
      "preco": 3.9,
      "img": "produtos/768.jpg",
-     "saldo": 86,
+     "saldo": 78,
      "nova": 1
     },
     {
@@ -30974,7 +30983,7 @@
      "marca": "COPOPLAST",
      "preco": 49.9,
      "img": "produtos/3924.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -31001,7 +31010,7 @@
      "marca": "COPOPLAST",
      "preco": 31.9,
      "img": "produtos/1569.jpg",
-     "saldo": 76,
+     "saldo": 75,
      "nova": 1
     },
     {
@@ -31095,7 +31104,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1284,
+     "saldo": 1283,
      "nova": 1
     },
     {
@@ -31113,7 +31122,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1201,
+     "saldo": 1200,
      "nova": 1
     },
     {
@@ -31122,7 +31131,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 269,
+     "saldo": 267,
      "nova": 1
     },
     {
@@ -33850,7 +33859,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2724.jpg",
-     "saldo": 27,
+     "saldo": 26,
      "un": "KG"
     },
     {
@@ -33943,7 +33952,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/8160.jpg",
-     "saldo": 101,
+     "saldo": 100,
      "un": "KG",
      "nova": 1
     },
@@ -34048,7 +34057,7 @@
      "marca": "KROMASSA",
      "preco": 17.9,
      "img": "produtos/2738.jpg",
-     "saldo": 88
+     "saldo": 86
     },
     {
      "cod": 2766,
@@ -34358,7 +34367,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/2823.jpg",
-     "saldo": 60,
+     "saldo": 1060,
      "nova": 1
     },
     {
@@ -34367,7 +34376,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 325,
+     "saldo": 1825,
      "nova": 1
     },
     {
@@ -34385,7 +34394,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/2826.jpg",
-     "saldo": 71,
+     "saldo": 231,
      "nova": 1
     },
     {
@@ -34394,7 +34403,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/2827.jpg",
-     "saldo": 247,
+     "saldo": 1247,
      "nova": 1
     },
     {
@@ -34403,7 +34412,7 @@
      "marca": "PACKFORT",
      "preco": 25.9,
      "img": "produtos/4362.jpg",
-     "saldo": 160,
+     "saldo": 360,
      "nova": 1
     },
     {
@@ -34693,7 +34702,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 265,
+     "saldo": 255,
      "un": "KG",
      "nova": 1
     },
@@ -34703,7 +34712,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 95,
+     "saldo": 94,
      "un": "KG",
      "nova": 1
     },
@@ -34733,7 +34742,7 @@
      "marca": "DIFFATO",
      "preco": 59.9,
      "img": "produtos/6760.jpg",
-     "saldo": 41,
+     "saldo": 39,
      "nova": 1
     },
     {
@@ -34742,7 +34751,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 40,
+     "saldo": 39,
      "nova": 1
     }
    ]
@@ -34802,7 +34811,8 @@
      "marca": "HIPERROLL",
      "preco": 31.9,
      "img": "produtos/13858.jpg",
-     "saldo": 49
+     "saldo": 409,
+     "nova": 1
     },
     {
      "cod": 247,
@@ -34810,7 +34820,7 @@
      "marca": "",
      "preco": 27.9,
      "img": "produtos/247.jpg",
-     "saldo": 26,
+     "saldo": 8,
      "nova": 1
     },
     {
@@ -34819,7 +34829,7 @@
      "marca": "",
      "preco": 26.9,
      "img": "produtos/246.jpg",
-     "saldo": 95,
+     "saldo": 89,
      "nova": 1
     },
     {
@@ -34828,7 +34838,8 @@
      "marca": "HIPERROLL",
      "preco": 33.9,
      "img": "produtos/13857.jpg",
-     "saldo": 43
+     "saldo": 403,
+     "nova": 1
     },
     {
      "cod": 13856,
@@ -34836,7 +34847,8 @@
      "marca": "HIPERROLL",
      "preco": 20.9,
      "img": "produtos/13856.jpg",
-     "saldo": 78,
+     "saldo": 258,
+     "nova": 1,
      "escolar": 1
     },
     {
@@ -34871,7 +34883,8 @@
      "marca": "HIPERROLL",
      "preco": 11.9,
      "img": "produtos/13854.jpg",
-     "saldo": 1
+     "saldo": 81,
+     "nova": 1
     },
     {
      "cod": 6967,
@@ -34890,6 +34903,15 @@
      "img": "produtos/251.jpg",
      "saldo": 244,
      "un": "KG",
+     "nova": 1
+    },
+    {
+     "cod": 13853,
+     "nome": "BOBINA PICOT. 25X35 C/300-HIPERROLL",
+     "marca": "HIPERROLL",
+     "preco": 16.9,
+     "img": "produtos/13853.jpg",
+     "saldo": 80,
      "nova": 1
     },
     {
@@ -34930,6 +34952,15 @@
      "nova": 1
     },
     {
+     "cod": 6965,
+     "nome": "BOBINA PICOT. 35X45 C/500-HIP/FLEX",
+     "marca": "HIPER ROLL",
+     "preco": 39.9,
+     "img": "produtos/6965.jpg",
+     "saldo": 30,
+     "nova": 1
+    },
+    {
      "cod": 254,
      "nome": "BOBINA PICOT. 35X50 C/600-ROLLBAG (PESO 3,5KG)",
      "marca": "ROLL BAG",
@@ -34945,7 +34976,8 @@
      "marca": "",
      "preco": 49.9,
      "img": "produtos/6966.jpg",
-     "saldo": 6
+     "saldo": 36,
+     "nova": 1
     },
     {
      "cod": 255,
@@ -34993,6 +35025,15 @@
      "preco": 42.9,
      "img": "produtos/1338.jpg",
      "saldo": 27
+    },
+    {
+     "cod": 1339,
+     "nome": "FOLHA BLOCADA 35X45 C/1000 (BOBINA)",
+     "marca": "HIPERROLL",
+     "preco": 69.9,
+     "img": "produtos/1339.jpg",
+     "saldo": 30,
+     "nova": 1
     },
     {
      "cod": 2084,
@@ -35181,7 +35222,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1728
+     "saldo": 1718
     },
     {
      "cod": 2896,
@@ -35264,7 +35305,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 891,
+     "saldo": 835,
      "nova": 1
     },
     {
@@ -39447,7 +39488,7 @@
      "marca": "LEO E LEO",
      "preco": 1.9,
      "img": "produtos/15333.jpg",
-     "saldo": 140,
+     "saldo": 139,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -39459,7 +39500,7 @@
      ],
      "saldo_cor": {
       "AZUL": 23,
-      "LARANJA": 23,
+      "LARANJA": 22,
       "PRETO": 22,
       "ROSA": 24,
       "ROXO": 24,
@@ -40680,7 +40721,7 @@
        "cor": "Vermelho",
        "nome": "MARCA TEXTO MASTERPRINT-VERMELHO",
        "img": "produtos/6637.jpg",
-       "saldo": 64,
+       "saldo": 62,
        "escolar": 1
       }
      ],
