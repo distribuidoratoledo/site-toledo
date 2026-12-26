@@ -525,7 +525,7 @@
        "cor": "Preta",
        "nome": "CANETA CIS SPIRO-PRETA",
        "img": "produtos/565.jpg",
-       "saldo": 127,
+       "saldo": 123,
        "nova": 1,
        "escolar": 1
       },
@@ -2170,7 +2170,7 @@
      "marca": "COMPACTOR",
      "preco": 16.9,
      "img": "produtos/14370.jpg",
-     "saldo": 44,
+     "saldo": 43,
      "nova": 1,
      "escolar": 1
     },
@@ -3389,7 +3389,7 @@
      "marca": "MAPED",
      "preco": 1.9,
      "img": "produtos/4376.jpg",
-     "saldo": 276,
+     "saldo": 275,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -3398,7 +3398,7 @@
      ],
      "saldo_cor": {
       "AZUL": 93,
-      "LILAS": 93,
+      "LILAS": 92,
       "SALMÃO": 90
      },
      "escolar": 1
@@ -3628,14 +3628,14 @@
      "marca": "FABER",
      "preco": 2.0,
      "img": "produtos/3507.jpg",
-     "saldo": 62,
+     "saldo": 61,
      "cores": [
       {
        "cod": 3507,
        "cor": "Lilas",
        "nome": "LAPIS FABER GRIP-LILAS",
        "img": "produtos/3507.jpg",
-       "saldo": 62,
+       "saldo": 61,
        "escolar": 1
       },
       {
@@ -4397,7 +4397,7 @@
        "cor": "Preto",
        "nome": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
        "img": "produtos/9405.jpg",
-       "saldo": 316,
+       "saldo": 315,
        "nova": 1,
        "escolar": 1
       }
@@ -4916,7 +4916,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/14690.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -4926,7 +4926,7 @@
      ],
      "saldo_cor": {
       "AZUL": 4,
-      "LILAS": 3,
+      "LILAS": 2,
       "ROSA": 3,
       "VERDE-ÁGUA": 6
      },
@@ -5113,7 +5113,7 @@
      "marca": "TRIS",
      "preco": 8.9,
      "img": "produtos/14544.jpg",
-     "saldo": 22,
+     "saldo": 20,
      "nova": 1,
      "controle": [
       "LILAS",
@@ -5123,9 +5123,9 @@
      ],
      "saldo_cor": {
       "LILAS": 4,
-      "ROSA": 4,
+      "ROSA": 3,
       "SALMÃO": 6,
-      "VERDE": 8
+      "VERDE": 7
      },
      "escolar": 1
     },
@@ -5447,7 +5447,7 @@
      "marca": "MERCUR",
      "preco": 2.9,
      "img": "produtos/14519.jpg",
-     "saldo": 128,
+     "saldo": 126,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -5458,7 +5458,7 @@
      "saldo_cor": {
       "AZUL": 33,
       "ROSA": 30,
-      "ROXO": 34,
+      "ROXO": 32,
       "VERDE-ÁGUA": 31
      },
      "escolar": 1
@@ -5815,7 +5815,7 @@
      "marca": "TILIBRA",
      "preco": 24.9,
      "img": "produtos/6215.jpg",
-     "saldo": 32,
+     "saldo": 31,
      "escolar": 1
     },
     {
@@ -7579,7 +7579,7 @@
      "marca": "CREDEAL",
      "preco": 9.9,
      "img": "produtos/9331.jpg",
-     "saldo": 600,
+     "saldo": 598,
      "nova": 1,
      "escolar": 1
     },
@@ -7673,7 +7673,7 @@
      "marca": "SD",
      "preco": 37.9,
      "img": "produtos/15506.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "escolar": 1
     },
     {
@@ -10895,7 +10895,7 @@
      "marca": "TILIBRA",
      "preco": 18.9,
      "img": "produtos/12800.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1,
      "escolar": 1
     },
@@ -13468,7 +13468,7 @@
      "marca": "MAXCRIL",
      "preco": 2.9,
      "img": "produtos/7498.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "escolar": 1
     },
     {
@@ -13653,7 +13653,7 @@
      "marca": "ACRIMET",
      "preco": 7.9,
      "img": "produtos/3714.jpg",
-     "saldo": 44,
+     "saldo": 43,
      "escolar": 1
     },
     {
@@ -13809,15 +13809,6 @@
      "img": "produtos/12290.jpg",
      "saldo": 18,
      "nova": 1,
-     "escolar": 1
-    },
-    {
-     "cod": 12303,
-     "nome": "CORRETIVO FITA 10M-MOLIN (STITCH E ANGEL)",
-     "marca": "MOLIN",
-     "preco": 16.9,
-     "img": "produtos/12303.jpg",
-     "saldo": 1,
      "escolar": 1
     },
     {
@@ -15412,7 +15403,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 667,
+     "saldo": 666,
      "nova": 1,
      "escolar": 1
     },
@@ -15571,7 +15562,7 @@
      "marca": "MASTERPRIN",
      "preco": 29.9,
      "img": "produtos/2100.jpg",
-     "saldo": 339,
+     "saldo": 338,
      "nova": 1
     },
     {
@@ -20054,7 +20045,7 @@
        "cor": "Fume",
        "nome": "PASTA PP 1CM-FUME",
        "img": "produtos/6797.jpg",
-       "saldo": 91,
+       "saldo": 90,
        "nova": 1,
        "escolar": 1
       }
@@ -23059,7 +23050,7 @@
      "marca": "LUXCEL",
      "preco": 340.9,
      "img": "produtos/14978.jpg",
-     "saldo": 12,
+     "saldo": 11,
      "nova": 1,
      "escolar": 1
     },
@@ -24819,15 +24810,6 @@
      "escolar": 1
     },
     {
-     "cod": 13446,
-     "nome": "ESTOJO LUXCEL 1F-UP4YOU TURQUESA (ET49665UP-TQ)",
-     "marca": "LUXCEL",
-     "preco": 73.9,
-     "img": "produtos/13446.jpg",
-     "saldo": 1,
-     "escolar": 1
-    },
-    {
      "cod": 13650,
      "nome": "ESTOJO LUXCEL 2F-PATRULHA CANINA AZUL (EI42034PA-AZ)",
      "marca": "LUXCEL",
@@ -25602,7 +25584,7 @@
      "marca": "LUXCEL",
      "preco": 94.9,
      "img": "produtos/14960.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -25611,7 +25593,7 @@
      "marca": "LUXCEL",
      "preco": 81.9,
      "img": "produtos/12508.jpg",
-     "saldo": 2
+     "saldo": 1
     },
     {
      "cod": 15165,
@@ -26899,7 +26881,7 @@
        "cor": "Rosa",
        "nome": "POST-IT 76X76 C/100 ROSA",
        "img": "produtos/6621.jpg",
-       "saldo": 33
+       "saldo": 32
       },
       {
        "cod": 6622,
@@ -29610,7 +29592,7 @@
      "marca": "LEO E LEO",
      "preco": 11.9,
      "img": "produtos/15090.jpg",
-     "saldo": 68,
+     "saldo": 67,
      "nova": 1
     },
     {
@@ -30438,7 +30420,7 @@
      "marca": "",
      "preco": 25.9,
      "img": "produtos/3772.jpg",
-     "saldo": 48
+     "saldo": 46
     },
     {
      "cod": 179,
@@ -30992,7 +30974,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 55,
+     "saldo": 45,
      "nova": 1
     },
     {
@@ -33078,7 +33060,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/654.jpg",
-     "saldo": 51,
+     "saldo": 41,
      "nova": 1
     },
     {
@@ -33372,7 +33354,7 @@
      "marca": "DECOPLAST",
      "preco": 92.9,
      "img": "produtos/1452.jpg",
-     "saldo": 14
+     "saldo": 13
     },
     {
      "cod": 14933,
@@ -34376,7 +34358,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 1825,
+     "saldo": 1805,
      "nova": 1
     },
     {
@@ -35255,7 +35237,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 407
+     "saldo": 406
     },
     {
      "cod": 2900,
@@ -38001,7 +37983,7 @@
      "marca": "-",
      "preco": 23.9,
      "img": "produtos/2668.jpg",
-     "saldo": 25,
+     "saldo": 24,
      "nova": 1
     },
     {
@@ -39175,7 +39157,7 @@
      "marca": "ACRILEX",
      "preco": 5.9,
      "img": "produtos/14628.jpg",
-     "saldo": 33,
+     "saldo": 32,
      "nova": 1,
      "controle": [
       "ROSA",
@@ -39183,7 +39165,7 @@
      ],
      "saldo_cor": {
       "ROSA": 17,
-      "ROXO": 16
+      "ROXO": 15
      },
      "escolar": 1
     },
@@ -39488,7 +39470,7 @@
      "marca": "LEO E LEO",
      "preco": 1.9,
      "img": "produtos/15333.jpg",
-     "saldo": 139,
+     "saldo": 138,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -39499,7 +39481,7 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "AZUL": 23,
+      "AZUL": 22,
       "LARANJA": 22,
       "PRETO": 22,
       "ROSA": 24,
@@ -40042,7 +40024,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14608.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1,
      "controle": [
       "AZUL",
