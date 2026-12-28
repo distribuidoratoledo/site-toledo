@@ -14051,7 +14051,7 @@
      "marca": "ACC",
      "preco": 13.9,
      "img": "produtos/1536.jpg",
-     "saldo": 192,
+     "saldo": 189,
      "nova": 1
     },
     {
@@ -24362,11 +24362,11 @@
      "escolar": 1
     },
     {
-     "cod": 10719,
-     "nome": "ESTOJO DAC 2F-PRINCESAS",
+     "cod": 15665,
+     "nome": "ESTOJO DAC 2F-PRINCESAS (BLACK)",
      "marca": "DAC",
      "preco": 54.9,
-     "img": "produtos/10719.jpg",
+     "img": "produtos/15665.jpg",
      "saldo": 1,
      "escolar": 1
     },
@@ -24454,8 +24454,17 @@
      "marca": "DAC",
      "preco": 59.9,
      "img": "produtos/8207.jpg",
-     "saldo": 10,
+     "saldo": 8,
      "nova": 1,
+     "escolar": 1
+    },
+    {
+     "cod": 15664,
+     "nome": "ESTOJO DAC 3F-PATRULHA CANINA MASCULINA (BLACK)",
+     "marca": "DAC",
+     "preco": 59.9,
+     "img": "produtos/15664.jpg",
+     "saldo": 2,
      "escolar": 1
     },
     {
@@ -24775,20 +24784,29 @@
     },
     {
      "cod": 15650,
-     "nome": "ESTOJO LUXCEL 2F-PATRULHA CANINA AZUL (BLACK)",
+     "nome": "ESTOJO LUXCEL 2F-PATRULHA CANINA (BLACK)",
      "marca": "LUXCEL",
      "preco": 61.9,
      "img": "produtos/15650.jpg",
      "saldo": 3,
-     "escolar": 1
-    },
-    {
-     "cod": 13651,
-     "nome": "ESTOJO LUXCEL 2F-PATRULHA CANINA ROSA (EI42034PA-RA)",
-     "marca": "LUXCEL",
-     "preco": 61.9,
-     "img": "produtos/13651.jpg",
-     "saldo": 1,
+     "cores": [
+      {
+       "cod": 15650,
+       "cor": "Azul",
+       "nome": "ESTOJO LUXCEL 2F-PATRULHA CANINA AZUL (BLACK)",
+       "img": "produtos/15650.jpg",
+       "saldo": 3,
+       "escolar": 1
+      },
+      {
+       "cod": 15669,
+       "cor": "Rosa",
+       "nome": "ESTOJO LUXCEL 2F-PATRULHA CANINA ROSA (BLACK)",
+       "img": "produtos/15669.jpg",
+       "saldo": 1,
+       "escolar": 1
+      }
+     ],
      "escolar": 1
     },
     {
@@ -24860,11 +24878,29 @@
     },
     {
      "cod": 15657,
-     "nome": "ESTOJO LUXCEL 3F-STITCH PRETO (BLACK)",
+     "nome": "ESTOJO LUXCEL 3F-STITCH (BLACK)",
      "marca": "LUXCEL",
      "preco": 74.9,
      "img": "produtos/15657.jpg",
      "saldo": 5,
+     "cores": [
+      {
+       "cod": 15657,
+       "cor": "Preto",
+       "nome": "ESTOJO LUXCEL 3F-STITCH PRETO (BLACK)",
+       "img": "produtos/15657.jpg",
+       "saldo": 5,
+       "escolar": 1
+      },
+      {
+       "cod": 15670,
+       "cor": "Turquesa",
+       "nome": "ESTOJO LUXCEL 3F-STITCH TURQUESA (BLACK)",
+       "img": "produtos/15670.jpg",
+       "saldo": 1,
+       "escolar": 1
+      }
+     ],
      "escolar": 1
     },
     {
@@ -24882,15 +24918,6 @@
      "marca": "LUXCEL",
      "preco": 79.9,
      "img": "produtos/12868.jpg",
-     "saldo": 1,
-     "escolar": 1
-    },
-    {
-     "cod": 12424,
-     "nome": "ESTOJO LUXCEL 3F-STITCH TURQUESA (ET50085SC-TQ)",
-     "marca": "LUXCEL",
-     "preco": 74.9,
-     "img": "produtos/12424.jpg",
      "saldo": 1,
      "escolar": 1
     },
@@ -25009,11 +25036,11 @@
      "escolar": 1
     },
     {
-     "cod": 13112,
-     "nome": "ESTOJO SD 1F-LAVENDER",
+     "cod": 15667,
+     "nome": "ESTOJO SD 1F-LAVENDER (BLACK)",
      "marca": "SD",
      "preco": 19.9,
-     "img": "produtos/13112.jpg",
+     "img": "produtos/15667.jpg",
      "saldo": 1,
      "escolar": 1
     },
@@ -25220,11 +25247,11 @@
      "escolar": 1
     },
     {
-     "cod": 13312,
-     "nome": "ESTOJO XERYUS 2F-ESPORTIVO DC PRETO",
+     "cod": 15666,
+     "nome": "ESTOJO XERYUS 2F-ESPORTIVO DC PRETO (BLACK)",
      "marca": "XERYUS",
      "preco": 69.9,
-     "img": "produtos/13312.jpg",
+     "img": "produtos/15666.jpg",
      "saldo": 1,
      "escolar": 1
     },
@@ -25265,11 +25292,11 @@
      "escolar": 1
     },
     {
-     "cod": 13327,
-     "nome": "ESTOJO XERYUS 2F-UTILITY GEOMETRICO",
+     "cod": 15668,
+     "nome": "ESTOJO XERYUS 2F-UTILITY GEOMETRICO (BLACK)",
      "marca": "XERYUS",
      "preco": 37.9,
-     "img": "produtos/13327.jpg",
+     "img": "produtos/15668.jpg",
      "saldo": 1,
      "escolar": 1
     }
@@ -30922,7 +30949,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 23,
+     "saldo": 22,
      "nova": 1
     },
     {
@@ -31025,7 +31052,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 152,
+     "saldo": 151,
      "nova": 1
     },
     {
@@ -31034,7 +31061,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1240,
+     "saldo": 1239,
      "nova": 1
     },
     {
@@ -31189,7 +31216,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 613,
+     "saldo": 612,
      "nova": 1,
      "escolar": 1
     },
@@ -32492,14 +32519,6 @@
      "img": "produtos/4322.jpg",
      "saldo": 21,
      "nova": 1
-    },
-    {
-     "cod": 6100,
-     "nome": "FORMA PIZZA PAPEL 35 C/25 (ACOPLADA)",
-     "marca": "",
-     "preco": 28.9,
-     "img": "produtos/6100.jpg",
-     "saldo": 1
     },
     {
      "cod": 5063,
@@ -34362,7 +34381,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2839.jpg",
-     "saldo": 336,
+     "saldo": 316,
      "un": "KG"
     },
     {
@@ -34672,7 +34691,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 38,
+     "saldo": 36,
      "nova": 1
     }
    ]
@@ -35143,7 +35162,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1692
+     "saldo": 1691
     },
     {
      "cod": 2896,
@@ -35262,7 +35281,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 603,
+     "saldo": 573,
      "nova": 1
     },
     {
