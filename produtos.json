@@ -57,14 +57,14 @@
      "marca": "BIC",
      "preco": 3.9,
      "img": "produtos/3794.jpg",
-     "saldo": 21,
+     "saldo": 28,
      "cores": [
       {
        "cod": 3794,
        "cor": "Azul",
        "nome": "CANETA BIC BOLD 1.6-AZUL",
        "img": "produtos/3794.jpg",
-       "saldo": 21,
+       "saldo": 28,
        "nova": 1,
        "escolar": 1
       },
@@ -1913,7 +1913,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/625.jpg",
-     "saldo": 34,
+     "saldo": 31,
      "escolar": 1
     },
     {
@@ -4452,14 +4452,14 @@
      "marca": "PILOT",
      "preco": 6.9,
      "img": "produtos/2656.jpg",
-     "saldo": 94,
+     "saldo": 91,
      "cores": [
       {
        "cod": 2656,
        "cor": "Azul",
        "nome": "RETRO 2.0 PILOT-AZUL",
        "img": "produtos/2656.jpg",
-       "saldo": 94,
+       "saldo": 91,
        "nova": 1,
        "escolar": 1
       },
@@ -4468,7 +4468,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 97,
+       "saldo": 94,
        "nova": 1,
        "escolar": 1
       },
@@ -5850,7 +5850,7 @@
      "marca": "TILIBRA",
      "preco": 89.9,
      "img": "produtos/4955.jpg",
-     "saldo": 15
+     "saldo": 14
     },
     {
      "cod": 14274,
@@ -7160,16 +7160,7 @@
      "marca": "SD",
      "preco": 37.9,
      "img": "produtos/15454.jpg",
-     "saldo": 4,
-     "escolar": 1
-    },
-    {
-     "cod": 15492,
-     "nome": "CADERNO 15X1-BLESSED (BLACK)",
-     "marca": "PAULISTA",
-     "preco": 29.9,
-     "img": "produtos/15492.jpg",
-     "saldo": 1,
+     "saldo": 3,
      "escolar": 1
     },
     {
@@ -8354,7 +8345,7 @@
      "marca": "SD",
      "preco": 49.9,
      "img": "produtos/15519.jpg",
-     "saldo": 6,
+     "saldo": 5,
      "escolar": 1
     },
     {
@@ -8413,7 +8404,7 @@
      "marca": "PAULISTA",
      "preco": 39.9,
      "img": "produtos/15545.jpg",
-     "saldo": 4,
+     "saldo": 2,
      "escolar": 1
     },
     {
@@ -8445,21 +8436,12 @@
      "escolar": 1
     },
     {
-     "cod": 15496,
-     "nome": "CADERNO 20X1-LOVE (BLACK)",
-     "marca": "PAULISTA",
-     "preco": 34.9,
-     "img": "produtos/15496.jpg",
-     "saldo": 1,
-     "escolar": 1
-    },
-    {
      "cod": 15481,
      "nome": "CADERNO 20X1-LOVEPET (BLACK)",
      "marca": "PAULISTA",
      "preco": 39.9,
      "img": "produtos/15481.jpg",
-     "saldo": 14,
+     "saldo": 11,
      "escolar": 1
     },
     {
@@ -14566,7 +14548,7 @@
      "marca": "CIS",
      "preco": 1.0,
      "img": "produtos/674.jpg",
-     "saldo": 333,
+     "saldo": 323,
      "nova": 1
     },
     {
@@ -15355,7 +15337,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 538,
+     "saldo": 537,
      "nova": 1,
      "escolar": 1
     },
@@ -15385,7 +15367,7 @@
      "marca": "CHAMEX",
      "preco": 35.9,
      "img": "produtos/2015.jpg",
-     "saldo": 22,
+     "saldo": 12,
      "nova": 1
     },
     {
@@ -20531,7 +20513,7 @@
      "marca": "MP",
      "preco": 42.9,
      "img": "produtos/4919.jpg",
-     "saldo": 9
+     "saldo": 10
     },
     {
      "cod": 4920,
@@ -24922,6 +24904,15 @@
      "escolar": 1
     },
     {
+     "cod": 15673,
+     "nome": "ESTOJO LUXCEL BOX-BARBIE ROSA (BLACK)",
+     "marca": "LUXCEL",
+     "preco": 96.9,
+     "img": "produtos/15673.jpg",
+     "saldo": 1,
+     "escolar": 1
+    },
+    {
      "cod": 13387,
      "nome": "ESTOJO LUXCEL BOX-BARBIE ROXO (EI42654BB-RX)",
      "marca": "LUXCEL",
@@ -24931,21 +24922,30 @@
      "escolar": 1
     },
     {
-     "cod": 12799,
-     "nome": "ESTOJO LUXCEL BOX-SONIC AZUL (ET49834SO-AZ)",
+     "cod": 15678,
+     "nome": "ESTOJO LUXCEL BOX-SONIC (BLACK)",
      "marca": "LUXCEL",
      "preco": 97.9,
-     "img": "produtos/12799.jpg",
+     "img": "produtos/15678.jpg",
      "saldo": 1,
-     "escolar": 1
-    },
-    {
-     "cod": 12816,
-     "nome": "ESTOJO LUXCEL BOX-SONIC PRETO (ET49834SO-PT)",
-     "marca": "LUXCEL",
-     "preco": 97.9,
-     "img": "produtos/12816.jpg",
-     "saldo": 1,
+     "cores": [
+      {
+       "cod": 15678,
+       "cor": "Azul",
+       "nome": "ESTOJO LUXCEL BOX-SONIC AZUL (BLACK)",
+       "img": "produtos/15678.jpg",
+       "saldo": 1,
+       "escolar": 1
+      },
+      {
+       "cod": 15675,
+       "cor": "Preto",
+       "nome": "ESTOJO LUXCEL BOX-SONIC PRETO (BLACK)",
+       "img": "produtos/15675.jpg",
+       "saldo": 1,
+       "escolar": 1
+      }
+     ],
      "escolar": 1
     },
     {
@@ -25018,20 +25018,38 @@
      "escolar": 1
     },
     {
-     "cod": 8024,
-     "nome": "ESTOJO MT BOX-PATRULHA CANINA ROSA",
+     "cod": 15672,
+     "nome": "ESTOJO MT BOX-PATRULHA CANINA (BLACK)",
      "marca": "MT KIDS",
      "preco": 59.9,
-     "img": "produtos/8024.jpg",
+     "img": "produtos/15672.jpg",
      "saldo": 1,
+     "cores": [
+      {
+       "cod": 15672,
+       "cor": "Azul",
+       "nome": "ESTOJO MT BOX-PATRULHA CANINA AZUL (BLACK)",
+       "img": "produtos/15672.jpg",
+       "saldo": 1,
+       "escolar": 1
+      },
+      {
+       "cod": 15676,
+       "cor": "Rosa",
+       "nome": "ESTOJO MT BOX-PATRULHA CANINA ROSA (BLACK)",
+       "img": "produtos/15676.jpg",
+       "saldo": 1,
+       "escolar": 1
+      }
+     ],
      "escolar": 1
     },
     {
-     "cod": 10869,
-     "nome": "ESTOJO MT BOX-STITCH LILAS",
+     "cod": 15677,
+     "nome": "ESTOJO MT BOX-STITCH LILAS (BLACK)",
      "marca": "MT KIDS",
      "preco": 59.9,
-     "img": "produtos/10869.jpg",
+     "img": "produtos/15677.jpg",
      "saldo": 1,
      "escolar": 1
     },
@@ -25274,11 +25292,11 @@
      "escolar": 1
     },
     {
-     "cod": 13314,
-     "nome": "ESTOJO XERYUS 2F-PRINCESAS",
+     "cod": 15671,
+     "nome": "ESTOJO XERYUS 2F-PRINCESAS (BLACK)",
      "marca": "XERYUS",
      "preco": 56.9,
-     "img": "produtos/13314.jpg",
+     "img": "produtos/15671.jpg",
      "saldo": 1,
      "escolar": 1
     },
@@ -25967,7 +25985,7 @@
      "marca": "",
      "preco": 0.1,
      "img": "produtos/1065.jpg",
-     "saldo": 41073,
+     "saldo": 41023,
      "nova": 1
     },
     {
@@ -29912,7 +29930,7 @@
      "marca": "",
      "preco": 29.9,
      "img": "produtos/6936.jpg",
-     "saldo": 77,
+     "saldo": 76,
      "nova": 1
     }
    ]
@@ -29971,7 +29989,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 2542,
+     "saldo": 2517,
      "nova": 1
     },
     {
@@ -31761,7 +31779,7 @@
      "marca": "",
      "preco": 2.5,
      "img": "produtos/1411.jpg",
-     "saldo": 211,
+     "saldo": 141,
      "nova": 1
     },
     {
@@ -34334,7 +34352,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/2826.jpg",
-     "saldo": 194,
+     "saldo": 193,
      "nova": 1
     },
     {
@@ -34642,7 +34660,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 29,
+     "saldo": 27,
      "un": "KG",
      "nova": 1
     },
@@ -34945,7 +34963,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 18192,
+     "saldo": 17892,
      "un": "MT",
      "nova": 1
     },
@@ -35281,7 +35299,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 573,
+     "saldo": 513,
      "nova": 1
     },
     {
@@ -40611,14 +40629,14 @@
      "marca": "MASTERPRIN",
      "preco": 2.0,
      "img": "produtos/6050.jpg",
-     "saldo": 82,
+     "saldo": 79,
      "cores": [
       {
        "cod": 6050,
        "cor": "Amarelo",
        "nome": "MARCA TEXTO MASTERPRINT-AMARELO",
        "img": "produtos/6050.jpg",
-       "saldo": 82,
+       "saldo": 79,
        "nova": 1,
        "escolar": 1
       },
@@ -40644,7 +40662,7 @@
        "cor": "Rosa",
        "nome": "MARCA TEXTO MASTERPRINT-ROSA",
        "img": "produtos/6053.jpg",
-       "saldo": 189,
+       "saldo": 186,
        "nova": 1,
        "escolar": 1
       },
