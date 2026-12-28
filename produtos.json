@@ -52,22 +52,13 @@
      "escolar": 1
     },
     {
-     "cod": 3794,
+     "cod": 550,
      "nome": "CANETA BIC BOLD 1.6",
      "marca": "BIC",
      "preco": 3.9,
-     "img": "produtos/3794.jpg",
-     "saldo": 28,
+     "img": "produtos/550.jpg",
+     "saldo": 30,
      "cores": [
-      {
-       "cod": 3794,
-       "cor": "Azul",
-       "nome": "CANETA BIC BOLD 1.6-AZUL",
-       "img": "produtos/3794.jpg",
-       "saldo": 28,
-       "nova": 1,
-       "escolar": 1
-      },
       {
        "cod": 550,
        "cor": "Preta",
@@ -1191,14 +1182,14 @@
      "marca": "MOLIN",
      "preco": 9.5,
      "img": "produtos/572.jpg",
-     "saldo": 14,
+     "saldo": 13,
      "cores": [
       {
        "cod": 572,
        "cor": "Branca",
        "nome": "CANETA GEL/CONVITE MOLIN-BRANCA",
        "img": "produtos/572.jpg",
-       "saldo": 14,
+       "saldo": 13,
        "nova": 1,
        "escolar": 1
       },
@@ -2170,7 +2161,7 @@
      "marca": "COMPACTOR",
      "preco": 16.9,
      "img": "produtos/14370.jpg",
-     "saldo": 43,
+     "saldo": 42,
      "nova": 1,
      "escolar": 1
     },
@@ -3284,7 +3275,7 @@
      "marca": "MAPED",
      "preco": 1.5,
      "img": "produtos/11566.jpg",
-     "saldo": 181,
+     "saldo": 180,
      "nova": 1,
      "escolar": 1
     },
@@ -5568,7 +5559,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/7907.jpg",
-     "saldo": 377,
+     "saldo": 376,
      "nova": 1,
      "escolar": 1
     },
@@ -8867,7 +8858,7 @@
      "marca": "TILIBRA",
      "preco": 18.9,
      "img": "produtos/14765.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1,
      "escolar": 1
     },
@@ -8893,7 +8884,7 @@
        "cor": "Azul",
        "nome": "CADERNO CD 48F CREDEAL (AZUL)",
        "img": "produtos/12408.jpg",
-       "saldo": 74,
+       "saldo": 73,
        "nova": 1,
        "escolar": 1
       },
@@ -8943,14 +8934,14 @@
      "marca": "SAO DOMING",
      "preco": 9.9,
      "img": "produtos/11342.jpg",
-     "saldo": 169,
+     "saldo": 168,
      "cores": [
       {
        "cod": 11342,
        "cor": "Azul",
        "nome": "CADERNO CD 48F S/D (AZUL)",
        "img": "produtos/11342.jpg",
-       "saldo": 169,
+       "saldo": 168,
        "escolar": 1
       },
       {
@@ -9008,14 +8999,14 @@
      "marca": "TILIBRA",
      "preco": 13.9,
      "img": "produtos/9989.jpg",
-     "saldo": 212,
+     "saldo": 211,
      "cores": [
       {
        "cod": 9989,
        "cor": "Amarelo",
        "nome": "CADERNO CD 80F TILIBRA (AMARELO)",
        "img": "produtos/9989.jpg",
-       "saldo": 212,
+       "saldo": 211,
        "nova": 1,
        "escolar": 1
       },
@@ -9051,7 +9042,7 @@
        "cor": "Vermelho",
        "nome": "CADERNO CD 80F TILIBRA (VERMELHO)",
        "img": "produtos/400.jpg",
-       "saldo": 169,
+       "saldo": 168,
        "nova": 1,
        "escolar": 1
       }
@@ -9848,7 +9839,7 @@
        "cor": "Azul",
        "nome": "CADERNO CD 96F TILIBRA (AZUL)",
        "img": "produtos/398.jpg",
-       "saldo": 13,
+       "saldo": 10,
        "nova": 1,
        "escolar": 1
       },
@@ -9896,7 +9887,7 @@
        "cor": "Rosa",
        "nome": "CADERNO CD 96F TILIBRA (ROSA)",
        "img": "produtos/14761.jpg",
-       "saldo": 83,
+       "saldo": 81,
        "nova": 1,
        "escolar": 1
       },
@@ -9905,7 +9896,7 @@
        "cor": "Roxo",
        "nome": "CADERNO CD 96F TILIBRA (ROXO)",
        "img": "produtos/14762.jpg",
-       "saldo": 94,
+       "saldo": 92,
        "nova": 1,
        "escolar": 1
       }
@@ -10326,7 +10317,7 @@
      "marca": "SD",
      "preco": 25.9,
      "img": "produtos/12968.jpg",
-     "saldo": 33,
+     "saldo": 32,
      "escolar": 1
     },
     {
@@ -10741,7 +10732,7 @@
      "marca": "TILIBRA",
      "preco": 29.9,
      "img": "produtos/5670.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1,
      "escolar": 1
     },
@@ -10887,7 +10878,7 @@
      "marca": "TILIBRA",
      "preco": 11.9,
      "img": "produtos/5855.jpg",
-     "saldo": 106,
+     "saldo": 104,
      "nova": 1,
      "escolar": 1
     },
@@ -12132,7 +12123,7 @@
      "marca": "MARIPEL",
      "preco": 4.9,
      "img": "produtos/11622.jpg",
-     "saldo": 42,
+     "saldo": 41,
      "escolar": 1
     },
     {
@@ -13809,7 +13800,7 @@
      "marca": "MERCUR",
      "preco": 9.9,
      "img": "produtos/14525.jpg",
-     "saldo": 140,
+     "saldo": 139,
      "nova": 1,
      "escolar": 1
     },
@@ -15376,7 +15367,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 596,
+     "saldo": 587,
      "nova": 1,
      "escolar": 1
     },
@@ -15453,7 +15444,7 @@
      "marca": "CHAMEX",
      "preco": 11.9,
      "img": "produtos/2012.jpg",
-     "saldo": 57,
+     "saldo": 52,
      "nova": 1,
      "escolar": 1
     },
@@ -15525,7 +15516,7 @@
      "marca": "MASTERPRIN",
      "preco": 12.9,
      "img": "produtos/2099.jpg",
-     "saldo": 238,
+     "saldo": 237,
      "nova": 1,
      "escolar": 1
     },
@@ -17016,7 +17007,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/2954.jpg",
-     "saldo": 140,
+     "saldo": 139,
      "nova": 1,
      "escolar": 1
     },
@@ -27684,7 +27675,7 @@
      "marca": "TRIS",
      "preco": 8.9,
      "img": "produtos/12731.jpg",
-     "saldo": 60,
+     "saldo": 59,
      "nova": 1
     },
     {
@@ -32199,15 +32190,6 @@
      "saldo": 14
     },
     {
-     "cod": 2561,
-     "nome": "PRATO PAPELAO 3 C/100 (17,5CM)",
-     "marca": "PITPRATOS",
-     "preco": 25.9,
-     "img": "produtos/2561.jpg",
-     "saldo": 7,
-     "escolar": 1
-    },
-    {
      "cod": 2562,
      "nome": "PRATO PAPELAO 4 C/100 (20CM)",
      "marca": "PITPRATOS",
@@ -34330,15 +34312,6 @@
      "nova": 1
     },
     {
-     "cod": 10972,
-     "nome": "SACOLA BRANCA 38X48 C/100",
-     "marca": "ECO",
-     "preco": 6.9,
-     "img": "produtos/10972.jpg",
-     "saldo": 91,
-     "nova": 1
-    },
-    {
      "cod": 2826,
      "nome": "SACOLA BRANCA 42X52/43X55 C/100",
      "marca": "",
@@ -34662,7 +34635,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 33,
+     "saldo": 0,
      "un": "KG",
      "nova": 1
     },
