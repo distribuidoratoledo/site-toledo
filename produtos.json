@@ -57,14 +57,14 @@
      "marca": "BIC",
      "preco": 3.9,
      "img": "produtos/3794.jpg",
-     "saldo": 28,
+     "saldo": 21,
      "cores": [
       {
        "cod": 3794,
        "cor": "Azul",
        "nome": "CANETA BIC BOLD 1.6-AZUL",
        "img": "produtos/3794.jpg",
-       "saldo": 28,
+       "saldo": 21,
        "nova": 1,
        "escolar": 1
       },
@@ -82,7 +82,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC BOLD 1.6-VERMELHA",
        "img": "produtos/551.jpg",
-       "saldo": 51,
+       "saldo": 44,
        "nova": 1,
        "escolar": 1
       }
@@ -500,7 +500,7 @@
        "cor": "Azul Escuro",
        "nome": "CANETA CIS SPIRO-AZUL ESCURO",
        "img": "produtos/562.jpg",
-       "saldo": 91,
+       "saldo": 89,
        "nova": 1,
        "escolar": 1
       },
@@ -551,7 +551,7 @@
        "cor": "Vermelha",
        "nome": "CANETA CIS SPIRO-VERMELHA",
        "img": "produtos/568.jpg",
-       "saldo": 23,
+       "saldo": 21,
        "escolar": 1
       }
      ],
@@ -3168,7 +3168,7 @@
      "marca": "FABER",
      "preco": 1.5,
      "img": "produtos/4122.jpg",
-     "saldo": 2135,
+     "saldo": 2132,
      "nova": 1,
      "escolar": 1
     },
@@ -11990,7 +11990,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/3443.jpg",
-     "saldo": 31
+     "saldo": 28
     },
     {
      "cod": 2664,
@@ -12273,7 +12273,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/832.jpg",
-     "saldo": 79,
+     "saldo": 78,
      "nova": 1,
      "escolar": 1
     },
@@ -12710,7 +12710,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 348,
+     "saldo": 343,
      "nova": 1
     },
     {
@@ -12999,7 +12999,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3064,
+     "saldo": 3063,
      "nova": 1,
      "escolar": 1
     },
@@ -13932,7 +13932,7 @@
      "marca": "MERCUR",
      "preco": 12.9,
      "img": "produtos/2618.jpg",
-     "saldo": 312,
+     "saldo": 297,
      "nova": 1,
      "escolar": 1
     }
@@ -14095,7 +14095,7 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6612.jpg",
-     "saldo": 322,
+     "saldo": 318,
      "nova": 1
     },
     {
@@ -15403,7 +15403,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 629,
+     "saldo": 599,
      "nova": 1,
      "escolar": 1
     },
@@ -15773,7 +15773,7 @@
      "marca": "VMP",
      "preco": 0.8,
      "img": "produtos/2142.jpg",
-     "saldo": 45,
+     "saldo": 41,
      "nova": 1,
      "escolar": 1
     },
@@ -21373,7 +21373,7 @@
        "cor": "Azul Claro / Bebe",
        "nome": "EVA LISO-AZUL CLARO/BEBE",
        "img": "produtos/1230.jpg",
-       "saldo": 207,
+       "saldo": 204,
        "escolar": 1
       },
       {
@@ -21381,7 +21381,7 @@
        "cor": "Azul Escuro",
        "nome": "EVA LISO-AZUL ESCURO",
        "img": "produtos/1231.jpg",
-       "saldo": 65,
+       "saldo": 62,
        "escolar": 1
       },
       {
@@ -21413,7 +21413,7 @@
        "cor": "Branco",
        "nome": "EVA LISO-BRANCO",
        "img": "produtos/1233.jpg",
-       "saldo": 180,
+       "saldo": 173,
        "nova": 1,
        "escolar": 1
       },
@@ -24274,20 +24274,20 @@
      "escolar": 1
     },
     {
-     "cod": 10675,
-     "nome": "ESTOJO DAC 1F-PRINCESAS (GG)",
+     "cod": 15648,
+     "nome": "ESTOJO DAC 1F-PRINCESAS (GG) (BLACK)",
      "marca": "DAC",
      "preco": 49.9,
-     "img": "produtos/10675.jpg",
+     "img": "produtos/15648.jpg",
      "saldo": 3,
      "escolar": 1
     },
     {
-     "cod": 12535,
-     "nome": "ESTOJO DAC 1F-ROSTINHO STITCH",
+     "cod": 15647,
+     "nome": "ESTOJO DAC 1F-ROSTINHO STITCH (BLACK)",
      "marca": "DAC",
      "preco": 62.9,
-     "img": "produtos/12535.jpg",
+     "img": "produtos/15647.jpg",
      "saldo": 1,
      "escolar": 1
     },
@@ -24449,11 +24449,11 @@
      "escolar": 1
     },
     {
-     "cod": 8206,
-     "nome": "ESTOJO DAC 3F-PATRULHA CANINA FEMININA",
+     "cod": 15651,
+     "nome": "ESTOJO DAC 3F-PATRULHA CANINA FEMININA (BLACK)",
      "marca": "DAC",
      "preco": 72.9,
-     "img": "produtos/8206.jpg",
+     "img": "produtos/15651.jpg",
      "saldo": 12,
      "escolar": 1
     },
@@ -24604,20 +24604,20 @@
      "escolar": 1
     },
     {
-     "cod": 12532,
-     "nome": "ESTOJO DAC BOX-MINNIE",
+     "cod": 15652,
+     "nome": "ESTOJO DAC BOX-MINNIE (BLACK)",
      "marca": "DAC",
      "preco": 89.9,
-     "img": "produtos/12532.jpg",
+     "img": "produtos/15652.jpg",
      "saldo": 2,
      "escolar": 1
     },
     {
-     "cod": 10782,
-     "nome": "ESTOJO DAC BOX-POOH",
+     "cod": 15646,
+     "nome": "ESTOJO DAC BOX-POOH (BLACK)",
      "marca": "DAC",
      "preco": 99.9,
-     "img": "produtos/10782.jpg",
+     "img": "produtos/15646.jpg",
      "saldo": 2,
      "escolar": 1
     },
@@ -24783,11 +24783,11 @@
      "escolar": 1
     },
     {
-     "cod": 13650,
-     "nome": "ESTOJO LUXCEL 2F-PATRULHA CANINA AZUL (EI42034PA-AZ)",
+     "cod": 15650,
+     "nome": "ESTOJO LUXCEL 2F-PATRULHA CANINA AZUL (EI42034PA-AZ) (BLACK)",
      "marca": "LUXCEL",
      "preco": 61.9,
-     "img": "produtos/13650.jpg",
+     "img": "produtos/15650.jpg",
      "saldo": 3,
      "escolar": 1
     },
@@ -24877,11 +24877,11 @@
      "escolar": 1
     },
     {
-     "cod": 12867,
-     "nome": "ESTOJO LUXCEL 3F-STITCH ROSA (ET50075SC-RA)",
+     "cod": 15649,
+     "nome": "ESTOJO LUXCEL 3F-STITCH ROSA (ET50075SC-RA) (BLACK)",
      "marca": "LUXCEL",
      "preco": 79.9,
-     "img": "produtos/12867.jpg",
+     "img": "produtos/15649.jpg",
      "saldo": 2,
      "escolar": 1
     },
@@ -26175,7 +26175,7 @@
      "marca": "SCRITY",
      "preco": 0.15,
      "img": "produtos/1098.jpg",
-     "saldo": 5423,
+     "saldo": 5413,
      "nova": 1
     },
     {
@@ -29953,7 +29953,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 2600,
+     "saldo": 2596,
      "nova": 1
     },
     {
@@ -30222,7 +30222,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14412.jpg",
-     "saldo": 426,
+     "saldo": 421,
      "nova": 1
     },
     {
@@ -30577,7 +30577,7 @@
      "marca": "ISOMAX",
      "preco": 3.9,
      "img": "produtos/9931.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 9932,
@@ -30585,7 +30585,7 @@
      "marca": "ISOMAX",
      "preco": 8.9,
      "img": "produtos/9932.jpg",
-     "saldo": 3
+     "saldo": 2
     },
     {
      "cod": 9933,
@@ -30593,7 +30593,7 @@
      "marca": "ISOMAX",
      "preco": 12.9,
      "img": "produtos/9933.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 9934,
@@ -30931,7 +30931,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 26,
+     "saldo": 24,
      "nova": 1
     },
     {
@@ -31043,7 +31043,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1254,
+     "saldo": 1248,
      "nova": 1
     },
     {
@@ -31061,7 +31061,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1183,
+     "saldo": 1177,
      "nova": 1
     },
     {
@@ -31097,7 +31097,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/3989.jpg",
-     "saldo": 25,
+     "saldo": 24,
      "nova": 1
     },
     {
@@ -31106,7 +31106,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/4129.jpg",
-     "saldo": 23,
+     "saldo": 22,
      "nova": 1
     },
     {
@@ -31457,7 +31457,7 @@
      "marca": "COPOMAIS",
      "preco": 5.9,
      "img": "produtos/14410.jpg",
-     "saldo": 406,
+     "saldo": 401,
      "nova": 1
     },
     {
@@ -32990,7 +32990,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/3301.jpg",
-     "saldo": 28,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -33008,7 +33008,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/4668.jpg",
-     "saldo": 105,
+     "saldo": 99,
      "nova": 1
     },
     {
@@ -33598,7 +33598,7 @@
      "marca": "GERAPLAST",
      "preco": 89.9,
      "img": "produtos/665.jpg",
-     "saldo": 137
+     "saldo": 134
     },
     {
      "cod": 2704,
@@ -34324,7 +34324,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/2826.jpg",
-     "saldo": 207,
+     "saldo": 206,
      "nova": 1
     },
     {
@@ -34935,7 +34935,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 18296,
+     "saldo": 18192,
      "un": "MT",
      "nova": 1
     },
@@ -36317,14 +36317,14 @@
      "marca": "EMFESTA",
      "preco": 3.9,
      "img": "produtos/1321.jpg",
-     "saldo": 32,
+     "saldo": 31,
      "cores": [
       {
        "cod": 1321,
        "cor": "Branco",
        "nome": "FITILHO 50MT BRANCO",
        "img": "produtos/1321.jpg",
-       "saldo": 32,
+       "saldo": 31,
        "nova": 1,
        "escolar": 1
       },
@@ -37052,7 +37052,7 @@
      "marca": "GERSELE",
      "preco": 0.5,
      "img": "produtos/2773.jpg",
-     "saldo": 418,
+     "saldo": 416,
      "nova": 1
     },
     {
@@ -37088,7 +37088,7 @@
      "marca": "GERSELE",
      "preco": 1.6,
      "img": "produtos/2779.jpg",
-     "saldo": 689,
+     "saldo": 688,
      "nova": 1
     },
     {
@@ -37097,7 +37097,7 @@
      "marca": "GERSELE",
      "preco": 1.9,
      "img": "produtos/2780.jpg",
-     "saldo": 617,
+     "saldo": 616,
      "nova": 1
     },
     {
@@ -37106,7 +37106,7 @@
      "marca": "GERSELE",
      "preco": 3.8,
      "img": "produtos/6912.jpg",
-     "saldo": 256,
+     "saldo": 255,
      "nova": 1
     },
     {
@@ -37360,7 +37360,7 @@
      "marca": "READY",
      "preco": 1.5,
      "img": "produtos/6323.jpg",
-     "saldo": 182
+     "saldo": 181
     },
     {
      "cod": 6851,
