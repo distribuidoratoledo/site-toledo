@@ -4221,14 +4221,14 @@
      "marca": "PILOT",
      "preco": 14.9,
      "img": "produtos/2346.jpg",
-     "saldo": 67,
+     "saldo": 66,
      "cores": [
       {
        "cod": 2346,
        "cor": "Azul",
        "nome": "PINCEL Q.BRC RECAR.PILOT-AZUL (WBM-7)",
        "img": "produtos/2346.jpg",
-       "saldo": 67,
+       "saldo": 66,
        "nova": 1
       },
       {
@@ -4251,7 +4251,7 @@
        "cor": "Vermelho",
        "nome": "PINCEL Q.BRC RECAR.PILOT-VERMELHO (WBM-7)",
        "img": "produtos/2349.jpg",
-       "saldo": 23,
+       "saldo": 22,
        "nova": 1
       }
      ],
@@ -5126,7 +5126,7 @@
      "marca": "TRIS",
      "preco": 7.9,
      "img": "produtos/14606.jpg",
-     "saldo": 16,
+     "saldo": 40,
      "nova": 1,
      "controle": [
       "LARANJA",
@@ -5714,6 +5714,16 @@
       "AZUL": 16,
       "VERMELHO": 15
      },
+     "escolar": 1
+    },
+    {
+     "cod": 15624,
+     "nome": "BORRACHA TRIS SENSE SPINNER",
+     "marca": "TRIS",
+     "preco": 6.9,
+     "img": "produtos/15624.jpg",
+     "saldo": 36,
+     "nova": 1,
      "escolar": 1
     },
     {
@@ -12294,7 +12304,7 @@
      "marca": "ACRILEX",
      "preco": 4.9,
      "img": "produtos/835.jpg",
-     "saldo": 65,
+     "saldo": 64,
      "nova": 1,
      "escolar": 1
     },
@@ -12449,7 +12459,7 @@
      "marca": "APLICOLA",
      "preco": 1.9,
      "img": "produtos/14418.jpg",
-     "saldo": 707,
+     "saldo": 706,
      "nova": 1,
      "escolar": 1
     },
@@ -12815,7 +12825,7 @@
      "marca": "ADELBRAS",
      "preco": 6.9,
      "img": "produtos/1292.jpg",
-     "saldo": 250,
+     "saldo": 249,
      "nova": 1,
      "escolar": 1
     },
@@ -12963,7 +12973,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 3008,
+     "saldo": 3003,
      "nova": 1,
      "escolar": 1
     },
@@ -13593,6 +13603,16 @@
      "escolar": 1
     },
     {
+     "cod": 15625,
+     "nome": "REGUA 30CM TRIS SENSE",
+     "marca": "TRIS",
+     "preco": 16.9,
+     "img": "produtos/15625.jpg",
+     "saldo": 12,
+     "nova": 1,
+     "escolar": 1
+    },
+    {
      "cod": 6770,
      "nome": "REGUA GEOMETRICA RETANGULAR-MAXCRIL",
      "marca": "MAXCRIL",
@@ -14050,7 +14070,7 @@
      "marca": "JOCAR",
      "preco": 4.5,
      "img": "produtos/9505.jpg",
-     "saldo": 202,
+     "saldo": 201,
      "nova": 1
     },
     {
@@ -15348,7 +15368,7 @@
      "marca": "CHAMEQUINH",
      "preco": 7.9,
      "img": "produtos/4502.jpg",
-     "saldo": 466,
+     "saldo": 465,
      "nova": 1,
      "escolar": 1
     },
@@ -15367,7 +15387,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 574,
+     "saldo": 542,
      "nova": 1,
      "escolar": 1
     },
@@ -16167,7 +16187,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/3018.jpg",
-     "saldo": 122,
+     "saldo": 121,
      "nova": 1,
      "escolar": 1
     },
@@ -16616,7 +16636,7 @@
      "marca": "TIGRE",
      "preco": 2.4,
      "img": "produtos/10999.jpg",
-     "saldo": 161,
+     "saldo": 160,
      "nova": 1,
      "escolar": 1
     },
@@ -20446,7 +20466,7 @@
      "marca": "",
      "preco": 61.9,
      "img": "produtos/2277.jpg",
-     "saldo": 1,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -21106,7 +21126,7 @@
      "marca": "TRIS",
      "preco": 4.9,
      "img": "produtos/14587.jpg",
-     "saldo": 205,
+     "saldo": 204,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -30037,7 +30057,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 688,
+     "saldo": 687,
      "nova": 1
     },
     {
@@ -30415,7 +30435,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/4618.jpg",
-     "saldo": 288,
+     "saldo": 286,
      "nova": 1
     },
     {
@@ -30433,7 +30453,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 530,
+     "saldo": 526,
      "nova": 1
     },
     {
@@ -30451,7 +30471,7 @@
      "marca": "",
      "preco": 25.9,
      "img": "produtos/3772.jpg",
-     "saldo": 38
+     "saldo": 37
     },
     {
      "cod": 179,
@@ -31282,7 +31302,7 @@
      "marca": "",
      "preco": 2.9,
      "img": "produtos/880.jpg",
-     "saldo": 196,
+     "saldo": 195,
      "nova": 1
     },
     {
@@ -31462,7 +31482,7 @@
      "marca": "ULTRA",
      "preco": 10.9,
      "img": "produtos/15025.jpg",
-     "saldo": 282,
+     "saldo": 281,
      "nova": 1
     },
     {
@@ -31566,14 +31586,6 @@
      "preco": 6.9,
      "img": "produtos/2504.jpg",
      "saldo": 12
-    },
-    {
-     "cod": 3635,
-     "nome": "POTE MUSSE 180ML C/10 STRAWPLAST (C/TAMPA)",
-     "marca": "STRAWPLAST",
-     "preco": 16.9,
-     "img": "produtos/3635.jpg",
-     "saldo": 1
     },
     {
      "cod": 7325,
@@ -32153,7 +32165,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/2550.jpg",
-     "saldo": 3513,
+     "saldo": 3512,
      "nova": 1
     },
     {
@@ -32180,7 +32192,7 @@
      "marca": "COPOPLAST",
      "preco": 3.9,
      "img": "produtos/3898.jpg",
-     "saldo": 560
+     "saldo": 558
     },
     {
      "cod": 2553,
@@ -32206,7 +32218,7 @@
      "marca": "",
      "preco": 14.9,
      "img": "produtos/9246.jpg",
-     "saldo": 5,
+     "saldo": 1,
      "nova": 1
     },
     {
@@ -32530,7 +32542,7 @@
      "marca": "ABN",
      "preco": 87.9,
      "img": "produtos/6987.jpg",
-     "saldo": 17,
+     "saldo": 16,
      "nova": 1
     },
     {
@@ -33038,7 +33050,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/3301.jpg",
-     "saldo": 16,
+     "saldo": 15,
      "nova": 1
     },
     {
@@ -34100,7 +34112,7 @@
      "marca": "KROMASA",
      "preco": 13.9,
      "img": "produtos/4943.jpg",
-     "saldo": 199
+     "saldo": 198
     },
     {
      "cod": 4944,
@@ -34108,7 +34120,7 @@
      "marca": "KROMASA",
      "preco": 16.9,
      "img": "produtos/4944.jpg",
-     "saldo": 145
+     "saldo": 144
     },
     {
      "cod": 4945,
@@ -34132,7 +34144,7 @@
      "marca": "KROMASA",
      "preco": 19.9,
      "img": "produtos/4947.jpg",
-     "saldo": 131
+     "saldo": 130
     },
     {
      "cod": 4948,
@@ -34140,7 +34152,7 @@
      "marca": "KROMASA",
      "preco": 26.9,
      "img": "produtos/4948.jpg",
-     "saldo": 70,
+     "saldo": 68,
      "nova": 1
     },
     {
@@ -34701,7 +34713,7 @@
      "marca": "DIFFATO",
      "preco": 59.9,
      "img": "produtos/6760.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -34925,7 +34937,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/254.jpg",
-     "saldo": 270,
+     "saldo": 267,
      "un": "KG",
      "nova": 1
     },
@@ -34954,7 +34966,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/4427.jpg",
-     "saldo": 105,
+     "saldo": 102,
      "un": "KG",
      "nova": 1
     },
@@ -34964,7 +34976,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 17592,
+     "saldo": 17584,
      "un": "MT",
      "nova": 1
     },
@@ -35255,7 +35267,7 @@
      "marca": "PRIMUS",
      "preco": 1.9,
      "img": "produtos/222.jpg",
-     "saldo": 99,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -35301,15 +35313,6 @@
      "preco": 4.9,
      "img": "produtos/3204.jpg",
      "saldo": 133,
-     "nova": 1
-    },
-    {
-     "cod": 235,
-     "nome": "BOBINA 79MM THEGA 30M (BRANCA)",
-     "marca": "THEGA",
-     "preco": 4.9,
-     "img": "produtos/235.jpg",
-     "saldo": 333,
      "nova": 1
     },
     {
@@ -35402,7 +35405,7 @@
      "marca": "",
      "preco": 79.9,
      "img": "produtos/1279.jpg",
-     "saldo": 261,
+     "saldo": 260,
      "nova": 1
     },
     {
@@ -37318,7 +37321,7 @@
      "marca": "PRIMUS",
      "preco": 39.9,
      "img": "produtos/1160.jpg",
-     "saldo": 83,
+     "saldo": 80,
      "nova": 1
     },
     {
@@ -37712,7 +37715,7 @@
      "marca": "",
      "preco": 38.9,
      "img": "produtos/6657.jpg",
-     "saldo": 4
+     "saldo": 1
     },
     {
      "cod": 3102,
@@ -38004,7 +38007,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/1785.jpg",
-     "saldo": 392,
+     "saldo": 386,
      "nova": 1
     },
     {
@@ -38089,7 +38092,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/8294.jpg",
-     "saldo": 35,
+     "saldo": 34,
      "nova": 1
     },
     {
@@ -38883,7 +38886,7 @@
      "marca": "ENCOPA",
      "preco": 21.9,
      "img": "produtos/89.jpg",
-     "saldo": 13,
+     "saldo": 10,
      "nova": 1
     },
     {
