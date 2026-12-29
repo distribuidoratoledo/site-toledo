@@ -114,14 +114,14 @@
      "marca": "BIC",
      "preco": 1.3,
      "img": "produtos/552.jpg",
-     "saldo": 1500,
+     "saldo": 1498,
      "cores": [
       {
        "cod": 552,
        "cor": "Azul",
        "nome": "CANETA BIC CRISTAL-AZUL",
        "img": "produtos/552.jpg",
-       "saldo": 1500,
+       "saldo": 1498,
        "nova": 1,
        "escolar": 1
       },
@@ -2570,7 +2570,7 @@
      "marca": "FABER",
      "preco": 49.9,
      "img": "produtos/14807.jpg",
-     "saldo": 64,
+     "saldo": 63,
      "nova": 1,
      "escolar": 1
     },
@@ -3178,7 +3178,7 @@
      "marca": "FABER",
      "preco": 1.5,
      "img": "produtos/1683.jpg",
-     "saldo": 2575,
+     "saldo": 2570,
      "nova": 1,
      "escolar": 1
     },
@@ -4132,14 +4132,14 @@
      "marca": "COMPACTOR",
      "preco": 10.9,
      "img": "produtos/14366.jpg",
-     "saldo": 258,
+     "saldo": 257,
      "cores": [
       {
        "cod": 14366,
        "cor": "Azul",
        "nome": "PINCEL Q.BRC RECAR. COMPACTOR-AZUL",
        "img": "produtos/14366.jpg",
-       "saldo": 258,
+       "saldo": 257,
        "nova": 1
       },
       {
@@ -4443,14 +4443,14 @@
      "marca": "PILOT",
      "preco": 6.9,
      "img": "produtos/2656.jpg",
-     "saldo": 87,
+     "saldo": 86,
      "cores": [
       {
        "cod": 2656,
        "cor": "Azul",
        "nome": "RETRO 2.0 PILOT-AZUL",
        "img": "produtos/2656.jpg",
-       "saldo": 87,
+       "saldo": 86,
        "nova": 1,
        "escolar": 1
       },
@@ -5281,7 +5281,7 @@
      "marca": "FABER",
      "preco": 4.9,
      "img": "produtos/283.jpg",
-     "saldo": 70,
+     "saldo": 65,
      "nova": 1,
      "escolar": 1
     },
@@ -5426,7 +5426,7 @@
      ],
      "saldo_cor": {
       "AZUL": 47,
-      "LILAS": 38,
+      "LILAS": 37,
       "ROSA": 36,
       "VERDE-ÁGUA": 48
      },
@@ -9823,14 +9823,14 @@
      "marca": "TILIBRA",
      "preco": 14.9,
      "img": "produtos/397.jpg",
-     "saldo": 17,
+     "saldo": 7,
      "cores": [
       {
        "cod": 397,
        "cor": "Amarelo",
        "nome": "CADERNO CD 96F TILIBRA (AMARELO)",
        "img": "produtos/397.jpg",
-       "saldo": 17,
+       "saldo": 7,
        "nova": 1,
        "escolar": 1
       },
@@ -11080,7 +11080,7 @@
        "cor": "Colorido",
        "nome": "CADERNO PEQ. CD 96F (COLORIDO)",
        "img": "produtos/12451.jpg",
-       "saldo": 236,
+       "saldo": 235,
        "nova": 1,
        "escolar": 1
       },
@@ -12431,7 +12431,7 @@
      "marca": "PRITT",
      "preco": 12.9,
      "img": "produtos/815.jpg",
-     "saldo": 199,
+     "saldo": 198,
      "escolar": 1
     },
     {
@@ -12674,7 +12674,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 329,
+     "saldo": 328,
      "nova": 1
     },
     {
@@ -13296,7 +13296,7 @@
      "marca": "MAXCRIL",
      "preco": 10.9,
      "img": "produtos/4847.jpg",
-     "saldo": 64,
+     "saldo": 63,
      "nova": 1,
      "escolar": 1
     },
@@ -14059,7 +14059,7 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6612.jpg",
-     "saldo": 317,
+     "saldo": 311,
      "nova": 1
     },
     {
@@ -15328,7 +15328,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 534,
+     "saldo": 528,
      "nova": 1,
      "escolar": 1
     },
@@ -15358,7 +15358,7 @@
      "marca": "CHAMEX",
      "preco": 35.9,
      "img": "produtos/2015.jpg",
-     "saldo": 12,
+     "saldo": 62,
      "nova": 1
     },
     {
@@ -15367,7 +15367,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 585,
+     "saldo": 583,
      "nova": 1,
      "escolar": 1
     },
@@ -16292,7 +16292,7 @@
        "cor": "Marrom",
        "nome": "GUACHE 250ML ACRILEX-MARROM",
        "img": "produtos/3024.jpg",
-       "saldo": 44,
+       "saldo": 42,
        "nova": 1,
        "escolar": 1
       },
@@ -16301,7 +16301,7 @@
        "cor": "Preto",
        "nome": "GUACHE 250ML ACRILEX-PRETO",
        "img": "produtos/3025.jpg",
-       "saldo": 40,
+       "saldo": 39,
        "nova": 1,
        "escolar": 1
       },
@@ -17235,6 +17235,15 @@
      "preco": 89.9,
      "img": "produtos/9700.jpg",
      "saldo": 3
+    },
+    {
+     "cod": 15642,
+     "nome": "TINTA P.Q.BRC 500ML-AZUL RADEX",
+     "marca": "RADEX",
+     "preco": 82.9,
+     "img": "produtos/15642.jpg",
+     "saldo": 1,
+     "nova": 1
     },
     {
      "cod": 3725,
@@ -19383,7 +19392,7 @@
      "marca": "ACP",
      "preco": 25.9,
      "img": "produtos/6195.jpg",
-     "saldo": 307,
+     "saldo": 306,
      "nova": 1,
      "escolar": 1
     },
@@ -19983,7 +19992,7 @@
        "cor": "Fume",
        "nome": "PASTA PP 1CM-FUME",
        "img": "produtos/6797.jpg",
-       "saldo": 89,
+       "saldo": 88,
        "nova": 1,
        "escolar": 1
       }
@@ -20421,6 +20430,15 @@
      "preco": 16.9,
      "img": "produtos/12943.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15641,
+     "nome": "PASTA SUSPENSA C/10 C/PL KRAFT-DELLO",
+     "marca": "DELLO",
+     "preco": 49.9,
+     "img": "produtos/15641.jpg",
+     "saldo": 30,
+     "nova": 1
     },
     {
      "cod": 2277,
@@ -20874,7 +20892,7 @@
      "marca": "DAC",
      "preco": 14.9,
      "img": "produtos/15329.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -27075,7 +27093,7 @@
      "marca": "",
      "preco": 19.9,
      "img": "produtos/8808.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -27093,7 +27111,7 @@
      "marca": "IBEL",
      "preco": 9.9,
      "img": "produtos/11832.jpg",
-     "saldo": 51,
+     "saldo": 49,
      "nova": 1,
      "escolar": 1
     },
@@ -27153,7 +27171,7 @@
      "marca": "SILVEIRA B",
      "preco": 16.9,
      "img": "produtos/1001.jpg",
-     "saldo": 63,
+     "saldo": 62,
      "nova": 1,
      "escolar": 1
     },
@@ -29913,7 +29931,7 @@
      "marca": "",
      "preco": 29.9,
      "img": "produtos/6936.jpg",
-     "saldo": 76,
+     "saldo": 75,
      "nova": 1
     }
    ]
@@ -29972,7 +29990,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 2457,
+     "saldo": 2432,
      "nova": 1
     },
     {
@@ -30825,7 +30843,7 @@
      "marca": "ISOMAX",
      "preco": 6.9,
      "img": "produtos/770.jpg",
-     "saldo": 303,
+     "saldo": 299,
      "nova": 1
     },
     {
@@ -30958,7 +30976,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -30967,7 +30985,7 @@
      "marca": "",
      "preco": 24.9,
      "img": "produtos/3731.jpg",
-     "saldo": 290,
+     "saldo": 289,
      "nova": 1
     },
     {
@@ -32787,15 +32805,6 @@
      "nova": 1
     },
     {
-     "cod": 1344,
-     "nome": "FORMA ALUM D5 (170X215) 1.100ML C/100-MELLO",
-     "marca": "MELLO",
-     "preco": 139.9,
-     "img": "produtos/1344.jpg",
-     "saldo": 1,
-     "nova": 1
-    },
-    {
      "cod": 1347,
      "nome": "FORMA ALUM D6 (122X162) 500ML C/100-MARMITINHA",
      "marca": "MARMITINHA",
@@ -33483,7 +33492,7 @@
      "marca": "",
      "preco": 14.9,
      "img": "produtos/14693.jpg",
-     "saldo": 5,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -33940,7 +33949,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/8100.jpg",
-     "saldo": 148,
+     "saldo": 142,
      "un": "KG"
     },
     {
@@ -34822,7 +34831,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/251.jpg",
-     "saldo": 243,
+     "saldo": 241,
      "un": "KG",
      "nova": 1
     },
@@ -34887,7 +34896,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/254.jpg",
-     "saldo": 284,
+     "saldo": 270,
      "un": "KG",
      "nova": 1
     },
@@ -34916,7 +34925,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/4427.jpg",
-     "saldo": 117,
+     "saldo": 105,
      "un": "KG",
      "nova": 1
     },
@@ -35159,7 +35168,7 @@
      "marca": "GERAPLAST",
      "preco": 96.9,
      "img": "produtos/4314.jpg",
-     "saldo": 100
+     "saldo": 99
     },
     {
      "cod": 2897,
@@ -35193,7 +35202,7 @@
      "marca": "GERAPLAST",
      "preco": 34.9,
      "img": "produtos/2901.jpg",
-     "saldo": 46,
+     "saldo": 42,
      "nova": 1
     },
     {
@@ -35262,7 +35271,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 195,
+     "saldo": 193,
      "nova": 1
     },
     {
@@ -35329,7 +35338,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/1272.jpg",
-     "saldo": 107,
+     "saldo": 106,
      "nova": 1
     },
     {
@@ -37609,7 +37618,8 @@
      "marca": "RAINHA",
      "preco": 39.9,
      "img": "produtos/8992.jpg",
-     "saldo": 1
+     "saldo": 13,
+     "nova": 1
     },
     {
      "cod": 11685,
@@ -37810,7 +37820,7 @@
      "marca": "PRIMUS",
      "preco": 15.9,
      "img": "produtos/4673.jpg",
-     "saldo": 129,
+     "saldo": 127,
      "nova": 1
     },
     {
@@ -38288,7 +38298,7 @@
      "marca": "INTERFORTY",
      "preco": 16.9,
      "img": "produtos/2151.jpg",
-     "saldo": 1271,
+     "saldo": 1246,
      "nova": 1
     },
     {
@@ -39079,15 +39089,15 @@
      "marca": "ACRILEX",
      "preco": 5.9,
      "img": "produtos/14628.jpg",
-     "saldo": 32,
+     "saldo": 30,
      "nova": 1,
      "controle": [
       "ROSA",
       "ROXO"
      ],
      "saldo_cor": {
-      "ROSA": 17,
-      "ROXO": 15
+      "ROSA": 16,
+      "ROXO": 14
      },
      "escolar": 1
     },
@@ -40438,7 +40448,7 @@
      "marca": "JOCAR",
      "preco": 34.9,
      "img": "produtos/15093.jpg",
-     "saldo": 10,
+     "saldo": 8,
      "nova": 1,
      "escolar": 1
     },
@@ -41468,7 +41478,7 @@
      "marca": "MAXI PLAST",
      "preco": 12.5,
      "img": "produtos/3728.jpg",
-     "saldo": 590,
+     "saldo": 588,
      "nova": 1
     },
     {
