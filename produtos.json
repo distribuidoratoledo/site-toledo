@@ -5651,7 +5651,7 @@
      "saldo_cor": {
       "AZUL": 6,
       "ROSA": 6,
-      "ROXO": 9,
+      "ROXO": 8,
       "VERDE-ÁGUA": 9
      },
      "escolar": 1
@@ -12691,7 +12691,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2088
+     "saldo": 2075
     },
     {
      "cod": 14619,
@@ -16189,14 +16189,6 @@
      "img": "produtos/15083.jpg",
      "saldo": 48,
      "nova": 1
-    },
-    {
-     "cod": 11626,
-     "nome": "GUACHE 15ML C/6-MARIPEL",
-     "marca": "MARIPEL",
-     "preco": 5.9,
-     "img": "produtos/11626.jpg",
-     "saldo": 1
     },
     {
      "cod": 12633,
@@ -34943,7 +34935,7 @@
      "marca": "HM2",
      "preco": 2.0,
      "img": "produtos/6857.jpg",
-     "saldo": 17692,
+     "saldo": 17592,
      "un": "MT",
      "nova": 1
     },
@@ -35152,7 +35144,7 @@
      "marca": "GERAPLAST",
      "preco": 11.9,
      "img": "produtos/2906.jpg",
-     "saldo": 82
+     "saldo": 81
     },
     {
      "cod": 2895,
@@ -35160,7 +35152,7 @@
      "marca": "GERAPLAST",
      "preco": 12.5,
      "img": "produtos/2895.jpg",
-     "saldo": 1675
+     "saldo": 1673
     },
     {
      "cod": 2896,
@@ -41436,7 +41428,7 @@
      "marca": "LEOTACK",
      "preco": 3.9,
      "img": "produtos/933.jpg",
-     "saldo": 1306,
+     "saldo": 1256,
      "un": "MT",
      "escolar": 1
     },
