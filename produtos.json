@@ -5988,14 +5988,14 @@
      "marca": "LORIGRAF",
      "preco": 31.9,
      "img": "produtos/14316.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "cores": [
       {
        "cod": 14316,
        "cor": "Cinza",
        "nome": "AGENDA EXECUTIVA COURINO 352FLS CINZA",
        "img": "produtos/14316.jpg",
-       "saldo": 4
+       "saldo": 3
       },
       {
        "cod": 14314,
@@ -12126,7 +12126,7 @@
      "marca": "LEO E LEO",
      "preco": 5.5,
      "img": "produtos/813.jpg",
-     "saldo": 116,
+     "saldo": 115,
      "escolar": 1
     },
     {
@@ -19454,28 +19454,86 @@
      "escolar": 1
     },
     {
+     "cod": 2208,
+     "nome": "PASTA CATALOGO TRANSP. C/20 (CRISTAL)",
+     "marca": "PLASCONY",
+     "preco": 24.9,
+     "img": "produtos/2208.jpg",
+     "saldo": 30,
+     "nova": 1
+    },
+    {
+     "cod": 11339,
+     "nome": "PASTA CATALOGO TRANSP. C/20 (FUME)",
+     "marca": "PLASCONY",
+     "preco": 19.9,
+     "img": "produtos/11339.jpg",
+     "saldo": 20,
+     "nova": 1
+    },
+    {
      "cod": 12931,
-     "nome": "PASTA CATALOGO TRANSP. C/30 (CRISTAL)",
+     "nome": "PASTA CATALOGO TRANSP. C/30 CRISTAL / FUME",
      "marca": "PLASCONY",
      "preco": 21.9,
      "img": "produtos/12931.jpg",
-     "saldo": 1,
+     "saldo": 31,
+     "cores": [
+      {
+       "cod": 12931,
+       "cor": "Cristal",
+       "nome": "PASTA CATALOGO TRANSP. C/30 (CRISTAL)",
+       "img": "produtos/12931.jpg",
+       "saldo": 31,
+       "nova": 1,
+       "escolar": 1
+      },
+      {
+       "cod": 12930,
+       "cor": "Fume",
+       "nome": "PASTA CATALOGO TRANSP. C/30 (FUME)",
+       "img": "produtos/12930.jpg",
+       "saldo": 30,
+       "nova": 1,
+       "escolar": 1
+      }
+     ],
+     "nova": 1,
      "escolar": 1
     },
     {
-     "cod": 14196,
+     "cod": 14199,
      "nome": "PASTA CATALOGO TRANSP. C/50",
      "marca": "PLASCONY",
      "preco": 35.9,
-     "img": "produtos/14196.jpg",
-     "saldo": 10,
+     "img": "produtos/14199.jpg",
+     "saldo": 20,
      "cores": [
+      {
+       "cod": 14199,
+       "cor": "Amarelo",
+       "nome": "PASTA CATALOGO TRANSP. C/50 (AMARELO)",
+       "img": "produtos/14199.jpg",
+       "saldo": 20,
+       "nova": 1,
+       "escolar": 1
+      },
       {
        "cod": 14196,
        "cor": "Azul",
        "nome": "PASTA CATALOGO TRANSP. C/50 (AZUL)",
        "img": "produtos/14196.jpg",
-       "saldo": 10,
+       "saldo": 20,
+       "nova": 1,
+       "escolar": 1
+      },
+      {
+       "cod": 14198,
+       "cor": "Verde",
+       "nome": "PASTA CATALOGO TRANSP. C/50 (VERDE)",
+       "img": "produtos/14198.jpg",
+       "saldo": 20,
+       "nova": 1,
        "escolar": 1
       },
       {
@@ -19483,10 +19541,42 @@
        "cor": "Vermelha",
        "nome": "PASTA CATALOGO TRANSP. C/50 (VERMELHA)",
        "img": "produtos/14197.jpg",
-       "saldo": 5,
+       "saldo": 55,
+       "nova": 1,
        "escolar": 1
       }
      ],
+     "nova": 1,
+     "escolar": 1
+    },
+    {
+     "cod": 14200,
+     "nome": "PASTA CATALOGO TRANSP. C/50 CRISTAL / FUME",
+     "marca": "PLASCONY",
+     "preco": 35.9,
+     "img": "produtos/14200.jpg",
+     "saldo": 40,
+     "cores": [
+      {
+       "cod": 14200,
+       "cor": "Cristal",
+       "nome": "PASTA CATALOGO TRANSP. C/50 (CRISTAL)",
+       "img": "produtos/14200.jpg",
+       "saldo": 40,
+       "nova": 1,
+       "escolar": 1
+      },
+      {
+       "cod": 14201,
+       "cor": "Fume",
+       "nome": "PASTA CATALOGO TRANSP. C/50 (FUME)",
+       "img": "produtos/14201.jpg",
+       "saldo": 30,
+       "nova": 1,
+       "escolar": 1
+      }
+     ],
+     "nova": 1,
      "escolar": 1
     },
     {
@@ -19943,7 +20033,7 @@
      "marca": "PLASCONY",
      "preco": 4.9,
      "img": "produtos/6065.jpg",
-     "saldo": 65,
+     "saldo": 170,
      "nova": 1
     },
     {
@@ -19990,14 +20080,14 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 108,
+     "saldo": 1108,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 108,
+       "saldo": 1108,
        "nova": 1,
        "escolar": 1
       },
@@ -20006,7 +20096,7 @@
        "cor": "Fume",
        "nome": "PASTA PP 1CM-FUME",
        "img": "produtos/6797.jpg",
-       "saldo": 86,
+       "saldo": 286,
        "nova": 1,
        "escolar": 1
       }
@@ -20028,7 +20118,7 @@
      "marca": "PLASCONY",
      "preco": 6.9,
      "img": "produtos/14208.jpg",
-     "saldo": 87,
+     "saldo": 137,
      "nova": 1
     },
     {
@@ -20061,6 +20151,57 @@
        "saldo": 12
       }
      ]
+    },
+    {
+     "cod": 2232,
+     "nome": "PASTA PP 2CM",
+     "marca": "ALAPLAST",
+     "preco": 3.0,
+     "img": "produtos/2232.jpg",
+     "saldo": 70,
+     "cores": [
+      {
+       "cod": 2232,
+       "cor": "Amarelo",
+       "nome": "PASTA PP 2CM-AMARELO",
+       "img": "produtos/2232.jpg",
+       "saldo": 70,
+       "nova": 1
+      },
+      {
+       "cod": 2233,
+       "cor": "Azul",
+       "nome": "PASTA PP 2CM-AZUL",
+       "img": "produtos/2233.jpg",
+       "saldo": 70,
+       "nova": 1
+      },
+      {
+       "cod": 2235,
+       "cor": "Lilas",
+       "nome": "PASTA PP 2CM-LILAS",
+       "img": "produtos/2235.jpg",
+       "saldo": 70,
+       "nova": 1
+      },
+      {
+       "cod": 2237,
+       "cor": "Verde",
+       "nome": "PASTA PP 2CM-VERDE",
+       "img": "produtos/2237.jpg",
+       "saldo": 70,
+       "nova": 1
+      },
+      {
+       "cod": 2238,
+       "cor": "Vermelha",
+       "nome": "PASTA PP 2CM-VERMELHA",
+       "img": "produtos/2238.jpg",
+       "saldo": 70,
+       "nova": 1
+      }
+     ],
+     "nova": 1
     },
     {
      "cod": 12542,
@@ -20102,11 +20243,31 @@
     },
     {
      "cod": 3592,
-     "nome": "PASTA PP 2CM-CRISTAL",
+     "nome": "PASTA PP 2CM TRANSPARENTE",
      "marca": "",
      "preco": 5.9,
      "img": "produtos/3592.jpg",
-     "saldo": 209,
+     "saldo": 349,
+     "cores": [
+      {
+       "cod": 3592,
+       "cor": "Cristal",
+       "nome": "PASTA PP 2CM-CRISTAL",
+       "img": "produtos/3592.jpg",
+       "saldo": 349,
+       "nova": 1,
+       "escolar": 1
+      },
+      {
+       "cod": 11005,
+       "cor": "Fume",
+       "nome": "PASTA PP 2CM-FUME",
+       "img": "produtos/11005.jpg",
+       "saldo": 210,
+       "nova": 1,
+       "escolar": 1
+      }
+     ],
      "nova": 1,
      "escolar": 1
     },
@@ -20116,7 +20277,8 @@
      "marca": "PLASCONY",
      "preco": 7.9,
      "img": "produtos/12933.jpg",
-     "saldo": 12
+     "saldo": 62,
+     "nova": 1
     },
     {
      "cod": 14449,
@@ -20167,7 +20329,7 @@
      "marca": "PLASCONY",
      "preco": 6.9,
      "img": "produtos/14209.jpg",
-     "saldo": 86,
+     "saldo": 136,
      "nova": 1
     },
     {
@@ -20210,12 +20372,55 @@
      ]
     },
     {
+     "cod": 2244,
+     "nome": "PASTA PP 4CM",
+     "marca": "ALAPLAST",
+     "preco": 3.5,
+     "img": "produtos/2244.jpg",
+     "saldo": 50,
+     "cores": [
+      {
+       "cod": 2244,
+       "cor": "Amarelo",
+       "nome": "PASTA PP 4CM-AMARELO",
+       "img": "produtos/2244.jpg",
+       "saldo": 50,
+       "nova": 1
+      },
+      {
+       "cod": 2245,
+       "cor": "Azul",
+       "nome": "PASTA PP 4CM-AZUL",
+       "img": "produtos/2245.jpg",
+       "saldo": 50,
+       "nova": 1
+      },
+      {
+       "cod": 2248,
+       "cor": "Verde",
+       "nome": "PASTA PP 4CM-VERDE",
+       "img": "produtos/2248.jpg",
+       "saldo": 50,
+       "nova": 1
+      },
+      {
+       "cod": 2249,
+       "cor": "Vermelho",
+       "nome": "PASTA PP 4CM-VERMELHO",
+       "img": "produtos/2249.jpg",
+       "saldo": 50,
+       "nova": 1
+      }
+     ],
+     "nova": 1
+    },
+    {
      "cod": 3929,
      "nome": "PASTA PP 4CM-CRISTAL",
      "marca": "",
      "preco": 7.9,
      "img": "produtos/3929.jpg",
-     "saldo": 143,
+     "saldo": 243,
      "nova": 1
     },
     {
@@ -20224,14 +20429,14 @@
      "marca": "PLASCONY",
      "preco": 6.9,
      "img": "produtos/14205.jpg",
-     "saldo": 40,
+     "saldo": 80,
      "cores": [
       {
        "cod": 14205,
        "cor": "Azul",
        "nome": "PASTA PP 5CM PLASCONY-AZUL",
        "img": "produtos/14205.jpg",
-       "saldo": 40,
+       "saldo": 80,
        "nova": 1
       },
       {
@@ -20247,7 +20452,7 @@
        "cor": "Rosa",
        "nome": "PASTA PP 5CM PLASCONY-ROSA",
        "img": "produtos/14445.jpg",
-       "saldo": 32,
+       "saldo": 72,
        "nova": 1
       },
       {
@@ -20255,7 +20460,7 @@
        "cor": "Verde",
        "nome": "PASTA PP 5CM PLASCONY-VERDE",
        "img": "produtos/14446.jpg",
-       "saldo": 33,
+       "saldo": 73,
        "nova": 1
       }
      ],
@@ -20275,7 +20480,8 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/12934.jpg",
-     "saldo": 124,
+     "saldo": 244,
+     "nova": 1,
      "escolar": 1
     },
     {
@@ -20284,7 +20490,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/12935.jpg",
-     "saldo": 64,
+     "saldo": 144,
      "nova": 1
     },
     {
@@ -20293,8 +20499,18 @@
      "marca": "POLIBRAS",
      "preco": 3.9,
      "img": "produtos/2260.jpg",
-     "saldo": 35,
+     "saldo": 135,
      "nova": 1
+    },
+    {
+     "cod": 7167,
+     "nome": "PASTA PP MINI 1CM-FUME",
+     "marca": "POLIBRAS",
+     "preco": 2.9,
+     "img": "produtos/7167.jpg",
+     "saldo": 100,
+     "nova": 1,
+     "escolar": 1
     },
     {
      "cod": 7166,
@@ -20302,7 +20518,16 @@
      "marca": "POLIBRAS",
      "preco": 4.9,
      "img": "produtos/7166.jpg",
-     "saldo": 45,
+     "saldo": 145,
+     "nova": 1
+    },
+    {
+     "cod": 2263,
+     "nome": "PASTA PP MINI 2CM-FUME",
+     "marca": "POLIBRAS",
+     "preco": 3.0,
+     "img": "produtos/2263.jpg",
+     "saldo": 100,
      "nova": 1
     },
     {
@@ -20311,7 +20536,7 @@
      "marca": "PLASCONY",
      "preco": 21.9,
      "img": "produtos/14203.jpg",
-     "saldo": 4,
+     "saldo": 22,
      "nova": 1
     },
     {
@@ -20351,7 +20576,7 @@
      "marca": "POLIBRAS",
      "preco": 29.9,
      "img": "produtos/2264.jpg",
-     "saldo": 9,
+     "saldo": 27,
      "nova": 1
     },
     {
@@ -20394,7 +20619,7 @@
      "marca": "POLIBRAS",
      "preco": 69.9,
      "img": "produtos/2268.jpg",
-     "saldo": 1,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -20404,6 +20629,15 @@
      "preco": 162.9,
      "img": "produtos/2274.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 2271,
+     "nome": "PASTA SANFON.31D.OFICIO TRANSP.",
+     "marca": "POLIBRAS",
+     "preco": 72.9,
+     "img": "produtos/2271.jpg",
+     "saldo": 16,
+     "nova": 1
     },
     {
      "cod": 11008,
@@ -21506,7 +21740,7 @@
      "marca": "SANTA FE",
      "preco": 1.8,
      "img": "produtos/3058.jpg",
-     "saldo": 503,
+     "saldo": 497,
      "un": "MT",
      "escolar": 1
     },
@@ -30013,7 +30247,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 687,
+     "saldo": 667,
      "nova": 1
     },
     {
@@ -30135,7 +30369,7 @@
      "marca": "COPOZAN",
      "preco": 12.9,
      "img": "produtos/11814.jpg",
-     "saldo": 25
+     "saldo": 23
     },
     {
      "cod": 3338,
@@ -30409,7 +30643,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/4617.jpg",
-     "saldo": 49,
+     "saldo": 46,
      "nova": 1
     },
     {
@@ -31257,7 +31491,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 514,
+     "saldo": 512,
      "nova": 1,
      "escolar": 1
     },
@@ -31438,7 +31672,7 @@
      "marca": "TOTALPLAST",
      "preco": 10.9,
      "img": "produtos/11826.jpg",
-     "saldo": 21,
+     "saldo": 19,
      "nova": 1
     },
     {
@@ -34810,8 +35044,8 @@
     },
     {
      "cod": 13856,
-     "nome": "BOBINA ESTRELA (P) 25X40 C/500-HIPERROLL",
-     "marca": "HIPERROLL",
+     "nome": "BOBINA ESTRELA (P) 25X40 C/500-HIP/INOVA",
+     "marca": "HIP/INOVA",
      "preco": 20.9,
      "img": "produtos/13856.jpg",
      "saldo": 245,
@@ -34933,7 +35167,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/254.jpg",
-     "saldo": 267,
+     "saldo": 266,
      "un": "KG",
      "nova": 1
     },
@@ -35018,7 +35252,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 677,
+     "saldo": 667,
      "un": "MT",
      "nova": 1,
      "escolar": 1
@@ -35205,7 +35439,7 @@
      "marca": "GERAPLAST",
      "preco": 96.9,
      "img": "produtos/4314.jpg",
-     "saldo": 98
+     "saldo": 94
     },
     {
      "cod": 2897,
@@ -35213,7 +35447,7 @@
      "marca": "GERAPLAST",
      "preco": 21.9,
      "img": "produtos/2897.jpg",
-     "saldo": 75,
+     "saldo": 74,
      "nova": 1
     },
     {
@@ -35222,7 +35456,7 @@
      "marca": "GERAPLAST",
      "preco": 14.9,
      "img": "produtos/2898.jpg",
-     "saldo": 380
+     "saldo": 350
     },
     {
      "cod": 2900,
@@ -35248,7 +35482,7 @@
      "marca": "GERAPLAST",
      "preco": 58.9,
      "img": "produtos/7358.jpg",
-     "saldo": 131,
+     "saldo": 124,
      "nova": 1
     }
    ]
@@ -35272,7 +35506,7 @@
      "marca": "PRIMUS",
      "preco": 2.5,
      "img": "produtos/5871.jpg",
-     "saldo": 1155,
+     "saldo": 1043,
      "nova": 1
     },
     {
@@ -37134,7 +37368,7 @@
      "marca": "GERSELE",
      "preco": 3.8,
      "img": "produtos/6912.jpg",
-     "saldo": 247,
+     "saldo": 244,
      "nova": 1
     },
     {
@@ -37308,7 +37542,7 @@
      "marca": "PRIMUS",
      "preco": 39.9,
      "img": "produtos/1157.jpg",
-     "saldo": 18,
+     "saldo": 17,
      "nova": 1
     },
     {
@@ -37317,7 +37551,7 @@
      "marca": "PRIMUS",
      "preco": 39.9,
      "img": "produtos/1160.jpg",
-     "saldo": 80,
+     "saldo": 78,
      "nova": 1
     },
     {
@@ -37378,7 +37612,7 @@
      "marca": "READY",
      "preco": 1.5,
      "img": "produtos/6324.jpg",
-     "saldo": 503,
+     "saldo": 501,
      "nova": 1,
      "escolar": 1
     },
@@ -37759,7 +37993,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/193.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -38219,7 +38453,7 @@
      "marca": "NOAH",
      "preco": 69.9,
      "img": "produtos/7016.jpg",
-     "saldo": 164,
+     "saldo": 154,
      "nova": 1
     },
     {
@@ -38326,7 +38560,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 883,
+     "saldo": 833,
      "nova": 1
     },
     {
@@ -39421,7 +39655,7 @@
      "marca": "LEO E LEO",
      "preco": 1.9,
      "img": "produtos/15333.jpg",
-     "saldo": 135,
+     "saldo": 136,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -39435,7 +39669,7 @@
       "AZUL": 22,
       "LARANJA": 21,
       "PRETO": 22,
-      "ROSA": 22,
+      "ROSA": 23,
       "ROXO": 24,
       "VERDE": 24
      },
