@@ -2256,7 +2256,7 @@
      "marca": "MAPED",
      "preco": 12.9,
      "img": "produtos/7707.jpg",
-     "saldo": 78,
+     "saldo": 76,
      "escolar": 1
     },
     {
@@ -2417,7 +2417,7 @@
      "marca": "MAPED",
      "preco": 19.9,
      "img": "produtos/13745.jpg",
-     "saldo": 78,
+     "saldo": 76,
      "escolar": 1
     },
     {
@@ -2649,7 +2649,7 @@
      "marca": "LEO E LEO",
      "preco": 19.9,
      "img": "produtos/1662.jpg",
-     "saldo": 57,
+     "saldo": 56,
      "nova": 1,
      "escolar": 1
     },
@@ -2816,7 +2816,7 @@
      "marca": "CIS",
      "preco": 2.5,
      "img": "produtos/13799.jpg",
-     "saldo": 80,
+     "saldo": 77,
      "escolar": 1
     },
     {
@@ -3178,7 +3178,7 @@
      "marca": "FABER",
      "preco": 1.5,
      "img": "produtos/1683.jpg",
-     "saldo": 2570,
+     "saldo": 2567,
      "nova": 1,
      "escolar": 1
     },
@@ -3380,7 +3380,7 @@
      "marca": "MAPED",
      "preco": 1.9,
      "img": "produtos/4376.jpg",
-     "saldo": 258,
+     "saldo": 238,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -3389,7 +3389,7 @@
      ],
      "saldo_cor": {
       "AZUL": 82,
-      "LILAS": 88,
+      "LILAS": 68,
       "SALMÃO": 88
      },
      "escolar": 1
@@ -3697,7 +3697,7 @@
      "marca": "LEO E LEO",
      "preco": 6.9,
      "img": "produtos/7530.jpg",
-     "saldo": 114,
+     "saldo": 110,
      "escolar": 1
     },
     {
@@ -3791,7 +3791,7 @@
      "marca": "LEO E LEO",
      "preco": 16.9,
      "img": "produtos/7527.jpg",
-     "saldo": 110,
+     "saldo": 108,
      "nova": 1,
      "escolar": 1
     },
@@ -3883,7 +3883,7 @@
        "cor": "Preto",
        "nome": "PINCEL ATOM.1100 PILOT-PRETO",
        "img": "produtos/2344.jpg",
-       "saldo": 69,
+       "saldo": 67,
        "nova": 1,
        "escolar": 1
       },
@@ -4388,7 +4388,7 @@
        "cor": "Preto",
        "nome": "RETRO 0.4/2.0 JOCAR-PRETO (PONTA DUPLA)",
        "img": "produtos/9405.jpg",
-       "saldo": 299,
+       "saldo": 297,
        "nova": 1,
        "escolar": 1
       }
@@ -4443,14 +4443,14 @@
      "marca": "PILOT",
      "preco": 6.9,
      "img": "produtos/2656.jpg",
-     "saldo": 85,
+     "saldo": 84,
      "cores": [
       {
        "cod": 2656,
        "cor": "Azul",
        "nome": "RETRO 2.0 PILOT-AZUL",
        "img": "produtos/2656.jpg",
-       "saldo": 85,
+       "saldo": 84,
        "nova": 1,
        "escolar": 1
       },
@@ -4459,7 +4459,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 87,
+       "saldo": 85,
        "nova": 1,
        "escolar": 1
       },
@@ -4476,7 +4476,7 @@
        "cor": "Vermelho",
        "nome": "RETRO 2.0 PILOT-VERMELHO",
        "img": "produtos/2659.jpg",
-       "saldo": 60,
+       "saldo": 59,
        "nova": 1,
        "escolar": 1
       }
@@ -5397,7 +5397,7 @@
      "marca": "MERCUR",
      "preco": 1.5,
      "img": "produtos/281.jpg",
-     "saldo": 213,
+     "saldo": 206,
      "escolar": 1
     },
     {
@@ -5416,7 +5416,7 @@
      "marca": "MERCUR",
      "preco": 5.9,
      "img": "produtos/14520.jpg",
-     "saldo": 164,
+     "saldo": 162,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -5426,8 +5426,8 @@
      ],
      "saldo_cor": {
       "AZUL": 47,
-      "LILAS": 37,
-      "ROSA": 32,
+      "LILAS": 36,
+      "ROSA": 31,
       "VERDE-ÁGUA": 48
      },
      "escolar": 1
@@ -5492,7 +5492,7 @@
      "marca": "MERCUR",
      "preco": 2.9,
      "img": "produtos/13077.jpg",
-     "saldo": 147,
+     "saldo": 146,
      "nova": 1,
      "escolar": 1
     },
@@ -7581,7 +7581,7 @@
      "marca": "CREDEAL",
      "preco": 9.9,
      "img": "produtos/8257.jpg",
-     "saldo": 799,
+     "saldo": 796,
      "nova": 1,
      "escolar": 1
     },
@@ -7996,6 +7996,15 @@
      "preco": 14.9,
      "img": "produtos/11421.jpg",
      "saldo": 4,
+     "escolar": 1
+    },
+    {
+     "cod": 15815,
+     "nome": "CADERNO 1X1 80F-PINK VELVET",
+     "marca": "CREDEAL",
+     "preco": 26.9,
+     "img": "produtos/15815.jpg",
+     "saldo": 12,
      "escolar": 1
     },
     {
@@ -8547,7 +8556,7 @@
        "cor": "Vermelho",
        "nome": "CADERNO ALIBOM. CD 80F-VERMELHO",
        "img": "produtos/366.jpg",
-       "saldo": 132,
+       "saldo": 127,
        "nova": 1,
        "escolar": 1
       }
@@ -9025,7 +9034,7 @@
        "cor": "Azul",
        "nome": "CADERNO CD 80F TILIBRA (AZUL)",
        "img": "produtos/9990.jpg",
-       "saldo": 192,
+       "saldo": 191,
        "nova": 1,
        "escolar": 1
       },
@@ -9034,7 +9043,7 @@
        "cor": "Preto",
        "nome": "CADERNO CD 80F TILIBRA (PRETO)",
        "img": "produtos/10470.jpg",
-       "saldo": 192,
+       "saldo": 191,
        "nova": 1,
        "escolar": 1
       },
@@ -9043,7 +9052,7 @@
        "cor": "Verde",
        "nome": "CADERNO CD 80F TILIBRA (VERDE)",
        "img": "produtos/9988.jpg",
-       "saldo": 213,
+       "saldo": 212,
        "nova": 1,
        "escolar": 1
       },
@@ -9052,7 +9061,7 @@
        "cor": "Vermelho",
        "nome": "CADERNO CD 80F TILIBRA (VERMELHO)",
        "img": "produtos/400.jpg",
-       "saldo": 168,
+       "saldo": 163,
        "nova": 1,
        "escolar": 1
       }
@@ -9833,14 +9842,14 @@
      "marca": "TILIBRA",
      "preco": 14.9,
      "img": "produtos/397.jpg",
-     "saldo": 7,
+     "saldo": 6,
      "cores": [
       {
        "cod": 397,
        "cor": "Amarelo",
        "nome": "CADERNO CD 96F TILIBRA (AMARELO)",
        "img": "produtos/397.jpg",
-       "saldo": 7,
+       "saldo": 6,
        "nova": 1,
        "escolar": 1
       },
@@ -9867,7 +9876,7 @@
        "cor": "Vermelho",
        "nome": "CADERNO CD 96F TILIBRA (VERMELHO)",
        "img": "produtos/9009.jpg",
-       "saldo": 4,
+       "saldo": 3,
        "nova": 1,
        "escolar": 1
       }
@@ -11045,7 +11054,7 @@
      "marca": "TILIBRA",
      "preco": 16.9,
      "img": "produtos/14743.jpg",
-     "saldo": 14,
+     "saldo": 13,
      "nova": 1,
      "escolar": 1
     },
@@ -11099,7 +11108,7 @@
        "cor": "Laranja",
        "nome": "CADERNO PEQ. CD 96F (LARANJA)",
        "img": "produtos/12455.jpg",
-       "saldo": 81,
+       "saldo": 80,
        "nova": 1,
        "escolar": 1
       },
@@ -12179,14 +12188,14 @@
      "marca": "TRIS",
      "preco": 8.9,
      "img": "produtos/14604.jpg",
-     "saldo": 39,
+     "saldo": 35,
      "nova": 1,
      "controle": [
       "LILAS",
       "ROSA"
      ],
      "saldo_cor": {
-      "LILAS": 20,
+      "LILAS": 16,
       "ROSA": 19
      },
      "escolar": 1
@@ -12207,7 +12216,7 @@
      "marca": "ACRILEX",
      "preco": 9.9,
      "img": "produtos/3321.jpg",
-     "saldo": 176,
+     "saldo": 174,
      "nova": 1,
      "escolar": 1
     },
@@ -12247,7 +12256,7 @@
      "marca": "ACRILEX",
      "preco": 12.9,
      "img": "produtos/832.jpg",
-     "saldo": 78,
+     "saldo": 76,
      "nova": 1,
      "escolar": 1
     },
@@ -12441,7 +12450,7 @@
      "marca": "PRITT",
      "preco": 12.9,
      "img": "produtos/815.jpg",
-     "saldo": 192,
+     "saldo": 190,
      "escolar": 1
     },
     {
@@ -12546,7 +12555,7 @@
      "marca": "APLICOLA",
      "preco": 2.9,
      "img": "produtos/14419.jpg",
-     "saldo": 1797,
+     "saldo": 1791,
      "nova": 1,
      "escolar": 1
     },
@@ -12684,7 +12693,7 @@
      "marca": "",
      "preco": 1.5,
      "img": "produtos/1029.jpg",
-     "saldo": 328,
+     "saldo": 327,
      "nova": 1
     },
     {
@@ -12910,7 +12919,7 @@
      "marca": "ADELBRAS",
      "preco": 8.9,
      "img": "produtos/1019.jpg",
-     "saldo": 80,
+     "saldo": 78,
      "nova": 1,
      "escolar": 1
     },
@@ -12983,7 +12992,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/4389.jpg",
-     "saldo": 582
+     "saldo": 580
     },
     {
      "cod": 1317,
@@ -13298,7 +13307,7 @@
      "marca": "MAXCRIL",
      "preco": 10.9,
      "img": "produtos/4847.jpg",
-     "saldo": 63,
+     "saldo": 61,
      "nova": 1,
      "escolar": 1
     },
@@ -13443,7 +13452,7 @@
      "marca": "TRIS",
      "preco": 1.9,
      "img": "produtos/14593.jpg",
-     "saldo": 26,
+     "saldo": 20,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -13452,7 +13461,7 @@
      ],
      "saldo_cor": {
       "AZUL": 8,
-      "CRISTAL": 11,
+      "CRISTAL": 5,
       "ROSA": 7
      },
      "escolar": 1
@@ -13551,7 +13560,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/2641.jpg",
-     "saldo": 382,
+     "saldo": 381,
      "nova": 1,
      "escolar": 1
     },
@@ -13570,7 +13579,7 @@
      "marca": "MAXCRIL",
      "preco": 3.9,
      "img": "produtos/6972.jpg",
-     "saldo": 178,
+     "saldo": 177,
      "nova": 1,
      "escolar": 1
     },
@@ -14857,7 +14866,7 @@
        "cor": "Rosa Claro",
        "nome": "COLORSETE A4 C/50 ROSA CLARO",
        "img": "produtos/2059.jpg",
-       "saldo": 145,
+       "saldo": 144,
        "nova": 1,
        "escolar": 1
       },
@@ -15024,14 +15033,14 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/2068.jpg",
-     "saldo": 78,
+     "saldo": 74,
      "cores": [
       {
        "cod": 2068,
        "cor": "Amarelo",
        "nome": "CREPOM AMARELO",
        "img": "produtos/2068.jpg",
-       "saldo": 78,
+       "saldo": 74,
        "nova": 1,
        "escolar": 1
       },
@@ -15103,7 +15112,7 @@
        "cor": "Preto",
        "nome": "CREPOM PRETO",
        "img": "produtos/4788.jpg",
-       "saldo": 118,
+       "saldo": 116,
        "nova": 1,
        "escolar": 1
       },
@@ -15138,7 +15147,7 @@
        "cor": "Vermelho",
        "nome": "CREPOM VERMELHO",
        "img": "produtos/2081.jpg",
-       "saldo": 173,
+       "saldo": 171,
        "nova": 1,
        "escolar": 1
       }
@@ -15340,7 +15349,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 526,
+     "saldo": 525,
      "nova": 1,
      "escolar": 1
     },
@@ -15360,7 +15369,7 @@
      "marca": "CHAMEQUINH",
      "preco": 7.9,
      "img": "produtos/4502.jpg",
-     "saldo": 463,
+     "saldo": 462,
      "nova": 1,
      "escolar": 1
     },
@@ -15379,7 +15388,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 540,
+     "saldo": 534,
      "nova": 1,
      "escolar": 1
     },
@@ -15398,14 +15407,14 @@
      "marca": "CHAMEQUINH",
      "preco": 10.9,
      "img": "produtos/2007.jpg",
-     "saldo": 229,
+     "saldo": 227,
      "cores": [
       {
        "cod": 2007,
        "cor": "Amarelo",
        "nome": "PAPEL A4 COLOR. C/100-AMARELO",
        "img": "produtos/2007.jpg",
-       "saldo": 229,
+       "saldo": 227,
        "nova": 1,
        "escolar": 1
       },
@@ -15482,7 +15491,7 @@
      "marca": "GRIFFE",
      "preco": 8.9,
      "img": "produtos/3340.jpg",
-     "saldo": 196,
+     "saldo": 190,
      "nova": 1,
      "escolar": 1
     },
@@ -15566,7 +15575,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/14085.jpg",
-     "saldo": 108,
+     "saldo": 98,
      "nova": 1,
      "escolar": 1
     },
@@ -16216,14 +16225,14 @@
      "marca": "ACRILEX",
      "preco": 10.9,
      "img": "produtos/3020.jpg",
-     "saldo": 32,
+     "saldo": 28,
      "cores": [
       {
        "cod": 3020,
        "cor": "Amarelo Ouro",
        "nome": "GUACHE 250ML ACRILEX-AMARELO OURO",
        "img": "produtos/3020.jpg",
-       "saldo": 32,
+       "saldo": 28,
        "nova": 1,
        "escolar": 1
       },
@@ -16295,7 +16304,7 @@
        "cor": "Magenta",
        "nome": "GUACHE 250ML ACRILEX-MAGENTA",
        "img": "produtos/11881.jpg",
-       "saldo": 108,
+       "saldo": 106,
        "nova": 1,
        "escolar": 1
       },
@@ -16371,7 +16380,7 @@
      "marca": "ACRILEX",
      "preco": 10.9,
      "img": "produtos/5763.jpg",
-     "saldo": 64,
+     "saldo": 62,
      "nova": 1
     },
     {
@@ -16648,7 +16657,7 @@
      "marca": "",
      "preco": 2.8,
      "img": "produtos/10997.jpg",
-     "saldo": 166,
+     "saldo": 164,
      "nova": 1,
      "escolar": 1
     },
@@ -16668,7 +16677,7 @@
      "marca": "",
      "preco": 3.2,
      "img": "produtos/10994.jpg",
-     "saldo": 163,
+     "saldo": 161,
      "nova": 1,
      "escolar": 1
     },
@@ -17019,7 +17028,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/2954.jpg",
-     "saldo": 137,
+     "saldo": 135,
      "nova": 1,
      "escolar": 1
     },
@@ -17069,7 +17078,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/2955.jpg",
-     "saldo": 192,
+     "saldo": 188,
      "nova": 1,
      "escolar": 1
     },
@@ -17853,7 +17862,7 @@
      "marca": "PIMACO",
      "preco": 6.9,
      "img": "produtos/13371.jpg",
-     "saldo": 29,
+     "saldo": 27,
      "nova": 1
     },
     {
@@ -17981,7 +17990,7 @@
      "marca": "BRW",
      "preco": 99.9,
      "img": "produtos/11715.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "nova": 1
     },
     {
@@ -19374,7 +19383,7 @@
      "marca": "",
      "preco": 16.9,
      "img": "produtos/6950.jpg",
-     "saldo": 274,
+     "saldo": 272,
      "nova": 1,
      "escolar": 1
     },
@@ -19561,14 +19570,14 @@
      "marca": "POLYCART",
      "preco": 3.5,
      "img": "produtos/2218.jpg",
-     "saldo": 27,
+     "saldo": 19,
      "cores": [
       {
        "cod": 2218,
        "cor": "Amarela",
        "nome": "PASTA GRAMPO TRILHO-AMARELA",
        "img": "produtos/2218.jpg",
-       "saldo": 27,
+       "saldo": 19,
        "nova": 1,
        "escolar": 1
       },
@@ -19800,14 +19809,14 @@
      "marca": "POLIBRAS",
      "preco": 5.9,
      "img": "produtos/6190.jpg",
-     "saldo": 29,
+     "saldo": 27,
      "cores": [
       {
        "cod": 6190,
        "cor": "Amarela",
        "nome": "PASTA POLIONDA 2CM AMARELA",
        "img": "produtos/6190.jpg",
-       "saldo": 29,
+       "saldo": 27,
        "escolar": 1
       },
       {
@@ -19988,14 +19997,14 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 112,
+     "saldo": 110,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 112,
+       "saldo": 110,
        "nova": 1,
        "escolar": 1
       },
@@ -20467,7 +20476,7 @@
      "marca": "TIMPEL",
      "preco": 45.9,
      "img": "produtos/2276.jpg",
-     "saldo": 15,
+     "saldo": 12,
      "nova": 1
     },
     {
@@ -20542,7 +20551,7 @@
      "marca": "DAC",
      "preco": 29.9,
      "img": "produtos/4921.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -20975,7 +20984,7 @@
      "marca": "MAPED",
      "preco": 12.9,
      "img": "produtos/15054.jpg",
-     "saldo": 48,
+     "saldo": 44,
      "nova": 1
     },
     {
@@ -20992,7 +21001,7 @@
      "marca": "MAPED",
      "preco": 8.9,
      "img": "produtos/11579.jpg",
-     "saldo": 72,
+     "saldo": 71,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -21002,7 +21011,7 @@
      "saldo_cor": {
       "AZUL": 24,
       "ROSA": 24,
-      "ROXO": 24
+      "ROXO": 23
      }
     },
     {
@@ -21258,7 +21267,7 @@
        "cor": "Ouro",
        "nome": "EVA GLITER-OURO",
        "img": "produtos/1220.jpg",
-       "saldo": 537,
+       "saldo": 531,
        "nova": 1,
        "escolar": 1
       },
@@ -21267,7 +21276,7 @@
        "cor": "Prata",
        "nome": "EVA GLITER-PRATA",
        "img": "produtos/1221.jpg",
-       "saldo": 331,
+       "saldo": 329,
        "nova": 1,
        "escolar": 1
       },
@@ -21312,7 +21321,7 @@
        "cor": "Vermelho",
        "nome": "EVA GLITER-VERMELHO",
        "img": "produtos/1226.jpg",
-       "saldo": 484,
+       "saldo": 482,
        "nova": 1,
        "escolar": 1
       }
@@ -21344,14 +21353,14 @@
      "marca": "LEOARTE",
      "preco": 1.5,
      "img": "produtos/1228.jpg",
-     "saldo": 184,
+     "saldo": 180,
      "cores": [
       {
        "cod": 1228,
        "cor": "Amarelo",
        "nome": "EVA LISO-AMARELO",
        "img": "produtos/1228.jpg",
-       "saldo": 184,
+       "saldo": 180,
        "escolar": 1
       },
       {
@@ -21375,7 +21384,7 @@
        "cor": "Azul Marinho",
        "nome": "EVA LISO-AZUL MARINHO",
        "img": "produtos/6669.jpg",
-       "saldo": 289,
+       "saldo": 287,
        "escolar": 1
       },
       {
@@ -21408,7 +21417,7 @@
        "cor": "Laranja",
        "nome": "EVA LISO-LARANJA",
        "img": "produtos/1235.jpg",
-       "saldo": 284,
+       "saldo": 282,
        "escolar": 1
       },
       {
@@ -21474,7 +21483,7 @@
        "cor": "Verde Escuro",
        "nome": "EVA LISO-VERDE ESCURO",
        "img": "produtos/7675.jpg",
-       "saldo": 258,
+       "saldo": 256,
        "escolar": 1
       },
       {
@@ -21586,7 +21595,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/3065.jpg",
-     "saldo": 126,
+     "saldo": 124,
      "un": "MT",
      "nova": 1,
      "escolar": 1
@@ -24023,32 +24032,12 @@
      "escolar": 1
     },
     {
-     "cod": 14924,
-     "nome": "ESTOJO BOX LUXCEL-STITCH BALAO",
+     "cod": 14925,
+     "nome": "ESTOJO BOX LUXCEL-STITCH BALAO ROSA",
      "marca": "LUXCEL",
      "preco": 80.9,
-     "img": "produtos/14924.jpg",
-     "saldo": 1,
-     "cores": [
-      {
-       "cod": 14924,
-       "cor": "Azul",
-       "nome": "ESTOJO BOX LUXCEL-STITCH BALAO AZUL",
-       "img": "produtos/14924.jpg",
-       "saldo": 1,
-       "nova": 1,
-       "escolar": 1
-      },
-      {
-       "cod": 14925,
-       "cor": "Rosa",
-       "nome": "ESTOJO BOX LUXCEL-STITCH BALAO ROSA",
-       "img": "produtos/14925.jpg",
-       "saldo": 2,
-       "nova": 1,
-       "escolar": 1
-      }
-     ],
+     "img": "produtos/14925.jpg",
+     "saldo": 2,
      "nova": 1,
      "escolar": 1
     },
@@ -25252,7 +25241,7 @@
      "marca": "JKF",
      "preco": 4.9,
      "img": "produtos/8277.jpg",
-     "saldo": 333,
+     "saldo": 334,
      "nova": 1,
      "controle": [
       "AZUL",
@@ -25263,7 +25252,7 @@
      "saldo_cor": {
       "AZUL": 22,
       "AZUL ESC": 48,
-      "PRETO": 239,
+      "PRETO": 240,
       "ROSA": 24
      },
      "escolar": 1
@@ -26015,7 +26004,7 @@
      "marca": "SCRITY",
      "preco": 0.7,
      "img": "produtos/1048.jpg",
-     "saldo": 317,
+     "saldo": 309,
      "nova": 1,
      "escolar": 1
     },
@@ -26119,7 +26108,7 @@
      "marca": "SCRITY",
      "preco": 0.5,
      "img": "produtos/1049.jpg",
-     "saldo": 14357,
+     "saldo": 14329,
      "nova": 1,
      "escolar": 1
     },
@@ -26644,7 +26633,7 @@
      "marca": "USAPEL",
      "preco": 21.9,
      "img": "produtos/3199.jpg",
-     "saldo": 5,
+     "saldo": 3,
      "escolar": 1
     },
     {
@@ -27200,7 +27189,7 @@
      "marca": "BICHO ESPE",
      "preco": 1.5,
      "img": "produtos/14657.jpg",
-     "saldo": 83,
+     "saldo": 79,
      "nova": 1,
      "escolar": 1
     },
@@ -27304,7 +27293,7 @@
      "marca": "SD",
      "preco": 13.9,
      "img": "produtos/13108.jpg",
-     "saldo": 26
+     "saldo": 25
     },
     {
      "cod": 12462,
@@ -27490,7 +27479,7 @@
      "marca": "ACRILEX",
      "preco": 9.9,
      "img": "produtos/1472.jpg",
-     "saldo": 256,
+     "saldo": 250,
      "nova": 1,
      "escolar": 1
     },
@@ -27677,7 +27666,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/1877.jpg",
-     "saldo": 2654,
+     "saldo": 2648,
      "nova": 1,
      "escolar": 1
     },
@@ -29367,7 +29356,7 @@
        "cor": "Azul Turquesa",
        "nome": "GLITER 3GR-AZUL TURQUESA",
        "img": "produtos/10923.jpg",
-       "saldo": 78,
+       "saldo": 76,
        "escolar": 1
       },
       {
@@ -29384,7 +29373,7 @@
        "cor": "Pink",
        "nome": "GLITER 3GR-PINK",
        "img": "produtos/1478.jpg",
-       "saldo": 178,
+       "saldo": 176,
        "escolar": 1
       },
       {
@@ -29418,7 +29407,7 @@
        "cor": "Verde",
        "nome": "GLITER 3GR-VERDE",
        "img": "produtos/1483.jpg",
-       "saldo": 68,
+       "saldo": 66,
        "escolar": 1
       },
       {
@@ -29607,7 +29596,7 @@
      "marca": "LEO E LEO",
      "preco": 9.9,
      "img": "produtos/15089.jpg",
-     "saldo": 66,
+     "saldo": 65,
      "nova": 1,
      "escolar": 1
     },
@@ -29969,7 +29958,7 @@
      "marca": "COPOMAIS",
      "preco": 4.9,
      "img": "produtos/14404.jpg",
-     "saldo": 446,
+     "saldo": 445,
      "nova": 1
     },
     {
@@ -30013,7 +30002,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 1995,
+     "saldo": 1994,
      "nova": 1
     },
     {
@@ -30273,7 +30262,7 @@
      "marca": "COPOMAIS",
      "preco": 6.9,
      "img": "produtos/14409.jpg",
-     "saldo": 103,
+     "saldo": 102,
      "nova": 1
     },
     {
@@ -30340,6 +30329,15 @@
      "preco": 8.9,
      "img": "produtos/11907.jpg",
      "saldo": 143
+    },
+    {
+     "cod": 3701,
+     "nome": "TAMPA LISA 700/770ML (S/F) C/50-ULTRA",
+     "marca": "ULTRA",
+     "preco": 15.9,
+     "img": "produtos/3701.jpg",
+     "saldo": 50,
+     "nova": 1
     },
     {
      "cod": 9746,
@@ -31111,7 +31109,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1192,
+     "saldo": 1191,
      "nova": 1
     },
     {
@@ -31129,7 +31127,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1141,
+     "saldo": 1140,
      "nova": 1
     },
     {
@@ -31266,7 +31264,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 555,
+     "saldo": 554,
      "nova": 1,
      "escolar": 1
     },
@@ -32139,7 +32137,7 @@
      "marca": "",
      "preco": 1.8,
      "img": "produtos/2550.jpg",
-     "saldo": 3502,
+     "saldo": 3500,
      "nova": 1
     },
     {
@@ -32148,7 +32146,7 @@
      "marca": "",
      "preco": 1.7,
      "img": "produtos/3857.jpg",
-     "saldo": 255,
+     "saldo": 253,
      "nova": 1
     },
     {
@@ -32877,7 +32875,7 @@
      "marca": "MELLO",
      "preco": 47.9,
      "img": "produtos/1852.jpg",
-     "saldo": 171,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -32886,7 +32884,7 @@
      "marca": "MELLO",
      "preco": 65.9,
      "img": "produtos/1855.jpg",
-     "saldo": 16,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -33128,7 +33126,7 @@
      "marca": "ASSETE",
      "preco": 8.9,
      "img": "produtos/1999.jpg",
-     "saldo": 166,
+     "saldo": 164,
      "nova": 1,
      "escolar": 1
     },
@@ -33147,7 +33145,7 @@
      "marca": "RENATA",
      "preco": 3.9,
      "img": "produtos/3882.jpg",
-     "saldo": 421,
+     "saldo": 419,
      "nova": 1,
      "escolar": 1
     }
@@ -33592,7 +33590,7 @@
      "marca": "CLAMATEX",
      "preco": 8.9,
      "img": "produtos/8382.jpg",
-     "saldo": 39,
+     "saldo": 38,
      "escolar": 1
     }
    ]
@@ -33659,7 +33657,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2707.jpg",
-     "saldo": 36,
+     "saldo": 24,
      "un": "KG",
      "nova": 1
     },
@@ -35234,7 +35232,7 @@
      "marca": "PRIMUS",
      "preco": 1.9,
      "img": "produtos/222.jpg",
-     "saldo": 9,
+     "saldo": 68,
      "nova": 1
     },
     {
@@ -35755,7 +35753,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/7128.jpg",
-     "saldo": 28,
+     "saldo": 26,
      "nova": 1
     },
     {
@@ -35902,7 +35900,7 @@
      "marca": "SAO ROQUE",
      "preco": 10.9,
      "img": "produtos/3185.jpg",
-     "saldo": 8,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -35937,7 +35935,7 @@
      "marca": "BOLI BOLI",
      "preco": 7.9,
      "img": "produtos/108.jpg",
-     "saldo": 14,
+     "saldo": 13,
      "nova": 1
     },
     {
@@ -36814,7 +36812,7 @@
      "marca": "GERSELE",
      "preco": 1.5,
      "img": "produtos/9257.jpg",
-     "saldo": 98,
+     "saldo": 94,
      "un": "MT"
     },
     {
@@ -37078,7 +37076,7 @@
      "marca": "GERSELE",
      "preco": 1.2,
      "img": "produtos/2777.jpg",
-     "saldo": 129,
+     "saldo": 128,
      "nova": 1
     },
     {
@@ -37340,7 +37338,7 @@
      "marca": "READY",
      "preco": 2.5,
      "img": "produtos/6468.jpg",
-     "saldo": 397,
+     "saldo": 396,
      "nova": 1
     },
     {
@@ -37713,7 +37711,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/196.jpg",
-     "saldo": 34,
+     "saldo": 32,
      "escolar": 1
     },
     {
@@ -37764,7 +37762,7 @@
      "marca": "DOURADO",
      "preco": 4.9,
      "img": "produtos/1725.jpg",
-     "saldo": 32,
+     "saldo": 30,
      "nova": 1,
      "escolar": 1
     },
@@ -38385,7 +38383,7 @@
      "marca": "BEAUTY",
      "preco": 10.9,
      "img": "produtos/9705.jpg",
-     "saldo": 35,
+     "saldo": 34,
      "nova": 1
     },
     {
@@ -39068,7 +39066,7 @@
      "marca": "ACRILEX",
      "preco": 8.9,
      "img": "produtos/14627.jpg",
-     "saldo": 41,
+     "saldo": 40,
      "nova": 1,
      "controle": [
       "LILAS",
@@ -39076,7 +39074,7 @@
       "VERDE-ÁGUA"
      ],
      "saldo_cor": {
-      "LILAS": 12,
+      "LILAS": 11,
       "ROSA": 15,
       "VERDE-ÁGUA": 14
      },
@@ -39088,14 +39086,14 @@
      "marca": "ACRILEX",
      "preco": 5.9,
      "img": "produtos/14628.jpg",
-     "saldo": 30,
+     "saldo": 26,
      "nova": 1,
      "controle": [
       "ROSA",
       "ROXO"
      ],
      "saldo_cor": {
-      "ROSA": 16,
+      "ROSA": 12,
       "ROXO": 14
      },
      "escolar": 1
@@ -39126,7 +39124,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/14630.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -39135,7 +39133,7 @@
      ],
      "saldo_cor": {
       "AMARELO": 10,
-      "ROSA": 11,
+      "ROSA": 10,
       "VERDE-ÁGUA": 13
      },
      "escolar": 1
@@ -39519,7 +39517,7 @@
      "marca": "LEO E LEO",
      "preco": 1.0,
      "img": "produtos/15330.jpg",
-     "saldo": 206,
+     "saldo": 205,
      "nova": 1,
      "controle": [
       "LARANJA",
@@ -39532,7 +39530,7 @@
       "ROXO": 44,
       "VERDE": 61,
       "LARANJA": 39,
-      "PRETO": 42,
+      "PRETO": 41,
       "ROSA": 34
      },
      "escolar": 1
@@ -39750,7 +39748,7 @@
      "marca": "MAPED",
      "preco": 3.9,
      "img": "produtos/7886.jpg",
-     "saldo": 19,
+     "saldo": 11,
      "escolar": 1
     },
     {
@@ -41437,7 +41435,7 @@
      "marca": "LEOTACK",
      "preco": 3.9,
      "img": "produtos/933.jpg",
-     "saldo": 1256,
+     "saldo": 1254,
      "un": "MT",
      "escolar": 1
     },
@@ -41615,7 +41613,7 @@
        "cor": "Rosa",
        "nome": "AVENTAL ESCOLAR SILK ROSA",
        "img": "produtos/10776.jpg",
-       "saldo": 10,
+       "saldo": 8,
        "nova": 1
       }
      ],
