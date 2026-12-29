@@ -163,14 +163,14 @@
      "marca": "BIC",
      "preco": 1.5,
      "img": "produtos/555.jpg",
-     "saldo": 378,
+     "saldo": 376,
      "cores": [
       {
        "cod": 555,
        "cor": "Azul",
        "nome": "CANETA BIC FINE PLUS-AZUL",
        "img": "produtos/555.jpg",
-       "saldo": 378,
+       "saldo": 376,
        "nova": 1,
        "escolar": 1
       },
@@ -179,7 +179,7 @@
        "cor": "Preta",
        "nome": "CANETA BIC FINE PLUS-PRETA",
        "img": "produtos/556.jpg",
-       "saldo": 362,
+       "saldo": 361,
        "nova": 1,
        "escolar": 1
       },
@@ -188,7 +188,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC FINE PLUS-VERMELHA",
        "img": "produtos/557.jpg",
-       "saldo": 370,
+       "saldo": 369,
        "nova": 1,
        "escolar": 1
       }
@@ -3867,14 +3867,14 @@
      "marca": "PILOT",
      "preco": 7.9,
      "img": "produtos/2343.jpg",
-     "saldo": 42,
+     "saldo": 41,
      "cores": [
       {
        "cod": 2343,
        "cor": "Azul",
        "nome": "PINCEL ATOM.1100 PILOT-AZUL",
        "img": "produtos/2343.jpg",
-       "saldo": 42,
+       "saldo": 41,
        "nova": 1,
        "escolar": 1
       },
@@ -3900,7 +3900,7 @@
        "cor": "Vermelho",
        "nome": "PINCEL ATOM.1100 PILOT-VERMELHO",
        "img": "produtos/2345.jpg",
-       "saldo": 95,
+       "saldo": 94,
        "escolar": 1
       }
      ],
@@ -5115,7 +5115,7 @@
      "saldo_cor": {
       "LILAS": 3,
       "ROSA": 3,
-      "SALMÃO": 6,
+      "SALMÃO": 5,
       "VERDE": 7
      },
      "escolar": 1
@@ -5841,7 +5841,7 @@
      "marca": "TILIBRA",
      "preco": 89.9,
      "img": "produtos/4955.jpg",
-     "saldo": 14
+     "saldo": 13
     },
     {
      "cod": 14274,
@@ -12963,7 +12963,7 @@
      "marca": "",
      "preco": 5.9,
      "img": "produtos/6836.jpg",
-     "saldo": 1976,
+     "saldo": 1973,
      "nova": 1
     },
     {
@@ -14068,7 +14068,7 @@
      "marca": "MASTERPRIN",
      "preco": 5.9,
      "img": "produtos/6612.jpg",
-     "saldo": 311,
+     "saldo": 310,
      "nova": 1
     },
     {
@@ -15367,7 +15367,7 @@
      "marca": "CHAMEX",
      "preco": 35.9,
      "img": "produtos/2015.jpg",
-     "saldo": 62,
+     "saldo": 52,
      "nova": 1
     },
     {
@@ -16198,6 +16198,14 @@
      "img": "produtos/15083.jpg",
      "saldo": 48,
      "nova": 1
+    },
+    {
+     "cod": 11626,
+     "nome": "GUACHE 15ML C/6-MARIPEL",
+     "marca": "MARIPEL",
+     "preco": 5.9,
+     "img": "produtos/11626.jpg",
+     "saldo": 1
     },
     {
      "cod": 12633,
@@ -19985,14 +19993,14 @@
      "marca": "",
      "preco": 3.5,
      "img": "produtos/2231.jpg",
-     "saldo": 113,
+     "saldo": 112,
      "cores": [
       {
        "cod": 2231,
        "cor": "Cristal",
        "nome": "PASTA PP 1CM-CRISTAL",
        "img": "produtos/2231.jpg",
-       "saldo": 113,
+       "saldo": 112,
        "nova": 1,
        "escolar": 1
       },
@@ -20700,7 +20708,7 @@
      "marca": "",
      "preco": 13.5,
      "img": "produtos/3390.jpg",
-     "saldo": 77
+     "saldo": 76
     },
     {
      "cod": 1142,
@@ -20716,7 +20724,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/1144.jpg",
-     "saldo": 32,
+     "saldo": 31,
      "nova": 1
     },
     {
@@ -20759,7 +20767,7 @@
      "marca": "MASTERPRIN",
      "preco": 11.9,
      "img": "produtos/6633.jpg",
-     "saldo": 62
+     "saldo": 61
     },
     {
      "cod": 2959,
@@ -21018,7 +21026,7 @@
       "VERMELHO"
      ],
      "saldo_cor": {
-      "AMARELO": 24,
+      "AMARELO": 23,
       "AZUL": 16,
       "LARANJA": 7,
       "ROSA": 2,
@@ -22955,14 +22963,14 @@
      "marca": "LUXCEL",
      "preco": 377.9,
      "img": "produtos/14991.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "cores": [
       {
        "cod": 14991,
        "cor": "Azul",
        "nome": "MOCHILA CARRINHO LUXCEL-STITCH BALAO AZUL",
        "img": "produtos/14991.jpg",
-       "saldo": 2,
+       "saldo": 1,
        "nova": 1,
        "escolar": 1
       },
@@ -25533,14 +25541,14 @@
      "marca": "LUXCEL",
      "preco": 113.9,
      "img": "produtos/14970.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "cores": [
       {
        "cod": 14970,
        "cor": "Azul",
        "nome": "LANCHEIRA LUXCEL-STITCH BALAO AZUL",
        "img": "produtos/14970.jpg",
-       "saldo": 2,
+       "saldo": 1,
        "nova": 1
       },
       {
@@ -26626,7 +26634,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/9226.jpg",
-     "saldo": 531,
+     "saldo": 511,
      "nova": 1
     }
    ]
@@ -27170,7 +27178,7 @@
      "marca": "DCL",
      "preco": 14.9,
      "img": "produtos/1000.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1,
      "escolar": 1
     },
@@ -27180,7 +27188,7 @@
      "marca": "SILVEIRA B",
      "preco": 16.9,
      "img": "produtos/1001.jpg",
-     "saldo": 62,
+     "saldo": 61,
      "nova": 1,
      "escolar": 1
     },
@@ -27682,7 +27690,7 @@
      "marca": "ACRILEX",
      "preco": 7.9,
      "img": "produtos/1877.jpg",
-     "saldo": 2657,
+     "saldo": 2656,
      "nova": 1,
      "escolar": 1
     },
@@ -29999,7 +30007,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 2157,
+     "saldo": 2105,
      "nova": 1
     },
     {
@@ -30413,7 +30421,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 534,
+     "saldo": 530,
      "nova": 1
     },
     {
@@ -31106,7 +31114,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 279,
+     "saldo": 278,
      "nova": 1
     },
     {
@@ -31124,7 +31132,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 258,
+     "saldo": 257,
      "nova": 1
     },
     {
@@ -31252,7 +31260,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 562,
+     "saldo": 561,
      "nova": 1,
      "escolar": 1
     },
@@ -31577,7 +31585,7 @@
      "marca": "TOTALPLAST",
      "preco": 38.9,
      "img": "produtos/11683.jpg",
-     "saldo": 32,
+     "saldo": 31,
      "nova": 1
     },
     {
@@ -32151,7 +32159,7 @@
      "marca": "COPOPLAST",
      "preco": 2.9,
      "img": "produtos/2552.jpg",
-     "saldo": 302,
+     "saldo": 285,
      "nova": 1
     },
     {
@@ -32613,7 +32621,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/11295.jpg",
-     "saldo": 51
+     "saldo": 49
     },
     {
      "cod": 14698,
@@ -33347,7 +33355,7 @@
      "marca": "LUXCEL",
      "preco": 102.9,
      "img": "produtos/14937.jpg",
-     "saldo": 6,
+     "saldo": 5,
      "nova": 1
     },
     {
@@ -33626,7 +33634,7 @@
      "marca": "GERAPLAST",
      "preco": 89.9,
      "img": "produtos/665.jpg",
-     "saldo": 133
+     "saldo": 132
     },
     {
      "cod": 2704,
@@ -34145,7 +34153,7 @@
      "marca": "KROMASA",
      "preco": 1.8,
      "img": "produtos/2808.jpg",
-     "saldo": 1628
+     "saldo": 1626
     },
     {
      "cod": 9185,
@@ -34334,7 +34342,7 @@
      "marca": "",
      "preco": 4.9,
      "img": "produtos/2824.jpg",
-     "saldo": 1780,
+     "saldo": 1778,
      "nova": 1
     },
     {
@@ -34343,7 +34351,7 @@
      "marca": "",
      "preco": 8.9,
      "img": "produtos/2826.jpg",
-     "saldo": 181,
+     "saldo": 179,
      "nova": 1
     },
     {
@@ -34641,7 +34649,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6854.jpg",
-     "saldo": 1619,
+     "saldo": 1615,
      "un": "KG",
      "nova": 1
     },
@@ -34651,7 +34659,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 11,
+     "saldo": 9,
      "un": "KG",
      "nova": 1
     },
@@ -34690,7 +34698,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 35,
+     "saldo": 34,
      "nova": 1
     }
    ]
@@ -34990,7 +34998,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 682,
+     "saldo": 680,
      "un": "MT",
      "nova": 1,
      "escolar": 1
@@ -35347,7 +35355,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/1272.jpg",
-     "saldo": 106,
+     "saldo": 105,
      "nova": 1
     },
     {
@@ -35510,7 +35518,7 @@
      "marca": "RIO BRANCO",
      "preco": 5.9,
      "img": "produtos/4935.jpg",
-     "saldo": 284
+     "saldo": 283
     },
     {
      "cod": 4285,
@@ -37984,7 +37992,7 @@
      "marca": "",
      "preco": 1.9,
      "img": "produtos/1785.jpg",
-     "saldo": 393,
+     "saldo": 392,
      "nova": 1
     },
     {
