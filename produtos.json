@@ -1231,7 +1231,7 @@
      "marca": "BRW",
      "preco": 15.9,
      "img": "produtos/8823.jpg",
-     "saldo": 66,
+     "saldo": 65,
      "nova": 1,
      "escolar": 1
     },
@@ -7460,7 +7460,7 @@
      "marca": "TILIBRA",
      "preco": 25.9,
      "img": "produtos/15140.jpg",
-     "saldo": 1,
+     "saldo": 2,
      "escolar": 1
     },
     {
@@ -7706,7 +7706,7 @@
      "marca": "SD",
      "preco": 22.9,
      "img": "produtos/13180.jpg",
-     "saldo": 3,
+     "saldo": 4,
      "escolar": 1
     },
     {
@@ -7997,7 +7997,7 @@
      "marca": "CADERSIL",
      "preco": 29.9,
      "img": "produtos/15465.jpg",
-     "saldo": 3,
+     "saldo": 2,
      "escolar": 1
     },
     {
@@ -8015,7 +8015,7 @@
      "marca": "SD",
      "preco": 26.9,
      "img": "produtos/15439.jpg",
-     "saldo": 12,
+     "saldo": 11,
      "escolar": 1
     },
     {
@@ -14021,7 +14021,7 @@
      "marca": "JOCAR",
      "preco": 6.9,
      "img": "produtos/1538.jpg",
-     "saldo": 50
+     "saldo": 49
     },
     {
      "cod": 9505,
@@ -14480,7 +14480,7 @@
      "marca": "ART FLOC",
      "preco": 1.8,
      "img": "produtos/15231.jpg",
-     "saldo": 825,
+     "saldo": 823,
      "nova": 1,
      "controle": [
       "AMARELO",
@@ -14503,7 +14503,7 @@
       "BRANCO": 50,
       "LARANJA": 79,
       "LILAS": 77,
-      "MARROM": 14,
+      "MARROM": 12,
       "PINK": 14,
       "PRETO": 102,
       "ROSA": 50,
@@ -15356,7 +15356,7 @@
      "marca": "PRIMUS",
      "preco": 25.9,
      "img": "produtos/9052.jpg",
-     "saldo": 473,
+     "saldo": 468,
      "nova": 1
     },
     {
@@ -19466,20 +19466,29 @@
     },
     {
      "cod": 2208,
-     "nome": "PASTA CATALOGO TRANSP. C/20 (CRISTAL)",
-     "marca": "PLASCONY",
-     "preco": 24.9,
-     "img": "produtos/2208.jpg",
-     "saldo": 30,
-     "nova": 1
-    },
-    {
-     "cod": 11339,
-     "nome": "PASTA CATALOGO TRANSP. C/20 (FUME)",
+     "nome": "PASTA CATALOGO TRANSP. C/20 CRISTAL / FUME",
      "marca": "PLASCONY",
      "preco": 19.9,
-     "img": "produtos/11339.jpg",
-     "saldo": 20,
+     "img": "produtos/2208.jpg",
+     "saldo": 30,
+     "cores": [
+      {
+       "cod": 2208,
+       "cor": "Cristal",
+       "nome": "PASTA CATALOGO TRANSP. C/20 (CRISTAL)",
+       "img": "produtos/2208.jpg",
+       "saldo": 30,
+       "nova": 1
+      },
+      {
+       "cod": 11339,
+       "cor": "Fume",
+       "nome": "PASTA CATALOGO TRANSP. C/20 (FUME)",
+       "img": "produtos/11339.jpg",
+       "saldo": 20,
+       "nova": 1
+      }
+     ],
      "nova": 1
     },
     {
@@ -24146,7 +24155,7 @@
      "marca": "LUXCEL",
      "preco": 73.9,
      "img": "produtos/15133.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -27579,7 +27588,7 @@
      "marca": "BICHO ESPE",
      "preco": 1.5,
      "img": "produtos/14657.jpg",
-     "saldo": 79,
+     "saldo": 74,
      "nova": 1,
      "escolar": 1
     },
@@ -30402,7 +30411,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 1880,
+     "saldo": 1879,
      "nova": 1
     },
     {
@@ -30807,7 +30816,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/4618.jpg",
-     "saldo": 285,
+     "saldo": 282,
      "nova": 1
     },
     {
@@ -30825,7 +30834,7 @@
      "marca": "",
      "preco": 12.5,
      "img": "produtos/4060.jpg",
-     "saldo": 525,
+     "saldo": 522,
      "nova": 1
     },
     {
@@ -30868,7 +30877,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/181.jpg",
-     "saldo": 66,
+     "saldo": 65,
      "nova": 1
     },
     {
@@ -31500,7 +31509,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 126,
+     "saldo": 125,
      "nova": 1
     },
     {
@@ -31509,7 +31518,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1178,
+     "saldo": 1176,
      "nova": 1
     },
     {
@@ -31638,7 +31647,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/8361.jpg",
-     "saldo": 574,
+     "saldo": 572,
      "nova": 1
     },
     {
@@ -31719,7 +31728,7 @@
      "marca": "PLAZAPEL",
      "preco": 5.9,
      "img": "produtos/1444.jpg",
-     "saldo": 90,
+     "saldo": 88,
      "nova": 1
     },
     {
@@ -31965,7 +31974,7 @@
      "marca": "STRAWPLAST",
      "preco": 16.9,
      "img": "produtos/3635.jpg",
-     "saldo": 48,
+     "saldo": 46,
      "nova": 1
     },
     {
@@ -32343,7 +32352,7 @@
      "marca": "ECOPLAST",
      "preco": 68.9,
      "img": "produtos/1362.jpg",
-     "saldo": 43,
+     "saldo": 42,
      "nova": 1
     },
     {
@@ -34114,7 +34123,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2710.jpg",
-     "saldo": 97,
+     "saldo": 96,
      "un": "KG"
     },
     {
@@ -34806,7 +34815,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2838.jpg",
-     "saldo": 302,
+     "saldo": 301,
      "un": "KG",
      "nova": 1
     },
@@ -35069,7 +35078,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 1006,
+     "saldo": 1005,
      "un": "KG",
      "nova": 1
     },
@@ -38013,7 +38022,7 @@
      "marca": "JAGUAR",
      "preco": 60.9,
      "img": "produtos/14127.jpg",
-     "saldo": 4
+     "saldo": 3
     },
     {
      "cod": 485,
@@ -38021,7 +38030,7 @@
      "marca": "MERCOPLAS",
      "preco": 69.9,
      "img": "produtos/485.jpg",
-     "saldo": 6,
+     "saldo": 4,
      "nova": 1
     },
     {
@@ -38143,7 +38152,7 @@
      "marca": "JAF TEXTIL",
      "preco": 8.9,
      "img": "produtos/193.jpg",
-     "saldo": 14,
+     "saldo": 12,
      "nova": 1
     },
     {
@@ -38507,7 +38516,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/10988.jpg",
-     "saldo": 32,
+     "saldo": 31,
      "nova": 1
     },
     {
