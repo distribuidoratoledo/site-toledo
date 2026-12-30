@@ -728,7 +728,7 @@
        "cor": "Preta",
        "nome": "CANETA FABER TRILUX-PRETA",
        "img": "produtos/577.jpg",
-       "saldo": 24,
+       "saldo": 23,
        "escolar": 1
       },
       {
@@ -1286,14 +1286,14 @@
      "marca": "JOCAR",
      "preco": 1.0,
      "img": "produtos/9369.jpg",
-     "saldo": 1023,
+     "saldo": 1022,
      "cores": [
       {
        "cod": 9369,
        "cor": "Azul",
        "nome": "CANETA JOCAR 1.0-AZUL",
        "img": "produtos/9369.jpg",
-       "saldo": 1023,
+       "saldo": 1022,
        "nova": 1,
        "escolar": 1
       },
@@ -3178,7 +3178,7 @@
      "marca": "FABER",
      "preco": 1.5,
      "img": "produtos/1683.jpg",
-     "saldo": 2566,
+     "saldo": 2561,
      "nova": 1,
      "escolar": 1
     },
@@ -4459,7 +4459,7 @@
        "cor": "Preto",
        "nome": "RETRO 2.0 PILOT-PRETO",
        "img": "produtos/2657.jpg",
-       "saldo": 84,
+       "saldo": 82,
        "nova": 1,
        "escolar": 1
       },
@@ -5368,7 +5368,7 @@
      "marca": "MERCUR",
      "preco": 1.8,
      "img": "produtos/276.jpg",
-     "saldo": 1835,
+     "saldo": 1833,
      "nova": 1,
      "escolar": 1
     },
@@ -5842,7 +5842,7 @@
      "marca": "TILIBRA",
      "preco": 53.9,
      "img": "produtos/7930.jpg",
-     "saldo": 27,
+     "saldo": 25,
      "nova": 1
     },
     {
@@ -6294,7 +6294,7 @@
      "marca": "CREDEAL",
      "preco": 23.9,
      "img": "produtos/15497.jpg",
-     "saldo": 23,
+     "saldo": 22,
      "escolar": 1
     },
     {
@@ -6323,15 +6323,6 @@
      "img": "produtos/14708.jpg",
      "saldo": 24,
      "nova": 1,
-     "escolar": 1
-    },
-    {
-     "cod": 15469,
-     "nome": "CADERNO 10X1 160F-BOM D+ FEMININO (BLACK)",
-     "marca": "SD",
-     "preco": 19.9,
-     "img": "produtos/15469.jpg",
-     "saldo": 2,
      "escolar": 1
     },
     {
@@ -6463,7 +6454,7 @@
      "marca": "CREDEAL",
      "preco": 23.9,
      "img": "produtos/11425.jpg",
-     "saldo": 36,
+     "saldo": 34,
      "escolar": 1
     },
     {
@@ -6538,7 +6529,7 @@
      "marca": "CREDEAL",
      "preco": 16.9,
      "img": "produtos/15426.jpg",
-     "saldo": 45,
+     "saldo": 44,
      "escolar": 1
     },
     {
@@ -6612,7 +6603,7 @@
      "marca": "CREDEAL",
      "preco": 19.9,
      "img": "produtos/15428.jpg",
-     "saldo": 24,
+     "saldo": 23,
      "escolar": 1
     },
     {
@@ -6632,15 +6623,6 @@
      "preco": 43.9,
      "img": "produtos/15484.jpg",
      "saldo": 10,
-     "escolar": 1
-    },
-    {
-     "cod": 15510,
-     "nome": "CADERNO 10X1 160F-LAVENDER (BLACK)",
-     "marca": "SD",
-     "preco": 41.9,
-     "img": "produtos/15510.jpg",
-     "saldo": 1,
      "escolar": 1
     },
     {
@@ -6914,7 +6896,7 @@
      "marca": "SD",
      "preco": 37.9,
      "img": "produtos/15427.jpg",
-     "saldo": 10,
+     "saldo": 9,
      "escolar": 1
     },
     {
@@ -6923,7 +6905,7 @@
      "marca": "TILIBRA",
      "preco": 21.9,
      "img": "produtos/15451.jpg",
-     "saldo": 10,
+     "saldo": 8,
      "escolar": 1
     },
     {
@@ -7290,15 +7272,6 @@
      "escolar": 1
     },
     {
-     "cod": 15424,
-     "nome": "CADERNO 1X1 80F-ARCO IRIS (BLACK)",
-     "marca": "CREDEAL",
-     "preco": 21.9,
-     "img": "produtos/15424.jpg",
-     "saldo": 1,
-     "escolar": 1
-    },
-    {
      "cod": 12553,
      "nome": "CADERNO 1X1 80F-ATLETICO MG",
      "marca": "CREDEAL",
@@ -7363,7 +7336,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/15477.jpg",
-     "saldo": 6,
+     "saldo": 5,
      "escolar": 1
     },
     {
@@ -7478,7 +7451,7 @@
      "marca": "TILIBRA",
      "preco": 25.9,
      "img": "produtos/15140.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "escolar": 1
     },
     {
@@ -7724,7 +7697,7 @@
      "marca": "SD",
      "preco": 22.9,
      "img": "produtos/13180.jpg",
-     "saldo": 4,
+     "saldo": 3,
      "escolar": 1
     },
     {
@@ -7836,7 +7809,7 @@
      "marca": "SD",
      "preco": 22.9,
      "img": "produtos/15467.jpg",
-     "saldo": 6,
+     "saldo": 3,
      "escolar": 1
     },
     {
@@ -8024,7 +7997,7 @@
      "marca": "CREDEAL",
      "preco": 21.9,
      "img": "produtos/15476.jpg",
-     "saldo": 3,
+     "saldo": 2,
      "escolar": 1
     },
     {
@@ -10362,7 +10335,7 @@
        "cor": "Verde",
        "nome": "CADERNO DESENHO CD 80F-(VERDE)",
        "img": "produtos/12435.jpg",
-       "saldo": 60,
+       "saldo": 59,
        "nova": 1,
        "escolar": 1
       },
@@ -12686,7 +12659,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2049
+     "saldo": 2047
     },
     {
      "cod": 14619,
@@ -13034,7 +13007,7 @@
      "marca": "JOCAR",
      "preco": 29.9,
      "img": "produtos/1520.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 1522,
@@ -13721,14 +13694,14 @@
      "marca": "MERCUR",
      "preco": 14.9,
      "img": "produtos/6716.jpg",
-     "saldo": 64,
+     "saldo": 63,
      "cores": [
       {
        "cod": 6716,
        "cor": "Azul",
        "nome": "CORRETIVO CANETA 8ML MERCUR (AZUL)",
        "img": "produtos/6716.jpg",
-       "saldo": 64,
+       "saldo": 63,
        "nova": 1,
        "escolar": 1
       },
@@ -14030,7 +14003,7 @@
      "marca": "ACC",
      "preco": 13.9,
      "img": "produtos/1537.jpg",
-     "saldo": 388,
+     "saldo": 387,
      "nova": 1
     },
     {
@@ -14450,7 +14423,7 @@
      "marca": "GRIFFE",
      "preco": 9.9,
      "img": "produtos/3589.jpg",
-     "saldo": 43,
+     "saldo": 42,
      "nova": 1
     }
    ]
@@ -14555,7 +14528,7 @@
      "marca": "MINASPEL",
      "preco": 1.5,
      "img": "produtos/5083.jpg",
-     "saldo": 26
+     "saldo": 25
     },
     {
      "cod": 740,
@@ -15325,7 +15298,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/5973.jpg",
-     "saldo": 523,
+     "saldo": 522,
      "nova": 1,
      "escolar": 1
     },
@@ -15364,7 +15337,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 520,
+     "saldo": 516,
      "nova": 1,
      "escolar": 1
     },
@@ -20138,8 +20111,8 @@
     {
      "cod": 2232,
      "nome": "PASTA PP 2CM",
-     "marca": "ALAPLAST",
-     "preco": 3.0,
+     "marca": "PLASCONY",
+     "preco": 4.5,
      "img": "produtos/2232.jpg",
      "saldo": 70,
      "cores": [
@@ -20357,8 +20330,8 @@
     {
      "cod": 2244,
      "nome": "PASTA PP 4CM",
-     "marca": "ALAPLAST",
-     "preco": 3.5,
+     "marca": "PLASCONY",
+     "preco": 5.9,
      "img": "produtos/2244.jpg",
      "saldo": 50,
      "cores": [
@@ -26280,7 +26253,7 @@
      "marca": "SCRITY",
      "preco": 0.3,
      "img": "produtos/1042.jpg",
-     "saldo": 9165,
+     "saldo": 9145,
      "nova": 1
     },
     {
@@ -26385,7 +26358,7 @@
      "marca": "SCRITY",
      "preco": 0.15,
      "img": "produtos/1098.jpg",
-     "saldo": 5413,
+     "saldo": 5412,
      "nova": 1
     },
     {
@@ -30192,7 +30165,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 1957,
+     "saldo": 1920,
      "nova": 1
     },
     {
@@ -30210,7 +30183,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 667,
+     "saldo": 664,
      "nova": 1
     },
     {
@@ -30246,7 +30219,7 @@
      "marca": "TOTALPLAST",
      "preco": 9.9,
      "img": "produtos/952.jpg",
-     "saldo": 266,
+     "saldo": 265,
      "nova": 1
     },
     {
@@ -30255,7 +30228,7 @@
      "marca": "COPOMAIS",
      "preco": 10.9,
      "img": "produtos/14408.jpg",
-     "saldo": 69,
+     "saldo": 68,
      "nova": 1
     },
     {
@@ -30273,7 +30246,7 @@
      "marca": "COPOPLAST",
      "preco": 3.5,
      "img": "produtos/3342.jpg",
-     "saldo": 381,
+     "saldo": 376,
      "nova": 1
     },
     {
@@ -30624,7 +30597,7 @@
      "marca": "",
      "preco": 29.9,
      "img": "produtos/177.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -31187,7 +31160,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 13,
+     "saldo": 12,
      "nova": 1
     },
     {
@@ -31290,7 +31263,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 131,
+     "saldo": 130,
      "nova": 1
     },
     {
@@ -31299,7 +31272,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1185,
+     "saldo": 1184,
      "nova": 1
     },
     {
@@ -31308,7 +31281,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 273,
+     "saldo": 272,
      "nova": 1
     },
     {
@@ -31317,7 +31290,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1135,
+     "saldo": 1133,
      "nova": 1
     },
     {
@@ -31326,7 +31299,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 250,
+     "saldo": 249,
      "nova": 1
     },
     {
@@ -31353,7 +31326,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/3989.jpg",
-     "saldo": 21,
+     "saldo": 20,
      "nova": 1
     },
     {
@@ -31362,7 +31335,7 @@
      "marca": "COPOBRAS",
      "preco": 23.9,
      "img": "produtos/4129.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -31428,7 +31401,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/8361.jpg",
-     "saldo": 577,
+     "saldo": 574,
      "nova": 1
     },
     {
@@ -31473,7 +31446,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/14417.jpg",
-     "saldo": 144,
+     "saldo": 124,
      "nova": 1
     },
     {
@@ -32859,7 +32832,7 @@
      "marca": "LIDER",
      "preco": 48.9,
      "img": "produtos/13006.jpg",
-     "saldo": 9,
+     "saldo": 7,
      "nova": 1
     }
    ]
@@ -33240,7 +33213,7 @@
      "marca": "PLASTSUL",
      "preco": 8.9,
      "img": "produtos/3932.jpg",
-     "saldo": 24,
+     "saldo": 23,
      "nova": 1
     },
     {
@@ -33462,14 +33435,6 @@
      "img": "produtos/9113.jpg",
      "saldo": 5,
      "nova": 1
-    },
-    {
-     "cod": 3650,
-     "nome": "SACHE AZEITE 4ML C/120",
-     "marca": "",
-     "preco": 44.9,
-     "img": "produtos/3650.jpg",
-     "saldo": 9
     },
     {
      "cod": 2700,
@@ -34114,7 +34079,7 @@
      "marca": "",
      "preco": 32.9,
      "img": "produtos/2728.jpg",
-     "saldo": 185,
+     "saldo": 184,
      "un": "KG",
      "nova": 1
     },
@@ -34344,7 +34309,7 @@
      "marca": "KROMASA",
      "preco": 1.5,
      "img": "produtos/2806.jpg",
-     "saldo": 1814
+     "saldo": 1813
     },
     {
      "cod": 2807,
@@ -34585,7 +34550,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/2837.jpg",
-     "saldo": 165,
+     "saldo": 163,
      "un": "KG",
      "nova": 1
     },
@@ -34866,7 +34831,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6821.jpg",
-     "saldo": 1007,
+     "saldo": 1006,
      "un": "KG",
      "nova": 1
     },
@@ -34876,7 +34841,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/6855.jpg",
-     "saldo": 571,
+     "saldo": 566,
      "un": "KG",
      "nova": 1
     },
@@ -34886,7 +34851,7 @@
      "marca": "",
      "preco": 13.9,
      "img": "produtos/2875.jpg",
-     "saldo": 480,
+     "saldo": 475,
      "un": "KG",
      "nova": 1
     },
@@ -35084,7 +35049,7 @@
      "marca": "",
      "preco": 21.9,
      "img": "produtos/6858.jpg",
-     "saldo": 14,
+     "saldo": 13,
      "nova": 1
     },
     {
@@ -35140,7 +35105,7 @@
      "marca": "",
      "preco": 49.9,
      "img": "produtos/6966.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -35149,7 +35114,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/255.jpg",
-     "saldo": 265,
+     "saldo": 261,
      "un": "KG",
      "nova": 1
     },
@@ -35159,7 +35124,7 @@
      "marca": "ROLLBAG",
      "preco": 23.9,
      "img": "produtos/4427.jpg",
-     "saldo": 225,
+     "saldo": 222,
      "un": "KG",
      "nova": 1
     },
@@ -35297,7 +35262,7 @@
      "marca": "GERAPLAST",
      "preco": 29.9,
      "img": "produtos/2888.jpg",
-     "saldo": 75
+     "saldo": 74
     },
     {
      "cod": 2889,
@@ -35387,14 +35352,6 @@
      "preco": 12.5,
      "img": "produtos/2895.jpg",
      "saldo": 1655
-    },
-    {
-     "cod": 2896,
-     "nome": "LIXO PRETO 100L C/100 (M) GERAPLAST",
-     "marca": "GERAPLAST",
-     "preco": 64.9,
-     "img": "produtos/2896.jpg",
-     "saldo": 3
     },
     {
      "cod": 4314,
@@ -35528,7 +35485,7 @@
      "marca": "PACKSEVEN",
      "preco": 69.9,
      "img": "produtos/269.jpg",
-     "saldo": 77,
+     "saldo": 75,
      "nova": 1
     },
     {
@@ -35600,14 +35557,6 @@
      "img": "produtos/1279.jpg",
      "saldo": 260,
      "nova": 1
-    },
-    {
-     "cod": 3427,
-     "nome": "FILME PVC 38X600M (0.9)",
-     "marca": "DISPAFILM",
-     "preco": 98.9,
-     "img": "produtos/3427.jpg",
-     "saldo": 3
     }
    ]
   },
@@ -35726,7 +35675,7 @@
      "marca": "RIO BRANCO",
      "preco": 5.9,
      "img": "produtos/4935.jpg",
-     "saldo": 282
+     "saldo": 281
     },
     {
      "cod": 4285,
@@ -35734,7 +35683,7 @@
      "marca": "CHIARA",
      "preco": 8.9,
      "img": "produtos/4285.jpg",
-     "saldo": 481
+     "saldo": 476
     },
     {
      "cod": 4936,
@@ -35963,7 +35912,7 @@
      "marca": "",
      "preco": 15.9,
      "img": "produtos/7057.jpg",
-     "saldo": 42,
+     "saldo": 40,
      "nova": 1
     },
     {
@@ -37593,7 +37542,7 @@
      "marca": "READY",
      "preco": 2.0,
      "img": "produtos/6851.jpg",
-     "saldo": 57,
+     "saldo": 7,
      "nova": 1
     },
     {
@@ -38009,7 +37958,7 @@
      "marca": "FECHO",
      "preco": 3.9,
      "img": "produtos/5194.jpg",
-     "saldo": 47,
+     "saldo": 46,
      "nova": 1
     },
     {
@@ -38311,7 +38260,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/12279.jpg",
-     "saldo": 3,
+     "saldo": 2,
      "nova": 1
     },
     {
@@ -38514,7 +38463,7 @@
      "marca": "INTERFORTY",
      "preco": 16.9,
      "img": "produtos/2151.jpg",
-     "saldo": 1244,
+     "saldo": 1243,
      "nova": 1
     },
     {
@@ -38523,7 +38472,7 @@
      "marca": "SLIM PAPER",
      "preco": 14.9,
      "img": "produtos/6529.jpg",
-     "saldo": 833,
+     "saldo": 823,
      "nova": 1
     },
     {
@@ -41950,13 +41899,6 @@
    "preco": 49.9,
    "img": "produtos/8200.jpg",
    "escolar": 1
-  },
-  {
-   "cod": 2896,
-   "nome": "LIXO PRETO 100L C/100 (M) GERAPLAST",
-   "marca": "GERAPLAST",
-   "preco": 64.9,
-   "img": "produtos/2896.jpg"
   }
  ]
 }
