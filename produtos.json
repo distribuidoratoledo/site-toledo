@@ -4821,7 +4821,7 @@
       "VERMELHO"
      ],
      "saldo_cor": {
-      "AZUL": 11,
+      "AZUL": 10,
       "CINZA": 10,
       "PRETO": 5,
       "VERMELHO": 8
@@ -7455,15 +7455,6 @@
      "escolar": 1
     },
     {
-     "cod": 15140,
-     "nome": "CADERNO 1X1 80F-COLEG. WEST VILLAGE (BLACK)",
-     "marca": "TILIBRA",
-     "preco": 25.9,
-     "img": "produtos/15140.jpg",
-     "saldo": 1,
-     "escolar": 1
-    },
-    {
      "cod": 12895,
      "nome": "CADERNO 1X1 80F-COLOR + BLACK FEMININO",
      "marca": "CADERSIL",
@@ -7698,15 +7689,6 @@
      "img": "produtos/14720.jpg",
      "saldo": 20,
      "nova": 1,
-     "escolar": 1
-    },
-    {
-     "cod": 13180,
-     "nome": "CADERNO 1X1 80F-LUMINE",
-     "marca": "SD",
-     "preco": 22.9,
-     "img": "produtos/13180.jpg",
-     "saldo": 1,
      "escolar": 1
     },
     {
@@ -11013,7 +10995,7 @@
      "marca": "TILIBRA",
      "preco": 16.9,
      "img": "produtos/14744.jpg",
-     "saldo": 19,
+     "saldo": 18,
      "nova": 1,
      "escolar": 1
     },
@@ -13932,7 +13914,7 @@
      "marca": "THOMPSON",
      "preco": 13.9,
      "img": "produtos/14356.jpg",
-     "saldo": 2,
+     "saldo": 1,
      "nova": 1
     },
     {
@@ -18651,7 +18633,7 @@
     },
     {
      "cod": 15399,
-     "nome": "POTE ORGANIZ. QUADRADO 550ML C/5 PLASCONY-BRANCO",
+     "nome": "POTE QUADRADO 550ML C/5 PLASCONY-BRANCO",
      "marca": "PLASCONY",
      "preco": 9.9,
      "img": "produtos/15399.jpg",
@@ -18660,7 +18642,7 @@
     },
     {
      "cod": 15400,
-     "nome": "POTE ORGANIZ. REDONDO 450ML C/10 PLASCONY-PRETO",
+     "nome": "POTE REDONDO 450ML C/10 PLASCONY-PRETO",
      "marca": "PLASCONY",
      "preco": 14.9,
      "img": "produtos/15400.jpg",
@@ -18669,7 +18651,7 @@
     },
     {
      "cod": 15398,
-     "nome": "POTE ORGANIZ. REDONDO 450ML C/5 PLASCONY-BRANCO",
+     "nome": "POTE REDONDO 450ML C/5 PLASCONY-BRANCO",
      "marca": "PLASCONY",
      "preco": 8.9,
      "img": "produtos/15398.jpg",
@@ -20692,7 +20674,7 @@
      "marca": "PLASCONY",
      "preco": 21.9,
      "img": "produtos/14203.jpg",
-     "saldo": 22,
+     "saldo": 21,
      "nova": 1
     },
     {
@@ -24669,7 +24651,7 @@
        "cor": "Preto",
        "nome": "ESTOJO DAC 2F-PRETO",
        "img": "produtos/8197.jpg",
-       "saldo": 23,
+       "saldo": 22,
        "nova": 1,
        "escolar": 1
       },
@@ -30383,7 +30365,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 1853,
+     "saldo": 1848,
      "nova": 1
     },
     {
@@ -31092,7 +31074,7 @@
      "marca": "",
      "preco": 249.9,
      "img": "produtos/466.jpg",
-     "saldo": 13,
+     "saldo": 9,
      "nova": 1
     },
     {
@@ -33033,7 +33015,7 @@
      "marca": "SANTEPEL",
      "preco": 5.9,
      "img": "produtos/1555.jpg",
-     "saldo": 119,
+     "saldo": 117,
      "nova": 1
     },
     {
@@ -33440,7 +33422,7 @@
      "marca": "",
      "preco": 12.9,
      "img": "produtos/4668.jpg",
-     "saldo": 94,
+     "saldo": 93,
      "nova": 1
     },
     {
@@ -33499,7 +33481,7 @@
      "marca": "THEOTO",
      "preco": 5.9,
      "img": "produtos/1118.jpg",
-     "saldo": 75,
+     "saldo": 70,
      "nova": 1
     },
     {
@@ -35249,7 +35231,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/251.jpg",
-     "saldo": 241,
+     "saldo": 240,
      "un": "KG",
      "nova": 1
     },
@@ -35399,7 +35381,7 @@
      "marca": "MG PAPEL",
      "preco": 2.0,
      "img": "produtos/2112.jpg",
-     "saldo": 659,
+     "saldo": 658,
      "un": "MT",
      "nova": 1,
      "escolar": 1
@@ -35612,7 +35594,7 @@
      "marca": "GERAPLAST",
      "preco": 34.9,
      "img": "produtos/2901.jpg",
-     "saldo": 40,
+     "saldo": 39,
      "nova": 1
     },
     {
@@ -35681,7 +35663,7 @@
      "marca": "PRIMUS",
      "preco": 4.9,
      "img": "produtos/3204.jpg",
-     "saldo": 2942,
+     "saldo": 2912,
      "nova": 1
     },
     {
@@ -36105,7 +36087,7 @@
      "marca": "",
      "preco": 39.9,
      "img": "produtos/2805.jpg",
-     "saldo": 148
+     "saldo": 150
     },
     {
      "cod": 6102,
@@ -36122,7 +36104,7 @@
      "marca": "",
      "preco": 28.9,
      "img": "produtos/6103.jpg",
-     "saldo": 64,
+     "saldo": 63,
      "nova": 1
     },
     {
@@ -38682,7 +38664,7 @@
      "marca": "INTERFORTY",
      "preco": 19.9,
      "img": "produtos/2153.jpg",
-     "saldo": 874,
+     "saldo": 873,
      "nova": 1
     },
     {
@@ -39101,14 +39083,6 @@
      "saldo": 1
     },
     {
-     "cod": 7651,
-     "nome": "SUPORTE ROLAO INVOQ PREMISSE",
-     "marca": "PREMISSE",
-     "preco": 75.9,
-     "img": "produtos/7651.jpg",
-     "saldo": 1
-    },
-    {
      "cod": 14297,
      "nome": "TOALHEIRO AUTOCORTE PRETO-PREMISSE",
      "marca": "PREMISSE",
@@ -39247,7 +39221,7 @@
      "marca": "ENCOPA",
      "preco": 21.9,
      "img": "produtos/89.jpg",
-     "saldo": 8,
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -40904,7 +40878,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/11981.jpg",
-     "saldo": 565,
+     "saldo": 564,
      "nova": 1,
      "escolar": 1
     },
@@ -40938,7 +40912,7 @@
        "cor": "Verde",
        "nome": "MARCA TEXTO JOCAR-VERDE",
        "img": "produtos/14355.jpg",
-       "saldo": 722,
+       "saldo": 721,
        "nova": 1,
        "escolar": 1
       }
