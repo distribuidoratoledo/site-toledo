@@ -139,7 +139,7 @@
        "cor": "Vermelha",
        "nome": "CANETA BIC CRISTAL-VERMELHA",
        "img": "produtos/554.jpg",
-       "saldo": 227,
+       "saldo": 226,
        "nova": 1,
        "escolar": 1
       }
@@ -5800,7 +5800,7 @@
      "marca": "TILIBRA",
      "preco": 68.9,
      "img": "produtos/14271.jpg",
-     "saldo": 44
+     "saldo": 43
     },
     {
      "cod": 7114,
@@ -6012,7 +6012,7 @@
      "marca": "LORIGRAF",
      "preco": 23.9,
      "img": "produtos/14311.jpg",
-     "saldo": 6
+     "saldo": 5
     },
     {
      "cod": 12512,
@@ -12632,7 +12632,7 @@
      "marca": "KORETECH",
      "preco": 2.0,
      "img": "produtos/1031.jpg",
-     "saldo": 2039
+     "saldo": 2026
     },
     {
      "cod": 14619,
@@ -17771,15 +17771,6 @@
      "nova": 1
     },
     {
-     "cod": 13708,
-     "nome": "ETIQUETADORA MX5500-LETRON",
-     "marca": "LETRON",
-     "preco": 59.9,
-     "img": "produtos/13708.jpg",
-     "saldo": 2,
-     "nova": 1
-    },
-    {
      "cod": 13371,
      "nome": "SELO CONVITE AMARELO 12MM C/210",
      "marca": "PIMACO",
@@ -20585,7 +20576,7 @@
      "marca": "POLIBRAS",
      "preco": 3.9,
      "img": "produtos/2260.jpg",
-     "saldo": 135,
+     "saldo": 129,
      "nova": 1
     },
     {
@@ -22041,12 +22032,80 @@
    "nome": "Mochila Costas Infantil",
    "itens": [
     {
+     "cod": 15529,
+     "nome": "MOCHILA COSTAS CLIO-101 DALMATAS DL28202D",
+     "marca": "CLIO STYLE",
+     "preco": 113.9,
+     "img": "produtos/15529.jpg",
+     "saldo": 24,
+     "nova": 1,
+     "escolar": 1
+    },
+    {
+     "cod": 15532,
+     "nome": "MOCHILA COSTAS CLIO-PETS BORBOLETA/ABELHA CP26264D",
+     "marca": "CLIO STYLE",
+     "preco": 75.9,
+     "img": "produtos/15532.jpg",
+     "saldo": 24,
+     "nova": 1,
+     "controle": [
+      "AMARELO",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "AMARELO": 12,
+      "ROSA": 12
+     },
+     "escolar": 1
+    },
+    {
      "cod": 13378,
      "nome": "MOCHILA COSTAS CLIO-REBECCA BONBON RB26223",
      "marca": "CLIO STYLE",
      "preco": 299.0,
      "img": "produtos/13378.jpg",
      "saldo": 4,
+     "escolar": 1
+    },
+    {
+     "cod": 15535,
+     "nome": "MOCHILA COSTAS CLIO-REBECCA BONBON RB28048",
+     "marca": "CLIO STYLE",
+     "preco": 299.9,
+     "img": "produtos/15535.jpg",
+     "saldo": 24,
+     "nova": 1,
+     "controle": [
+      "AZUL",
+      "PRETO",
+      "VINHO"
+     ],
+     "saldo_cor": {
+      "AZUL": 4,
+      "PRETO": 12,
+      "VINHO": 8
+     },
+     "escolar": 1
+    },
+    {
+     "cod": 15541,
+     "nome": "MOCHILA COSTAS CLIO-REBECCA BONBON RB28062",
+     "marca": "CLIO STYLE",
+     "preco": 264.9,
+     "img": "produtos/15541.jpg",
+     "saldo": 24,
+     "nova": 1,
+     "controle": [
+      "LILAS",
+      "PRETO",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "LILAS": 8,
+      "PRETO": 12,
+      "ROSA": 4
+     },
      "escolar": 1
     },
     {
@@ -23064,6 +23123,26 @@
      "preco": 162.9,
      "img": "produtos/11560.jpg",
      "saldo": 1,
+     "escolar": 1
+    },
+    {
+     "cod": 15531,
+     "nome": "MOCHILA CARRINHO CLIO-101 DALMATAS DL28204B",
+     "marca": "CLIO STYLE",
+     "preco": 149.9,
+     "img": "produtos/15531.jpg",
+     "saldo": 12,
+     "nova": 1,
+     "escolar": 1
+    },
+    {
+     "cod": 15540,
+     "nome": "MOCHILA CARRINHO CLIO-REBECCA BONBON RB27023",
+     "marca": "CLIO STYLE",
+     "preco": 566.9,
+     "img": "produtos/15540.jpg",
+     "saldo": 6,
+     "nova": 1,
      "escolar": 1
     },
     {
@@ -24457,6 +24536,76 @@
      "escolar": 1
     },
     {
+     "cod": 15539,
+     "nome": "ESTOJO CLIO BOX-REBECCA BONBON RB27026",
+     "marca": "CLIO STYLE",
+     "preco": 65.9,
+     "img": "produtos/15539.jpg",
+     "saldo": 6,
+     "nova": 1,
+     "escolar": 1
+    },
+    {
+     "cod": 15534,
+     "nome": "ESTOJO CLIO BOX-REBECCA BONBON RB28046",
+     "marca": "CLIO STYLE",
+     "preco": 65.9,
+     "img": "produtos/15534.jpg",
+     "saldo": 24,
+     "nova": 1,
+     "controle": [
+      "AZUL",
+      "PRETO",
+      "VINHO"
+     ],
+     "saldo_cor": {
+      "AZUL": 4,
+      "PRETO": 12,
+      "VINHO": 8
+     },
+     "escolar": 1
+    },
+    {
+     "cod": 15542,
+     "nome": "ESTOJO CLIO BOX-REBECCA BONBON RB28067",
+     "marca": "CLIO STYLE",
+     "preco": 65.9,
+     "img": "produtos/15542.jpg",
+     "saldo": 24,
+     "nova": 1,
+     "controle": [
+      "LILAS",
+      "PRETO",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "LILAS": 8,
+      "PRETO": 12,
+      "ROSA": 4
+     },
+     "escolar": 1
+    },
+    {
+     "cod": 15536,
+     "nome": "ESTOJO CLIO BOX-REBECCA BONBON RB28087",
+     "marca": "CLIO STYLE",
+     "preco": 65.9,
+     "img": "produtos/15536.jpg",
+     "saldo": 24,
+     "nova": 1,
+     "controle": [
+      "LILAS",
+      "PRETO",
+      "ROSA"
+     ],
+     "saldo_cor": {
+      "LILAS": 4,
+      "PRETO": 12,
+      "ROSA": 8
+     },
+     "escolar": 1
+    },
+    {
      "cod": 15375,
      "nome": "ESTOJO DAC 1F C/ELASTICO-ALL BLACK",
      "marca": "DAC",
@@ -25668,6 +25817,50 @@
      "preco": 68.9,
      "img": "produtos/14842.jpg",
      "saldo": 2,
+     "nova": 1
+    },
+    {
+     "cod": 15530,
+     "nome": "LANCHEIRA CLIO-101 DALMATAS DL28203L",
+     "marca": "CLIO STYLE",
+     "preco": 84.9,
+     "img": "produtos/15530.jpg",
+     "saldo": 24,
+     "nova": 1
+    },
+    {
+     "cod": 15533,
+     "nome": "LANCHEIRA CLIO-MORANGUINHO MO28132L",
+     "marca": "CLIO STYLE",
+     "preco": 75.9,
+     "img": "produtos/15533.jpg",
+     "saldo": 24,
+     "nova": 1,
+     "controle": [
+      "ROSA",
+      "VERMELHO"
+     ],
+     "saldo_cor": {
+      "ROSA": 12,
+      "VERMELHO": 12
+     }
+    },
+    {
+     "cod": 15537,
+     "nome": "LANCHEIRA CLIO-REBECCA BONBON RB27025",
+     "marca": "CLIO STYLE",
+     "preco": 94.9,
+     "img": "produtos/15537.jpg",
+     "saldo": 24,
+     "nova": 1
+    },
+    {
+     "cod": 15538,
+     "nome": "LANCHEIRA CLIO-REBECCA BONBON RB27028",
+     "marca": "CLIO STYLE",
+     "preco": 103.9,
+     "img": "produtos/15538.jpg",
+     "saldo": 6,
      "nova": 1
     },
     {
@@ -27203,7 +27396,7 @@
        "cor": "Azul",
        "nome": "POST-IT 76X76 C/100 AZUL",
        "img": "produtos/6623.jpg",
-       "saldo": 44
+       "saldo": 38
       },
       {
        "cod": 6621,
@@ -31472,7 +31665,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1161,
+     "saldo": 1159,
      "nova": 1
     },
     {
@@ -31481,7 +31674,7 @@
      "marca": "COPOPLAST",
      "preco": 18.9,
      "img": "produtos/4146.jpg",
-     "saldo": 270,
+     "saldo": 269,
      "nova": 1
     },
     {
@@ -31490,7 +31683,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1115,
+     "saldo": 1113,
      "nova": 1
     },
     {
@@ -31499,7 +31692,7 @@
      "marca": "COPOPLAST",
      "preco": 21.0,
      "img": "produtos/3887.jpg",
-     "saldo": 247,
+     "saldo": 246,
      "nova": 1
     },
     {
@@ -31610,7 +31803,7 @@
      "marca": "PRAFESTA",
      "preco": 10.9,
      "img": "produtos/881.jpg",
-     "saldo": 30,
+     "saldo": 29,
      "nova": 1
     },
     {
@@ -31646,7 +31839,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/14417.jpg",
-     "saldo": 120,
+     "saldo": 118,
      "nova": 1
     },
     {
@@ -31765,7 +31958,7 @@
      "marca": "PLASZOM",
      "preco": 36.9,
      "img": "produtos/15027.jpg",
-     "saldo": 97,
+     "saldo": 92,
      "nova": 1
     },
     {
@@ -31774,7 +31967,7 @@
      "marca": "RIOPLASTIC",
      "preco": 9.9,
      "img": "produtos/2495.jpg",
-     "saldo": 77,
+     "saldo": 65,
      "nova": 1
     },
     {
@@ -32445,7 +32638,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1
     },
     {
@@ -33816,6 +34009,23 @@
      "img": "produtos/7538.jpg",
      "saldo": 12,
      "nova": 1
+    },
+    {
+     "cod": 15543,
+     "nome": "GARRAFA TERMICA 600ML CLIO-REBECCA BONBON RB28316",
+     "marca": "CLIO STYLE",
+     "preco": 79.9,
+     "img": "produtos/15543.jpg",
+     "saldo": 24,
+     "nova": 1,
+     "controle": [
+      "AZUL",
+      "VERDE-ÁGUA"
+     ],
+     "saldo_cor": {
+      "AZUL": 12,
+      "VERDE-ÁGUA": 12
+     }
     },
     {
      "cod": 14675,
@@ -35231,7 +35441,7 @@
      "marca": "ROLL BAG",
      "preco": 23.9,
      "img": "produtos/251.jpg",
-     "saldo": 240,
+     "saldo": 238,
      "un": "KG",
      "nova": 1
     },
@@ -37673,7 +37883,7 @@
      "marca": "",
      "preco": 24.9,
      "img": "produtos/1195.jpg",
-     "saldo": 51,
+     "saldo": 49,
      "nova": 1
     },
     {
@@ -40878,7 +41088,7 @@
      "marca": "JOCAR",
      "preco": 2.0,
      "img": "produtos/11981.jpg",
-     "saldo": 560,
+     "saldo": 550,
      "nova": 1,
      "escolar": 1
     },
