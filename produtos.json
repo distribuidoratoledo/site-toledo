@@ -12940,7 +12940,7 @@
      "marca": "KORETECH",
      "preco": 2.9,
      "img": "produtos/1313.jpg",
-     "saldo": 2989,
+     "saldo": 2988,
      "nova": 1,
      "escolar": 1
     },
@@ -15346,7 +15346,7 @@
      "marca": "PAPEX",
      "preco": 26.9,
      "img": "produtos/2014.jpg",
-     "saldo": 516,
+     "saldo": 506,
      "nova": 1,
      "escolar": 1
     },
@@ -18164,7 +18164,7 @@
      "marca": "MAXCRIL",
      "preco": 1.5,
      "img": "produtos/9253.jpg",
-     "saldo": 76,
+     "saldo": 61,
      "nova": 1
     },
     {
@@ -18668,6 +18668,33 @@
      "nova": 1
     },
     {
+     "cod": 15399,
+     "nome": "POTE ORGANIZ. QUADRADO 550ML BRANCO KIT C/5 (PLASCONY)",
+     "marca": "PLASCONY",
+     "preco": 9.9,
+     "img": "produtos/15399.jpg",
+     "saldo": 12,
+     "nova": 1
+    },
+    {
+     "cod": 15398,
+     "nome": "POTE ORGANIZ. REDONDO 450ML BRANCO KIT C/5 (PLASCONY)",
+     "marca": "PLASCONY",
+     "preco": 8.9,
+     "img": "produtos/15398.jpg",
+     "saldo": 12,
+     "nova": 1
+    },
+    {
+     "cod": 15400,
+     "nome": "POTE ORGANIZ. REDONDO 450ML PRETO KIT C/10 (PLASCONY)",
+     "marca": "PLASCONY",
+     "preco": 14.9,
+     "img": "produtos/15400.jpg",
+     "saldo": 10,
+     "nova": 1
+    },
+    {
      "cod": 2532,
      "nome": "PRANCHETA ACRILICA 1/2 OF (PREND. METAL) CRISTAL",
      "marca": "MAXCRIL",
@@ -18875,6 +18902,15 @@
      "preco": 33.9,
      "img": "produtos/1808.jpg",
      "saldo": 1
+    },
+    {
+     "cod": 15396,
+     "nome": "MALETA A3 PP 3CM PLASCONY-FUME",
+     "marca": "PLASCONY",
+     "preco": 29.9,
+     "img": "produtos/15396.jpg",
+     "saldo": 10,
+     "nova": 1
     },
     {
      "cod": 1816,
@@ -20003,6 +20039,65 @@
      "saldo": 3
     },
     {
+     "cod": 15380,
+     "nome": "PASTA PP 1CM PLASCONY",
+     "marca": "PLASCONY",
+     "preco": 2.9,
+     "img": "produtos/15380.jpg",
+     "saldo": 100,
+     "cores": [
+      {
+       "cod": 15380,
+       "cor": "Amarela",
+       "nome": "PASTA PP 1CM PLASCONY-AMARELA",
+       "img": "produtos/15380.jpg",
+       "saldo": 100,
+       "nova": 1
+      },
+      {
+       "cod": 15379,
+       "cor": "Azul",
+       "nome": "PASTA PP 1CM PLASCONY-AZUL",
+       "img": "produtos/15379.jpg",
+       "saldo": 100,
+       "nova": 1
+      },
+      {
+       "cod": 15381,
+       "cor": "Lilas",
+       "nome": "PASTA PP 1CM PLASCONY-LILAS",
+       "img": "produtos/15381.jpg",
+       "saldo": 100,
+       "nova": 1
+      },
+      {
+       "cod": 15382,
+       "cor": "Rosa",
+       "nome": "PASTA PP 1CM PLASCONY-ROSA",
+       "img": "produtos/15382.jpg",
+       "saldo": 100,
+       "nova": 1
+      },
+      {
+       "cod": 15383,
+       "cor": "Verde",
+       "nome": "PASTA PP 1CM PLASCONY-VERDE",
+       "img": "produtos/15383.jpg",
+       "saldo": 100,
+       "nova": 1
+      },
+      {
+       "cod": 15384,
+       "cor": "Vermelha",
+       "nome": "PASTA PP 1CM PLASCONY-VERMELHA",
+       "img": "produtos/15384.jpg",
+       "saldo": 100,
+       "nova": 1
+      }
+     ],
+     "nova": 1
+    },
+    {
      "cod": 6065,
      "nome": "PASTA PP 1CM PLASCONY-PRETA",
      "marca": "PLASCONY",
@@ -20094,6 +20189,15 @@
      "preco": 6.9,
      "img": "produtos/14208.jpg",
      "saldo": 137,
+     "nova": 1
+    },
+    {
+     "cod": 15385,
+     "nome": "PASTA PP 2CM PLASCONY-ROSA",
+     "marca": "PLASCONY",
+     "preco": 4.5,
+     "img": "produtos/15385.jpg",
+     "saldo": 70,
      "nova": 1
     },
     {
@@ -20256,6 +20360,33 @@
      "nova": 1
     },
     {
+     "cod": 15386,
+     "nome": "PASTA PP 4CM PLASCONY",
+     "marca": "PLASCONY",
+     "preco": 5.9,
+     "img": "produtos/15386.jpg",
+     "saldo": 50,
+     "cores": [
+      {
+       "cod": 15386,
+       "cor": "Lilas",
+       "nome": "PASTA PP 4CM PLASCONY-LILAS",
+       "img": "produtos/15386.jpg",
+       "saldo": 50,
+       "nova": 1
+      },
+      {
+       "cod": 15387,
+       "cor": "Rosa",
+       "nome": "PASTA PP 4CM PLASCONY-ROSA",
+       "img": "produtos/15387.jpg",
+       "saldo": 50,
+       "nova": 1
+      }
+     ],
+     "nova": 1
+    },
+    {
      "cod": 14449,
      "nome": "PASTA PP 4CM PLASCONY-LOLIPOP",
      "marca": "AZUL",
@@ -20399,13 +20530,21 @@
      "nova": 1
     },
     {
-     "cod": 14205,
+     "cod": 15388,
      "nome": "PASTA PP 5CM PLASCONY",
      "marca": "PLASCONY",
      "preco": 6.9,
-     "img": "produtos/14205.jpg",
-     "saldo": 80,
+     "img": "produtos/15388.jpg",
+     "saldo": 40,
      "cores": [
+      {
+       "cod": 15388,
+       "cor": "Amarela",
+       "nome": "PASTA PP 5CM PLASCONY-AMARELA",
+       "img": "produtos/15388.jpg",
+       "saldo": 40,
+       "nova": 1
+      },
       {
        "cod": 14205,
        "cor": "Azul",
@@ -20436,6 +20575,14 @@
        "nome": "PASTA PP 5CM PLASCONY-VERDE",
        "img": "produtos/14446.jpg",
        "saldo": 73,
+       "nova": 1
+      },
+      {
+       "cod": 15389,
+       "cor": "Vermelha",
+       "nome": "PASTA PP 5CM PLASCONY-VERMELHA",
+       "img": "produtos/15389.jpg",
+       "saldo": 40,
        "nova": 1
       }
      ],
@@ -20486,6 +20633,49 @@
      "saldo": 100,
      "nova": 1,
      "escolar": 1
+    },
+    {
+     "cod": 15390,
+     "nome": "PASTA PP MINI 2CM PLASCONY NEON",
+     "marca": "PLASCONY",
+     "preco": 4.9,
+     "img": "produtos/15390.jpg",
+     "saldo": 20,
+     "cores": [
+      {
+       "cod": 15390,
+       "cor": "Azul",
+       "nome": "PASTA PP MINI 2CM PLASCONY-AZUL NEON",
+       "img": "produtos/15390.jpg",
+       "saldo": 20,
+       "nova": 1
+      },
+      {
+       "cod": 15393,
+       "cor": "Laranja",
+       "nome": "PASTA PP MINI 2CM PLASCONY-LARANJA NEON",
+       "img": "produtos/15393.jpg",
+       "saldo": 40,
+       "nova": 1
+      },
+      {
+       "cod": 15391,
+       "cor": "Rosa",
+       "nome": "PASTA PP MINI 2CM PLASCONY-ROSA NEON",
+       "img": "produtos/15391.jpg",
+       "saldo": 20,
+       "nova": 1
+      },
+      {
+       "cod": 15392,
+       "cor": "Verde",
+       "nome": "PASTA PP MINI 2CM PLASCONY-VERDE NEON",
+       "img": "produtos/15392.jpg",
+       "saldo": 20,
+       "nova": 1
+      }
+     ],
+     "nova": 1
     },
     {
      "cod": 7166,
@@ -20555,6 +20745,15 @@
      "nova": 1
     },
     {
+     "cod": 15394,
+     "nome": "PASTA SANFON.12D.B5 (PLASCONY) TRANSP.",
+     "marca": "PLASCONY",
+     "preco": 17.9,
+     "img": "produtos/15394.jpg",
+     "saldo": 12,
+     "nova": 1
+    },
+    {
      "cod": 2265,
      "nome": "PASTA SANFON.12D.CHEQUE TRANSP.",
      "marca": "",
@@ -20595,6 +20794,15 @@
      "preco": 69.9,
      "img": "produtos/2268.jpg",
      "saldo": 25,
+     "nova": 1
+    },
+    {
+     "cod": 15395,
+     "nome": "PASTA SANFON.31D.B5 (PLASCONY) TRANSP.",
+     "marca": "PLASCONY",
+     "preco": 39.9,
+     "img": "produtos/15395.jpg",
+     "saldo": 12,
      "nova": 1
     },
     {
@@ -30194,7 +30402,7 @@
      "marca": "TOTALPLAST",
      "preco": 5.5,
      "img": "produtos/942.jpg",
-     "saldo": 1882,
+     "saldo": 1880,
      "nova": 1
     },
     {
@@ -30212,7 +30420,7 @@
      "marca": "COPOMAIS",
      "preco": 7.9,
      "img": "produtos/14413.jpg",
-     "saldo": 644,
+     "saldo": 643,
      "nova": 1
     },
     {
@@ -30266,7 +30474,7 @@
      "marca": "TOTALPLAST",
      "preco": 11.9,
      "img": "produtos/954.jpg",
-     "saldo": 319,
+     "saldo": 318,
      "nova": 1
     },
     {
@@ -30351,7 +30559,7 @@
      "marca": "ULTRA",
      "preco": 13.9,
      "img": "produtos/953.jpg",
-     "saldo": 88,
+     "saldo": 87,
      "nova": 1
     },
     {
@@ -30504,7 +30712,7 @@
      "marca": "ULTRA",
      "preco": 8.9,
      "img": "produtos/3698.jpg",
-     "saldo": 45
+     "saldo": 44
     },
     {
      "cod": 14233,
@@ -31189,7 +31397,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/3947.jpg",
-     "saldo": 5,
+     "saldo": 3,
      "nova": 1
     },
     {
@@ -31198,7 +31406,7 @@
      "marca": "",
      "preco": 24.9,
      "img": "produtos/3731.jpg",
-     "saldo": 289,
+     "saldo": 288,
      "nova": 1
     },
     {
@@ -31292,7 +31500,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/1867.jpg",
-     "saldo": 127,
+     "saldo": 126,
      "nova": 1
     },
     {
@@ -31301,7 +31509,7 @@
      "marca": "COPOBRAS",
      "preco": 24.0,
      "img": "produtos/2937.jpg",
-     "saldo": 1181,
+     "saldo": 1178,
      "nova": 1
     },
     {
@@ -31319,7 +31527,7 @@
      "marca": "COPOBRAS",
      "preco": 25.9,
      "img": "produtos/2491.jpg",
-     "saldo": 1132,
+     "saldo": 1130,
      "nova": 1
     },
     {
@@ -31413,7 +31621,7 @@
      "marca": "STRAWPLAST",
      "preco": 18.9,
      "img": "produtos/875.jpg",
-     "saldo": 17
+     "saldo": 15
     },
     {
      "cod": 7659,
@@ -31456,7 +31664,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/7255.jpg",
-     "saldo": 512,
+     "saldo": 510,
      "nova": 1,
      "escolar": 1
     },
@@ -31475,7 +31683,7 @@
      "marca": "",
      "preco": 3.9,
      "img": "produtos/14417.jpg",
-     "saldo": 124,
+     "saldo": 121,
      "nova": 1
     },
     {
@@ -31538,7 +31746,7 @@
      "marca": "",
      "preco": 7.9,
      "img": "produtos/10444.jpg",
-     "saldo": 8
+     "saldo": 7
     },
     {
      "cod": 9914,
@@ -32274,7 +32482,7 @@
      "marca": "ECOPLAST",
      "preco": 59.9,
      "img": "produtos/1375.jpg",
-     "saldo": 36,
+     "saldo": 35,
      "nova": 1
     },
     {
@@ -32791,7 +32999,7 @@
      "marca": "SANTPEL",
      "preco": 13.9,
      "img": "produtos/7935.jpg",
-     "saldo": 454,
+     "saldo": 453,
      "nova": 1
     },
     {
@@ -32818,7 +33026,7 @@
      "marca": "SANTEPEL",
      "preco": 2.9,
      "img": "produtos/1553.jpg",
-     "saldo": 28,
+     "saldo": 18,
      "nova": 1
     },
     {
@@ -33233,7 +33441,7 @@
      "marca": "",
      "preco": 6.9,
      "img": "produtos/3301.jpg",
-     "saldo": 15,
+     "saldo": 14,
      "nova": 1
     },
     {
@@ -33260,7 +33468,7 @@
      "marca": "",
      "preco": 9.9,
      "img": "produtos/654.jpg",
-     "saldo": 46,
+     "saldo": 44,
      "nova": 1
     },
     {
@@ -34006,7 +34214,7 @@
      "marca": "MP",
      "preco": 32.9,
      "img": "produtos/2723.jpg",
-     "saldo": 262,
+     "saldo": 260,
      "un": "KG"
     },
     {
@@ -34787,19 +34995,11 @@
        "nova": 1
       },
       {
-       "cod": 3958,
-       "cor": "Dourada",
-       "nome": "SACOLA PH 30X40 C/50-DOURADA",
-       "img": "produtos/3958.jpg",
-       "saldo": 1,
-       "nova": 1
-      },
-      {
        "cod": 2854,
        "cor": "Prata",
        "nome": "SACOLA PH 30X40 C/50-PRATA",
        "img": "produtos/2854.jpg",
-       "saldo": 5,
+       "saldo": 4,
        "nova": 1
       },
       {
@@ -34815,7 +35015,7 @@
        "cor": "Rosa",
        "nome": "SACOLA PH 30X40 C/50-ROSA",
        "img": "produtos/4326.jpg",
-       "saldo": 8,
+       "saldo": 7,
        "nova": 1
       },
       {
@@ -34918,7 +35118,7 @@
      "marca": "",
      "preco": 69.9,
      "img": "produtos/2877.jpg",
-     "saldo": 34,
+     "saldo": 33,
      "nova": 1
     }
    ]
@@ -35005,7 +35205,7 @@
      "marca": "HIPERROLL",
      "preco": 33.9,
      "img": "produtos/13857.jpg",
-     "saldo": 402,
+     "saldo": 401,
      "nova": 1
     },
     {
@@ -38032,7 +38232,7 @@
      "marca": "PRIMUS",
      "preco": 15.9,
      "img": "produtos/4673.jpg",
-     "saldo": 125,
+     "saldo": 124,
      "nova": 1
     },
     {
@@ -38316,7 +38516,7 @@
      "marca": "",
      "preco": 18.9,
      "img": "produtos/8296.jpg",
-     "saldo": 6,
+     "saldo": 5,
      "nova": 1
     },
     {
