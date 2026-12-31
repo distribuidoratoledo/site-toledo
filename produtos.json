@@ -27386,10 +27386,10 @@
      "saldo_cor": {
       "AMARELO": 8,
       "AZUL": 10,
-      "VERDE": 9,
       "LARANJA": 9,
       "ROSA": 10,
-      "ROXO": 8
+      "ROXO": 8,
+      "VERDE": 9
      }
     },
     {
@@ -39969,8 +39969,8 @@
      "saldo_cor": {
       "AZUL": 18,
       "LARANJA": 18,
-      "VERDE": 18,
-      "ROSA": 17
+      "ROSA": 17,
+      "VERDE": 18
      },
      "escolar": 1
     },
@@ -40011,10 +40011,10 @@
      "saldo_cor": {
       "AMARELO": 60,
       "AZUL": 61,
-      "ROSA": 58,
-      "VERDE": 60,
       "LARANJA": 67,
-      "LILAS": 57
+      "LILAS": 57,
+      "ROSA": 58,
+      "VERDE": 60
      },
      "escolar": 1
     },
@@ -40034,11 +40034,11 @@
       "VERDE"
      ],
      "saldo_cor": {
-      "ROXO": 43,
-      "VERDE": 61,
       "LARANJA": 39,
       "PRETO": 41,
-      "ROSA": 34
+      "ROSA": 34,
+      "ROXO": 43,
+      "VERDE": 61
      },
      "escolar": 1
     },
